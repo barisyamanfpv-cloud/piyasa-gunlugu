@@ -8,7 +8,7 @@ const state = { tab: "dunya", selected: {}, all: {} };
 let rows = new Map(); // bağlantı -> { n, li, btn }
 
 // "yüzde 0,65" -> "%0,65". "0,09 yüzde puan" ayrı bir birimdir, % yapılmaz.
-const percent = s => s.replace(/(^|[^\wçğıöşü])yüzde\s+(\d+(?:[.,]\d+)*)(\s+yüzde puan)?/gi,
+const percent = s => s.replace(/(^|[^\wçğıöşü])yüzde\s+([-+]?\d+(?:[.,]\d+)*)(\s+yüzde puan)?/gi,
   (all, before, number, points) => before + (points ? number + points : "%" + number));
 
 function el(tag, cls, text) {
@@ -45,10 +45,34 @@ function markRead(url) {
 // Birimli veya ondalıklı rakamları vurgular ("%4,25", "96,5 milyar lira"); "BIST 100" gibi adlara dokunmaz.
 const NUM = "\\d+(?:[.,]\\d+)*";
 const UNIT = "(?:%|trilyon|milyar|milyon|baz puan|puan|bps|basis points?|dolar|lira|euro|TL)";
-const FIGURE = new RegExp(`([%$€£₺]\\s?${NUM}(?:\\s?${UNIT})*|${NUM}(?:\\s?${UNIT})+|\\d+(?:[.,]\\d+)+)`, "gi");
-function withFigures(tag, text) {
-  const e = el(tag);
-  percent(text).split(FIGURE).forEach((part, i) => e.append(i % 2 ? el("strong", "", part) : part));
+const FIGURE = new RegExp(`([%$€£₺]\\s?[-+]?${NUM}(?:\\s?${UNIT})*|${NUM}(?:\\s?${UNIT})+|\\d+(?:[.,]\\d+)+)`, "gi");
+
+// Kritik verinin yönü: renk ve ok yalnızca artışı/azalışı gösterir, iyi ya da kötü demek değildir.
+// "düşük", "gerilim", "artık", "artmadı" gibi yön bildirmeyen kelimeler bilerek dışarıda.
+const TR = "\\wçğıöşü";
+const words = list => new RegExp(`(^|[^${TR}])((?:${list})[${TR}]*)`, "gi");
+const UP = words("artış|arttı|artır|artan|artar|artac|artma(?![dz])|yüksel(?!me[dz])|değer kazan|kazandıran|ralli|rally|daha yüksek|büyüdü|zam(?:mı|lı)?(?![" + TR + "])");
+const DOWN = words("düşüş|düştü|düşür|düşer|düşec|düşme(?![dz])|azal(?!ma[dz])|gerile(?!me[dz])|daral(?!ma[dz])|küçüldü|değeri? kayb|kaybettiren|daha düşük|[iİ]ndi(?:r|(?![" + TR + "]))");
+// İşaretli değişimler: "%-0,27", "-%0,3", "+144.000". "4%-4,25%" ve "25-30" gibi aralıklar sayılmaz.
+const PLUS = /(^|[\s(,])(%\s?\+|\+%?)\d/, MINUS = /(^|[\s(,])(%\s?-|-%?)\d/;
+function direction(text) {
+  if (/sonlan|durdur|yavaşla/i.test(text)) return ""; // "artırımların sonlandırılması" artış değildir
+  const up = PLUS.test(text) || text.search(UP) >= 0, down = MINUS.test(text) || text.search(DOWN) >= 0;
+  return up === down ? "" : up ? "up" : "down"; // ikisi birden geçiyorsa belirsizdir
+}
+
+function withFigures(tag, text, dir) {
+  const e = el(tag, dir);
+  if (dir) {
+    const arrow = el("span", "arrow", dir === "up" ? "▲" : "▼");
+    arrow.setAttribute("aria-hidden", "true"); // yön metinde zaten yazıyor
+    e.append(arrow, " ");
+  }
+  percent(text).split(FIGURE).forEach((part, i) => {
+    if (i % 2) e.append(el("strong", "", part));
+    else if (!dir) e.append(part);
+    else part.split(dir === "up" ? UP : DOWN).forEach((p, j) => e.append(j % 3 === 2 ? el("span", "dir", p) : p));
+  });
   return e;
 }
 
@@ -97,8 +121,10 @@ function contentNodes(c) {
       // "Gösterge: değer" biçimindeki maddeler tablo gibi iki sütuna ayrılır.
       const [, label, value] = f.match(/^([^:]{2,45}): (.+)$/) || [];
       const li = el("li");
-      if (label) li.append(el("span", "", label), withFigures("span", value));
-      else li.append(withFigures("span", f));
+      // Yön önce değerde aranır, yoksa göstergenin adında ("ihracat artış oranı"). Rakamsız maddeler ve olasılıklar renksiz kalır.
+      const dir = !/\d/.test(value || f) ? "" : direction(value || f) || (/olasılı|ihtimal/i.test(label) ? "" : direction(f));
+      if (label) li.append(el("span", "", label), withFigures("span", value, dir));
+      else li.append(withFigures("span", f, dir));
       ul.append(li);
     });
     out.push(el("h4", "", "Kritik veriler"), ul);

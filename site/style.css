@@ -2,12 +2,14 @@
 :root {
   --bg: #ffffff; --text: #0d161d; --muted: #43525d; --line: #d5dce1; --rule: #0d161d;
   --accent: #0b4a7a; --on-accent: #ffffff; --tint: #eaf1f7;
+  --up: #0a6b34; --down: #b3221b;
   --bar: #10212f; --on-bar: #ffffff; --bar-muted: #c3d0da; --bar-line: #4a5e6e; --bar-warn: #ffc78f;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f171d; --text: #eff3f6; --muted: #b4c1ca; --line: #2d3b46; --rule: #8798a4;
     --accent: #8fc6f0; --on-accent: #0a1a26; --tint: #1b2d3b;
+    --up: #74d394; --down: #ff9d94;
     --bar: #0a1015; --bar-line: #3b4c59;
   }
 }
@@ -62,6 +64,9 @@ button.item.active { background: var(--tint); }
 .story ul li { display: flex; justify-content: space-between; gap: 4px 24px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 17px; line-height: 1.4; }
 .story ul li span:last-child:not(:only-child) { text-align: right; max-width: 62%; }
 .story strong { font-weight: 700; font-variant-numeric: tabular-nums; }
+.up strong, .up .dir, .up .arrow { color: var(--up); }
+.down strong, .down .dir, .down .arrow { color: var(--down); }
+.arrow { font-size: .75em; }
 .story .note { font-size: 15px; line-height: 1.45; color: var(--muted); margin: 10px 0; }
 
 /* Görünen yükseklik 36px; ::after dokunma alanını 46px'e çıkarır. */
