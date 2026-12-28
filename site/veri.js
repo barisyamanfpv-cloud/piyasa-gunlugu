@@ -234,20 +234,20 @@ const points100 = v => v === null || v === undefined ? v : v / 100;
 const yieldMoves = r => ({ ...r, d: points100(r.d), w: points100(r.w), m: points100(r.m), y: points100(r.y) });
 
 function changeCols(dec, unit) {
-  return [["Gün", "d"], ["Hafta", "w"], ["Ay", "m", "wide-only"], ["Yılbaşı", "y"]].map(([head, key, cls]) => ({ head: head + (unit || ""), cls: "n " + (cls || ""), cell: r => delta(r[key], dec) }));
+  return [["Gün", "d"], ["Hafta", "w"], ["Ay", "m", "wide-only"], ["Yılbaşı", "y"]].map(([head, key, cls]) => ({ head, cls: "n " + (cls || ""), cell: r => delta(r[key], dec, false, unit) }));
 }
 
 function indexTable(g) {
   const last = newest(g.rows);
   return table(g.name, [{ head: g.name, cell: r => label(r.name, late(r, last)) },
-    { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 1000 ? 0 : r.dec)) }, ...changeCols(2, " %")], g.rows, r => marketDetail(r, "", r.last >= 1000 ? 0 : r.dec));
+    { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 1000 ? 0 : r.dec)) }, ...changeCols(2, "%")], g.rows, r => marketDetail(r, "", r.last >= 1000 ? 0 : r.dec));
 }
 
 function riskTable(g) {
   const last = newest(g.rows);
   const cols = [{ head: g.name, cell: r => label(r.name, [r.note, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 10000 ? 0 : r.dec)) }];
   if (g.kind === "pt") cols.push(...changeCols(1), { head: "1 yıldaki yeri", cls: "n", cell: r => cell("%" + r.rank) });
-  else cols.push(...changeCols(2, " %"));
+  else cols.push(...changeCols(2, "%"));
   return table(g.name, cols, g.rows, r => marketDetail(r, "", r.last >= 10000 ? 0 : r.dec,
     g.kind === "pt" ? ["Son bir yıldaki günlerin %" + r.rank + "'inde bugünkünden düşüktü. Yüksek değer, risk iştahının zayıf olduğunu gösterir."] : []));
 }
@@ -266,7 +266,7 @@ function gapCell(max) {
     fill.style.width = Math.min(50, Math.abs(r.gap) / max * 50) + "%";
     bar.append(fill);
     bar.setAttribute("aria-hidden", "true");
-    const v = el("span", r.apart ? (r.gap > 0 ? "chip up" : "chip down") : "", (r.gap > 0 ? "+" : r.gap < 0 ? "-" : "") + num(Math.abs(r.gap), 2));
+    const v = el("span", r.apart ? (r.gap > 0 ? "chip up" : "chip down") : "", (r.gap > 0 ? "+%" : r.gap < 0 ? "-%" : "%") + num(Math.abs(r.gap), 2));
     td.append(bar, v);
     return td;
   };
@@ -279,14 +279,14 @@ function fxDetail(r) {
 
 function fxTable(name, rows, last, max) {
   const cols = [{ head: name, cell: r => label(r.name, [r.pair, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.dec)) },
-    ...changeCols(2, " %"), { head: "Hafta / olağan", cls: "n " + (max ? "wide-only" : ""), cell: versusUsual }];
+    ...changeCols(2, "%"), { head: "Hafta / olağan", cls: "n " + (max ? "wide-only" : ""), cell: versusUsual }];
   if (max) cols[5].cls += "wide-only"; // telefonda yer ayrışma sütununa kalır
   if (max) cols.push({ head: "EM ortalamasına fark", cls: "n", cell: gapCell(max) });
   return table(name, cols, rows, fxDetail);
 }
 
 function apartText(fx) {
-  const list = (sign, order) => fx.em.filter(r => r.apart === sign).sort((a, b) => order * (a.gap - b.gap)).map(r => r.name + " (" + (r.gap > 0 ? "+" : "-") + num(Math.abs(r.gap), 1) + ")").join(", ");
+  const list = (sign, order) => fx.em.filter(r => r.apart === sign).sort((a, b) => order * (a.gap - b.gap)).map(r => r.name + " (" + (r.gap > 0 ? "+" : "-") + "\u2060%" + num(Math.abs(r.gap), 1) + ")").join(", ");
   const box = el("div", "apart"), a = fx.average.w;
   box.append(el("p", "", "EM para birimleri son haftada dolara karşı ortalama %" + num(Math.abs(a), 2) + (a < 0 ? " değer kaybetti." : " değer kazandı.")));
   for (const [title, text, cls] of [["Olumlu ayrışanlar", list(1, -1), "up"], ["Olumsuz ayrışanlar", list(-1, 1), "down"]]) {
@@ -332,10 +332,10 @@ function marketsBoard(m) {
       fxTable("Para birimi, yönetilen", fx.managed, fx.date)));
   }
   if (m.yields) {
-    push("Tahviller", section("Tahvil faizleri", "Değişimler % puan: faiz %5,00'ten %5,25'e çıkarsa 0,25 yazar. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
+    push("Tahviller", section("Tahvil faizleri", "Değişimler % puan: faiz %5,00'ten %5,25'e çıkarsa %0,25 yazar. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
       const last = newest(g.rows);
       const cols = [{ head: g.name, cell: r => label(r.name, g.monthly ? periodName("ay", r.date) : late(r, last)) }, { head: "Faiz", cls: "n", cell: r => cell("%" + num(r.last, 2)) }];
-      cols.push(...changeCols(2, " %").filter((c, i) => !g.monthly || i > 1).map(c => ({ ...c, cls: g.monthly ? "n" : c.cls, cell: r => c.cell(yieldMoves(r)) })));
+      cols.push(...changeCols(2, "%").filter((c, i) => !g.monthly || i > 1).map(c => ({ ...c, cls: g.monthly ? "n" : c.cls, cell: r => c.cell(yieldMoves(r)) })));
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
   }

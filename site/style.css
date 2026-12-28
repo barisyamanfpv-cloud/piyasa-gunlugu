@@ -135,7 +135,7 @@ th.sub button.name { padding-left: 22px; }
 td.up, span.up, strong.up { color: var(--up); }
 td.down, span.down, strong.down { color: var(--down); }
 .sign, .hidden-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-td .arrow, .changes .arrow { margin-right: 4px; font-size: .7em; vertical-align: .08em; }
+td .arrow, .changes .arrow { margin-right: 2px; font-size: .7em; vertical-align: .08em; }
 .gapbar { position: relative; display: inline-block; width: 74px; height: 10px; margin-right: 8px; vertical-align: middle; background: linear-gradient(var(--muted), var(--muted)) center / 1px 100% no-repeat; }
 .gapbar i { position: absolute; top: 1px; bottom: 1px; }
 .gapbar .plus { left: 50%; background: var(--up); border-radius: 0 3px 3px 0; }
@@ -190,6 +190,7 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   #list { padding-right: 28px; }
   #reader { display: block; position: sticky; top: 74px; height: calc(100vh - 92px); overflow-y: auto; padding: 0 4px 24px 32px; border-left: 1px solid var(--line); }
   .pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #board .pairs td.n { font-size: 15px; }
 }
 @media (max-width: 999px) {
   nav { gap: 22px; }
@@ -219,7 +220,7 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   #board table { font-size: 15px; }
   #board td, #board thead th { padding-left: 4px; padding-right: 4px; }
   button.name { padding-left: 2px; }
-  .gapbar { display: none; }
+  .gapbar, td .arrow { display: none; } /* yön eksi işareti ve renkten anlaşılır */
   .history { grid-template-columns: minmax(0, 1fr); }
   tr.detail > td { padding: 2px 8px 14px !important; }
 }
