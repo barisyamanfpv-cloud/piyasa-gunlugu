@@ -49,13 +49,6 @@ button.item.active { background: var(--tint); }
 .meta { display: block; margin-top: 7px; color: var(--muted); font-size: 17px; line-height: 1.4; }
 #more { width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: 5px; background: none; color: var(--accent); font-size: 18px; font-weight: 600; }
 .empty { color: var(--muted); }
-.rated { margin: 24px 0 0; color: var(--muted); font-size: 16px; }
-.rated p { margin: 0; }
-.rated p:empty { display: none; }
-.tools { display: flex; flex-wrap: wrap; gap: 0 22px; }
-.rated button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; }
-.rated textarea { display: block; width: 100%; margin: 4px 0; padding: 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--text); font: 16px/1.4 ui-monospace, Consolas, monospace; }
-.rated [hidden] { display: none; }
 
 .story { font-size: 22px; line-height: 1.58; overflow-wrap: anywhere; }
 .story h3 { margin: 0; font-size: 32px; line-height: 1.22; font-weight: 700; }
@@ -79,16 +72,6 @@ button.item.active { background: var(--tint); }
 .story .actions + .note { margin: 0; }
 .story .note:empty { display: none; }
 
-/* Şerit 30px görünür, dokunma alanı 44px kalır. */
-.rate { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin-top: 10px; }
-.rate-label { font-size: 17px; color: var(--muted); }
-.scale { display: flex; flex: 0 1 400px; }
-.scale button { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 7px 0; border: 0; background: none; color: var(--text); font-size: 16px; line-height: 28px; }
-.scale span { display: block; background: var(--bg); border: solid var(--line); border-width: 1px 0 1px 1px; font-variant-numeric: tabular-nums; }
-.scale button:first-child span { border-radius: 5px 0 0 5px; }
-.scale button:last-child span { border-right-width: 1px; border-radius: 0 5px 5px 0; }
-.scale button[aria-pressed="true"] span { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
-.story .rate .note { flex-basis: 100%; margin: 0; }
 .others { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; margin-top: 6px; font-size: 17px; color: var(--muted); }
 .others a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
 
@@ -120,5 +103,4 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   li > .story { padding-left: 8px; padding-right: 8px; }
   .lead .headline { font-size: 23px; }
   .story { font-size: 20px; }
-  .scale { flex-basis: 100%; }
 }

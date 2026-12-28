@@ -279,7 +279,6 @@ def write_standalone(data):
     payload = json.dumps(data).replace("<", "\\u003c")  # başlıktaki "</script>" sayfayı bozamasın
     parts = {
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (site / "style.css").read_text("utf-8") + "</style>",
-        '<script src="puan.js"></script>': "<script>\n" + (site / "puan.js").read_text("utf-8") + "</script>",
         '<script src="app.js"></script>': f"<script>window.NEWS = {payload};</script>\n<script>\n"
                                           + (site / "app.js").read_text("utf-8") + "</script>",
     }
