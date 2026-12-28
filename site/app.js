@@ -34,6 +34,14 @@ function ago(iso) {
   return h < 24 ? h + " saat önce" : "dün";
 }
 
+// Köşe yazılarında saat değil gün önemlidir.
+function day(iso, long) {
+  const d = new Date(iso), days = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(iso).setHours(0, 0, 0, 0)) / 864e5);
+  if (days < 2) return days < 1 ? "bugün" : "dün";
+  return d.toLocaleDateString("tr-TR", long ? { day: "numeric", month: "long", weekday: "long" } : { day: "numeric", month: "long" });
+}
+const byline = n => n.author ? n.author + " · " + n.source + " · " + day(n.date) : n.source + " · " + ago(n.date);
+
 // Okunan haberler yalnızca bu cihazda saklanır.
 const read = new Set();
 try { JSON.parse(localStorage.getItem("okunan") || "[]").forEach(x => read.add(x)); } catch (e) { /* saklama kapalı */ }
@@ -112,7 +120,7 @@ async function translateContent(c) {
   return { text, facts, impact: await translateOne(c.impact) };
 }
 
-function contentNodes(c) {
+function contentNodes(c, column) {
   const out = [];
   if (c.text) out.push(el("p", "", c.text));
   if (c.facts.length) {
@@ -129,7 +137,7 @@ function contentNodes(c) {
     });
     out.push(el("h4", "", "Kritik veriler"), ul);
   }
-  if (c.impact) out.push(el("h4", "", "Piyasa etkisi"), el("p", "", c.impact));
+  if (c.impact) out.push(el("h4", "", column ? "Yazarın piyasa görüşü" : "Piyasa etkisi"), el("p", "", c.impact));
   return out;
 }
 
@@ -174,20 +182,20 @@ function story(n, withTitle) {
   if (withTitle) a.append(el("h3", "", n.title_tr || n.title));
   const s = n.summary;
   const c = s ? { text: s.text, facts: s.facts, impact: s.impact }
-    : { text: n.desc || "Bu haber için henüz özet yok.", facts: [], impact: "" };
+    : { text: n.desc || "Henüz özet yok.", facts: [], impact: "" };
   // Kısa tanıtım İngilizceyse veya özet yanlışlıkla İngilizce geldiyse çeviri düğmesi çıkar.
   const english = s ? looksEnglish([c.text, ...c.facts, c.impact].join(" ")) : Boolean(n.desc) && n.lang === "en";
   const origin = !s ? (n.desc ? "Kaynağın kısa tanıtımı, özet henüz hazır değil." : "")
     : s.from ? "Yapay zekâ özeti" + (s.from === n.source ? "." : ", " + s.from + " metninden.")
     : "Haber metni aboneliğe kapalı; yapay zekâ özeti kaynağın kısa tanıtımına dayanıyor.";
-  const meta = el("p", "meta", n.source + " · " + ago(n.date) + (origin ? " · " + origin : ""));
+  const meta = el("p", "meta", byline(n) + (origin ? " · " + origin : ""));
   const actions = el("div", "actions");
-  actions.append(link(n.link, "Habere git: " + n.source, "go"));
+  actions.append(link(n.link, (n.author ? "Yazıya git: " : "Habere git: ") + n.source, "go"));
   if (english) {
     const t = translatable(n, c);
     actions.append(t.btn);
     a.append(t.body, meta, actions, t.info);
-  } else a.append(...contentNodes(c), meta, actions);
+  } else a.append(...contentNodes(c, n.author), meta, actions);
   if (n.others.length) {
     const o = el("div", "others", "Diğer kaynaklar:");
     n.others.forEach(x => o.append(link(x.link, x.source)));
@@ -241,12 +249,13 @@ function thumb(n) {
 }
 
 function item(n, i) {
-  const li = el("li", i < LEADS ? "lead" : "");
+  const li = el("li", n.author ? "column" : i < LEADS ? "lead" : "");
   const btn = el("button", "item");
   btn.type = "button";
   const extra = n.others.length ? " · " + (n.others.length + 1) + " kaynakta" : "";
   const text = el("span", "text");
-  text.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", n.source + " · " + ago(n.date) + extra));
+  if (n.author) text.append(el("span", "author", n.author), el("span", "headline", n.title), el("span", "meta", n.source));
+  else text.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", byline(n) + extra));
   btn.append(text);
   if (/^https:\/\//.test(n.img || "")) btn.append(thumb(n));
   btn.addEventListener("click", () => choose(n));
@@ -267,11 +276,18 @@ function renderList() {
     ol.append(...part);
     out.push(el("h2", "", name), ol);
   };
-  group("Öne çıkanlar", lis.slice(0, LEADS));
-  group("Diğer haberler", lis.slice(LEADS));
-  if (!items.length) out.push(el("p", "empty", "Son 36 saatte haber yok."));
+  const columns = state.tab === "yazarlar";
+  if (columns) {
+    const days = new Map();
+    shown.forEach((n, i) => { const d = day(n.date, true); days.set(d, (days.get(d) || []).concat(lis[i])); });
+    days.forEach((part, d) => group(d[0].toUpperCase() + d.slice(1), part));
+  } else {
+    group("Öne çıkanlar", lis.slice(0, LEADS));
+    group("Diğer haberler", lis.slice(LEADS));
+  }
+  if (!items.length) out.push(el("p", "empty", columns ? "Son günlerde köşe yazısı yok." : "Son 36 saatte haber yok."));
   if (items.length > shown.length) {
-    const more = el("button", "", items.length - shown.length + " haber daha göster");
+    const more = el("button", "", items.length - shown.length + (columns ? " yazı" : " haber") + " daha göster");
     more.id = "more";
     more.type = "button";
     more.addEventListener("click", () => {

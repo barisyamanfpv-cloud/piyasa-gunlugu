@@ -17,6 +17,7 @@ from pathlib import Path
 
 import ozet
 import resim
+import yazarlar
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site" / "data" / "news.js"
@@ -98,7 +99,7 @@ def fold(s, category):
 
 def clean(s):
     # Bazı akışlar metni iki kez kaçırıyor (&amp;#039;).
-    s = html.unescape(html.unescape(s or ""))
+    s = html.unescape(html.unescape(s or "")).replace("\xad", "")
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
 
 
@@ -132,6 +133,11 @@ def parse_feed(raw):
                 rec.setdefault("date", parse_date(ch.text))
             elif name in ("description", "summary"):
                 rec.setdefault("desc", clean("".join(ch.itertext())))
+            elif name in ("author", "creator"):
+                person = next((c for c in ch if c.tag.endswith("}name")), ch)  # Atom adı ayrı etikette verir
+                rec.setdefault("author", clean("".join(person.itertext())))
+            elif name in ("content", "encoded") and (ch.text or len(ch)):
+                rec.setdefault("body", clean("".join(ch.itertext())))
         items.append(rec)
     return items
 
@@ -155,6 +161,8 @@ def load_feed(feed, now):
         if not title or not date or not link.startswith(("https://", "http://")):
             continue
         if now - date > timedelta(hours=MAX_AGE_HOURS):
+            continue
+        if "/kose-yazisi/" in link or "/yazarlar/" in link:  # köşe yazıları ayrı bölümde
             continue
         if filt and not KEYWORD_RE[filt].search(fold(title, category)):
             continue
@@ -306,6 +314,8 @@ def main():
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
     news = {k: rank(v, k, now) for k, v in pools.items()}
     resim.fill([n for lst in news.values() for n in lst])
+    news["yazarlar"], failed_columns = yazarlar.collect(fetch, parse_feed, now)
+    failed += failed_columns
     summary_warn = ozet.summarize(news)
     if summary_warn:
         print("ÖZET:", summary_warn)
@@ -313,6 +323,8 @@ def main():
     warn = translate([n for n in news["dunya"] if "title_tr" not in n])
     if warn:
         print("ÇEVİRİ:", warn)
+    for n in news["yazarlar"]:
+        n.pop("_body", None)
     for n in news["dunya"]:
         original = f"{n['title']} {n['desc']}"
         n["title_tr"] = ozet.fix_strike(n.get("title_tr"), original) or n["title"]
