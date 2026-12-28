@@ -1636,7 +1636,8 @@
 "text": "Yazar, @Rahmon83 hesabının sahibinin kim olduğunu ve niyetini sorgularken, okuyucuya konuya ister komplo teorisi ister bu teorilerden uzak bir bakış açısıyla yaklaşma seçeneği sunuyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main": {
 "title_tr": "Trump, Kamu Hizmeti İflası Sürerken Porto Riko Yönetim Kurulu Üyelerini Atayacak",
@@ -1654,6 +1655,40 @@
 "facts": [
 "İlgili kurum: Sağlık Bakanlığı",
 "Üst sınır kuralı: Belirlenen tarifenin iki katı aşılamayacak"
+],
+"impact": "",
+"from": null,
+"tries": 1
+},
+"https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": {
+"title_tr": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
+"text": "Küba Devlet Başkanı Diaz-Canel, ABD'nin Küba ile diyaloğa başvurduğu yönündeki açıklamalarının tamamen asılsız olduğunu belirtti. Baskı ve zorlama koşulları altında diyalog kurmadıklarını vurgulayan Diaz-Canel, emperyal saldırganlığa karşı kararlılıklarının süreceğini ifade etti. Bu gelişme, ABD Başkanı Donald Trump'ın Küba'nın insansız hava aracı ve füze programını hedef alan askeri saldırı duyurusunun ardından yaşandı.",
+"facts": [
+"ABD Başkanı Donald Trump, Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla ülkeye askeri saldırı düzenlediklerini duyurdu.",
+"Küba Dışişleri Bakanı Bruno Rodriguez, ABD ordusunun hava saldırısının ardından Washington ile diplomatik ilişkilerin kesildiğini bildirdi."
+],
+"impact": "ABD'nin Küba'ya askeri saldırı düzenlemesi ve Küba'nın diplomatik ilişkileri kesmesi üzerine taraflar arasında gerilim tırmandı.",
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": {
+"title_tr": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
+"text": "Gazze Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail'in saldırılarında hayatını kaybedenlerin sayısının 75 bine ulaştığını duyurdu. Ekim 2023'ten bu yana süren saldırılarda günlük ortalama 64 Filistinlinin yaşamını yitirdiğini belirtti. Bu trajedi Gazze'deki altyapının yaklaşık yüzde 90'ının tahrip olmasına yol açtı.",
+"facts": [
+"Can kaybı: 75 bin",
+"Yaralı sayısı: 176 binden fazla",
+"Günlük ortalama can kaybı: 64",
+"Altyapı tahribatı: Yüzde 90"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/sirketler/nivak-entegre-is-modeliyle-buyumesini-surduruyor-haberi-940259": {
+"title_tr": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor",
+"text": "NİVAK, perakende fit-out alanındaki uzmanlığını yapı-taahhüt ve gayrimenkul geliştirme alanlarına taşıyarak büyümesini sürdürüyor. 15 yılı aşkın deneyime sahip olan firma, 80'den fazla ülkede projeler gerçekleştirdi. Şirket, uygulama hacmini 2 milyon metrekarenin üzerine çıkardı.",
+"facts": [
+"Deneyim: 15 yılı aşkın",
+"Faaliyet gösterilen ülke sayısı: 80'den fazla",
+"Uygulama hacmi: 2 milyon metrekareyi aşan"
 ],
 "impact": "",
 "from": null
