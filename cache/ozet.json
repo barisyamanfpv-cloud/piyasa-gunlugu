@@ -1277,7 +1277,8 @@
 "Maliyet kıyaslaması: Polonya'dan yüksek"
 ],
 "impact": "Şirketin operasyonel maliyetlerindeki bu artış, uzun vadeli rekabet gücü ve bölgesel yatırım kararları üzerinde etkili olabilir.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/domuzlar-korfezi-20/940329": {
 "title_tr": "Domuzlar Körfezi 2.0",
@@ -1286,7 +1287,8 @@
 "Geçmiş operasyon: 65 yıl önce CIA eliyle eğitilen 1.500 Kübalı sürgün"
 ],
 "impact": "Jeopolitik gerilimlerin artması, ilgili bölge ülkeleri ve risk algısı üzerinde baskı yaratabilir.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/kadinlar-daha-az-calismak-degil-daha-cok-yasamak-istiyor/940333": {
 "title_tr": "Kadınlar daha az çalışmak değil, daha çok yaşamak istiyor",
@@ -1295,7 +1297,8 @@
 "Araştırma: Boyner Vakfı Kadınların Gözünden 2026"
 ],
 "impact": "Toplumsal cinsiyet eşitsizliği ve iş gücü piyasasındaki dinamikler, şirketlerin insan kaynakları politikaları açısından önem taşımaktadır.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/anadolu-efeste-surdurulebilirligin-merkezinde-calisanlarin-bilgi-ve-deneyimi-var/940334": {
 "title_tr": "Anadolu Efes'te sürdürülebilirliğin merkezinde çalışanların bilgi ve deneyimi var",
@@ -1305,14 +1308,16 @@
 "Kurum: Sürdürülebilirlik Akademisi"
 ],
 "impact": "Şirketin sürdürülebilirlik ve çalışan odaklı projeleri, kurumsal itibar ve uzun vadeli operasyonel verimlilik açısından olumlu yansımalar bulabilir.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/enflasyon-nedir/940324": {
 "title_tr": "Enflasyon nedir?",
 "text": "Yazara göre enflasyon, iktisat kitaplarındaki klasik tanımlardan ziyade doğrudan vatandaşın bizzat yaşayarak ve hissederek yaptığı tanımdan ibarettir. Yazara ait bu bakış açısı, ekonomik göstergelerin halk üzerindeki gerçek etkisini sorgulamaktadır.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/bu-yil-165-milyon-tl-yatirima-imza-atan-sekerci-cafer-erol-orta-doguda-buyuyecek/940323": {
 "title_tr": "Bu yıl 165 milyon TL yatırıma imza atan Şekerci Cafer Erol, Orta Doğu'da büyüyecek",
@@ -1324,7 +1329,8 @@
 "Hedef bölgeler: Orta Doğu, Bakü"
 ],
 "impact": "Şirket için büyüme ve yatırım odaklı olumlu bir görünüm sunmaktadır.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/ekonominin-ufkunda-ne-var/940331": {
 "title_tr": "Ekonominin ufkunda ne var?",
@@ -1335,7 +1341,8 @@
 "Katılımcı sayısı: 7 iş dünyası temsilcisi"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi/940328": {
 "title_tr": "2027’de Türkiye ekonomisi",
@@ -1345,28 +1352,32 @@
 "Değerlendirilen unsur: Dışsal koşullar ve dış kaynaklı finansman imkanları"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/yeni-yiliniz-kutlu-olsun/940330": {
 "title_tr": "Yeni yılınız kutlu olsun",
 "text": "Yazara göre yıl sonu değerlendirmelerinde geride kalan yıl Türkiye açısından pek parlak geçmemiştir. Yazar, bu dönemde yaşanan olayların gelecek döneme olası etkileri üzerine fikir yürütmektedir.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/reel-sektor-yatirima-kus/940332": {
 "title_tr": "Reel sektör yatırıma küs",
 "text": "Yazara göre TÜİK tarafından açıklanan sanayi ve hizmet sektörleri yatırım harcamaları istatistikleri, reel sektörün yatırıma küstüğünü göstermektedir. Özellikle katma değer açısından kritik olan makine ve teçhizat yatırımlarında tablonun daha da kötü olduğu belirtilmektedir.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/zeytinden-milyar-dolarlik-ekonomi-cikar-mi/940304": {
 "title_tr": "Zeytinden milyar dolarlık ekonomi çıkar mı?",
 "text": "Yazar, kriz dönemlerinde katma değerli üretimin önemine dikkat çekerek Türkiye'nin uzun süredir üretim ve ihracat yapmasına rağmen elde ettiği ekonomik değeri yeterince artırılamadığını ifade etmektedir.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/100-milyar-dolarlik-ticaret-icin-eyalet-bazli-strateji/940325": {
 "title_tr": "100 milyar dolarlık ticaret için eyalet bazlı strateji",
@@ -1379,7 +1390,8 @@
 "Hedeflenen ticaret hacmi: 100 milyar dolar"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/22-hissede-yabanci-payi-artarken-fiyatlar-ayni-hizla-eslik-etmedi/940326": {
 "title_tr": "22 hissede yabancı payı artarken fiyatlar aynı hızla eşlik etmedi",
@@ -1393,7 +1405,8 @@
 "Yabancı fonların satış yaptığı hisseler: Turkcell, Telekom"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/ekonomik-guven-2026yi-dipte-kapiyor/852452": {
 "title_tr": "Ekonomik güven 2026’yı dipte kapıyor",
@@ -1403,7 +1416,8 @@
 "Ekonomik yapının temel unsurlarında güven erozyonu yaşandı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/zarar-mahsubu-fon-magdurlari-ve-anayasa/852462": {
 "title_tr": "Zarar mahsubu, fon mağdurları ve anayasa",
@@ -1413,7 +1427,8 @@
 "Yüz binlerce yatırımcı bu durumdan etkileniyor"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/kucuk-olsun-benim-olsun-kulturu-mu-ortaklikla-buyuyebiliriz-kulturu-mu/852463": {
 "title_tr": "Küçük olsun benim olsun kültürü mü, ortaklıkla büyüyebiliriz kültürü mü?",
@@ -1422,7 +1437,8 @@
 "Küresel üreticiler ölçek büyüterek ve birleşmelerle var olabiliyor"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/kuba-saldirisi-artik-guclunun-hukuku-gecerli/852466": {
 "title_tr": "Küba saldırısı: Artık güçlünün hukuku geçerli",
@@ -1432,7 +1448,8 @@
 "Hedef ülke: Küba"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/sigortanin-2026-karnesi-buyuduk-ama-nasil/852458": {
 "title_tr": "Sigortanın 2026 karnesi: Büyüdük, ama nasıl?",
@@ -1442,7 +1459,8 @@
 "Kasım sonu prim üretimi tutarı: Yaklaşık 1,355 trilyon TL"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/2026da-dunyada-ve-turkiyede-tarim-ekonomisi/852469": {
 "title_tr": "2026'da dünyada ve Türkiye'de tarım ekonomisi",
@@ -1452,7 +1470,8 @@
 "Dünya tarım ekonomisi etkenleri: Jeopolitik gerginlikler ve iklim diplomasisi"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/karayip-korsanlari/852451": {
 "title_tr": "Karayip Korsanları",
@@ -1461,12 +1480,100 @@
 "İlgili bölgeler: Karayipler, Küba, Venezuela, Irak"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/2027-isleri-yeniden-paketleme-donemi/852457": {
 "title_tr": "2027 işleri yeniden paketleme dönemi",
 "text": "Yazara göre, şirketlerin yüzyıldır işleri küçük parçalara bölerek ve ara kademeler ekleyerek büyütme modeli, 2027 itibarıyla yapay zekânın etkisiyle değişecektir. Yazar, bu dönemin işlerin yeniden paketleneceği bir süreç olacağını öngörmektedir.",
 "facts": [],
+"impact": "",
+"from": null,
+"tries": 1
+},
+"https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories": {
+"title_tr": "Trump, Fed'i Amerika'nın en büyük düşmanı olarak nitelendirdi",
+"text": "Başkan Donald Trump, ABD'nin en büyük tehlikesinin Federal Reserve olduğunu belirtti. Wall Street bu saldırılara kulak tıkanırken, Demokratlar Trump'ın etki kurma hamlelerini engelleme sözü veriyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi-haberi-940316": {
+"title_tr": "Borsa şirketlerinin yüzde 75'i yatırımcısına kaybettirdi",
+"text": "Yılın ilk çeyreğinden itibaren yaşanan savaş ve fon krizi nedeniyle 2026 kayıp yılı olarak geçerken, 30 endeksin 22'si düştü ve şirketlerin yüzde 75'i kaybettirdi. 2027 araştırma raporlarına göre hisse senedi piyasası umut vadediyor; Garanti BBVA Yatırım'ın raporunda BİST100 için yüzde 57 yükseliş öngörülüyor.",
+"facts": [
+"Endeks performansı: 30 endeksin 22'si düştü",
+"Şirket performansı: Şirketlerin yüzde 75'i kaybettirdi",
+"Kurum ve tahmin: Garanti BBVA Yatırım 2027 strateji raporu BİST100 için yüzde 57 yükseliş öngörüyor"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467": {
+"title_tr": "ASHİB Başkan Yardımcısı Yamanyılmaz: Liman tarifeleri ihracatçının rekabetini zayıflatıyor",
+"text": "ASHİB Başkan Yardımcısı Ali Can Yamanyılmaz, liman hizmet fiyatlandırmasında ihracatçının rekabet gücünün gözetilmesi gerektiğini ifade etti. Mersin Limanı'ndaki yeni tarife düzenlemesinin sektör temsilcileriyle yeniden değerlendirilmesi talep edildi.",
+"facts": [
+"Etkilenen sektör: Su ürünleri ve hayvansal mamuller",
+"Etkilenen kurum: Mersin Limanı"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/kuresel-ticaretin-haritasi-sekilleniyor-turkiyenin-buyume-rotasi-degisiyor-haberi-940317": {
+"title_tr": "Küresel ticaretin haritası şekilleniyor, Türkiye'nin büyüme rotası değişiyor",
+"text": "Dünya mal ticaretinin yüzde 46'sı yaklaşık 25 ikili ticaret koridorunda gerçekleşirken Doğu Asya hatları payını artırdı, Türkiye-AB koridoru ise ağırlığı en fazla gerileyen beşinci bağlantı oldu. 11 ayda dış ticaretteki 34,3 milyar dolarlık artışın yüzde 45'i Asya'nın Yakın ve Orta Doğu dışındaki ülkelerinden kaynaklandı.",
+"facts": [
+"Dünya mal ticareti: Yüzde 46'sı yaklaşık 25 ikili ticaret koridorunda gerçekleşiyor",
+"Dış ticaret artışı: 11 ayda 34,3 milyar dolar",
+"Asya'nın payı: Dış ticaretteki artışın yüzde 45'i Asya'nın Yakın ve Orta Doğu dışındaki ülkelerinden geldi"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/etoguler-2027-yili-uretim-ve-ticaretin-onunu-acma-zamani-olmali-haberi-940320": {
+"title_tr": "ETO/Güler: 2027 yılı üretim ve ticaretin önünü açma zamanı olmalı",
+"text": "Eskişehir Ticaret Odası Başkanı Metin Güler, reel sektörün yüksek finansman maliyetleri, eriyen kâr marjları ve tahsilat sorunlarıyla mücadele ettiğini belirtti. Ekonomik politikaların merkezinde üreten, istihdam sağlayan, ihracat yapan ve yatırım gerçekleştiren işletmelerin yer alması gerektiğini vurguladı.",
+"facts": [
+"Hedef Yıl: 2027",
+"Sektör: Reel sektör, ticaret ve üretim"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/sektorler/emlak/bursada-kentsel-donusum-devrimi-hedef-30-bin-yeni-konut-haberi-852454": {
+"title_tr": "Bursa'da kentsel dönüşüm devrimi: Hedef 30 bin yeni konut",
+"text": "Bursa'nın Yıldırım ilçesinde kentsel dönüşüm çalışmaları 27 mahallede ve 286 farklı noktada devam ediyor. Yaklaşık 850 hektarlık alanda imar uygulamaları tamamlanırken 40 bin tapu hak sahiplerine teslim edildi ve toplamda 30 bin yeni konut hedefleniyor.",
+"facts": [
+"Hedef Konut Sayısı: 30 bin",
+"Tamamlanan Konut Sayısı: 5 binin üzerinde",
+"Mahalle Sayısı: 27",
+"Proje Noktası: 286",
+"Tamamlanan İmar Alanı: Yaklaşık 850 hektar",
+"Teslim Edilen Tapu: 40 bin",
+"Etkilenen İlçe: Yıldırım, Bursa"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468": {
+"title_tr": "219 yıllık lezzet mirasına 165 milyon TL’lik yatırım",
+"text": "Şekerci Cafer Erol, 2026 yılında toplam 165 milyon TL yatırım gerçekleştirerek mağaza ağını ve yurt dışı operasyonlarını büyüttü. Şirket, Türkiye genelinde ve yurt dışında toplam 16 noktada faaliyet gösterirken 2027 yılında Ankara ve İstanbul'da yeni mağazalar açmayı planlıyor.",
+"facts": [
+"Yatırım Tutarı (2026): 165 milyon TL",
+"Mevcut Mağaza Sayısı: 16 (Türkiye'de 13, Bakü ve Londra'da 3)",
+"Gelecek Hedefleri (2027): Ankara ve İstanbul'da yeni mağazalar",
+"Şirket: Şekerci Cafer Erol"
+],
+"impact": "",
+"from": null
+},
+"https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1": {
+"title_tr": "Demokratlar artan uluslararası kınamalar ortasında yeni saldırıları engellemek için harekete geçti",
+"text": "Havana'nın drone ve füze programına yönelik saldırı, aylardır süren baskı kampanyasını zirveye taşıdı. Uluslararası alanda kınamalar artarken Demokratlar daha fazla saldırıyı engellemek için adım atıyor.",
+"facts": [
+"Hedef: Havana'nın drone ve füze programı",
+"Etkilenen Siyasi Grup: Demokratlar"
+],
 "impact": "",
 "from": null
 }
