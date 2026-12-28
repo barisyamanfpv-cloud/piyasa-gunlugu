@@ -66,7 +66,7 @@ def load(source, fetch, parse_feed, now):
             body = r.get("body", "")
             desc = r.get("desc") or body
             out.append({"title": title, "link": r["link"], "source": name, "author": author, "date": min(date, now).isoformat(timespec="seconds"),
-                        "lang": "tr", "desc": desc if len(desc) <= 300 else desc[:300].rsplit(" ", 1)[0] + "…",
+                        "lang": "tr", "desc": desc if len(desc) <= 500 else desc[:500].rsplit(" ", 1)[0] + "…",
                         "img": portrait(r["img"]), "others": [], "_body": body})
     print(f"yazarlar {name:16} {len(out)}")
     return out

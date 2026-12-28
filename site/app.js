@@ -311,6 +311,7 @@ function render(result) {
     return;
   }
   renderList();
+  openWanted();
   $("date").textContent = new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const when = new Date(d.updated);
   const sameDay = when.toDateString() === new Date().toDateString();
@@ -344,6 +345,117 @@ function load(manual) {
   };
   document.head.append(s);
 }
+
+// --- Bildirimler ---
+const PUSH_KEY = "BPv3_6NGm393FuLM5XOWnFxwJgZbASwL1LvTHriwfKycMSm8OGLQU33Y6Cwl9UaQ_FVgpIqC9jWXU66hVoVeidc"; // herkese açık yarısı; gizli yarısı yalnızca GitHub'da
+const SECRETS = "https://github.com/barisyamanfpv-cloud/piyasa-gunlugu/settings/secrets/actions/new";
+const SECRET_NAME = /iPhone/.test(navigator.userAgent) ? "BILDIRIM_IPHONE" : "BILDIRIM_IPAD";
+const canPush = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const remember = v => { try { v ? localStorage.setItem("bildirim", v) : localStorage.removeItem("bildirim"); } catch (e) { /* saklama kapalı */ } };
+let wanted = ""; // bildirime dokununca açılacak haber
+
+function button(text, cls, run) {
+  const b = el("button", cls, text);
+  b.type = "button";
+  b.addEventListener("click", run);
+  return b;
+}
+
+async function subscription() {
+  const reg = await navigator.serviceWorker.getRegistration();
+  return reg ? reg.pushManager.getSubscription() : null;
+}
+
+async function subscribe() {
+  // Safari izin penceresini yalnızca doğrudan dokunuşla açar, bu yüzden ilk iş izindir.
+  if (await Notification.requestPermission() !== "granted") return pushPanel();
+  try {
+    await navigator.serviceWorker.register("sw.js");
+    const reg = await navigator.serviceWorker.ready;
+    const key = Uint8Array.from(atob(PUSH_KEY.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+    await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+    pushPanel();
+  } catch (e) {
+    pushPanel("Bildirim kaydı açılamadı (" + e.name + "). İnternet bağlantınızı kontrol edip yeniden deneyin.");
+  }
+}
+
+async function pushPanel(error) {
+  const actions = el("div", "actions"), out = [el("h2", "", "Bildirimler")];
+  const sub = canPush ? await subscription() : null;
+  if (error) out.push(el("p", "", error));
+  if (!canPush) {
+    out.push(el("p", "", "iPad ve iPhone'da bildirimler yalnızca ana ekrana eklenen sayfada çalışır (iOS veya iPadOS 16.4 ve üstü)."),
+      el("p", "", "Safari'de Paylaş düğmesine, sonra Ana Ekrana Ekle'ye dokunun. Sayfayı ana ekrandaki simgeden açıp yeniden buraya gelin."));
+  } else if (Notification.permission === "denied") {
+    out.push(el("p", "", "Bildirimlere izin verilmemiş. Cihazın Ayarlar → Bildirimler bölümünde Piyasa Günlüğü için izni açıp yeniden deneyin."));
+  } else if (!sub) {
+    out.push(el("p", "", "Her sabah 08.30 civarında günün üç başlığı, gün içinde de en fazla üç önemli gelişme gelir. 23.00 ile 07.00 arası sessizdir."));
+    actions.append(button("Bildirimleri aç", "go", subscribe));
+  } else {
+    const steps = el("ol"), first = el("li"), second = el("li"), name = el("code", "", SECRET_NAME);
+    first.append("Kodu kopyalayın ve ", link(SECRETS, "GitHub'daki gizli ayar sayfasını"), " açın.");
+    second.append("Name kutusuna ", name, " yazın, Secret kutusuna kodu yapıştırın ve Add secret'a dokunun.");
+    steps.append(first, second, el("li", "", "Bir saat içinde \"Bildirimler açıldı\" bildirimi gelir. Geldiyse kurulum tamamdır."));
+    const code = el("code", "code");
+    code.textContent = sub.endpoint;
+    const copy = button("Kodu kopyala", "go", async () => {
+      try { await navigator.clipboard.writeText(sub.endpoint); copy.textContent = "Kopyalandı"; remember(sub.endpoint); }
+      catch (e) { getSelection().selectAllChildren(code); copy.textContent = "Seçildi, elle kopyalayın"; }
+    });
+    actions.append(copy, button("Bu cihazda kapat", "translate", async () => { await sub.unsubscribe(); remember(""); pushPanel(); }));
+    let saved = "";
+    try { saved = localStorage.getItem("bildirim") || ""; } catch (e) { /* saklama kapalı */ }
+    out.push(el("p", "", saved === sub.endpoint ? "Bu cihazda bildirimler açık. Kodu GitHub'a eklediyseniz yapacak başka bir şey yok."
+      : "Bu cihaz bildirim almaya hazır. Kodu GitHub'a bir kez eklemeniz gerekiyor:"), steps, code);
+  }
+  $("push").replaceChildren(...out, ...(actions.childNodes.length ? [actions] : []));
+}
+
+function togglePush(open) {
+  $("push").hidden = !open;
+  $("bell").setAttribute("aria-expanded", open);
+}
+
+// Cihaz kaydı kendiliğinden değiştiyse GitHub'daki kod eskimiştir; kullanıcı uyarılır.
+async function checkPush() {
+  let saved = "";
+  try { saved = localStorage.getItem("bildirim") || ""; } catch (e) { /* saklama kapalı */ }
+  if (!saved || !canPush) return;
+  const sub = await subscription();
+  if (sub && sub.endpoint === saved) return;
+  await pushPanel("Bildirim kaydı yenilenmiş, bu cihaza bildirim gelmiyor olabilir. Aşağıdaki adımı yeniden yapın.");
+  togglePush(true);
+}
+
+function openWanted() {
+  if (!wanted || !window.NEWS) return;
+  for (const [tab, items] of Object.entries(window.NEWS.news)) {
+    const n = items.find(x => x.link === wanted || x.others.some(o => o.link === wanted));
+    if (!n) continue;
+    wanted = "";
+    state.tab = tab;
+    state.all[tab] = true;
+    state.selected[tab] = n.link;
+    markRead(n.link);
+    renderList();
+    rows.get(n.link).btn.scrollIntoView({ block: "start" });
+    return;
+  }
+}
+
+$("bell").hidden = !/^https?:$/.test(location.protocol); // dosyadan açılan önizlemede bildirim olmaz
+$("bell").addEventListener("click", async () => {
+  if (!$("push").hidden) return togglePush(false);
+  await pushPanel();
+  togglePush(true);
+});
+if (canPush) navigator.serviceWorker.addEventListener("message", e => { wanted = (e.data && e.data.haber) || ""; openWanted(); });
+if (/^#haber=/.test(location.hash)) {
+  try { wanted = decodeURIComponent(location.hash.slice(7)); } catch (e) { /* bozuk bağlantı */ }
+  history.replaceState(null, "", location.pathname);
+}
+checkPush().catch(() => {});
 
 tabs.forEach(b => b.addEventListener("click", () => {
   state.tab = b.dataset.tab;

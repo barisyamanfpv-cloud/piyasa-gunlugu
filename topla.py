@@ -15,6 +15,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+import bildirim
 import ozet
 import resim
 import yazarlar
@@ -72,7 +73,8 @@ NOISE_RE = re.compile(
     r"ne kadar oldu|kaç tl|canlı|kampanya|taziye|işte .*fiyat|avantajlı", re.I)
 # Dünya gündeminde konu sayılmayacak kadar genel kelime kökleri (ilk 5 harf).
 GENERIC = set("trump marke stock share price inves rates rate year years more first world bank banks finan economy econo "
-              "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk".split())
+              "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk "
+              "strik struc attac kille missi troop milit leade presi minis offic gover peopl repor warns calls deal talks plan plans".split())
 KEYWORD_RE = {k: re.compile(r"(?<!\w)(?:" + v + ")", re.I) for k, v in KEYWORDS.items()}
 CATEGORY_KEYWORDS = {"dunya": "piyasa_en", "ekonomi": "ekonomi_tr", "siyaset": "siyaset_tr"}
 
@@ -146,7 +148,7 @@ def short_desc(s, title):
     """Kaynağın akışta verdiği kısa tanıtım; özet yoksa gösterilir."""
     if s == title:
         return ""
-    return s if len(s) <= 300 else s[:300].rsplit(" ", 1)[0] + "…"
+    return s if len(s) <= 500 else s[:500].rsplit(" ", 1)[0] + "…"
 
 
 def load_feed(feed, now):
@@ -195,11 +197,13 @@ def cluster(items, category):
 def rank(items, category, now):
     kw = KEYWORD_RE[CATEGORY_KEYWORDS[category]]
     # Konu sıcaklığı: aynı kelimeyi kaç ayrı kaynak kullanıyor? (yalnızca dünya)
-    seen = {}
+    seen, seen_now = {}, {}
     if category == "dunya":
         for it in items:
             for t in tokens(it["title"], category) - GENERIC:
                 seen.setdefault(t, set()).add(it["source"])
+                if now - it["date"] <= timedelta(hours=3):
+                    seen_now.setdefault(t, set()).add(it["source"])
     result = []
     for g in cluster(items, category):
         lead, by_source = g["items"][0], {}
@@ -222,6 +226,9 @@ def rank(items, category, now):
             "img": next((i["img"] for i in g["items"] if i["img"]), ""),
             "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
             "score": score,
+            # Son 3 saatte bu olayı yazan ayrı kaynak sayısı; bildirim kararında kullanılır.
+            "recent": len({i["source"] for i in g["items"] if now - i["date"] <= timedelta(hours=3)}),
+            "recent_topic": len(seen_now.get(topic, ())),
             "topic": topic,
             "heat": heat,
         })
@@ -231,7 +238,7 @@ def rank(items, category, now):
         best = max(result, key=lambda x: x["score"] + x["heat"] * 0.5 ** used.get(x["topic"], 0))
         result.remove(best)
         best["score"] = round(best["score"] + best.pop("heat") * 0.5 ** used.get(best["topic"], 0), 2)
-        topic = best.pop("topic")
+        topic = best["topic"]
         used[topic] = used.get(topic, 0) + 1
         picked.append(best)
     return picked
@@ -332,6 +339,13 @@ def main():
             s = n["summary"]
             n["summary"] = {**s, "text": ozet.fix_strike(s["text"], original), "impact": ozet.fix_strike(s["impact"], original),
                             "facts": [ozet.fix_strike(f, original) for f in s["facts"]]}
+    note = bildirim.decide(news, now)
+    if note:
+        print("BİLDİRİM:", note["title"], "|", note["body"].replace("\n", " "))
+    for lst in news.values():
+        for n in lst:
+            for k in ("recent", "recent_topic", "topic"):
+                n.pop(k, None)
     data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn,
             "summary_warning": summary_warn, "news": news}
     OUT.parent.mkdir(parents=True, exist_ok=True)

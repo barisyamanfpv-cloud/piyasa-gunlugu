@@ -19,8 +19,12 @@
   <h1>Piyasa Günlüğü</h1>
   <p id="date"></p>
   <p id="status" role="status">Haberler yüklenemedi. Bu önizlemede piyasa-gunlugu.html dosyasını açın.</p>
-  <button id="reload" type="button">Yenile</button>
+  <div id="tools">
+    <button id="bell" type="button" aria-expanded="false" aria-controls="push" hidden>Bildirimler</button>
+    <button id="reload" type="button">Yenile</button>
+  </div>
 </header>
+<section id="push" aria-label="Bildirimler" hidden></section>
 <nav aria-label="Haber bölümleri">
   <button type="button" data-tab="dunya">Dünya</button>
   <button type="button" data-tab="ekonomi">Türkiye ekonomi</button>

@@ -7,3 +7,6 @@ KARARLAR.md
 piyasa-gunlugu.html
 site/data/
 __pycache__/
+
+# İmza anahtarı; GitHub'a eklendikten sonra silinir
+bildirim-anahtari.txt
