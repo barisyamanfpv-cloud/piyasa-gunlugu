@@ -219,8 +219,10 @@ function jump(names) {
 function marketDetail(r, unit, dec, extra) {
   const box = el("div"), p = points(r), v = p.map(x => x[1]);
   if (p.length > 5) {
-    box.append(chart([{ name: r.name, points: p, kind: "line" }], { unit, dec, freq: r.monthly ? "ay" : "gün", label: r.name + ", son bir yıl" }));
-    extra = ["Son bir yılın en düşüğü " + valued(Math.min(...v), unit, dec) + ", en yükseği " + valued(Math.max(...v), unit, dec) + "."].concat(extra || []);
+    const lines = r.em ? [{ name: "Türkiye CDS", points: p, kind: "line" }, { name: r.em.name, points: points(r.em), kind: "line" }] : [{ name: r.name, points: p, kind: "line" }];
+    box.append(chart(lines, { unit, dec, freq: r.monthly ? "ay" : "gün", label: r.name + ", son bir yıl" }));
+    const low = valued(Math.min(...v), unit, dec), high = valued(Math.max(...v), unit, dec);
+    extra = r.em ? extra.concat("Türkiye CDS'inin son bir yıldaki en düşüğü " + low + ", en yükseği " + high + ".") : ["Son bir yılın en düşüğü " + low + ", en yükseği " + high + "."].concat(extra || []);
   } else extra = ["Bu göstergenin geçmişi sayfa güncellendikçe birikiyor."].concat(extra || []);
   box.append(el("p", "about", extra.concat("Son veri: " + (r.monthly ? periodName("ay", r.date, true) + " ortalaması" : fullDay(r.date)) + ".").join(" ")));
   return box;
@@ -246,10 +248,23 @@ function indexTable(g) {
 function riskTable(g) {
   const last = newest(g.rows);
   const cols = [{ head: g.name, cell: r => label(r.name, [r.note, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 10000 ? 0 : r.dec)) }];
-  if (g.kind === "pt") cols.push(...changeCols(1), { head: "1 yıldaki yeri", cls: "n", cell: r => cell("%" + r.rank) });
-  else cols.push(...changeCols(2, "%"));
-  return table(g.name, cols, g.rows, r => marketDetail(r, "", r.last >= 10000 ? 0 : r.dec,
-    g.kind === "pt" ? ["Son bir yıldaki günlerin %" + r.rank + "'inde bugünkünden düşüktü. Yüksek değer, risk iştahının zayıf olduğunu gösterir."] : []));
+  const pt = changeCols(1), pct = changeCols(2, "%"); // CDS'in değişimi bu grupta da % gösterilir
+  if (g.kind === "pt") cols.push(...pt.map((c, i) => ({ ...c, cell: r => (r.pct ? pct : pt)[i].cell(r) })), { head: "1 yıldaki yeri", cls: "n", cell: r => cell("%" + r.rank) });
+  else cols.push(...pct);
+  const place = r => "Son bir yıldaki günlerin %" + r.rank + "'inde bugünkünden düşüktü. ";
+  return table(g.name, cols, g.rows, r => marketDetail(r, "", r.last >= 10000 ? 0 : r.dec, r.em ? versusEm(r) :
+    g.kind === "pt" ? [place(r) + "Yüksek değer, risk iştahının zayıf olduğunu gösterir."] : []));
+}
+
+// Türkiye CDS'i EM ortalamasının neresinde: bugünkü fark ve farkın bir yıllık aralığı.
+function versusEm(r) {
+  const em = new Map(points(r.em)), gaps = points(r).filter(([t]) => em.has(t)).map(([t, v]) => [t, v - em.get(t)]);
+  if (!gaps.length) return [];
+  const [t, gap] = gaps[gaps.length - 1], low = gaps.reduce((a, g) => g[1] < a[1] ? g : a), high = gaps.reduce((a, g) => g[1] > a[1] ? g : a);
+  const side = v => num(Math.abs(v), 0) + " bp " + (v < 0 ? "altında" : "üzerinde");
+  return ["Türkiye, EM ortalamasının " + side(gap) + ": ortalama " + num(em.get(t), 0) + " bp, Türkiye bunun " + num((em.get(t) + gap) / em.get(t), 1) + " katı.",
+    "Son bir yılda en yakın olduğu gün " + side(low[1]) + " (" + fullDay(low[0]) + "), en uzak olduğu gün " + side(high[1]) + " (" + fullDay(high[0]) + ").",
+    "EM ortalaması, gelişmekte olan ülkelerin CDS'lerinin ağırlıklı ortalaması olan CDX EM endeksidir; Türkiye de içindedir."];
 }
 
 // Haftalık hareketin, kurun kendi olağan haftalık hareketine oranı.
@@ -312,7 +327,7 @@ function tile(name, r, dec, unit, deltaDec, moveUnit) {
 }
 
 function marketsBoard(m) {
-  const find = id => [...m.indices || [], ...m.risk || [], ...m.yields || []].flatMap(g => g.rows).concat(m.fx ? [...m.fx.dm, ...m.fx.em] : [], m.cds || []).find(r => r.id === id);
+  const find = id => [...m.indices || [], ...m.risk || [], ...m.yields || []].flatMap(g => g.rows).concat(m.fx ? [...m.fx.dm, ...m.fx.em] : []).find(r => r.id === id);
   const tiles = el("div", "tiles");
   [["BIST 100", "XU100.IS", 0], ["S&P 500", "SP500", 0], ["Dolar/TL", "TRY", 2, "", 2, 1], ["Euro/Dolar", "EUR", 4], ["Dolar endeksi", "DX-Y.NYB", 2], ["Altın (ons)", "GC=F", 0], ["Brent petrol", "BZ=F", 1],
     ["VIX", "VIX", 1, "", 1], ["ABD 10 yıl", "US10", 2, "%"], ["Türkiye 10 yıl", "TR10", 2, "%"], ["Türkiye CDS, 5 yıl", "TRCDS", 0]].forEach(([name, id, dec, unit = "", dd = 2, flip]) => {
@@ -322,7 +337,7 @@ function marketsBoard(m) {
   });
   const parts = [], push = (name, s) => { parts.push([name, s]); return s; };
   if (m.indices) push("Borsalar", section("Borsalar", "Yerel para biriminde % değişim. Açık borsalarda son fiyat gün içi fiyattır. Bir satıra dokununca son bir yılın grafiği açılır.", pairs(m.indices.filter(g => g.rows.length).map(indexTable))));
-  if (m.risk) push("Risk ve emtia", section("Risk iştahı ve emtia", "VIX ve MOVE yükseldikçe piyasadaki tedirginlik artar. Oynaklık göstergelerinde değişim puan, diğerlerinde %.", pairs(m.risk.filter(g => g.rows.length).map(riskTable))));
+  if (m.risk) push("Risk ve emtia", section("Risk iştahı ve emtia", "VIX, MOVE ve CDS yükseldikçe piyasadaki tedirginlik artar. VIX, MOVE ve ABD tahvil farkında değişim puan, diğerlerinde %.", pairs(m.risk.filter(g => g.rows.length).map(riskTable))));
   if (m.fx) {
     const fx = m.fx, max = Math.max(...fx.em.map(r => Math.abs(r.gap || 0)), 0.5);
     push("Kurlar", section("Kurlar, dolara karşı", "Yeşil, para biriminin dolara karşı değer kazandığını gösterir. \"Hafta / olağan\", son haftadaki hareketin o kurun kendi olağan haftalık hareketine oranıdır; 1,5 katı ve üzeri vurgulanır.",
@@ -339,7 +354,7 @@ function marketsBoard(m) {
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
   }
-  const about = m.cds ? [el("p", "about", "Türkiye CDS baz puandır ve " + when(m.cds.date, { day: "numeric", month: "long" }) + " kapanışını gösterir (Halkbank günlük bülteni). VIX'te değişim puandır.")] : [];
+  const cds = find("TRCDS"), about = cds ? [el("p", "about", "Türkiye CDS baz puandır ve " + when(cds.date, { day: "numeric", month: "long" }) + " kapanışını gösterir (Halkbank günlük bülteni). VIX'te değişim puandır.")] : [];
   return [tiles, ...about, jump(parts), ...parts.map(p => p[1])];
 }
 

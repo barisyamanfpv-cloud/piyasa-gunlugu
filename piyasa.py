@@ -213,11 +213,12 @@ def indices(pool, usdtry):
     return out
 
 
-def risk(pool, usdtry):
-    def percentile(r, s):
-        year = [v for d, v in s if d > s[-1][0] - timedelta(days=366)]
-        return {**r, "rank": round(100 * sum(v < year[-1] for v in year[:-1]) / max(1, len(year) - 1)), "low": round(min(year), 1), "high": round(max(year), 1)}
+def percentile(r, s):
+    year = [v for d, v in s if d > s[-1][0] - timedelta(days=366)]
+    return {**r, "rank": round(100 * sum(v < year[-1] for v in year[:-1]) / max(1, len(year) - 1)), "low": round(min(year), 1), "high": round(max(year), 1)}
 
+
+def risk(pool, usdtry):
     def vix():
         s = k.vix()
         return percentile(row("VIX", "VIX", s, "pt", note="ABD hisse oynaklığı"), s)
@@ -237,7 +238,7 @@ def risk(pool, usdtry):
         return row("GRAM", "Gram altın (TL)", s, note="ons ve USD/TRY'den hesaplanır")
     y = lambda sym, name, dec=2, **more: ("Yahoo Finance", sym, lambda: row(sym, name, k.yahoo(sym), dec=dec, **more))
     return [
-        {"name": "Oynaklık ve risk primi", "kind": "pt", "rows": rows(pool, [("CBOE", "VIX", vix), ("Yahoo Finance", "MOVE", move), ("FRED", "HY", spread)])},
+        {"name": "Oynaklık ve risk primi", "kind": "pt", "rows": rows(pool, [("CBOE", "VIX", vix), ("Yahoo Finance", "MOVE", move), ("FRED", "HY", spread), ("Halkbank bülteni", "TRCDS", cds)])},
         {"name": "Dolar, altın, petrol ve emtia", "kind": "pct", "rows": rows(pool, [
             y("DX-Y.NYB", "Dolar endeksi (DXY)"), y("GC=F", "Altın (ons, $)", 0), ("Yahoo Finance", "GRAM", gram), y("SI=F", "Gümüş (ons, $)"),
             y("BZ=F", "Brent petrol ($)"), y("CL=F", "WTI petrol ($)"), y("TTF=F", "Doğal gaz, Avrupa TTF (€)"), y("HG=F", "Bakır (libre, $)"), y("BTC-USD", "Bitcoin ($)", 0)])},
@@ -245,23 +246,26 @@ def risk(pool, usdtry):
 
 
 def cds():
-    """Türkiye 5 yıllık CDS. Her bülten bir kapanış verir; hafta değişimi için son 12 günün eksik bültenleri tamamlanır."""
-    today = datetime.now(timezone(timedelta(hours=3))).date()
-    have, error = state["hist"].get("TRCDS", {}), None
+    """Türkiye 5 yıllık CDS ve EM ortalaması, yayımlanmış en yeni bültenden. Aynı bülten ikinci kez indirilmez."""
+    today, have = datetime.now(timezone(timedelta(hours=3))).date(), old.get("TRCDS")
     for day in (today - timedelta(days=i) for i in range(12)):
-        if day.weekday() > 4 or bulten.close_day(day).isoformat() in have:
+        if day.weekday() > 4:
             continue
+        if have and have["date"] >= bulten.close_day(day).isoformat():
+            return have
         try:
-            gather("TRCDS", [bulten.cds(day)])
+            last, value, s, em = bulten.cds(day)
+            break
         except urllib.error.HTTPError as e:
             if e.code != 404:  # 404: bülten henüz yayımlanmadı ya da tatil
                 raise
-        except ValueError as e:
-            error = e
-    s = gather("TRCDS", [])
-    if error and (not s or (today - s[-1][0]).days > 4):
-        raise error
-    return row("TRCDS", "Türkiye CDS, 5 yıl (bp)", s, dec=0)
+    else:
+        raise ValueError("son 12 günde bülten yok")
+    if not s:  # grafik okunamadıysa tablodaki kapanış eldeki geçmişe eklenir
+        s = (unpacked(have) if have else []) + [(last, value)]
+    peer = {"name": "EM ortalaması (CDX EM)", "last": em[-1][1], "date": em[-1][0].isoformat(), **packed(em, 370)} if em else have and have.get("em")
+    r = percentile(row("TRCDS", "Türkiye CDS, 5 yıl (bp)", s, dec=0, pct=True), s)
+    return {**r, "em": peer} if peer else r
 
 
 DM = {"EUR": "Euro", "GBP": "İngiliz sterlini", "JPY": "Japon yeni", "CHF": "İsviçre frangı", "CAD": "Kanada doları", "AUD": "Avustralya doları",
@@ -663,7 +667,6 @@ def main():
             "indices": (0, "Yahoo Finance", lambda: indices(market, usdtry)),
             "risk": (0, "Yahoo Finance", lambda: risk(market, usdtry)),
             "fx": (0, "ECB", lambda: fx(market, e)),
-            "cds": (0, "Halkbank bülteni", cds),
             "yields": (2, "Tahvil faizleri", lambda: yields(other)),
             "turkey": (0, "TCMB EVDS", turkey),
             "america": (0, "FRED", america),

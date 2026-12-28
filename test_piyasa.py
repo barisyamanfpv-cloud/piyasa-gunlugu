@@ -153,21 +153,37 @@ class Kaynak(unittest.TestCase):
             self.assertEqual(ask.call_count, 1)
 
 
-def bulletin(value, name="Türkiye 5 Yıllık CDS"):
-    """Bültendeki tablonun küçük bir benzeri: adlar harf numarasıyla, sayılar düz metinle yazılır."""
-    codes = {c: i + 1 for i, c in enumerate(sorted(set(name)))}
+def bulletin(value, name="Türkiye 5 Yıllık CDS", lines=None, skew=0):
+    """Bültenin küçük bir benzeri: adlar harf numarasıyla, sayılar düz metinle yazılır. lines: grafikteki iki çizginin değerleri."""
+    names = ("Türkiye 5 Yıl Vadeli CDS (bp)", "CDX EM 5 Yıl Vadeli CDS (bp, sağ eksen)")
+    codes = {c: i + 1 for i, c in enumerate(sorted(set("".join(names) + name)))}
     chars = "".join(f"<{i:04X}> <{ord(c):04X}>\n" for c, i in codes.items())
-    label = "".join(f"{codes[c]:04X}" for c in name)
-    draw = "".join(f"BT /F{f} 9 Tf 1 0 0 1 {x} {y} Tm 0 g -0.3 Tc[{s}] TJ ET\n" for f, x, y, s in (
-        (1, 25, 95.4, f"<{label[:8]}>-7<{label[8:]}>"), (3, 690, 95.4, "(-3)"), (3, 441, 95.4, value), (3, 441, 52.6, "(5)9(,)5(03)")))
+    write = lambda s: "".join(f"{codes[c]:04X}" for c in s)
+    put = lambda items: "".join(f"BT /F{f} 9 Tf 1 0 0 1 {x} {y} Tm 0 g -0.3 Tc[{s}] TJ ET\n" for f, x, y, s in items)
+    label = write(name)
+    draw = [put(((1, 25, 95.4, f"<{label[:8]}>-7<{label[8:]}>"), (3, 690, 95.4, "(-3)"), (3, 441, 95.4, value), (3, 441, 52.6, "(5)9(,)5(03)")))]
+    if lines:  # sol eksen 180-320, sağ eksen 100-240; bir gün 2 birim
+        n, last = len(lines[0]), date(2026, 12, 25)
+        days = [last]
+        while len(days) < n:
+            days.append(bulten.close_day(days[-1]))
+        xs = [100 + 2 * (d - days[-1]).days + (skew if i == n // 2 else 0) for i, d in enumerate(reversed(days))]
+        chart = f"97 55 m\n{xs[-1] + 2} 55 l\nS\n"
+        for values, low in zip(lines, (180, 100)):
+            chart += "q 5 w RG\n" + "".join(f"{x} {55 + (v - low) * 3} {'l' if i else 'm'}\n" for i, (x, v) in enumerate(zip(xs, values))) + "S Q\n"
+        axis = [(3, x, 46 + 60 * i, f"({low + 20 * i})") for x, low in ((28, 180), (986, 100)) for i in range(8)]
+        draw.append(chart + put(axis + [(1, 100, 556, f"<{write(names[0])}>"), (1, 494, 556, f"<{write(names[1])}>")]))
     out = b"%PDF-1.7\n"
+    form = "/Type/XObject/Subtype/Form/Resources<</Font<</F1 5 0 R/F3 7 0 R>>>>/Filter/FlateDecode"
     for n, head, data in ((5, "/Type/Font/Subtype/Type0/ToUnicode 6 0 R", None), (6, "/Filter/FlateDecode", f"1 beginbfchar\n{chars}endbfchar"),
-                          (9, "/Type/XObject/Subtype/Form/Resources<</Font<</F1 5 0 R/F3 7 0 R>>>>/Filter/FlateDecode", draw)):
+                          *((9 + i, form, d) for i, d in enumerate(draw))):
         out += f"{n} 0 obj\n<<{head}>>\n".encode() + (b"stream\r\n" + zlib.compress(data.encode()) + b"\nendstream\n" if data else b"") + b"endobj\n"
     return out
 
 
 class Cds(unittest.TestCase):
+    LINES = [[200 + i / 2 for i in range(160)] + [281], [120 + i / 4 for i in range(160)] + [173]]
+
     def test_tablodan_okunur(self):
         self.assertEqual(bulten.cds_in(bulletin("(28)9(1)")), 281)
         self.assertEqual(bulten.cds_in(bulletin("(1.024)")), 1024)
@@ -176,28 +192,45 @@ class Cds(unittest.TestCase):
         for raw in (b"%PDF-1.7", b"<html>", bulletin("(281)", "Türkiye 2 Yıllık"), bulletin("(3)"), bulletin("(-)")):
             self.assertRaises(ValueError, bulten.cds_in, raw)
 
+    def test_grafikten_iki_seri_okunur(self):
+        turkey, em = bulten.history_in(bulletin("(281)", lines=self.LINES), date(2026, 12, 25))
+        self.assertEqual((turkey[-1], em[-1]), ((date(2026, 12, 25), 281.0), (date(2026, 12, 25), 173.0)))
+        self.assertEqual((turkey[-2][0], turkey[0][1], em[0][1], len(em)), (date(2026, 12, 24), 200.0, 120.0, 161))
+        self.assertTrue(all(d.weekday() < 5 for d, _ in turkey))
+
+    def test_grafik_degismisse_tahmin_edilmez(self):
+        for raw in (bulletin("(281)"), bulletin("(281)", lines=self.LINES, skew=6), bulletin("(281)", lines=[self.LINES[0], self.LINES[1][:-5]])):
+            self.assertRaises(ValueError, bulten.history_in, raw, date(2026, 12, 25))
+
     def test_adres_ve_kapanis_gunu(self):
         self.assertTrue(bulten.address(date(2026, 8, 3)).endswith("/2026/agustos/Gunluk-Bulten-03-08-2026.pdf"))
         self.assertEqual(bulten.close_day(date(2026, 12, 28)), date(2026, 12, 25))
         self.assertEqual(bulten.close_day(date(2026, 12, 24)), date(2026, 12, 23))
 
-    def test_eksik_gunler_tamamlanir_var_olan_yeniden_istenmez(self):
+    def run_cds(self, old, get):
+        with mock.patch.object(p, "old", old), mock.patch.object(k, "get", side_effect=get) as ask, mock.patch("builtins.print"):
+            return p.cds(), ask.call_count
+
+    def test_yayimlanmis_son_bulten_bir_kez_indirilir(self):
         today = datetime.now(timezone(timedelta(hours=3))).date()
         days = [d for d in (today - timedelta(days=i) for i in range(12)) if d.weekday() < 5]
-        missing = urllib.error.HTTPError("u", 404, "yok", {}, None)
+        last = bulten.close_day(days[1])
 
         def get(url, **kw):
             if url == bulten.address(days[0]):
-                raise missing
-            return bulletin("(300)" if url == bulten.address(days[1]) else "(240)")
-        with mock.patch.object(p, "state", {"seen": {}, "hist": {}}), mock.patch.object(k, "get", side_effect=get) as ask:
-            r = p.cds()
-            self.assertEqual((r["last"], r["d"], r["w"], r["date"]), (300, 25.0, 25.0, bulten.close_day(days[1]).isoformat()))
-            self.assertEqual(ask.call_count, len(days))
-            p.cds()
-            self.assertEqual(ask.call_count, len(days) + 1)
-            ask.side_effect = urllib.error.HTTPError("u", 403, "x", {}, None)
-            self.assertRaises(urllib.error.HTTPError, p.cds)
+                raise urllib.error.HTTPError("u", 404, "yok", {}, None)
+            return bulletin("(281)", lines=self.LINES)
+        r, asked = self.run_cds({}, get)
+        self.assertEqual((r["last"], r["date"], r["em"]["last"], r["em"]["date"], r["rank"], asked), (281, last.isoformat(), 173.0, last.isoformat(), 100, 2))
+        self.assertEqual(len(p.unpacked(r)), 161)
+        self.assertEqual(self.run_cds({"TRCDS": r}, get), (r, 1))  # bugünkü henüz yok, eldeki en yenisi
+        # grafik okunamazsa tablodaki değer geçmişe eklenir, EM çizgisi kalır
+        got, _ = self.run_cds({"TRCDS": {**r, "date": "2026-01-01"}}, lambda url, **kw: bulletin("(300)"))
+        self.assertEqual((got["last"], got["em"]), (300, r["em"]))
+
+        def refuse(url, **kw):
+            raise urllib.error.HTTPError("u", 403, "x", {}, None)
+        self.assertRaises(urllib.error.HTTPError, self.run_cds, {}, refuse)
 
 
 if __name__ == "__main__":

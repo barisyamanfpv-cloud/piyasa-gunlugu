@@ -1,7 +1,8 @@
-"""Türkiye 5 yıllık CDS: Halkbank'ın herkese açık günlük bültenindeki (PDF) tablodan.
+"""Türkiye 5 yıllık CDS ve EM ortalaması (CDX EM): Halkbank'ın herkese açık günlük bülteninden (PDF).
 
 CDS için ücretsiz, resmî bir günlük veri servisi yok. Bülten her iş günü sabahı yayımlanır ve bir önceki iş
-gününün kapanışını verir. PDF, ek kütüphane gerekmesin diye burada yalnızca metni için ve sınırlı biçimde okunur.
+gününün kapanışını verir. Kapanış ilk sayfadaki tablodan, son bir yılın günlük değerleri ikinci sayfadaki
+grafiğin çizim noktalarından okunur. PDF, ek kütüphane gerekmesin diye burada sınırlı biçimde çözülür.
 """
 import re
 import zlib
@@ -59,8 +60,8 @@ def spelled(s, font):
     return "".join(font.get(codes[i] << 8 | codes[i + 1], "") for i in range(0, len(codes) - 1, 2))
 
 
-def table_rows(raw):
-    """Bültendeki tabloların (Form nesneleri) satırları: soldan sağa hücre metinleri."""
+def forms(raw):
+    """Bültendeki tablo ve grafikler (Form nesneleri): çizim komutları ve {yükseklik: [(x, yazı)]}."""
     objs = objects(raw)
     fonts = {}
     for num, (head, _) in objs.items():
@@ -89,6 +90,12 @@ def table_rows(raw):
             except (IndexError, ValueError):
                 pass
             args = []
+        yield data, rows
+
+
+def table_rows(raw):
+    """Satırlar yukarıdan aşağıya, hücre metinleri soldan sağa."""
+    for _, rows in forms(raw):
         for _, cells in sorted(rows.items(), reverse=True):
             yield [c for _, c in sorted(cells) if c]
 
@@ -103,6 +110,38 @@ def cds_in(raw):
     raise ValueError("bültende CDS satırı bulunamadı")
 
 
+def history_in(raw, last):
+    """Grafikteki iki çizgi: Türkiye CDS'i (sol eksen) ve CDX EM (sağ eksen), son değerin günü `last`.
+
+    Çizginin her noktası bir iş günüdür. Beklenen düzen bozulmuşsa tahmin yürütülmez, hata verilir.
+    """
+    n = rb"(-?[\d.]+)"
+    for data, rows in forms(raw):
+        words = [(x, y, w) for y, cells in rows.items() for x, w in cells]
+        names = [w for _, w in sorted((x, w) for x, _, w in words if "CDS" in w)]
+        if len(names) != 2 or not names[0].startswith("Türkiye 5 Yıl") or not names[1].startswith("CDX EM 5 Yıl"):
+            continue
+        base = re.search(n + rb" " + n + rb" m\s+" + n + rb" " + n + rb" l\s+S", data)  # alttaki eksen çizgisi
+        paths = [[(float(x), float(y)) for x, y in re.findall(n + rb" " + n + rb" [ml]\b", p)]
+                 for p in re.findall(rb"(?:-?[\d.]+ -?[\d.]+ [ml]\s+){100,}", data)]
+        if not base or base[2] != base[4] or len(paths) != 2 or len(paths[0]) != len(paths[1]):
+            break
+        days = [last]
+        while len(days) < len(paths[0]):
+            days.append(close_day(days[-1]))
+        days.reverse()
+        middle, out = (float(base[1]) + float(base[3])) / 2, []
+        for path, side in zip(paths, (lambda x: x < middle, lambda x: x > middle)):
+            axis = sorted((y, float(w)) for x, y, w in words if side(x) and re.fullmatch(r"\d+", w))
+            (y0, v0), (y1, v1) = axis[0], axis[-1]
+            width = (path[-1][0] - path[0][0]) / (days[-1] - days[0]).days
+            if v1 <= v0 or any(abs((x - path[0][0]) / width - (d - days[0]).days) > 0.9 for (x, _), d in zip(path, days)):
+                raise ValueError("bültendeki CDS grafiği beklenen düzende değil")
+            out.append([(d, round(v0 + (y - float(base[2])) * (v1 - v0) / (y1 - y0), 1)) for d, (_, y) in zip(days, path)])
+        return out
+    raise ValueError("bültende CDS grafiği bulunamadı")
+
+
 def close_day(day):
     """Bültenin verdiği kapanış, önceki iş gününündür."""
     day -= timedelta(days=1)
@@ -112,4 +151,14 @@ def close_day(day):
 
 
 def cds(day):
-    return close_day(day), cds_in(k.get(address(day), tries=1))
+    """O günkü bültenden (kapanış günü, tablodaki değer, Türkiye geçmişi, EM geçmişi). Grafik okunamazsa geçmişler boştur."""
+    raw, last = k.get(address(day), tries=1), close_day(day)
+    value = cds_in(raw)
+    try:
+        turkey, em = history_in(raw, last)
+        if abs(turkey[-1][1] - value) > 2:
+            raise ValueError("bültendeki CDS grafiği tabloyla uyuşmuyor")
+    except ValueError as e:
+        print(f"::warning title=Piyasa::CDS grafiği: {e}")
+        turkey = em = []
+    return last, value, turkey, em

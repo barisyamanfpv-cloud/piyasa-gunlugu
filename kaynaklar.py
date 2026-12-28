@@ -120,7 +120,8 @@ def colombia(start):
 
 
 def argentina(start):
-    d = json.loads(get(f"https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde={start}&fechahasta={date.today()}&limit=1000"))
+    today = datetime.now(timezone(timedelta(hours=-3))).date()  # Arjantin'de henüz gelmemiş gün istenirse hata verir
+    d = json.loads(get(f"https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde={start}&fechahasta={today}&limit=1000"))
     return series((period(x["fecha"]), x["detalle"][0]["tipoCotizacion"]) for x in d["results"] if x["detalle"])
 
 
