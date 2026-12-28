@@ -77,6 +77,26 @@ class Ozetleme(unittest.TestCase):
             self.assertIn("sınırı doldu", ozet.summarize(news))
         self.assertNotIn("summary", news["dunya"][0])
 
+    def test_gecici_hatada_yeniden_dener(self):
+        err = urllib.error.HTTPError("u", 503, "", {}, None)
+        news, calls = {"dunya": [item(1)]}, []
+
+        def flaky(req, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise err
+            return self.reply(req, timeout)
+
+        with mock.patch("urllib.request.urlopen", side_effect=flaky):
+            self.assertIsNone(ozet.summarize(news))
+        self.assertIn("summary", news["dunya"][0])
+
+    def test_hata_nedeni_yazilir(self):
+        body = io.BytesIO(b'{"error":{"status":"NOT_FOUND"}}')
+        err = urllib.error.HTTPError("u", 404, "", {}, body)
+        with mock.patch("urllib.request.urlopen", side_effect=err):
+            self.assertIn("404 NOT_FOUND", ozet.summarize({"dunya": [item(1)]}))
+
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
             self.assertIn("anahtarı", ozet.summarize({"dunya": [item(1)]}))

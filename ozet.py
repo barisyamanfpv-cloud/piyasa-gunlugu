@@ -194,6 +194,27 @@ def ask(batch, key):
     return json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
 
 
+def error_status(e):
+    """Gemini'nin hata kodunu verir (ör. 404 NOT_FOUND). Anahtar içermez."""
+    try:
+        err = json.loads(e.read())["error"]
+        reason = next((d["reason"] for d in err.get("details", []) if "reason" in d), "")
+        return " ".join(filter(None, [str(e.code), err.get("status", ""), reason]))
+    except Exception:
+        return str(e.code)
+
+
+def ask_retry(batch, key):
+    """Servis geçici olarak doluysa bir kez daha dener."""
+    try:
+        return ask(batch, key)
+    except urllib.error.HTTPError as e:
+        if e.code < 500:
+            raise
+        time.sleep(PAUSE * 2)
+        return ask(batch, key)
+
+
 def load_cache():
     try:
         return json.loads(CACHE.read_text("utf-8"))
@@ -228,7 +249,7 @@ def summarize(news):
             if n:
                 time.sleep(PAUSE)
             try:
-                for r in ask(batch, key):
+                for r in ask_retry(batch, key):
                     if not 0 <= r["id"] < len(batch):
                         continue
                     it = batch[r["id"]]
@@ -238,8 +259,12 @@ def summarize(news):
                     if s["text"] or s["facts"]:
                         cache[it["link"]] = {**s, "from": it["_src"]}
             except urllib.error.HTTPError as e:
-                warn = "günlük ücretsiz özet sınırı doldu" if e.code == 429 else f"özet servisi hata verdi (HTTP {e.code})"
-                break
+                if e.code == 429:
+                    warn = "ücretsiz özet sınırı doldu"
+                    break
+                warn = f"özet servisi hata verdi (HTTP {error_status(e)})"
+                if e.code < 500:
+                    break
             except Exception as e:
                 warn = f"özet servisi yanıt vermedi ({type(e).__name__})"
         for it in todo:
@@ -254,5 +279,7 @@ def summarize(news):
                 it["title_tr"] = s["title_tr"]
     CACHE.parent.mkdir(exist_ok=True)
     CACHE.write_text(json.dumps(dict(list(cache.items())[-KEEP:]), ensure_ascii=False, indent=0), "utf-8")
+    if warn and os.environ.get("GITHUB_ACTIONS"):
+        print(f"::warning title=Özet::{warn}")
     print(f"Özet: {sum('summary' in i for i in order)}/{len(order)}")
     return warn

@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.tekrar.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,18 +31,28 @@ jobs:
         run: python3 topla.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-      - id: deploy
-        uses: actions/deploy-pages@v5
       # Çevrilen ve özetlenen haberler tekrar işlenmesin. Bu kayıt depoyu etkin de tutar:
       # GitHub, 60 gün hareketsiz kalan depolarda zamanlamayı durduruyor.
+      # Yayından önce: yayın aksarsa üretilen özetler kaybolmasın.
       - name: Önbelleği kaydet
+        continue-on-error: true
         run: |
           git add cache/ceviri.json cache/ozet.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Çeviri ve özet önbelleği"
+          git pull --rebase origin main
           git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      # GitHub yüklenen paketi bazen hemen bulamıyor; bekleyip bir kez daha dene.
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: tekrar
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
