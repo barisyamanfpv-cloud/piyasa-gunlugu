@@ -198,12 +198,27 @@ function choose(n) {
   $("reader").scrollTop = 0;
 }
 
+// Resim kaynağın kendi adresinden gelir; açılmazsa haber resimsiz görünür.
+function thumb(n) {
+  const img = el("img", "thumb");
+  img.alt = "";
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.referrerPolicy = "no-referrer";
+  img.addEventListener("error", () => img.remove());
+  img.src = n.img;
+  return img;
+}
+
 function item(n, i) {
   const li = el("li", i < LEADS ? "lead" : "");
   const btn = el("button", "item");
   btn.type = "button";
   const extra = n.others.length ? " · " + (n.others.length + 1) + " kaynakta" : "";
-  btn.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", n.source + " · " + ago(n.date) + extra));
+  const text = el("span", "text");
+  text.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", n.source + " · " + ago(n.date) + extra));
+  btn.append(text);
+  if (/^https:\/\//.test(n.img || "")) btn.append(thumb(n));
   btn.addEventListener("click", () => choose(n));
   li.append(btn);
   rows.set(n.link, { n, li, btn });

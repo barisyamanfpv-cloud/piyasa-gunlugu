@@ -16,6 +16,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import ozet
+import resim
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site" / "data" / "news.js"
@@ -120,7 +121,7 @@ def parse_feed(raw):
     for el in ET.fromstring(raw.strip()).iter():
         if el.tag.rsplit("}", 1)[-1] not in ("item", "entry"):
             continue
-        rec = {}
+        rec = {"img": resim.from_feed(el)}
         for ch in el:
             name = ch.tag.rsplit("}", 1)[-1]
             if name == "title":
@@ -158,7 +159,7 @@ def load_feed(feed, now):
         if filt and not KEYWORD_RE[filt].search(fold(title, category)):
             continue
         out.append({"title": title, "link": link, "source": source, "date": min(date, now),
-                    "desc": short_desc(r.get("desc", ""), title)})
+                    "desc": short_desc(r.get("desc", ""), title), "img": r["img"]})
     return feed, out, None
 
 
@@ -210,6 +211,7 @@ def rank(items, category, now):
             "date": lead["date"].isoformat(timespec="seconds"),
             "lang": "en" if category == "dunya" else "tr",
             "desc": lead["desc"],
+            "img": next((i["img"] for i in g["items"] if i["img"]), ""),
             "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
             "score": score,
             "topic": topic,
@@ -303,6 +305,7 @@ def main():
     if not any(pools.values()):
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
     news = {k: rank(v, k, now) for k, v in pools.items()}
+    resim.fill([n for lst in news.values() for n in lst])
     summary_warn = ozet.summarize(news)
     if summary_warn:
         print("ÖZET:", summary_warn)
