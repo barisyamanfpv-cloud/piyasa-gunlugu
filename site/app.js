@@ -89,7 +89,14 @@ function contentNodes(c) {
   if (c.text) out.push(el("p", "", c.text));
   if (c.facts.length) {
     const ul = el("ul");
-    c.facts.forEach(f => ul.append(withFigures("li", f)));
+    c.facts.forEach(f => {
+      // "Gösterge: değer" biçimindeki maddeler tablo gibi iki sütuna ayrılır.
+      const [, label, value] = f.match(/^([^:]{2,45}): (.+)$/) || [];
+      const li = el("li");
+      if (label) li.append(el("span", "", label), withFigures("span", value));
+      else li.append(withFigures("span", f));
+      ul.append(li);
+    });
     out.push(el("h4", "", "Kritik veriler"), ul);
   }
   if (c.impact) out.push(el("h4", "", "Piyasa etkisi"), el("p", "", c.impact));
@@ -98,7 +105,6 @@ function contentNodes(c) {
 
 // İngilizce kalan metni ve yanında çeviri düğmesini gösterir.
 function translatable(n, c) {
-  const box = el("div");
   const body = el("div");
   const btn = el("button", "translate");
   const info = el("p", "note");
@@ -129,44 +135,41 @@ function translatable(n, c) {
   });
   show(c, "en");
   if (inTurkish.has(n.link)) toTurkish();
-  box.append(body, btn, info);
-  return box;
+  return { body, btn, info };
 }
 
+// Sıra: başlık, özet, kaynak ve saat, düğmeler, puan.
 function story(n, withTitle) {
   const a = el("article", "story");
-  if (withTitle) {
-    a.append(el("h3", "", n.title_tr || n.title), el("p", "meta", n.source + ", " + ago(n.date)));
-  }
+  if (withTitle) a.append(el("h3", "", n.title_tr || n.title));
   const s = n.summary;
   const c = s ? { text: s.text, facts: s.facts, impact: s.impact }
     : { text: n.desc || "Bu haber için henüz özet yok.", facts: [], impact: "" };
   // Kısa tanıtım İngilizceyse veya özet yanlışlıkla İngilizce geldiyse çeviri düğmesi çıkar.
   const english = s ? looksEnglish([c.text, ...c.facts, c.impact].join(" ")) : Boolean(n.desc) && n.lang === "en";
-  a.append(...(english ? [translatable(n, c)] : contentNodes(c)));
-  a.append(link(n.link, "Habere git: " + n.source, "go"), rateBox(n));
+  const origin = !s ? (n.desc ? "Kaynağın kısa tanıtımı, özet henüz hazır değil." : "")
+    : s.from ? "Yapay zekâ özeti" + (s.from === n.source ? "." : ", " + s.from + " metninden.")
+    : "Haber metni aboneliğe kapalı; yapay zekâ özeti kaynağın kısa tanıtımına dayanıyor.";
+  const meta = el("p", "meta", n.source + " · " + ago(n.date) + (origin ? " · " + origin : ""));
+  const actions = el("div", "actions");
+  actions.append(link(n.link, "Habere git: " + n.source, "go"));
+  if (english) {
+    const t = translatable(n, c);
+    actions.append(t.btn);
+    a.append(t.body, meta, actions, t.info);
+  } else a.append(...contentNodes(c), meta, actions);
+  a.append(rateBox(n));
   if (n.others.length) {
     const o = el("div", "others", "Diğer kaynaklar:");
     n.others.forEach(x => o.append(link(x.link, x.source)));
     a.append(o);
   }
-  if (n.title_tr) {
-    const o = el("p", "note", "Özgün başlık: ");
-    const t = el("span", "", n.title);
-    t.lang = "en";
-    o.append(t);
-    a.append(o);
-  }
-  const note = !s ? (n.desc ? "Kaynağın kısa tanıtımı. Türkçe özet henüz hazır değil." : "")
-    : s.from ? "Yapay zekâ özeti, " + s.from + " metninden."
-    : "Haber metni aboneliğe kapalı. Yapay zekâ özeti yalnızca kaynağın kısa tanıtımına dayanıyor.";
-  if (note) a.append(el("p", "note", note));
   return a;
 }
 
 function rateBox(n) {
   const box = el("div", "rate");
-  const title = el("h4", "", "Bu haber sizin için ne kadar önemli?");
+  const title = el("span", "rate-label", "Önemi");
   title.id = "rate-title";
   const scale = el("div", "scale");
   scale.setAttribute("role", "group");
@@ -176,20 +179,21 @@ function rateBox(n) {
   const btns = [];
   const paint = () => btns.forEach((b, p) => b.setAttribute("aria-pressed", Puan.get(n) === p));
   for (let p = 0; p <= 10; p++) {
-    const b = el("button", "", String(p));
+    const b = el("button");
     b.type = "button";
+    b.append(el("span", "", String(p)));
+    b.setAttribute("aria-label", p + " puan" + (p === 0 ? ", önemsiz" : p === 10 ? ", çok önemli" : ""));
     b.addEventListener("click", () => {
       const next = Puan.get(n) === p ? null : p;
       const ok = Puan.set(n, next);
       paint();
       info.textContent = !ok ? "Puan bu cihaza kaydedilemedi."
         : next === null ? "Puan geri alındı."
-        : "Kaydedildi. Sıralama, sayfa yenilenince veya bölüm değiştirince güncellenir.";
+        : "Kaydedildi, sıralama sonraki yenilemede değişir. Geri almak için aynı puana dokunun.";
     });
     btns.push(b);
   }
   scale.append(...btns);
-  info.textContent = "0 önemsiz, 10 çok önemli. Geri almak için aynı puana yeniden dokunun.";
   paint();
   box.append(title, scale, info);
   return box;
@@ -290,6 +294,7 @@ function render() {
     return;
   }
   renderList();
+  $("date").textContent = new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const when = new Date(d.updated);
   const sameDay = when.toDateString() === new Date().toDateString();
   const time = when.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
