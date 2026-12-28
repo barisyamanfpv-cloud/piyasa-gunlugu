@@ -103,7 +103,9 @@ button.item.active { background: var(--tint); }
 .part h3 { margin: 26px 0 4px; font-size: 17px; line-height: 1.3; }
 .about { margin: 4px 0 8px; max-width: 52em; color: var(--muted); font-size: 15px; line-height: 1.45; }
 .stamp { margin: 0 0 14px; }
-.tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: solid var(--line); border-width: 1px 0 0 1px; }
+.tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: solid var(--line); border-width: 1px 0 0 1px; }
+.tile:last-child:nth-child(odd) { grid-column: span 2; } /* tek sayıda kutuda boş göz kalmasın */
+.tiles + .about { margin-top: 8px; }
 .tile { display: flex; flex-direction: column; gap: 1px; padding: 9px 12px 10px; border: solid var(--line); border-width: 0 1px 1px 0; }
 .tile .what { color: var(--muted); font-size: 15px; }
 .tile strong { font-size: 21px; line-height: 1.3; }
@@ -195,6 +197,7 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   #status { order: 1; flex-basis: 100%; margin: 0; }
   #tools { margin-left: auto; }
   .lead .thumb { width: 144px; height: 96px; }
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   body { --side: 16px; }

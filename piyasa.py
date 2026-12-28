@@ -11,11 +11,13 @@ import re
 import statistics
 import sys
 import time
+import urllib.error
 from bisect import bisect_right
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import bulten
 import kaynaklar as k
 
 ROOT = Path(__file__).parent
@@ -240,6 +242,26 @@ def risk(pool, usdtry):
             y("DX-Y.NYB", "Dolar endeksi (DXY)"), y("GC=F", "Altın (ons, $)", 0), ("Yahoo Finance", "GRAM", gram), y("SI=F", "Gümüş (ons, $)"),
             y("BZ=F", "Brent petrol ($)"), y("CL=F", "WTI petrol ($)"), y("TTF=F", "Doğal gaz, Avrupa TTF (€)"), y("HG=F", "Bakır (libre, $)"), y("BTC-USD", "Bitcoin ($)", 0)])},
     ]
+
+
+def cds():
+    """Türkiye 5 yıllık CDS. Her bülten bir kapanış verir; hafta değişimi için son 12 günün eksik bültenleri tamamlanır."""
+    today = datetime.now(timezone(timedelta(hours=3))).date()
+    have, error = state["hist"].get("TRCDS", {}), None
+    for day in (today - timedelta(days=i) for i in range(12)):
+        if day.weekday() > 4 or bulten.close_day(day).isoformat() in have:
+            continue
+        try:
+            gather("TRCDS", [bulten.cds(day)])
+        except urllib.error.HTTPError as e:
+            if e.code != 404:  # 404: bülten henüz yayımlanmadı ya da tatil
+                raise
+        except ValueError as e:
+            error = e
+    s = gather("TRCDS", [])
+    if error and (not s or (today - s[-1][0]).days > 4):
+        raise error
+    return row("TRCDS", "Türkiye CDS, 5 yıl (bp)", s, dec=0)
 
 
 DM = {"EUR": "Euro", "GBP": "İngiliz sterlini", "JPY": "Japon yeni", "CHF": "İsviçre frangı", "CAD": "Kanada doları", "AUD": "Avustralya doları",
@@ -641,6 +663,7 @@ def main():
             "indices": (0, "Yahoo Finance", lambda: indices(market, usdtry)),
             "risk": (0, "Yahoo Finance", lambda: risk(market, usdtry)),
             "fx": (0, "ECB", lambda: fx(market, e)),
+            "cds": (0, "Halkbank bülteni", cds),
             "yields": (2, "Tahvil faizleri", lambda: yields(other)),
             "turkey": (0, "TCMB EVDS", turkey),
             "america": (0, "FRED", america),

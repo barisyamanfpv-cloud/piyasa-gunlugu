@@ -30,12 +30,12 @@ function valued(v, unit, dec) {
   return unit === "%" ? (v < 0 && n !== num(0, dec) ? "-%" + num(-v, dec) : "%" + num(Math.abs(v), dec)) : n;
 }
 
-// Değişim hücresi: ok ve renk yalnızca yönü gösterir.
-function delta(v, dec, plain) {
+// Değişim hücresi: ok ve renk yalnızca yönü gösterir. unit "%" ise rakamın önüne yazılır.
+function delta(v, dec, plain, unit = "") {
   const td = el("td", "n");
   if (v === null || v === undefined) { td.textContent = "–"; return td; }
-  const text = num(Math.abs(v), dec);
-  if (text === num(0, dec)) { td.textContent = text; return td; }
+  const text = unit + num(Math.abs(v), dec);
+  if (text === unit + num(0, dec)) { td.textContent = text; return td; }
   td.classList.add(v > 0 ? "up" : "down");
   if (plain) { td.textContent = (v > 0 ? "+" : "-") + text; return td; }
   const arrow = el("span", "arrow", v > 0 ? "▲" : "▼");
@@ -297,11 +297,11 @@ function apartText(fx) {
   return box;
 }
 
-function tile(name, r, dec, unit, deltaDec) {
+function tile(name, r, dec, unit, deltaDec, moveUnit) {
   const d = el("div", "tile"), change = el("span", "changes");
   d.append(el("span", "what", name), el("strong", "", valued(r.last, unit, dec)));
   for (const [key, text] of [["d", "gün"], ["w", "hafta"]]) {
-    const x = delta(r[key], deltaDec), s = el("span", x.className);
+    const x = delta(r[key], deltaDec, false, moveUnit), s = el("span", x.className);
     s.append(...x.childNodes);
     const pair = el("span");
     pair.append(text + " ", s);
@@ -312,13 +312,13 @@ function tile(name, r, dec, unit, deltaDec) {
 }
 
 function marketsBoard(m) {
-  const find = id => [...m.indices || [], ...m.risk || [], ...m.yields || []].flatMap(g => g.rows).concat(m.fx ? [...m.fx.dm, ...m.fx.em] : []).find(r => r.id === id);
+  const find = id => [...m.indices || [], ...m.risk || [], ...m.yields || []].flatMap(g => g.rows).concat(m.fx ? [...m.fx.dm, ...m.fx.em] : [], m.cds || []).find(r => r.id === id);
   const tiles = el("div", "tiles");
   [["BIST 100", "XU100.IS", 0], ["S&P 500", "SP500", 0], ["Dolar/TL", "TRY", 2, "", 2, 1], ["Euro/Dolar", "EUR", 4], ["Dolar endeksi", "DX-Y.NYB", 2], ["Altın (ons)", "GC=F", 0], ["Brent petrol", "BZ=F", 1],
-    ["VIX", "VIX", 1, "", 1], ["ABD 10 yıl", "US10", 2, "%"], ["Türkiye 10 yıl", "TR10", 2, "%"]].forEach(([name, id, dec, unit = "", dd = 2, flip]) => {
+    ["VIX", "VIX", 1, "", 1], ["ABD 10 yıl", "US10", 2, "%"], ["Türkiye 10 yıl", "TR10", 2, "%"], ["Türkiye CDS, 5 yıl", "TRCDS", 0]].forEach(([name, id, dec, unit = "", dd = 2, flip]) => {
     const r = find(id);
     // Kur kutusunda çift dolar/TL olarak yazıldığından yön de ona göredir.
-    if (r) tiles.append(tile(name, flip ? { ...r, d: inverse(r.d), w: inverse(r.w) } : unit === "%" ? yieldMoves(r) : r, dec, unit, dd));
+    if (r) tiles.append(tile(name, flip ? { ...r, d: inverse(r.d), w: inverse(r.w) } : unit === "%" ? yieldMoves(r) : r, dec, unit, dd, id === "VIX" ? "" : "%"));
   });
   const parts = [], push = (name, s) => { parts.push([name, s]); return s; };
   if (m.indices) push("Borsalar", section("Borsalar", "Yerel para biriminde % değişim. Açık borsalarda son fiyat gün içi fiyattır. Bir satıra dokununca son bir yılın grafiği açılır.", pairs(m.indices.filter(g => g.rows.length).map(indexTable))));
@@ -339,7 +339,8 @@ function marketsBoard(m) {
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
   }
-  return [tiles, jump(parts), ...parts.map(p => p[1])];
+  const about = m.cds ? [el("p", "about", "Türkiye CDS baz puandır ve " + when(m.cds.date, { day: "numeric", month: "long" }) + " kapanışını gösterir (Halkbank günlük bülteni). VIX'te değişim puandır.")] : [];
+  return [tiles, ...about, jump(parts), ...parts.map(p => p[1])];
 }
 
 const inverse = v => v === null || v === undefined ? v : (1 / (1 + v / 100) - 1) * 100;
