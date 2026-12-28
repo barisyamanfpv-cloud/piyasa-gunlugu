@@ -1,0 +1,306 @@
+"""Haberleri ücretsiz RSS akışlarından toplar, sıralar, çevirir.
+
+Çıktı: site/data/news.js  (sayfa bunu doğrudan yükler, sunucu gerekmez)
+Yalnızca Python standart kütüphanesini kullanır.
+"""
+import html
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "site" / "data" / "news.js"
+CACHE = ROOT / "cache" / "ceviri.json"
+STANDALONE = ROOT / "piyasa-gunlugu.html"
+
+MAX_AGE_HOURS = 36
+PER_CATEGORY = 25
+# MyMemory anonim kullanımda günde yaklaşık 5.000 karaktere izin veriyor.
+DAILY_CHAR_BUDGET = 4500
+
+# (kategori, kaynak, adres, süzgeç)
+FEEDS = [
+    ("dunya", "CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "piyasa_en"),
+    ("dunya", "CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html", None),
+    ("dunya", "Financial Times", "https://www.ft.com/rss/home/international", None),
+    ("dunya", "MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories", "piyasa_en"),
+    ("dunya", "WSJ", "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", "piyasa_en"),
+    ("dunya", "BBC", "https://feeds.bbci.co.uk/news/business/rss.xml", "piyasa_en"),
+    ("dunya", "BBC", "https://feeds.bbci.co.uk/news/world/rss.xml", None),
+    ("dunya", "Guardian", "https://www.theguardian.com/business/economics/rss", None),
+    ("dunya", "Fed", "https://www.federalreserve.gov/feeds/press_monetary.xml", None),
+    ("dunya", "ECB", "https://www.ecb.europa.eu/rss/press.html", None),
+    ("ekonomi", "AA", "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", None),
+    ("ekonomi", "Bloomberg HT", "https://www.bloomberght.com/rss", None),
+    ("ekonomi", "TRT Haber", "https://www.trthaber.com/ekonomi_articles.rss", None),
+    ("ekonomi", "Ekonomim", "https://www.ekonomim.com/rss", "ekonomi_tr"),
+    ("ekonomi", "Dünya", "https://www.dunya.com/rss", "ekonomi_tr"),
+    ("siyaset", "Cumhuriyet", "https://www.cumhuriyet.com.tr/rss/siyaset", None),
+    ("siyaset", "AA", "https://www.aa.com.tr/tr/rss/default?cat=guncel", "siyaset_tr"),
+    ("siyaset", "TRT Haber", "https://www.trthaber.com/gundem_articles.rss", "siyaset_tr"),
+    ("siyaset", "NTV", "https://www.ntv.com.tr/turkiye.rss", "siyaset_tr"),
+    ("siyaset", "Hürriyet", "https://www.hurriyet.com.tr/rss/gundem", "siyaset_tr"),
+    ("siyaset", "Sözcü", "https://www.sozcu.com.tr/feeds-rss-category-gundem", "siyaset_tr"),
+]
+
+# Kelime başı eşleşmesi: "faiz" -> "faizleri" de yakalanır.
+KEYWORDS = {
+    "piyasa_en": r"fed\b|federal reserve|ecb|central bank|interest rate|rate (?:cut|hike)|inflation|cpi\b|gdp|jobs?\b|unemployment|"
+                 r"payroll|tariff|trade|econom|recession|market|stock|share|bond|yield|treasur|dollar|euro\b|yen\b|yuan|currenc|"
+                 r"oil\b|opec|gas price|gold\b|bank|china|debt|deficit|sanction|investor|nasdaq|s&p|dow\b|crypto|bitcoin",
+    "ekonomi_tr": r"faiz|enflasyon|tcmb|merkez bankas|fed\b|ecb|dolar|euro\b|kur\b|döviz|altın|petrol|borsa|bist|hisse|tahvil|"
+                  r"ihracat|ithalat|cari|büyüme|işsizlik|asgari ücret|emekli|vergi|bütçe|ekonomi|banka|kredi|yatırım|sanayi|üretim|"
+                  r"tüfe|üfe|rezerv|şimşek|karahan|spk|bddk|zam\b|konut|tarife",
+    "siyaset_tr": r"cumhurbaşkan|erdoğan|bakan|meclis|tbmm|milletvekil|ak parti|chp|mhp|dem parti|iyi parti|özel\b|bahçeli|"
+                  r"seçim|parti|anayasa|kabine|hükümet|muhalefet|diplomas|büyükelçi|nato|dışişleri|fidan\b|zirve|siyas|"
+                  r"belediye başkan|kanun|yasa\b|imamoğlu|yargı|suriye|abd\b|avrupa birliği",
+}
+# Başlığı aşağı çeken kalıplar: kişisel finans, magazin, hizmet haberi.
+NOISE_RE = re.compile(
+    r"\bmy\b|\bi'm\b|should i\b|affordable|golf|retire|cramer|op-ed|roundup|life savings|celebrit|"
+    r"ne kadar oldu|kaç tl|canlı|kampanya|taziye|işte .*fiyat|avantajlı", re.I)
+# Dünya gündeminde konu sayılmayacak kadar genel kelime kökleri (ilk 5 harf).
+GENERIC = set("trump marke stock share price inves rates rate year years more first world bank banks finan economy econo "
+              "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk".split())
+KEYWORD_RE = {k: re.compile(r"(?<!\w)(?:" + v + ")", re.I) for k, v in KEYWORDS.items()}
+CATEGORY_KEYWORDS = {"dunya": "piyasa_en", "ekonomi": "ekonomi_tr", "siyaset": "siyaset_tr"}
+
+STOPWORDS = set(
+    "the a an of to in on for and or as at by with from is are was be after over amid says said how why what new its his her "
+    "ve ile bir bu da de için olarak oldu olan en son dakika çok daha göre kadar sonra yeni ne mi mı var yok dedi "
+    "açıkladı açıklama açıklandı bakan başkanı aralık ocak".split()
+)
+
+
+def fetch(url, timeout=15):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (personal RSS reader)"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def lower_tr(s):
+    return s.replace("İ", "i").replace("I", "ı").lower()
+
+
+def fold(s, category):
+    return s.lower() if category == "dunya" else lower_tr(s)
+
+
+def clean(s):
+    # Bazı akışlar metni iki kez kaçırıyor (&amp;#039;).
+    s = html.unescape(html.unescape(s or ""))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
+
+
+def parse_date(s):
+    s = html.unescape((s or "").strip())
+    if not s:
+        return None
+    for parser in (parsedate_to_datetime, datetime.fromisoformat):
+        try:
+            d = parser(s)
+            return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+        except (ValueError, TypeError, IndexError):
+            continue
+    return None
+
+
+def parse_feed(raw):
+    """RSS ve Atom öğelerini (başlık, bağlantı, tarih) olarak verir."""
+    items = []
+    for el in ET.fromstring(raw.strip()).iter():
+        if el.tag.rsplit("}", 1)[-1] not in ("item", "entry"):
+            continue
+        rec = {}
+        for ch in el:
+            name = ch.tag.rsplit("}", 1)[-1]
+            if name == "title":
+                rec.setdefault("title", clean("".join(ch.itertext())))
+            elif name == "link" and ch.get("rel", "alternate") == "alternate":
+                rec.setdefault("link", (ch.get("href") or ch.text or "").strip())
+            elif name in ("pubDate", "published", "updated", "date"):
+                rec.setdefault("date", parse_date(ch.text))
+        items.append(rec)
+    return items
+
+
+def load_feed(feed, now):
+    category, source, url, filt = feed
+    try:
+        records = parse_feed(fetch(url))
+    except Exception as e:  # tek akışın hatası diğerlerini durdurmasın
+        return feed, None, f"{type(e).__name__}: {e}"
+    out = []
+    for r in records:
+        title, link, date = r.get("title"), r.get("link", ""), r.get("date")
+        if not title or not date or not link.startswith(("https://", "http://")):
+            continue
+        if now - date > timedelta(hours=MAX_AGE_HOURS):
+            continue
+        if filt and not KEYWORD_RE[filt].search(fold(title, category)):
+            continue
+        out.append({"title": title, "link": link, "source": source, "date": min(date, now)})
+    return feed, out, None
+
+
+def tokens(title, category):
+    words = re.findall(r"\w+", fold(title, category))
+    # İlk 5 harf, Türkçe ekleri kabaca eler.
+    return {w[:5] for w in words if len(w) > 2 and w not in STOPWORDS}
+
+
+def cluster(items, category):
+    """Aynı olayı anlatan başlıkları gruplar."""
+    groups = []
+    for it in sorted(items, key=lambda x: x["date"], reverse=True):
+        tk = tokens(it["title"], category)
+        for g in groups:
+            common = len(tk & g["tokens"])
+            if common >= 3 and common / max(1, min(len(tk), len(g["tokens"]))) >= 0.5:
+                g["items"].append(it)
+                break
+        else:
+            groups.append({"tokens": tk, "items": [it]})
+    return groups
+
+
+def rank(items, category, now):
+    kw = KEYWORD_RE[CATEGORY_KEYWORDS[category]]
+    # Konu sıcaklığı: aynı kelimeyi kaç ayrı kaynak kullanıyor? (yalnızca dünya)
+    seen = {}
+    if category == "dunya":
+        for it in items:
+            for t in tokens(it["title"], category) - GENERIC:
+                seen.setdefault(t, set()).add(it["source"])
+    result = []
+    for g in cluster(items, category):
+        lead, by_source = g["items"][0], {}
+        for it in g["items"]:
+            by_source.setdefault(it["source"], it)
+        age = (now - lead["date"]).total_seconds() / 3600
+        hits = len(set(kw.findall(fold(lead["title"], category))))
+        score = 3 * (len(by_source) - 1) + min(hits, 3) - age / 8
+        if NOISE_RE.search(fold(lead["title"], category)):
+            score -= 4
+        topic = max(sorted(g["tokens"] & seen.keys()), key=lambda t: len(seen[t]), default=None)
+        heat = 1.5 * (len(seen[topic]) - 1) if topic else 0
+        result.append({
+            "title": lead["title"],
+            "link": lead["link"],
+            "source": lead["source"],
+            "date": lead["date"].isoformat(timespec="seconds"),
+            "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
+            "score": score,
+            "topic": topic,
+            "heat": heat,
+        })
+    # Aynı konunun her yeni haberinde sıcaklık puanı yarılanır, liste tek konuya boğulmaz.
+    picked, used = [], {}
+    while result and len(picked) < PER_CATEGORY:
+        best = max(result, key=lambda x: x["score"] + x["heat"] * 0.5 ** used.get(x["topic"], 0))
+        result.remove(best)
+        best["score"] = round(best["score"] + best.pop("heat") * 0.5 ** used.get(best["topic"], 0), 2)
+        topic = best.pop("topic")
+        used[topic] = used.get(topic, 0) + 1
+        picked.append(best)
+    return picked
+
+
+def translate(items):
+    """İngilizce başlıkları Türkçeye çevirir. Kota biterse başlık özgün kalır."""
+    try:
+        cache = json.loads(CACHE.read_text("utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    texts = cache.get("texts", {})
+    today = datetime.now(timezone.utc).date().isoformat()
+    used = cache.get("used", 0) if cache.get("day") == today else 0
+    error, todo = None, []
+    for it in items:
+        t = it["title"]
+        if t in texts or t in todo:
+            continue
+        if used + len(t) > DAILY_CHAR_BUDGET:
+            error = "günlük ücretsiz çeviri sınırı doldu"
+            break
+        todo.append(t)
+        used += len(t)
+
+    def one(t):
+        q = urllib.parse.urlencode({"langpair": "en|tr", "q": t})
+        try:
+            r = json.loads(fetch("https://api.mymemory.translated.net/get?" + q))
+            if str(r.get("responseStatus")) != "200" or r.get("quotaFinished"):
+                raise RuntimeError(str(r.get("responseDetails") or "kota doldu"))
+            return t, clean(r["responseData"]["translatedText"]), None
+        except Exception as e:
+            return t, None, f"çeviri servisi yanıt vermedi ({e})"
+
+    # Ücretsiz servisi yormamak için en fazla 4 eşzamanlı istek.
+    with ThreadPoolExecutor(4) as ex:
+        for t, tr, err in ex.map(one, todo):
+            if tr:
+                texts[t] = tr
+            error = error or err
+    for it in items:
+        if texts.get(it["title"]):
+            it["title_tr"] = texts[it["title"]]
+    CACHE.parent.mkdir(exist_ok=True)
+    recent = dict(list(texts.items())[-1500:])
+    CACHE.write_text(json.dumps({"day": today, "used": used, "texts": recent}, ensure_ascii=False, indent=0), "utf-8")
+    return error
+
+
+def write_standalone(data):
+    """Stil, betik ve veriyi tek HTML dosyasında birleştirir; önizlemede ve çift tıklamayla açılır."""
+    site = ROOT / "site"
+    page = (site / "index.html").read_text("utf-8")
+    payload = json.dumps(data).replace("<", "\\u003c")  # başlıktaki "</script>" sayfayı bozamasın
+    parts = {
+        '<link rel="stylesheet" href="style.css">': "<style>\n" + (site / "style.css").read_text("utf-8") + "</style>",
+        '<script src="app.js"></script>': f"<script>window.NEWS = {payload};</script>\n<script>\n"
+                                          + (site / "app.js").read_text("utf-8") + "</script>",
+    }
+    for old, new in parts.items():
+        if old not in page:
+            raise RuntimeError(f"index.html içinde bulunamadı: {old}")
+        page = page.replace(old, new)
+    STANDALONE.write_text(page, "utf-8")
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    with ThreadPoolExecutor(12) as ex:
+        results = list(ex.map(lambda f: load_feed(f, now), FEEDS))
+    pools, failed = {"dunya": [], "ekonomi": [], "siyaset": []}, []
+    for (category, source, url, _), items, err in results:
+        print(f"{category:8} {source:16} {'HATA ' + err if err else len(items)}")
+        if err:
+            failed.append(source)
+        else:
+            pools[category].extend(items)
+    if not any(pools.values()):
+        sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
+    news = {k: rank(v, k, now) for k, v in pools.items()}
+    warn = translate(news["dunya"])
+    if warn:
+        print("ÇEVİRİ:", warn)
+    data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn, "news": news}
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text("window.NEWS = " + json.dumps(data) + ";\n", "utf-8")
+    tmp.replace(OUT)
+    write_standalone(data)
+    print({k: len(v) for k, v in news.items()}, "->", OUT)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()

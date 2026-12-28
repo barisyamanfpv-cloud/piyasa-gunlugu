@@ -1,0 +1,46 @@
+name: Güncelle ve yayınla
+
+on:
+  schedule:
+    - cron: "17 * * * *" # her saat, 17 geçe (UTC)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # çeviri önbelleğini kaydetmek için
+  pages: write
+  id-token: write
+
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Haberleri topla
+        run: python3 topla.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      # Çevrilen başlıklar tekrar çevrilmesin. Bu kayıt depoyu etkin de tutar:
+      # GitHub, 60 gün hareketsiz kalan depolarda zamanlamayı durduruyor.
+      - name: Çeviri önbelleğini kaydet
+        run: |
+          git add cache/ceviri.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Çeviri önbelleği"
+          git push

@@ -1,0 +1,9 @@
+# Kişisel veya yalnızca bu bilgisayara ait
+.claude/
+KARARLAR.md
+.env
+
+# Üretilen dosyalar
+piyasa-gunlugu.html
+site/data/
+__pycache__/

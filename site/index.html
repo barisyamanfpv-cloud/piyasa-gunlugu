@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Piyasa Günlüğü">
+<meta name="robots" content="noindex">
+<title>Piyasa Günlüğü</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="dunya">
+<header>
+  <div>
+    <h1>Piyasa Günlüğü</h1>
+    <p id="status" role="status">Haberler yüklenemedi. Bu önizlemede piyasa-gunlugu.html dosyasını açın.</p>
+  </div>
+  <button id="reload" type="button">Yenile</button>
+</header>
+<nav aria-label="Haber bölümleri">
+  <button type="button" data-tab="dunya">Dünya</button>
+  <button type="button" data-tab="ekonomi">Türkiye ekonomi</button>
+  <button type="button" data-tab="siyaset">Türkiye siyaset</button>
+</nav>
+<main>
+  <section id="dunya" aria-labelledby="h-dunya"><h2 id="h-dunya">Dünya</h2><ol></ol></section>
+  <section id="ekonomi" aria-labelledby="h-ekonomi"><h2 id="h-ekonomi">Türkiye ekonomi</h2><ol></ol></section>
+  <section id="siyaset" aria-labelledby="h-siyaset"><h2 id="h-siyaset">Türkiye siyaset</h2><ol></ol></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
