@@ -7,10 +7,14 @@ const tabs = document.querySelectorAll("nav button");
 const state = { tab: "dunya", selected: {}, all: {} };
 let rows = new Map(); // bağlantı -> { n, li, btn }
 
+// "yüzde 0,65" -> "%0,65". "0,09 yüzde puan" ayrı bir birimdir, % yapılmaz.
+const percent = s => s.replace(/(^|[^\wçğıöşü])yüzde\s+(\d+(?:[.,]\d+)*)(\s+yüzde puan)?/gi,
+  (all, before, number, points) => before + (points ? number + points : "%" + number));
+
 function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
-  if (text) e.textContent = text;
+  if (text) e.textContent = percent(text);
   return e;
 }
 
@@ -41,10 +45,10 @@ function markRead(url) {
 // Birimli veya ondalıklı rakamları vurgular ("%4,25", "96,5 milyar lira"); "BIST 100" gibi adlara dokunmaz.
 const NUM = "\\d+(?:[.,]\\d+)*";
 const UNIT = "(?:%|trilyon|milyar|milyon|baz puan|puan|bps|basis points?|dolar|lira|euro|TL)";
-const FIGURE = new RegExp(`((?:[%$€£₺]\\s?|yüzde )${NUM}(?:\\s?${UNIT})*|${NUM}(?:\\s?${UNIT})+|\\d+(?:[.,]\\d+)+)`, "gi");
+const FIGURE = new RegExp(`([%$€£₺]\\s?${NUM}(?:\\s?${UNIT})*|${NUM}(?:\\s?${UNIT})+|\\d+(?:[.,]\\d+)+)`, "gi");
 function withFigures(tag, text) {
   const e = el(tag);
-  text.split(FIGURE).forEach((part, i) => e.append(i % 2 ? el("strong", "", part) : part));
+  percent(text).split(FIGURE).forEach((part, i) => e.append(i % 2 ? el("strong", "", part) : part));
   return e;
 }
 
