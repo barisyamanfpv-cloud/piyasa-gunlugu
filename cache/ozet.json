@@ -213,7 +213,7 @@
 "title_tr": "Oil Prices Turn Lower",
 "text": "ABD'nin Küba'ya yönelik saldırı haberi petrol fiyatlarında ilk başta yükselişe neden oldu ancak fiyatlar daha sonra düşüşe geçti. Bu gelişme piyasalarda dalgalanma yarattı.",
 "facts": [],
-"impact": "Haberin metninde açıkça belirtilen bir piyasa etkisi bulunmamaktadır.",
+"impact": "",
 "from": null
 },
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": {
@@ -827,7 +827,7 @@
 "Çin büyüme oranı: Yüzde 4,5",
 "Polonya büyüme oranı: Yüzde 3,4"
 ],
-"impact": "Haberin metninde piyasa etkisi belirtilmemiştir.",
+"impact": "",
 "from": "mahfiegilmez.com"
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-ingiltereye-yatirimda-25-projeyle-14uncu/940223": {
@@ -838,7 +838,7 @@
 "Öngörülen yeni istihdam: 564 kişi",
 "Yatırımcı ülkeler arasındaki sıra: 14'üncü"
 ],
-"impact": "Haberin metninde piyasa etkisi belirtilmemiştir.",
+"impact": "",
 "from": null,
 "tries": 3
 },
@@ -854,7 +854,7 @@
 "MSCI Endeksi yıllık kazanç beklentisi: Yüzde 7 dolayında",
 "ABD kamu borcu: 40 trilyon dolara yaklaşan"
 ],
-"impact": "Haberin metninde açıkça belirtilen spesifik bir piyasa etkisi yer almamaktadır.",
+"impact": "",
 "from": "Habertürk"
 },
 "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/iyi-surucunun-yuzu-gulecek-kotu-surucu-uzulecek-43429076": {
@@ -870,7 +870,7 @@
 "Motorlu bisikletler için uygulanan indirim oranı: Yüzde 40 indirimli prim (yaklaşık 2 bin 500 lira)",
 "Elektrikli motorlar için ek indirim oranı: Yüzde 20 (2 bin lira civarına düşen prim)"
 ],
-"impact": "Haberin metninde piyasa etkisi belirtilmemiştir.",
+"impact": "",
 "from": "Hürriyet"
 },
 "https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684": {
