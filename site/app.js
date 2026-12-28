@@ -241,7 +241,7 @@ function renderList() {
   showStory();
 }
 
-function render() {
+function render(result) {
   const d = window.NEWS;
   const status = $("status");
   if (!d) {
@@ -260,19 +260,24 @@ function render() {
   if (d.failed.length) notes.push("alınamayan kaynak: " + d.failed.join(", "));
   if (d.translation_warning) notes.push("bazı başlıklar çevrilemedi");
   if (d.summary_warning) notes.push("bazı özetler henüz hazır değil");
+  if (result) notes.unshift(result);
   status.textContent = notes.join(" · ");
-  status.className = stale || d.failed.length ? "warn" : "";
+  status.className = stale || d.failed.length || /^Yenilenemedi/.test(result) ? "warn" : "";
 }
 
-function load() {
+// manual: düğmeye basıldıysa sonucu yazar; sayfa kendiliğinden yenilenince sessiz kalır.
+function load(manual) {
   const btn = $("reload");
   btn.disabled = true;
   btn.textContent = "Yenileniyor…";
+  const before = window.NEWS && window.NEWS.updated;
   const s = document.createElement("script");
   s.src = "data/news.js?t=" + Date.now();
-  s.onload = s.onerror = () => {
+  s.onload = s.onerror = e => {
     s.remove();
-    render();
+    const result = e.type === "error" ? "Yenilenemedi, internet bağlantınızı kontrol edin"
+      : window.NEWS && window.NEWS.updated !== before ? "Yeni haberler geldi" : "Yeni haber yok";
+    render(manual ? result : "");
     btn.disabled = false;
     btn.textContent = "Yenile";
   };
@@ -284,7 +289,7 @@ tabs.forEach(b => b.addEventListener("click", () => {
   if (window.NEWS) renderList();
   scrollTo(0, 0);
 }));
-$("reload").addEventListener("click", load);
+$("reload").addEventListener("click", () => load(true));
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 wide.addEventListener("change", () => { if (window.NEWS) showStory(); }); // iPad döndürülünce
 if (window.NEWS) render();
