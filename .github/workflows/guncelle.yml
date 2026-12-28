@@ -29,18 +29,20 @@ jobs:
           ref: main
       - name: Haberleri topla
         run: python3 topla.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v5
-      # Çevrilen başlıklar tekrar çevrilmesin. Bu kayıt depoyu etkin de tutar:
+      # Çevrilen ve özetlenen haberler tekrar işlenmesin. Bu kayıt depoyu etkin de tutar:
       # GitHub, 60 gün hareketsiz kalan depolarda zamanlamayı durduruyor.
-      - name: Çeviri önbelleğini kaydet
+      - name: Önbelleği kaydet
         run: |
-          git add cache/ceviri.json
+          git add cache/ceviri.json cache/ozet.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Çeviri önbelleği"
+          git commit -m "Çeviri ve özet önbelleği"
           git push

@@ -15,6 +15,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+import ozet
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site" / "data" / "news.js"
 CACHE = ROOT / "cache" / "ceviri.json"
@@ -127,8 +129,17 @@ def parse_feed(raw):
                 rec.setdefault("link", (ch.get("href") or ch.text or "").strip())
             elif name in ("pubDate", "published", "updated", "date"):
                 rec.setdefault("date", parse_date(ch.text))
+            elif name in ("description", "summary"):
+                rec.setdefault("desc", clean("".join(ch.itertext())))
         items.append(rec)
     return items
+
+
+def short_desc(s, title):
+    """Kaynağın akışta verdiği kısa tanıtım; özet yoksa gösterilir."""
+    if s == title:
+        return ""
+    return s if len(s) <= 300 else s[:300].rsplit(" ", 1)[0] + "…"
 
 
 def load_feed(feed, now):
@@ -146,7 +157,8 @@ def load_feed(feed, now):
             continue
         if filt and not KEYWORD_RE[filt].search(fold(title, category)):
             continue
-        out.append({"title": title, "link": link, "source": source, "date": min(date, now)})
+        out.append({"title": title, "link": link, "source": source, "date": min(date, now),
+                    "desc": short_desc(r.get("desc", ""), title)})
     return feed, out, None
 
 
@@ -196,6 +208,8 @@ def rank(items, category, now):
             "link": lead["link"],
             "source": lead["source"],
             "date": lead["date"].isoformat(timespec="seconds"),
+            "lang": "en" if category == "dunya" else "tr",
+            "desc": lead["desc"],
             "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
             "score": score,
             "topic": topic,
@@ -289,10 +303,15 @@ def main():
     if not any(pools.values()):
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
     news = {k: rank(v, k, now) for k, v in pools.items()}
-    warn = translate(news["dunya"])
+    summary_warn = ozet.summarize(news)
+    if summary_warn:
+        print("ÖZET:", summary_warn)
+    # Özetle birlikte başlığı çevrilmeyenler için yedek çeviri.
+    warn = translate([n for n in news["dunya"] if "title_tr" not in n])
     if warn:
         print("ÇEVİRİ:", warn)
-    data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn, "news": news}
+    data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn,
+            "summary_warning": summary_warn, "news": news}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text("window.NEWS = " + json.dumps(data) + ";\n", "utf-8")
