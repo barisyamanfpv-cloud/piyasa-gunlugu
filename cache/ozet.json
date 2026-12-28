@@ -32,7 +32,8 @@
 "text": "Alaattin Aktaş, 2027 yılı için dolar kurunun izleyebileceği seyri, Merkez Bankası'nın faiz indirimlerine ne zaman başlayabileceğini ve dövize yönelimi engellemek amacıyla gündeme gelebilecek stopaj düzenlemesini değerlendirdi. Bu değerlendirmeler, yatırımcıların geleceğe yönelik kur ve para politikası beklentilerini şekillendirmesi açısından önem taşıyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.sozcu.com.tr/cumhurbaskani-erdogan-saglik-alaninda-24-senede-devrim-yaptik-p394346": {
 "title_tr": "Cumhurbaşkanı Erdoğan: \"Sağlık alanında 24 senede devrim yaptık\"",
@@ -198,7 +199,8 @@
 "Olumlu senaryo ocak ayı fonlama maliyeti beklentisi: %36"
 ],
 "impact": "Faiz indirimlerinin yeniden başlaması için rezerv koşuluna dikkat çekilerek piyasa beklentileri güncellendi.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/gundem/mhp-genel-baskani-bahceli-dunyanin-baris-ve-adalet-merkezi-ankaradir-968143.html": {
 "title_tr": "MHP Genel Başkanı Bahçeli: Dünyanın barış ve adalet merkezi Ankara'dır",
@@ -353,7 +355,8 @@
 "Altın fiyatı hedefi: 4 bin 500 dolar"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": {
 "title_tr": "Dışişleri: Sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini destekliyoruz",
@@ -377,7 +380,8 @@
 "Beklenti: Fed'in ilk çeyrekte faiz artırımlarını sonlandırması"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/hamaney-in-danismanindan-kuba-ya-abd-saldirilarina-karsilik-verme-mesaji-2568759": {
 "title_tr": "Hamaney'in danışmanından Küba'ya 'ABD saldırılarına karşılık verme' mesajı",
@@ -423,7 +427,8 @@
 "text": "Hakan Güldağ, rekabet gücünü yitiren sanayicilerin kuşaklar boyunca faaliyet gösteren aile işletmelerini elden çıkarmak zorunda kaldığını açıkladı. Bu durum, sanayi sektöründeki zorlukların derinleştiğini ve geleneksel üretim yapıcılığının baskı altında olduğunu gösteriyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-den-kuba-ya-hava-saldirisi-trump-tan-dikkat-ceken-aciklamalar-saldirilar-surecek-mi-2568747": {
 "title_tr": "ABD'den Küba'ya hava saldırısı! Trump'tan dikkat çeken açıklamalar: Saldırılar sürecek mi?",
@@ -540,7 +545,8 @@
 "text": "Yatırımcılar Pazartesi günü Küba grevi, çip hisseleri ve yeni başlangıçlar gibi yoğun gündem maddeleriyle karşı karşıya. Investing Club hafta içi her gün Doğu Zaman Dilimi ile saat 10:20'de Morning Meeting düzenliyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories": {
 "title_tr": "Sadece çipler değil — Çin'e yönelik yeni ihracat kontrolleri geniş AI trade'ini nasıl etkileyebilir?",
@@ -833,7 +839,8 @@
 "Yatırımcı ülkeler arasındaki sıra: 14'üncü"
 ],
 "impact": "Haberin metninde piyasa etkisi belirtilmemiştir.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.haberturk.com/ozel-icerikler/abdurrahman-yildirim-1018/3938304-2027-fed-in-ip-ustundeki-cambaz-oyunu": {
 "title_tr": "2027: Fed'in İp Üstündeki Cambaz Oyunu",
@@ -894,28 +901,32 @@
 "Serkan El'in yaş: 17"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/belirsizlikte-yol-almada-kadin-farki/940114": {
 "title_tr": "Belirsizlikte yol almada kadın farkı",
 "text": "Yazara göre kadınların bakış açısına göre yakın gelecek çatışma riskleriyle dolu olup, iş dünyasında önemli kaygılar doğurmaktadır. Fırsat eşitliğinin daha iyi bir dünya için şart olduğu savunulmaktadır.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/yapay-zeka-universiteden-cikti-simdi-kapisini-caliyor/940120": {
 "title_tr": "Yapay zekâ üniversiteden çıktı, şimdi kapısını çalıyor",
 "text": "Yazara göre, yapay zekânın doğduğu kurumlar bu alandaki yarışın gerisinde kalmaktadır. En gelişmiş yapay zekâ modelleri artık üniversite laboratuvarları yerine dev teknoloji şirketlerinin kaynaklarıyla geliştirilmektedir.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/bilegine-kuvvet-hazine/940112": {
 "title_tr": "Bileğine kuvvet Hazine!",
 "text": "Yazar, köşesinde daha önce 2003-2026 dönemi iç borçlanma ve ödemelerini ele aldığını hatırlatmaktadır. Bugün ise 2027 yılı ve sonrası için Hazine'nin borçlanma ve ödeme projeksiyonlarına odaklanmaktadır.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories": {
 "title_tr": "Bu harita Küba'daki saldırının neden natural-gas piyasasını sarstığını gösteriyor",
@@ -935,21 +946,24 @@
 "Etkilenen Şirketler: Burger King, Starbucks, Domino’s, Simit Sarayı, Baydöner"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/2027-yili-dunya-ve-turkiye-piyasa-beklentileri/940118": {
 "title_tr": "2027 yılı dünya ve Türkiye piyasa beklentileri",
 "text": "Yazara göre dünya borsaları Noel tatiline hafif yükselişle girerken, yapay zekâ talebiyle büyüyen hiper ölçekleyiciler piyasayı sürüklüyor. Amazon, Google ve Meta gibi Muhteşem yedinin dinamoları bu yükselişin merkezinde yer alıyor.",
 "facts": [],
 "impact": "Yazara göre dünya borsalarında yükseliş eğilimi Noel tatilinde de devam ediyor.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/hindistanin-celik-hamlesi-ve-kuresel-ticaretin-yeni-dengesi/940115": {
 "title_tr": "Hindistan’ın çelik hamlesi ve küresel ticaretin yeni dengesi",
 "text": "Yazara göre küresel ekonomide güç merkezleri değişirken, çelik endüstrisi ülkelerin sanayileşme ve teknolojik kapasitelerini anlamak için kritik bir rol oynuyor. Bu dönüşüm küresel ticaretin yeni dengelerini şekillendiriyor.",
 "facts": [],
 "impact": "Yazara göre çelik endüstrisindeki dönüşüm küresel ticaret dengelerini etkiliyor.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/kazanc-ve-kayiplar-yuzde-20yi-asti-geri-alimlarla-bankalar-one-gecti/940113": {
 "title_tr": "Kazanç ve kayıplar yüzde 20'yi aştı geri alımlarla bankalar öne geçti",
@@ -961,7 +975,8 @@
 "Düşen hisseler (satış baskısıyla): Çimsa, Oyak Çimento, Otokar"
 ],
 "impact": "Geri alım desteği alan bankalar ve bazı şirketler öne çıkarken, bazı çimento ve sanayi hisseleri satış baskısıyla haftayı ekside kapattı.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049": {
 "title_tr": "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı",
@@ -985,7 +1000,8 @@
 "Kritik gelişme: Son iki yılda makas yeniden yüksek öğrenimliler lehine açıldı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/calisan-icin-dusuk-isveren-icin-yuksek-maliyetli-bir-asgari-ucret/852360": {
 "title_tr": "Çalışan için düşük, işveren için yüksek maliyetli bir asgari ücret",
@@ -996,7 +1012,8 @@
 "Kaynak: Çalışma ve Sosyal Güvenlik Bakanlığı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/piyasa-tatil-modunda-umutlar-yeni-yilda/852351": {
 "title_tr": "Piyasa tatil modunda, umutlar yeni yılda",
@@ -1006,7 +1023,8 @@
 "Piyasa durumu: Noel ve yılbaşı tatilleri nedeniyle düşük işlem hacmi ve sınırlı fiyat hareketleri"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/tesvik-belgelerinizi-usulunce-ve-zamaninda-kapattiniz-mi/852357": {
 "title_tr": "Teşvik belgelerinizi usulünce ve zamanında kapattınız mı?",
@@ -1016,7 +1034,8 @@
 "İlgili kurumlar: Gümrük müdürlükleri dahil iki ayrı kurum"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/sanayici-asgari-ucret-artis-orani-genele-yansimaz/852359": {
 "title_tr": "Sanayici: Asgari ücret artış oranı, genele yansımaz",
@@ -1026,28 +1045,32 @@
 "Yüksek maaşlar: 100 bin liranın üzerinde"
 ],
 "impact": "Yazara göre asgari ücret artışının sanayi sektöründeki genel ücret yapısına doğrudan yansıması beklenmiyor.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/okuduguna-degsin/852348": {
 "title_tr": "Okuduğuna değsin",
 "text": "Yazar 2026 yılını geride bırakırken insanlığın ilerleme konusundaki başarılarına ve yaşananlardan ders çıkarma konusundaki eksikliklerine dikkat çekiyor. Yıl boyunca yaşanan gelişmelerin muhasebesi yapılıyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/go-ustasi-yildiz-savaslarinda-demir-perdeden-silikon-perdeye-cin-abd-yapay-zeka-iliskisi/852350": {
 "title_tr": "Go Ustası Yıldız Savaşları’nda: Demir Perde’den Silikon Perde’ye Çin–ABD yapay zekâ ilişkisi",
 "text": "Yazar, Çin ve ABD arasındaki yapay zekâ ilişkilerini Demir Perde'den Silikon Perde'ye evrilen süreç üzerinden ele alıyor. Uzaydaki uydular ve teknolojik rekabet bağlamında iki ülkenin pozisyonu değerlendiriliyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/kriptoda-yeni-kurallar-yeni-dengeler/852352": {
 "title_tr": "Kriptoda yeni kurallar, yeni dengeler",
 "text": "Yazara göre 2026 yılı kripto piyasasında yatırımcıların kayıp yaşadığı ancak sektörün küresel finans sistemiyle bütünleşme yolunda önemli adımlar attığı çelişkili bir dönem oldu. Ülkeler arası rekabetin arttığına dikkat çekiliyor.",
 "facts": [],
 "impact": "Yazara göre sektörün küresel finans sistemiyle bütünleşmesi kripto piyasasında yeni dengelerin oluşmasını sağlıyor.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.hurriyet.com.tr/yazarlar/zeynel-balci/iste-piyasalarda-2027-beklentileri-43428300": {
 "title_tr": "İşte piyasalarda 2027 beklentileri",
@@ -1122,5 +1145,42 @@
 ],
 "impact": "",
 "from": "Cumhuriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-uzgel-den-disisleri-nin-kuba-aciklamasina-tepki-butun-dunya-kinarken-2568781": {
+"title_tr": "YENİ Partili Uzgel'den, Dışişleri'nin 'Küba' açıklamasına tepki",
+"text": "YENİ Parti Dış Politika Koordinatörü İlhan Uzgel, Dışişleri Bakanlığı'nın ABD'nin Küba'ya düzenlediği saldırıya ilişkin kınama içermeyen açıklamasına tepki gösterdi. Uzgel, dünyanın birçok ülkesinin saldırıyı kınadığını belirterek Türkiye'nin tutumunu eleştirdi.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html": {
+"title_tr": "ABD'li yatırımcılar, Hindistan'daki düzenleyici kayıpların ardından yerel prediction market platformlarına yöneliyor",
+"text": "Hindistan'da 2025 yılında çıkan online oyun yasasının ardından bu ülkede zarara uğrayan Makers Fund ve Tiger Global Management gibi ABD'li yatırımcılar, ABD'deki prediction market platformlarına yatırımlarını artırdı. ABD'li platformlar hukuki ve düzenleyici risklere rağmen umut vadeden getiriler sunarken, CFTC'nin bu platformları desteklemesi yatırımcı güvenini artırıyor. Citizens Bank raporuna göre U.S. prediction markets gelirlerinin 2027 yılında $10 billion, 2030 yılında ise $16.5 billion seviyesine ulaşması bekleniyor.",
+"facts": [
+"U.S. prediction markets 2027 gelir tahmini: $10 billion",
+"U.S. prediction markets 2030 gelir tahmini: $16.5 billion (önceki tahmin: $10 billion in 2030)",
+"Dream Sports değerlemesi: $8 billion",
+"Dream Sports gelir kaybı: %95",
+"Kalshi funding round (Ekim): $1 billion",
+"Dream Sports yatırım tutarı (Eylül 2020): $225 million",
+"Novig funding round (Şubat): $75 million",
+"WinZo funding round (6 yıl önce): $18 million"
+],
+"impact": "",
+"from": "CNBC"
+},
+"https://www.dunya.com/finans/borsa/avrupa-borsalari-yukselisle-kapandi-haberi-852479": {
+"title_tr": "Avrupa borsaları yükselişle kapandı",
+"text": "Avrupa borsaları, ABD'nin Küba'ya saldırısı ve Washington'daki çip ihracatı düzenlemesine rağmen teknoloji ve savunma hisselerinin öncülüğünde haftanın ilk işlem gününü artıda tamamladı.",
+"facts": [],
+"impact": "Teknoloji ve savunma hisselerinin öncülüğünde Avrupa borsaları haftanın ilk işlem gününü yükselişle kapattı.",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/abd-kubayi-vurdu-piyasalar-yon-degistirdi-hangi-yatirim-araci-nasil-etkilendi-haberi-940311": {
+"title_tr": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?",
+"text": "ABD'nin Küba'ya askeri saldırısı yılın son işlem haftasında küresel piyasalarda risk algısını artırdı. Gelişmenin ardından petrol fiyatları ilk yükselişini geri verirken, altın, gümüş ve kripto paralarda satış baskısı derinleşti ve dolar güç kazandı.",
+"facts": [],
+"impact": "Petrol fiyatları ilk yükselişini geri verirken altın, gümüş ve kripto paralarda satış baskısı derinleşti, dolar güç kazandı ve dünya borsalarında farklı seyirler izlendi.",
+"from": null
 }
 }
