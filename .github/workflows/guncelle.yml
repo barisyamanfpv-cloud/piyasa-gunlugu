@@ -37,7 +37,7 @@ jobs:
       - name: Önbelleği kaydet
         continue-on-error: true
         run: |
-          git add cache/ceviri.json cache/ozet.json
+          git add cache
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

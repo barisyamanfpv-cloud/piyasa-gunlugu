@@ -13,15 +13,18 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 
 CACHE = Path(__file__).resolve().parent / "cache" / "ozet.json"
 UA = "Mozilla/5.0 (personal RSS reader)"
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
+# Bilerek sabit: en hafif model. Pahalı bir modele ayarla geçilemesin.
+MODEL = "gemini-flash-lite-latest"
 API = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 BATCH = 4            # tek istekte özetlenen haber
 MAX_REQUESTS = 20    # çalışma başına; ücretsiz günlük sınırı korur
+DAILY_REQUESTS = 200 # günlük kesin üst sınır; aşılırsa ertesi güne kadar istek gönderilmez
 PAUSE = 4.5          # saniye; dakikada 15 istek sınırının altında kalır
 MAX_TEXT = 7000
 MIN_TEXT = 300
@@ -188,7 +191,29 @@ def check(result, source_text):
 
 # --- Özetleme ------------------------------------------------------------
 
+class DailyLimit(Exception):
+    """Kendi koyduğumuz günlük istek sınırı doldu."""
+
+
+def count_request():
+    """İsteği göndermeden önce sayar. Sayaç okunamıyorsa istek gönderilmez."""
+    path = CACHE.with_name("kota.json")
+    today = datetime.now(timezone.utc).date().isoformat()
+    used = 0
+    if path.exists():
+        try:
+            d = json.loads(path.read_text("utf-8"))
+            used = int(d["istek"]) if d["gun"] == today else 0
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            raise DailyLimit from e
+    if used >= DAILY_REQUESTS:
+        raise DailyLimit
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps({"gun": today, "istek": used + 1}), "utf-8")
+
+
 def ask(batch, key):
+    count_request()
     news = [{"id": i, "baslik": b["title"], "metin": b["_text"]} for i, b in enumerate(batch)]
     body = {
         "contents": [{"parts": [{"text": PROMPT + json.dumps(news, ensure_ascii=False)}]}],
@@ -265,6 +290,9 @@ def summarize(news):
                         print(f"  kaynakta olmayan rakam nedeniyle {dropped} bölüm atıldı: {it['title'][:60]}")
                     if s["text"] or s["facts"]:
                         cache[it["link"]] = {**s, "from": it["_src"]}
+            except DailyLimit:
+                warn = "günlük özet sınırına ulaşıldı"
+                break
             except urllib.error.HTTPError as e:
                 if e.code == 429:
                     warn = "ücretsiz özet sınırı doldu"

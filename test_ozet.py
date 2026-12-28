@@ -97,6 +97,24 @@ class Ozetleme(unittest.TestCase):
         with mock.patch("urllib.request.urlopen", side_effect=err):
             self.assertIn("404 NOT_FOUND", ozet.summarize({"dunya": [item(1)]}))
 
+    def test_gunluk_sinir_asilmaz(self):
+        with mock.patch.object(ozet, "DAILY_REQUESTS", 2), \
+                mock.patch("urllib.request.urlopen", side_effect=self.reply) as u:
+            self.assertIn("günlük", ozet.summarize({"dunya": [item(i) for i in range(20)]}))
+            self.assertEqual(u.call_count, 2)
+            ozet.summarize({"dunya": [item(i) for i in range(30, 40)]})
+            self.assertEqual(u.call_count, 2)
+            # Ertesi gün sayaç sıfırlanır.
+            ozet.CACHE.with_name("kota.json").write_text('{"gun": "2020-01-01", "istek": 2}', "utf-8")
+            ozet.summarize({"dunya": [item(50)]})
+            self.assertEqual(u.call_count, 3)
+
+    def test_bozuk_sayacta_istek_gonderilmez(self):
+        ozet.CACHE.with_name("kota.json").write_text("bozuk", "utf-8")
+        with mock.patch("urllib.request.urlopen", side_effect=self.reply) as u:
+            self.assertIn("günlük", ozet.summarize({"dunya": [item(1)]}))
+            u.assert_not_called()
+
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
             self.assertIn("anahtarı", ozet.summarize({"dunya": [item(1)]}))
