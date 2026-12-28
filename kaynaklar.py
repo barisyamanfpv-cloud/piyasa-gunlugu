@@ -73,11 +73,18 @@ def yahoo(symbol, days=410):
     r = json.loads(get(url))["chart"]["result"][0]
     zone = timezone(timedelta(seconds=r["meta"].get("gmtoffset", 0)))
     close = r["indicators"]["quote"][0].get("close") or []
-    s = series((datetime.fromtimestamp(t, zone).date(), v) for t, v in zip(r.get("timestamp") or [], close) if v)
-    if len(s) == 1:  # bazı borsaların geçmişi verilmiyor; hiç değilse bir önceki kapanış
+    days = [(datetime.fromtimestamp(t, zone).date(), v) for t, v in zip(r.get("timestamp") or [], close)]
+    s = series((d, v) for d, v in days if v)
+    price, traded = r["meta"].get("regularMarketPrice"), r["meta"].get("regularMarketTime")
+    if s and price and traded:  # son günün kapanışı listede geceleri boş kalabiliyor; son işlem fiyatı ayrıca verilir
+        day = datetime.fromtimestamp(traded, zone).date()
+        if day > s[-1][0]:
+            s.append((day, price))
+    empty = [d for d, v in days if not v and s and d < s[-1][0] and (len(s) == 1 or d > s[-2][0])]
+    if len(s) == 1 or empty:  # bazı borsaların geçmişi verilmiyor ya da bir önceki gün boş; hiç değilse bir önceki kapanış
         last = json.loads(get(url.split("?")[0] + "?range=1d&interval=1d"))["chart"]["result"][0]["meta"].get("chartPreviousClose")
-        day = s[0][0] - timedelta(days=3 if s[0][0].weekday() == 0 else 1)
-        s = [(day, last)] * bool(last) + s
+        day = empty[-1] if empty else s[0][0] - timedelta(days=3 if s[0][0].weekday() == 0 else 1)
+        s = s[:-1] + [(day, last)] * bool(last) + s[-1:]
     return s
 
 

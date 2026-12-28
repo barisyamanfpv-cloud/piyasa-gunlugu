@@ -147,6 +147,19 @@ class Kaynak(unittest.TestCase):
         with mock.patch.object(k, "get", return_value=json.dumps(d)):
             self.assertEqual(k.peru(date(2026, 1, 1)), [(date(2026, 9, 24), 3.5)])
 
+    def yahoo(self, days, price, traded, previous=None):
+        at = lambda d: int(datetime(2026, 12, d, 6, 30, tzinfo=timezone.utc).timestamp())
+        meta = {"gmtoffset": 10800, "regularMarketPrice": price, "regularMarketTime": at(traded), "chartPreviousClose": previous}
+        chart = {"chart": {"result": [{"meta": meta, "timestamp": [at(d) for d, _ in days], "indicators": {"quote": [{"close": [v for _, v in days]}]}}]}}
+        with mock.patch.object(k, "get", return_value=json.dumps(chart)):
+            return [(d.day, v) for d, v in k.yahoo("X")]
+
+    def test_yahoo_bos_kapanisi_son_fiyatla_tamamlanir(self):
+        self.assertEqual(self.yahoo([(24, 10.0), (25, 11.0), (28, None)], 12.0, 28), [(24, 10.0), (25, 11.0), (28, 12.0)])
+        self.assertEqual(self.yahoo([(23, 9.0), (24, 10.0), (25, None), (28, None)], 12.0, 28, 11.0), [(23, 9.0), (24, 10.0), (25, 11.0), (28, 12.0)])
+        self.assertEqual(self.yahoo([(24, 10.0), (25, 11.0)], 11.0, 25), [(24, 10.0), (25, 11.0)])
+        self.assertEqual(self.yahoo([(28, 12.0)], 12.0, 28, 11.0), [(25, 11.0), (28, 12.0)])
+
     def test_reddeden_site_zorlanmaz(self):
         with mock.patch.object(k.urllib.request, "urlopen", side_effect=urllib.error.HTTPError("u", 403, "x", {}, None)) as ask:
             self.assertRaises(urllib.error.HTTPError, k.get, "https://x.test")
