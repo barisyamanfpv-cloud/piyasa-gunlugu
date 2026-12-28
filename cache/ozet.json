@@ -1508,7 +1508,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467": {
 "title_tr": "ASHİB Başkan Yardımcısı Yamanyılmaz: Liman tarifeleri ihracatçının rekabetini zayıflatıyor",
@@ -1519,7 +1519,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/ekonomi/kuresel-ticaretin-haritasi-sekilleniyor-turkiyenin-buyume-rotasi-degisiyor-haberi-940317": {
 "title_tr": "Küresel ticaretin haritası şekilleniyor, Türkiye'nin büyüme rotası değişiyor",
@@ -1531,7 +1531,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/ekonomi/etoguler-2027-yili-uretim-ve-ticaretin-onunu-acma-zamani-olmali-haberi-940320": {
 "title_tr": "ETO/Güler: 2027 yılı üretim ve ticaretin önünü açma zamanı olmalı",
@@ -1542,7 +1542,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/sektorler/emlak/bursada-kentsel-donusum-devrimi-hedef-30-bin-yeni-konut-haberi-852454": {
 "title_tr": "Bursa'da kentsel dönüşüm devrimi: Hedef 30 bin yeni konut",
@@ -1558,7 +1558,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468": {
 "title_tr": "219 yıllık lezzet mirasına 165 milyon TL’lik yatırım",
@@ -1571,7 +1571,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1": {
 "title_tr": "Demokratlar artan uluslararası kınamalar ortasında yeni saldırıları engellemek için harekete geçti",
@@ -1614,5 +1614,48 @@
 ],
 "impact": "",
 "from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/ekonomi/new-york-borsasina-cifte-darbe-kuba-gerilimi-ve-cip-kisitlamalari-haberi-940297": {
+"title_tr": "New York borsası günü düşüşle kapattı",
+"text": "BIST 100 endeksi düşüşle kapanırken, ABD ile Çin arasındaki ticari gerilim endişeleri ve ABD'nin Küba'ya saldırısı küresel piyasalarda satış baskısını artırdı. Analistler risk algısının yükseldiğine dikkat çekiyor.",
+"facts": [
+"BIST 100 endeksi: 30,17 puan azaldı",
+"Toplam işlem hacmi: 96,5 milyar lira",
+"Bankacılık endeksi: yüzde 0,65 değer kaybetti",
+"Holding endeksi: yüzde 2,04 değer kaybetti",
+"Spor sektörü: yüzde 6,73 kazandırdı",
+"Menkul kıymet yatırım ortaklığı sektörü: yüzde 2,05 kaybetti",
+"BIST 100 destek seviyeleri: 10.900 ve 10.800 puan",
+"BIST 100 direnç seviyeleri: 11.100 ve 11.200 puan"
+],
+"impact": "Küresel piyasalarda tırmanan jeopolitik gerilimler ve ABD'nin Küba'ya saldırısı risk algısını artırarak piyasalar üzerinde satış baskısına neden oldu.",
+"from": "AA"
+},
+"https://www.ekonomim.com/kose-yazisi/kimdir-bu-at-rahmon83-hesabinin-sahibi-ve-ne-yapmak-istemektedir/940344": {
+"title_tr": "Kimdir bu @Rahmon83 hesabının sahibi ve ne yapmak istemektedir?",
+"text": "Yazar, @Rahmon83 hesabının sahibinin kim olduğunu ve niyetini sorgularken, okuyucuya konuya ister komplo teorisi ister bu teorilerden uzak bir bakış açısıyla yaklaşma seçeneği sunuyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main": {
+"title_tr": "Trump, Kamu Hizmeti İflası Sürerken Porto Riko Yönetim Kurulu Üyelerini Atayacak",
+"text": "Başkan'ın, Demokratlar Kongre'nin kontrolünü ele geçirmeden önce ABD'nin bölgeye yönelik finansal gözetim kuruluna atamalar yapması bekleniyor.",
+"facts": [
+"Etkilenen bölge: Porto Riko",
+"İlgili kurum: U.S. territory’s financial oversight board"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/saglik/acil-saglik-hizmetlerinde-yeni-donem-belirlenen-tarifenin-iki-kati-asilamayacak-haberi-940342": {
+"title_tr": "Acil sağlık hizmetlerinde yeni dönem: Belirlenen tarifenin iki katı aşılamayacak",
+"text": "Sağlık Bakanlığı uluslararası sağlık turizmi yönetmeliğini değiştirerek ani hastalıklar ve acil durumlarda alınacak ücretlere üst sınır getirdi ve aracı kuruluşların koşullarını yeniden düzenledi.",
+"facts": [
+"İlgili kurum: Sağlık Bakanlığı",
+"Üst sınır kuralı: Belirlenen tarifenin iki katı aşılamayacak"
+],
+"impact": "",
+"from": null
 }
 }
