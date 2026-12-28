@@ -128,6 +128,45 @@ class Ozetleme(unittest.TestCase):
         self.assertEqual(ozet.fix_strike("Boeing grevi", "Boeing workers strike"), "Boeing grevi")
         self.assertIsNone(ozet.fix_strike(None, "Cuba strike"))
 
+    def test_okunamayan_yazi_sonra_yeniden_denenir(self):
+        text = {"v": ""}
+        with mock.patch.object(ozet, "article_text", lambda it, robots: (text["v"], "AA" if text["v"] else None)), \
+                mock.patch("urllib.request.urlopen", side_effect=self.reply) as u:
+            first = {"ekonomi": [item(1)]}
+            ozet.summarize(first)
+            self.assertIsNone(first["ekonomi"][0]["summary"]["from"])
+            ozet.summarize({"ekonomi": [item(1)]})  # hâlâ okunamıyor: istek gitmez, eldeki özet kalır
+            self.assertEqual(u.call_count, 1)
+            text["v"] = "Yazının tamamı"
+            later = {"ekonomi": [item(1)]}
+            ozet.summarize(later)
+            self.assertEqual(u.call_count, 2)
+            self.assertEqual(later["ekonomi"][0]["summary"]["from"], "AA")
+            self.assertNotIn("tries", later["ekonomi"][0]["summary"])
+
+    def test_okunamayan_yazi_sonsuza_kadar_denenmez(self):
+        reads = []
+        with mock.patch.object(ozet, "article_text", lambda it, robots: (reads.append(1) or "", None)), \
+                mock.patch("urllib.request.urlopen", side_effect=self.reply):
+            for _ in range(8):
+                ozet.summarize({"ekonomi": [item(1)], "dunya": [item(2, "WSJ")]})
+        self.assertEqual(len(reads), 2 + ozet.TRIES)  # WSJ aboneliğe kapalı, yeniden denenmez
+
+    def test_erisimi_reddeden_siteye_israr_edilmez(self):
+        err = urllib.error.HTTPError("u", 403, "", {}, None)
+        with mock.patch.object(ozet, "READS", {}), mock.patch("urllib.request.urlopen", side_effect=err) as u:
+            self.assertEqual(ozet.read_page("https://x.test/1") + ozet.read_page("https://x.test/2"), "")
+            self.assertEqual(u.call_count, 1)
+            self.assertEqual(ozet.READS["x.test"], {"ok": 0, "hata": "HTTP 403"})
+
+    def test_dolgu_etki_cumlesi_atilir(self):
+        def impact(t):
+            return ozet.check({"baslik_tr": "B", "ozet": "", "kritik": [], "etki": t}, "")[0]["impact"]
+        self.assertEqual(impact("Haberin metninde piyasa etkisi belirtilmemiştir."), "")
+        self.assertEqual(impact("Metinde açıkça belirtilen bir piyasa etkisi yer almamaktadır."), "")
+        self.assertNotEqual(impact("Petrol fiyatlarının enflasyona etkisi belirtilmektedir."), "")
+        self.assertNotEqual(impact("Hisselerde satış bekleniyor."), "")
+
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
             self.assertIn("anahtarı", ozet.summarize({"dunya": [item(1)]}))

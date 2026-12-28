@@ -187,7 +187,7 @@ function story(n, withTitle) {
   const english = s ? looksEnglish([c.text, ...c.facts, c.impact].join(" ")) : Boolean(n.desc) && n.lang === "en";
   const origin = !s ? (n.desc ? "Kaynağın kısa tanıtımı, özet henüz hazır değil." : "")
     : s.from ? "Yapay zekâ özeti" + (s.from === n.source ? "." : ", " + s.from + " metninden.")
-    : "Haber metni aboneliğe kapalı; yapay zekâ özeti kaynağın kısa tanıtımına dayanıyor.";
+    : (s.closed ? "Haber metni aboneliğe kapalı" : "Metnin tamamı okunamadı") + "; yapay zekâ özeti kaynağın kısa tanıtımına dayanıyor.";
   const meta = el("p", "meta", byline(n) + (origin ? " · " + origin : ""));
   const actions = el("div", "actions");
   actions.append(link(n.link, (n.author ? "Yazıya git: " : "Habere git: ") + n.source, "go"));
