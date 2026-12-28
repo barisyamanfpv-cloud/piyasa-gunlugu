@@ -115,6 +115,10 @@ button.item.active { background: var(--tint); }
 .pairs > :only-child { grid-column: 1 / -1; }
 .jump + .about { margin-top: 14px; }
 .pairs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px 36px; align-items: start; }
+@media (min-width: 761px) {
+  .stacked table { table-layout: fixed; }
+  .stacked thead th:first-child { width: 25%; }
+}
 #board table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.35; }
 #board thead th { padding: 8px 6px 7px; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: 15px; font-weight: 600; text-align: left; vertical-align: bottom; }
 #board tbody th { padding: 0; font-weight: 500; text-align: left; }
@@ -191,6 +195,8 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   #reader { display: block; position: sticky; top: 74px; height: calc(100vh - 92px); overflow-y: auto; padding: 0 4px 24px 32px; border-left: 1px solid var(--line); }
   .pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #board .pairs td.n { font-size: 15px; }
+  .pairs.stacked { grid-template-columns: minmax(0, 1fr); }
+  #board .stacked td.n { font-size: 16px; }
 }
 @media (max-width: 999px) {
   nav { gap: 22px; }

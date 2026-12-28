@@ -239,10 +239,22 @@ function changeCols(dec, unit) {
   return [["Gün", "d"], ["Hafta", "w"], ["Ay", "m", "wide-only"], ["Yılbaşı", "y"]].map(([head, key, cls]) => ({ head, cls: "n " + (cls || ""), cell: r => delta(r[key], dec, false, unit) }));
 }
 
+// Son bir yılın en düşük ve en yüksek kapanışına uzaklık. Geçmişi bir yıla yakın olmayan satırda gösterilmez.
+function yearRange(r) {
+  const p = points(r), end = p[p.length - 1][0], year = p.filter(x => x[0] > end - 366 * DAY);
+  if (end - year[0][0] < 330 * DAY) return null;
+  const v = year.map(x => x[1]);
+  return { low: (r.last / Math.min(...v, r.last) - 1) * 100, high: (r.last / Math.max(...v, r.last) - 1) * 100 };
+}
+
+function rangeCols() {
+  return [["Dipten", "low"], ["Tepeden", "high"]].map(([head, key]) => ({ head, cls: "n wide-only", cell: r => { const y = yearRange(r); return cell(y ? valued(y[key], "%", 1) : "–"); } }));
+}
+
 function indexTable(g) {
   const last = newest(g.rows);
   return table(g.name, [{ head: g.name, cell: r => label(r.name, late(r, last)) },
-    { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 1000 ? 0 : r.dec)) }, ...changeCols(2, "%")], g.rows, r => marketDetail(r, "", r.last >= 1000 ? 0 : r.dec));
+    { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 1000 ? 0 : r.dec)) }, ...changeCols(2, "%"), ...rangeCols()], g.rows, r => marketDetail(r, "", r.last >= 1000 ? 0 : r.dec));
 }
 
 function riskTable(g) {
@@ -336,7 +348,7 @@ function marketsBoard(m) {
     if (r) tiles.append(tile(name, flip ? { ...r, d: inverse(r.d), w: inverse(r.w) } : unit === "%" ? yieldMoves(r) : r, dec, unit, dd, id === "VIX" ? "" : "%"));
   });
   const parts = [], push = (name, s) => { parts.push([name, s]); return s; };
-  if (m.indices) push("Borsalar", section("Borsalar", "Yerel para biriminde % değişim. Açık borsalarda son fiyat gün içi fiyattır. Bir satıra dokununca son bir yılın grafiği açılır.", pairs(m.indices.filter(g => g.rows.length).map(indexTable))));
+  if (m.indices) push("Borsalar", section("Borsalar", "Yerel para biriminde % değişim. Açık borsalarda son fiyat gün içi fiyattır. \"Dipten\" ve \"Tepeden\", son bir yılın en düşük ve en yüksek kapanışına uzaklıktır. Bir satıra dokununca son bir yılın grafiği açılır.", stacked(m.indices.filter(g => g.rows.length).map(indexTable))));
   if (m.risk) push("Risk ve emtia", section("Risk iştahı ve emtia", "VIX, MOVE ve CDS yükseldikçe piyasadaki tedirginlik artar. VIX, MOVE ve ABD tahvil farkında değişim puan, diğerlerinde %.", pairs(m.risk.filter(g => g.rows.length).map(riskTable))));
   if (m.fx) {
     const fx = m.fx, max = Math.max(...fx.em.map(r => Math.abs(r.gap || 0)), 0.5);
@@ -359,6 +371,13 @@ function marketsBoard(m) {
 }
 
 const inverse = v => v === null || v === undefined ? v : (1 / (1 + v / 100) - 1) * 100;
+
+// Çok sütunlu tablolar yan yana sığmaz; alt alta ve sütunları aynı hizada durur.
+function stacked(tables) {
+  const box = pairs(tables);
+  box.classList.add("stacked");
+  return box;
+}
 
 function pairs(tables) {
   const box = el("div", "pairs");
