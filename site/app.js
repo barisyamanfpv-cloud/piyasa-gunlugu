@@ -48,26 +48,103 @@ function withFigures(tag, text) {
   return e;
 }
 
+// --- İsteğe bağlı çeviri (MyMemory, ücretsiz, anahtarsız) ---
+const translated = new Map();  // İngilizce metin -> Türkçesi
+const inTurkish = new Set();   // Türkçesi gösterilen haberler
+
+const looksEnglish = t => (t.match(/\b(the|and|of|to|is|are|in|for|with|that|as)\b/gi) || []).length >= 2 && !/[ğışİ]/.test(t);
+
+async function translateOne(text) {
+  if (!text) return "";
+  if (translated.has(text)) return translated.get(text);
+  // Servis istek başına 500 bayt kabul ediyor; metin cümle sonlarından bölünür.
+  const chunks = [];
+  for (const part of text.match(/\S[^]*?(?:[.!?]+\s+|$)/g) || [text]) {
+    const last = chunks[chunks.length - 1];
+    if (last !== undefined && (last + part).length <= 400) chunks[chunks.length - 1] = last + part;
+    else for (let i = 0; i < part.length; i += 400) chunks.push(part.slice(i, i + 400));
+  }
+  const out = [];
+  for (const c of chunks) {
+    const r = await fetch("https://api.mymemory.translated.net/get?langpair=en%7Ctr&q=" + encodeURIComponent(c.trim()));
+    const d = await r.json().catch(() => ({}));
+    const t = d.responseData && d.responseData.translatedText;
+    if (r.status === 429 || String(d.responseStatus) === "429" || d.quotaFinished || /MYMEMORY WARNING/i.test(t || "")) throw new Error("kota");
+    if (!r.ok || String(d.responseStatus) !== "200" || !t) throw new Error("servis");
+    out.push(new DOMParser().parseFromString(t, "text/html").body.textContent);
+  }
+  translated.set(text, out.join(" "));
+  return translated.get(text);
+}
+
+async function translateContent(c) {
+  const facts = [];
+  const text = await translateOne(c.text);
+  for (const f of c.facts) facts.push(await translateOne(f));
+  return { text, facts, impact: await translateOne(c.impact) };
+}
+
+function contentNodes(c) {
+  const out = [];
+  if (c.text) out.push(el("p", "", c.text));
+  if (c.facts.length) {
+    const ul = el("ul");
+    c.facts.forEach(f => ul.append(withFigures("li", f)));
+    out.push(el("h4", "", "Kritik veriler"), ul);
+  }
+  if (c.impact) out.push(el("h4", "", "Piyasa etkisi"), el("p", "", c.impact));
+  return out;
+}
+
+// İngilizce kalan metni ve yanında çeviri düğmesini gösterir.
+function translatable(n, c) {
+  const box = el("div");
+  const body = el("div");
+  const btn = el("button", "translate");
+  const info = el("p", "note");
+  btn.type = "button";
+  info.setAttribute("role", "status");
+  const show = (content, lang) => {
+    body.replaceChildren(...contentNodes(content));
+    body.lang = lang;
+    btn.textContent = lang === "tr" ? "İngilizcesini göster" : "Türkçeye çevir";
+    info.textContent = lang === "tr" ? "Makine çevirisi, hata içerebilir." : "";
+  };
+  const toTurkish = async () => {
+    btn.disabled = true;
+    btn.textContent = "Çevriliyor…";
+    try {
+      show(await translateContent(c), "tr");
+      inTurkish.add(n.link);
+    } catch (e) {
+      show(c, "en");
+      info.textContent = e.message === "kota"
+        ? "Bugünkü ücretsiz çeviri sınırı doldu. Yarın yeniden deneyin."
+        : "Çeviri servisine ulaşılamadı. Biraz sonra yeniden deneyin.";
+    }
+    btn.disabled = false;
+  };
+  btn.addEventListener("click", () => {
+    if (body.lang === "tr") { inTurkish.delete(n.link); show(c, "en"); } else toTurkish();
+  });
+  show(c, "en");
+  if (inTurkish.has(n.link)) toTurkish();
+  box.append(body, btn, info);
+  return box;
+}
+
 function story(n, withTitle) {
   const a = el("article", "story");
   if (withTitle) {
     a.append(el("h3", "", n.title_tr || n.title), el("p", "meta", n.source + ", " + ago(n.date)));
   }
   const s = n.summary;
-  if (s) {
-    if (s.text) a.append(el("p", "", s.text));
-    if (s.facts.length) {
-      const ul = el("ul");
-      s.facts.forEach(f => ul.append(withFigures("li", f)));
-      a.append(el("h4", "", "Kritik veriler"), ul);
-    }
-    if (s.impact) a.append(el("h4", "", "Piyasa etkisi"), el("p", "", s.impact));
-  } else {
-    const d = el("p", "", n.desc || "Bu haber için henüz özet yok.");
-    if (n.desc) d.lang = n.lang;
-    a.append(d);
-  }
-  a.append(link(n.link, "Habere git: " + n.source, "go"));
+  const c = s ? { text: s.text, facts: s.facts, impact: s.impact }
+    : { text: n.desc || "Bu haber için henüz özet yok.", facts: [], impact: "" };
+  // Kısa tanıtım İngilizceyse veya özet yanlışlıkla İngilizce geldiyse çeviri düğmesi çıkar.
+  const english = s ? looksEnglish([c.text, ...c.facts, c.impact].join(" ")) : Boolean(n.desc) && n.lang === "en";
+  a.append(...(english ? [translatable(n, c)] : contentNodes(c)));
+  a.append(link(n.link, "Habere git: " + n.source, "go"), rateBox(n));
   if (n.others.length) {
     const o = el("div", "others", "Diğer kaynaklar:");
     n.others.forEach(x => o.append(link(x.link, x.source)));
@@ -85,6 +162,37 @@ function story(n, withTitle) {
     : "Haber metni aboneliğe kapalı. Yapay zekâ özeti yalnızca kaynağın kısa tanıtımına dayanıyor.";
   if (note) a.append(el("p", "note", note));
   return a;
+}
+
+function rateBox(n) {
+  const box = el("div", "rate");
+  const title = el("h4", "", "Bu haber sizin için ne kadar önemli?");
+  title.id = "rate-title";
+  const scale = el("div", "scale");
+  scale.setAttribute("role", "group");
+  scale.setAttribute("aria-labelledby", title.id);
+  const info = el("p", "note");
+  info.setAttribute("role", "status");
+  const btns = [];
+  const paint = () => btns.forEach((b, p) => b.setAttribute("aria-pressed", Puan.get(n) === p));
+  for (let p = 0; p <= 10; p++) {
+    const b = el("button", "", String(p));
+    b.type = "button";
+    b.addEventListener("click", () => {
+      const next = Puan.get(n) === p ? null : p;
+      const ok = Puan.set(n, next);
+      paint();
+      info.textContent = !ok ? "Puan bu cihaza kaydedilemedi."
+        : next === null ? "Puan geri alındı."
+        : "Kaydedildi. Sıralama, sayfa yenilenince veya bölüm değiştirince güncellenir.";
+    });
+    btns.push(b);
+  }
+  scale.append(...btns);
+  info.textContent = "0 önemsiz, 10 çok önemli. Geri almak için aynı puana yeniden dokunun.";
+  paint();
+  box.append(title, scale, info);
+  return box;
 }
 
 function showStory() {
@@ -124,7 +232,8 @@ function item(n, i) {
   const btn = el("button", "item");
   btn.type = "button";
   const extra = n.others.length ? " · " + (n.others.length + 1) + " kaynakta" : "";
-  btn.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", n.source + " · " + ago(n.date) + extra));
+  const personal = Puan.boost(n) >= 1.5 ? " · ilginize göre" : "";
+  btn.append(el("span", "headline", n.title_tr || n.title), el("span", "meta", n.source + " · " + ago(n.date) + extra + personal));
   btn.addEventListener("click", () => choose(n));
   li.append(btn);
   rows.set(n.link, { n, li, btn });
@@ -132,7 +241,7 @@ function item(n, i) {
 }
 
 function renderList() {
-  const items = window.NEWS.news[state.tab] || [];
+  const items = Puan.sort(window.NEWS.news[state.tab] || []);
   const shown = state.all[state.tab] ? items : items.slice(0, FIRST);
   rows = new Map();
   const lis = shown.map(item);
@@ -156,6 +265,16 @@ function renderList() {
       rows.get(items[FIRST].link).btn.focus({ preventScroll: true });
     });
     out.push(more);
+  }
+  if (Puan.count()) {
+    const p = el("p", "rated", Puan.count() + " haber puanladınız. Puanlar yalnızca bu cihazda saklanır. ");
+    const b = el("button", "", "Puanları sıfırla");
+    b.type = "button";
+    b.addEventListener("click", () => {
+      if (confirm("Verdiğiniz tüm puanlar silinsin mi? Bu işlem geri alınamaz.")) { Puan.clear(); renderList(); }
+    });
+    p.append(b);
+    out.push(p);
   }
   $("list").replaceChildren(...out);
   tabs.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === state.tab));
