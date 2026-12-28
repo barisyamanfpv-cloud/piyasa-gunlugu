@@ -317,9 +317,13 @@ def ask_retry(batch, key):
 
 def load_cache():
     try:
-        return json.loads(CACHE.read_text("utf-8"))
+        cache = json.loads(CACHE.read_text("utf-8"))
     except (OSError, ValueError):
         return {}
+    for s in cache.values():  # süzgeçten önce kaydedilmiş özetler
+        if FILLER_RE.search(s.get("impact") or ""):
+            s["impact"] = ""
+    return cache
 
 
 def summarize(news):

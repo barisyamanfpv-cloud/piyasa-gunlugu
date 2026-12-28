@@ -166,6 +166,8 @@ class Ozetleme(unittest.TestCase):
         self.assertEqual(impact("Metinde açıkça belirtilen bir piyasa etkisi yer almamaktadır."), "")
         self.assertNotEqual(impact("Petrol fiyatlarının enflasyona etkisi belirtilmektedir."), "")
         self.assertNotEqual(impact("Hisselerde satış bekleniyor."), "")
+        ozet.CACHE.write_text(json.dumps({"a": {"impact": "Haberin metninde piyasa etkisi belirtilmemiştir."}, "b": {"impact": "Satış."}, "c": {}}), "utf-8")
+        self.assertEqual([s.get("impact") for s in ozet.load_cache().values()], ["", "Satış.", None])  # önceden kaydedilmişler de temizlenir
 
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
