@@ -138,8 +138,8 @@ td .arrow, .changes .arrow { margin-right: 4px; font-size: .7em; vertical-align:
 .gapbar i { position: absolute; top: 1px; bottom: 1px; }
 .gapbar .plus { left: 50%; background: var(--up); border-radius: 0 3px 3px 0; }
 .gapbar .minus { right: 50%; background: var(--down); border-radius: 3px 0 0 3px; }
-.gap > span:last-child { display: inline-block; min-width: 54px; }
-.chip { padding: 1px 6px; margin-right: -6px; border-radius: 4px; font-weight: 700; background: color-mix(in srgb, currentColor 13%, transparent); }
+.gap > span:last-child { display: inline-block; width: 66px; padding: 1px 6px; margin-right: -6px; }
+.chip { border-radius: 4px; font-weight: 700; background: color-mix(in srgb, currentColor 13%, transparent); }
 .apart { margin: 6px 0 12px; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--tint); }
 .apart p { margin: 0; }
 .apart p + p { margin-top: 4px; }
@@ -167,7 +167,7 @@ tr.detail > td { padding: 4px 14px 16px !important; }
 #board .small th { padding: 5px 0; font-weight: 400; }
 #board .small td { padding: 5px 0; font-weight: 600; }
 #board .small tr > * { border-bottom-color: color-mix(in srgb, var(--text) 14%, transparent); }
-.country dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px 28px; margin: 14px 0 0; }
+.country dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 44%), 1fr)); gap: 12px 28px; margin: 14px 0 0; }
 dt { color: var(--muted); font-size: 15px; }
 dd { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
 @media (prefers-color-scheme: dark) { .chart { --s1: #4797d8; --s2: #d9822b; } }

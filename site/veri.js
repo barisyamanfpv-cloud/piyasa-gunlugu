@@ -275,6 +275,7 @@ function fxDetail(r) {
 function fxTable(name, rows, last, max) {
   const cols = [{ head: name, cell: r => label(r.name, [r.pair, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.dec)) },
     ...changeCols(2, " %"), { head: "Hafta / olağan", cls: "n " + (max ? "wide-only" : ""), cell: versusUsual }];
+  if (max) cols[5].cls += "wide-only"; // telefonda yer ayrışma sütununa kalır
   if (max) cols.push({ head: "EM ortalamasına fark", cls: "n", cell: gapCell(max) });
   return table(name, cols, rows, fxDetail);
 }

@@ -307,7 +307,11 @@ function show() {
   $("list").hidden = $("reader").hidden = board;
   $("board").hidden = !board;
   document.querySelector("main").classList.toggle("full", board);
-  tabs.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === state.tab));
+  tabs.forEach(b => {
+    const on = b.dataset.tab === state.tab, bar = b.parentElement;
+    b.setAttribute("aria-pressed", on);
+    if (on) bar.scrollLeft = b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2; // telefonda seçili sekme görünür kalır
+  });
   if (board) showBoard(state.tab);
   else if (window.NEWS) renderList();
 }
