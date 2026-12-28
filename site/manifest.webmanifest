@@ -4,7 +4,7 @@
   "lang": "tr",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f6f7",
-  "theme_color": "#0b5f73",
+  "background_color": "#ffffff",
+  "theme_color": "#10212f",
   "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
 }

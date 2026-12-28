@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Piyasa Günlüğü">
+<meta name="theme-color" content="#10212f">
 <meta name="robots" content="noindex">
 <title>Piyasa Günlüğü</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,12 +14,11 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body data-tab="dunya">
+<body>
 <header>
-  <div>
-    <h1>Piyasa Günlüğü</h1>
-    <p id="status" role="status">Haberler yüklenemedi. Bu önizlemede piyasa-gunlugu.html dosyasını açın.</p>
-  </div>
+  <h1>Piyasa Günlüğü</h1>
+  <p id="date"></p>
+  <p id="status" role="status">Haberler yüklenemedi. Bu önizlemede piyasa-gunlugu.html dosyasını açın.</p>
   <button id="reload" type="button">Yenile</button>
 </header>
 <nav aria-label="Haber bölümleri">
@@ -27,10 +27,10 @@
   <button type="button" data-tab="siyaset">Türkiye siyaset</button>
 </nav>
 <main>
-  <section id="dunya" aria-labelledby="h-dunya"><h2 id="h-dunya">Dünya</h2><ol></ol></section>
-  <section id="ekonomi" aria-labelledby="h-ekonomi"><h2 id="h-ekonomi">Türkiye ekonomi</h2><ol></ol></section>
-  <section id="siyaset" aria-labelledby="h-siyaset"><h2 id="h-siyaset">Türkiye siyaset</h2><ol></ol></section>
+  <section id="list" aria-label="Haberler"></section>
+  <section id="reader" aria-label="Haber özeti"></section>
 </main>
+<script src="puan.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
