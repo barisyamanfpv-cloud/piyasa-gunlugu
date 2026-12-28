@@ -32,7 +32,7 @@ class Karar(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
-        for name in ("STATE", "OUT"):
+        for name in ("STATE", "OUT", "MARKETS"):
             p = mock.patch.object(bildirim, name, Path(d.name) / f"{name}.json")
             p.start()
             self.addCleanup(p.stop)
@@ -106,6 +106,33 @@ class Karar(unittest.TestCase):
     def test_merkez_bankasi_duyurusu_tek_kaynakla_yeter(self):
         self.assertIsNotNone(bildirim.important(news("Federal Reserve issues FOMC statement", 1, "dunya", "Fed"), []))
         self.assertIsNone(bildirim.important(news("Federal Reserve issues FOMC statement", 1, "dunya", "BBC"), []))
+
+    def markets(self, month, last=30.08, id="tr_cpi", place="Türkiye"):
+        i = {"id": id, "name": "TÜFE, yıllık", "freq": "ay", "unit": "%", "dec": 2, "date": f"2026-{month}-01", "last": last, "prev": 32.114}
+        bildirim.MARKETS.write_text("window.MARKETS = " + json.dumps({"macro": [{"name": place, "items": [i]}]}) + ";\n", "utf-8")
+
+    def test_veri_aciklamasi_bir_kez_bildirilir(self):
+        self.markets("10")
+        self.ready(tr(20, 2))
+        self.assertIsNone(self.decide(news(), tr(21, 2)))  # ilk kurulumda eski veriler bildirilmez
+        self.markets("11")
+        self.assertIsNone(self.decide(news(), tr(3, 3)))   # gece susar, sabah söyler
+        n = self.decide(news(), tr(10, 3))
+        self.assertEqual((n["title"], n["link"]), ("Veri açıklandı: Türkiye", "veri"))
+        self.assertEqual(n["body"], "TÜFE, yıllık (Kasım): %30,08, önceki %32,11")
+        self.assertEqual(self.decide(news(), tr(11, 3))["title"], "Günün öne çıkanları")  # sabah özeti kaybolmaz
+        self.assertIsNone(self.decide(news(), tr(12, 3)))
+        self.markets("12", id="tr_ip")
+        self.assertIsNone(self.decide(news(), tr(13, 3)))  # listede olmayan veri
+
+    def test_veri_dosyasi_yoksa_haberler_surer(self):
+        self.ready(tr(12))
+        bildirim.MARKETS.write_text("window.MARKETS = {bozuk", "utf-8")
+        self.assertIsNone(self.decide(news(), tr(13)))
+
+    def test_sayi_bicimi(self):
+        self.assertEqual([bildirim.amount(*x) for x in ((-0.04, "%", 1), (-0.5, "%", 1), (1234.5, "milyar TL", 1), (-52, "bin kişi", 0))],
+                         ["%0,0", "-%0,5", "1.234,5 milyar TL", "-52 bin kişi"])
 
     def test_kapali_cihaz_icin_son_bildirimler_kalir(self):
         self.ready(tr(20, 27))

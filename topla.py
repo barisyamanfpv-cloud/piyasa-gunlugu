@@ -294,8 +294,11 @@ def write_standalone(data):
     site = ROOT / "site"
     page = (site / "index.html").read_text("utf-8")
     payload = json.dumps(data).replace("<", "\\u003c")  # başlıktaki "</script>" sayfayı bozamasın
+    market = site / "data" / "piyasa.js"
     parts = {
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (site / "style.css").read_text("utf-8") + "</style>",
+        '<script src="veri.js"></script>': "<script>\n" + (market.read_text("utf-8") if market.exists() else "") + "</script>\n<script>\n"
+                                           + (site / "veri.js").read_text("utf-8") + "</script>",
         '<script src="app.js"></script>': f"<script>window.NEWS = {payload};</script>\n<script>\n"
                                           + (site / "app.js").read_text("utf-8") + "</script>",
     }

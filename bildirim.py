@@ -24,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "cache" / "bildirim.json"
 OUT = ROOT / "site" / "data" / "bildirim.json"
+MARKETS = ROOT / "site" / "data" / "piyasa.js"
 
 # İmza anahtarının herkese açık yarısı; app.js içindekiyle aynı olmalı.
 PUBLIC = "BPv3_6NGm393FuLM5XOWnFxwJgZbASwL1LvTHriwfKycMSm8OGLQU33Y6Cwl9UaQ_FVgpIqC9jWXU66hVoVeidc"
@@ -36,6 +37,9 @@ AWAKE = range(7, 23)      # önemli gelişme yalnızca bu saatlerde
 MAX_IMPORTANT = 3         # günde
 KEEP_HOURS = 12           # cihaz kapalıysa bu süre içindekiler sonradan gösterilir
 SECTIONS = ("dunya", "ekonomi", "siyaset")
+# Yeni dönemi yayımlanınca bildirilen veriler. Fed ve ECB kararları karar günü haberlerden bildirilir.
+DATA = ("tr_cpi", "tr_cpi_m", "tr_ppi", "tr_rate", "tr_gdp", "tr_ca", "us_cpi", "us_core", "us_nfp", "us_jobless", "us_pce", "us_gdp", "ea_cpi")
+MONTHS = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 # Bir haberin "önemli" sayılması için son 3 saatte kaç ayrı kaynakta çıkması gerektiği.
 NEEDED = {"dunya": 3, "ekonomi": 3, "siyaset": 4}
@@ -98,6 +102,32 @@ def important(news, sent):
     return max(found, key=lambda x: x[:3], default=(None,))[-1]
 
 
+def amount(v, unit, dec):
+    s = f"{abs(v):,.{dec}f}".translate(str.maketrans(",.", ".,"))
+    minus = "-" if v < 0 and s.strip("0,.") else ""
+    return f"{minus}%{s}" if unit == "%" else f"{minus}{s} {unit}"
+
+
+def data_line(i):
+    y, m, d = map(int, i["date"].split("-"))
+    when = {"çeyrek": f"{(m + 2) // 3}. çeyrek", "ay": MONTHS[m - 1]}.get(i["freq"], f"{d} {MONTHS[m - 1]}")
+    before = "" if i.get("prev") is None else ", önceki " + amount(i["prev"], i["unit"], i["dec"])
+    return f"{i['name'].strip()} ({when}): {amount(i['last'], i['unit'], i['dec'])}{before}"
+
+
+def releases(known):
+    """Son bildirimden bu yana yeni dönemi yayımlanan önemli veriler: [(bölge, veri), …]. known: {kod: bildirilen dönem}."""
+    try:
+        t = MARKETS.read_text("utf-8")
+        groups = json.loads(t[t.index("{"):].rstrip().rstrip(";"))["macro"]
+    except (OSError, ValueError, KeyError):
+        return []
+    found = [(g["name"], i) for g in groups for i in g["items"] if i["id"] in DATA]
+    for _, i in found:
+        known.setdefault(i["id"], i["date"])  # ilk çalışmada bildirim yağmasın
+    return sorted((x for x in found if x[1]["date"] > known[x[1]["id"]]), key=lambda x: DATA.index(x[1]["id"]))
+
+
 def load_state():
     try:
         return json.loads(STATE.read_text("utf-8"))
@@ -117,9 +147,18 @@ def decide(news, now, devices=None):
     known = state.get("devices", [])
     current = [hashlib.sha256(d.encode()).hexdigest()[:12] for d in devices]  # kodun kendisi depoya yazılmaz
     tops = [news[s][0] for s in SECTIONS if news.get(s)]
+    told = dict(state.get("data", {}))
+    data = releases(told)
+    if not current:
+        told.update({i["id"]: i["date"] for _, i in data})
 
     if set(current) - set(known):
         new = {"title": "Bildirimler açıldı", "body": "Sabah özeti ve önemli gelişmeler bu cihaza gelecek.", "link": ""}
+    elif current and data and local.hour in AWAKE:
+        places = list(dict.fromkeys(p for p, _ in data))
+        new = {"title": "Veri açıklandı: " + ", ".join(places), "link": "veri",
+               "body": "\n".join((f"{p}, " if len(places) > 1 else "") + data_line(i) for p, i in data[:5])}
+        told.update({i["id"]: i["date"] for _, i in data})
     elif current and local.hour in MORNING and not state["morning"] and tops:
         new = {"title": "Günün öne çıkanları", "body": "\n".join("• " + short(headline(n), 90) for n in tops), "link": ""}
         state["morning"] = True
@@ -135,7 +174,7 @@ def decide(news, now, devices=None):
             sent.append({"time": stamp, "link": n["link"], "topic": n.get("topic"), "words": sorted(words(n["title"]))})
     if new:
         recent = [{"id": stamp, "time": stamp, **new}] + recent[:2]
-    state.update(list=recent, sent=sent, devices=current)
+    state.update(list=recent, sent=sent, devices=current, data=told)
     for path, data in ((STATE, state), (OUT, {"send": bool(new), "list": recent})):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(data, ensure_ascii=False, indent=0), "utf-8")

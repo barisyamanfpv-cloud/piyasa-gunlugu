@@ -298,8 +298,18 @@ function renderList() {
     out.push(more);
   }
   $("list").replaceChildren(...out);
-  tabs.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === state.tab));
   showStory();
+}
+
+// Haber sekmeleri listeyi, veri sekmeleri tabloları gösterir.
+function show() {
+  const board = state.tab in BOARDS;
+  $("list").hidden = $("reader").hidden = board;
+  $("board").hidden = !board;
+  document.querySelector("main").classList.toggle("full", board);
+  tabs.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === state.tab));
+  if (board) showBoard(state.tab);
+  else if (window.NEWS) renderList();
 }
 
 function render(result) {
@@ -310,7 +320,7 @@ function render(result) {
     status.className = "warn";
     return;
   }
-  renderList();
+  show();
   openWanted();
   $("date").textContent = new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const when = new Date(d.updated);
@@ -337,6 +347,7 @@ function load(manual) {
   s.src = "data/news.js?t=" + Date.now();
   s.onload = s.onerror = e => {
     s.remove();
+    loadMarkets(() => { if (state.tab in BOARDS) show(); });
     const result = e.type === "error" ? "Yenilenemedi, internet bağlantınızı kontrol edin"
       : window.NEWS && window.NEWS.updated !== before ? "Yeni haberler geldi" : "Yeni haber yok";
     render(manual ? result : "");
@@ -390,7 +401,7 @@ async function pushPanel(error) {
   } else if (Notification.permission === "denied") {
     out.push(el("p", "", "Bildirimlere izin verilmemiş. Cihazın Ayarlar → Bildirimler bölümünde Piyasa Günlüğü için izni açıp yeniden deneyin."));
   } else if (!sub) {
-    out.push(el("p", "", "Her sabah 08.30 civarında günün üç başlığı, gün içinde de en fazla üç önemli gelişme gelir. 23.00 ile 07.00 arası sessizdir."));
+    out.push(el("p", "", "Her sabah 08.30 civarında günün üç başlığı, gün içinde en fazla üç önemli gelişme ve TÜFE, büyüme, istihdam gibi önemli veriler açıklanınca sonuçları gelir. 23.00 ile 07.00 arası sessizdir."));
     actions.append(button("Bildirimleri aç", "go", subscribe));
   } else {
     const steps = el("ol"), first = el("li"), second = el("li"), name = el("code", "", SECRET_NAME);
@@ -430,6 +441,13 @@ async function checkPush() {
 
 function openWanted() {
   if (!wanted || !window.NEWS) return;
+  if (wanted in BOARDS) { // veri bildirimi
+    state.tab = wanted;
+    wanted = "";
+    show();
+    scrollTo(0, 0);
+    return;
+  }
   for (const [tab, items] of Object.entries(window.NEWS.news)) {
     const n = items.find(x => x.link === wanted || x.others.some(o => o.link === wanted));
     if (!n) continue;
@@ -438,7 +456,7 @@ function openWanted() {
     state.all[tab] = true;
     state.selected[tab] = n.link;
     markRead(n.link);
-    renderList();
+    show();
     rows.get(n.link).btn.scrollIntoView({ block: "start" });
     return;
   }
@@ -459,11 +477,11 @@ checkPush().catch(() => {});
 
 tabs.forEach(b => b.addEventListener("click", () => {
   state.tab = b.dataset.tab;
-  if (window.NEWS) renderList();
+  show();
   scrollTo(0, 0);
 }));
 $("reload").addEventListener("click", () => load(true));
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
-wide.addEventListener("change", () => { if (window.NEWS) showStory(); }); // iPad döndürülünce
-if (window.NEWS) render();
+wide.addEventListener("change", () => { if (window.NEWS && !(state.tab in BOARDS)) showStory(); }); // iPad döndürülünce
+if (window.NEWS) render(); // önizleme dosyasında veri sayfanın içindedir
 else load();
