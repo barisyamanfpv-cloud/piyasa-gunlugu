@@ -122,6 +122,12 @@ class Ozetleme(unittest.TestCase):
         self.assertTrue(ozet.turkish("Fed faizi sabit tuttu", "Fed holds rates"))
         self.assertTrue(ozet.turkish("Trump'tan Çin'e 'AI for all' mesajı", "Trump to China"))
 
+    def test_askeri_strike_grev_olmaz(self):
+        self.assertEqual(ozet.fix_strike("Küba Grevi ve Çip Yasası", "Cuba Strike, Chip Bill"), "Küba Saldırısı ve Çip Yasası")
+        self.assertEqual(ozet.fix_strike("Küba grevi", "Oil falls"), "Küba grevi")
+        self.assertEqual(ozet.fix_strike("Boeing grevi", "Boeing workers strike"), "Boeing grevi")
+        self.assertIsNone(ozet.fix_strike(None, "Cuba strike"))
+
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
             self.assertIn("anahtarı", ozet.summarize({"dunya": [item(1)]}))

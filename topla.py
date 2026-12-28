@@ -313,6 +313,13 @@ def main():
     warn = translate([n for n in news["dunya"] if "title_tr" not in n])
     if warn:
         print("ÇEVİRİ:", warn)
+    for n in news["dunya"]:
+        original = f"{n['title']} {n['desc']}"
+        n["title_tr"] = ozet.fix_strike(n.get("title_tr"), original) or n["title"]
+        if "summary" in n:
+            s = n["summary"]
+            n["summary"] = {**s, "text": ozet.fix_strike(s["text"], original), "impact": ozet.fix_strike(s["impact"], original),
+                            "facts": [ozet.fix_strike(f, original) for f in s["facts"]]}
     data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn,
             "summary_warning": summary_warn, "news": news}
     OUT.parent.mkdir(parents=True, exist_ok=True)
