@@ -7,6 +7,10 @@
 "hata": "metin bulunamadı",
 "ok": 0
 },
+"www.cumhuriyet.com.tr": {
+"hata": null,
+"ok": 1
+},
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0

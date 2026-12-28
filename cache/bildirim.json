@@ -2,7 +2,32 @@
 "day": "2026-12-28",
 "morning": false,
 "count": 0,
-"list": [],
+"list": [
+{
+"id": "2026-12-28T19:55:00+00:00",
+"time": "2026-12-28T19:55:00+00:00",
+"title": "Bildirimler açıldı",
+"body": "Sabah özeti ve önemli gelişmeler bu cihaza gelecek.",
+"link": ""
+}
+],
 "sent": [],
-"devices": []
+"devices": [
+"30d3aa2582f5"
+],
+"data": {
+"tr_cpi": "2026-11-01",
+"tr_cpi_m": "2026-11-01",
+"tr_ppi": "2026-11-01",
+"tr_rate": "2026-10-22",
+"tr_ca": "2026-10-01",
+"tr_gdp": "2026-07-01",
+"us_cpi": "2026-11-01",
+"us_core": "2026-11-01",
+"us_pce": "2026-11-01",
+"us_nfp": "2026-11-01",
+"us_jobless": "2026-11-01",
+"us_gdp": "2026-07-01",
+"ea_cpi": "2026-11-01"
+}
 }
