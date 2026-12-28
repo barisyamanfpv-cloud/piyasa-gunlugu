@@ -1,0 +1,86 @@
+"""Çalıştırma: python -m unittest"""
+import io
+import json
+import os
+import tempfile
+import unittest
+import urllib.error
+from pathlib import Path
+from unittest import mock
+
+import ozet
+
+
+def item(n, source="AA"):
+    return {"title": f"Haber {n}", "link": f"https://x.test/{n}", "source": source, "others": [], "desc": "Tanıtım", "lang": "en"}
+
+
+class RakamDenetimi(unittest.TestCase):
+    def run_check(self, text, **kw):
+        r = {"baslik": "B", "ozet": "", "kritik": [], "etki": "", **kw}
+        return ozet.check(r, text)
+
+    def test_ayrac_farki_kabul(self):
+        s, d = self.run_check("Index rose 1.5% to 1,250.50 and CPI was 4.50 percent",
+                              kritik=["Endeks %1,5 artışla 1.250,50 oldu", "TÜFE %4,5"])
+        self.assertEqual((len(s["facts"]), d), (2, 0))
+
+    def test_uydurma_rakam_atilir(self):
+        s, d = self.run_check("Fed held rates at 4.25%.", ozet="Fed faizi %4,25'te tuttu. Yıl sonu beklentisi %3,75 oldu.",
+                              kritik=["Faiz %4,25", "Beklenti %3,75"])
+        self.assertEqual(s["facts"], ["Faiz %4,25"])
+        self.assertEqual(s["text"], "Fed faizi %4,25'te tuttu.")
+        self.assertEqual(d, 2)
+
+    def test_yaziyla_sayi(self):
+        s, _ = self.run_check("The Fed plans two hikes", kritik=["Fed 2 artırım planlıyor"])
+        self.assertEqual(len(s["facts"]), 1)
+
+
+class Metin(unittest.TestCase):
+    def test_kesilen_bolumdeki_rakam_korunur(self):
+        t = ozet.shorten("Dolgu cümlesi. " * 600 + "Şirket kârı 3,2 milyar lira oldu. Hava güzeldi.")
+        self.assertIn("3,2 milyar", t)
+        self.assertNotIn("Hava güzeldi", t)
+
+
+class Ozetleme(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        for p in (mock.patch.object(ozet, "CACHE", Path(d.name) / "ozet.json"), mock.patch.object(ozet, "PAUSE", 0),
+                  mock.patch.object(ozet, "robots_for", lambda h: None),
+                  mock.patch.dict(os.environ, {"GEMINI_API_KEY": "deneme"})):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def reply(self, req, timeout):
+        ids = json.loads(json.loads(req.data)["contents"][0]["parts"][0]["text"].split("HABERLER:\n")[1])
+        self.assertNotIn("deneme", req.full_url)
+        out = [{"id": x["id"], "baslik": "Çeviri", "ozet": "Özet " + x["baslik"], "kritik": [], "etki": ""} for x in ids]
+        return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
+
+    def test_ozetler_ve_onbellek(self):
+        news = {"dunya": [item(i) for i in range(6)]}
+        with mock.patch("urllib.request.urlopen", side_effect=self.reply) as u:
+            self.assertIsNone(ozet.summarize(news))
+            self.assertEqual(u.call_count, 2)
+            self.assertEqual(news["dunya"][5]["summary"]["text"], "Özet Haber 5")
+            self.assertNotIn("_text", news["dunya"][0])
+            ozet.summarize({"dunya": [item(i) for i in range(6)]})
+            self.assertEqual(u.call_count, 2)
+
+    def test_kota_dolunca_haberler_kalir(self):
+        err = urllib.error.HTTPError("u", 429, "", {}, None)
+        news = {"dunya": [item(1)]}
+        with mock.patch("urllib.request.urlopen", side_effect=err):
+            self.assertIn("sınırı doldu", ozet.summarize(news))
+        self.assertNotIn("summary", news["dunya"][0])
+
+    def test_anahtar_yoksa(self):
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
+            self.assertIn("anahtarı", ozet.summarize({"dunya": [item(1)]}))
+
+
+if __name__ == "__main__":
+    unittest.main()

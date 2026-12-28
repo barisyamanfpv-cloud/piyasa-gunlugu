@@ -25,9 +25,52 @@ function ago(iso) {
   return h < 24 ? h + " saat önce" : "dün";
 }
 
-function newsItem(n, i) {
+// Açık özetler: veri yenilenince veya haberden dönünce kapanmasın.
+const open = new Set();
+
+function summaryPanel(n) {
+  const p = el("div", "panel");
+  const s = n.summary;
+  if (s) {
+    if (s.text) p.append(el("p", "", s.text));
+    if (s.facts.length) {
+      p.append(el("h4", "", "Kritik veriler"));
+      const ul = el("ul");
+      s.facts.forEach(f => ul.append(el("li", "", f)));
+      p.append(ul);
+    }
+    if (s.impact) p.append(el("h4", "", "Piyasa etkisi"), el("p", "", s.impact));
+    p.append(el("p", "note", s.from
+      ? "Yapay zekâ özeti, " + s.from + " metninden."
+      : "Haber metni açık değil. Yapay zekâ özeti yalnızca kaynağın kısa tanıtımına dayanıyor."));
+  } else {
+    const d = el("p", "", n.desc || "Bu haber için henüz özet yok.");
+    if (n.desc) d.lang = n.lang;
+    p.append(d);
+    if (n.desc) p.append(el("p", "note", "Kaynağın kısa tanıtımı. Özet henüz hazır değil."));
+  }
+  p.append(link(n.link, "Habere git: " + n.source, "go"));
+  return p;
+}
+
+function newsItem(n, i, key) {
   const li = el("li", i < LEADS ? "lead" : "");
-  li.append(link(n.link, n.title_tr || n.title, "title"));
+  const id = "ozet-" + key + "-" + i;
+  const h = el("h3");
+  const btn = el("button", "title", n.title_tr || n.title);
+  btn.type = "button";
+  const panel = summaryPanel(n);
+  panel.id = id;
+  btn.setAttribute("aria-controls", id);
+  const show = on => { btn.setAttribute("aria-expanded", on); panel.hidden = !on; };
+  btn.addEventListener("click", () => {
+    const on = panel.hidden;
+    show(on);
+    if (on) open.add(n.link); else open.delete(n.link);
+  });
+  show(open.has(n.link));
+  h.append(btn);
+  li.append(h);
   if (n.title_tr) {
     const o = el("p", "original", n.title);
     o.lang = "en";
@@ -38,7 +81,7 @@ function newsItem(n, i) {
     meta.append(". Ayrıca: ");
     n.others.forEach((o, k) => meta.append(k ? ", " : "", link(o.link, o.source)));
   }
-  li.append(meta);
+  li.append(meta, panel);
   return li;
 }
 
@@ -51,7 +94,7 @@ function render() {
   }
   for (const [key, items] of Object.entries(d.news)) {
     const ol = document.querySelector("#" + key + " ol");
-    ol.replaceChildren(...items.map(newsItem));
+    ol.replaceChildren(...items.map((n, i) => newsItem(n, i, key)));
     if (!items.length) ol.append(el("li", "empty", "Son 36 saatte haber yok."));
   }
   const when = new Date(d.updated);
@@ -60,6 +103,7 @@ function render() {
   if (stale) notes.push("veri 6 saatten eski");
   if (d.failed.length) notes.push("alınamayan kaynak: " + d.failed.join(", "));
   if (d.translation_warning) notes.push("bazı başlıklar çevrilemedi");
+  if (d.summary_warning) notes.push("bazı haberler özetlenemedi");
   statusEl.textContent = notes.join(" · ");
   statusEl.className = stale || d.failed.length ? "warn" : "";
 }
