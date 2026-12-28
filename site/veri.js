@@ -228,6 +228,10 @@ function marketDetail(r, unit, dec, extra) {
 const newest = rows => rows.reduce((a, r) => r.date > a ? r.date : a, "");
 const late = (r, last) => r.date < last ? shortDay(r.date) : ""; // diğerlerinden eski veri tarihiyle gösterilir
 
+// Tahvil faizinde değişim baz puan gelir, % puan olarak gösterilir: 25 bp = 0,25.
+const points100 = v => v === null || v === undefined ? v : v / 100;
+const yieldMoves = r => ({ ...r, d: points100(r.d), w: points100(r.w), m: points100(r.m), y: points100(r.y) });
+
 function changeCols(dec, unit) {
   return [["Gün", "d"], ["Hafta", "w"], ["Ay", "m", "wide-only"], ["Yılbaşı", "y"]].map(([head, key, cls]) => ({ head: head + (unit || ""), cls: "n " + (cls || ""), cell: r => delta(r[key], dec) }));
 }
@@ -310,10 +314,10 @@ function marketsBoard(m) {
   const find = id => [...m.indices || [], ...m.risk || [], ...m.yields || []].flatMap(g => g.rows).concat(m.fx ? [...m.fx.dm, ...m.fx.em] : []).find(r => r.id === id);
   const tiles = el("div", "tiles");
   [["BIST 100", "XU100.IS", 0], ["S&P 500", "SP500", 0], ["Dolar/TL", "TRY", 2, "", 2, 1], ["Euro/Dolar", "EUR", 4], ["Dolar endeksi", "DX-Y.NYB", 2], ["Altın (ons)", "GC=F", 0], ["Brent petrol", "BZ=F", 1],
-    ["VIX", "VIX", 1, "", 1], ["ABD 10 yıl", "US10", 2, "%", 0], ["Türkiye 10 yıl", "TR10", 2, "%", 0]].forEach(([name, id, dec, unit = "", dd = 2, flip]) => {
+    ["VIX", "VIX", 1, "", 1], ["ABD 10 yıl", "US10", 2, "%"], ["Türkiye 10 yıl", "TR10", 2, "%"]].forEach(([name, id, dec, unit = "", dd = 2, flip]) => {
     const r = find(id);
     // Kur kutusunda çift dolar/TL olarak yazıldığından yön de ona göredir.
-    if (r) tiles.append(tile(name, flip ? { ...r, d: inverse(r.d), w: inverse(r.w) } : r, dec, unit, dd));
+    if (r) tiles.append(tile(name, flip ? { ...r, d: inverse(r.d), w: inverse(r.w) } : unit === "%" ? yieldMoves(r) : r, dec, unit, dd));
   });
   const parts = [], push = (name, s) => { parts.push([name, s]); return s; };
   if (m.indices) push("Borsalar", section("Borsalar", "Yerel para biriminde % değişim. Açık borsalarda son fiyat gün içi fiyattır. Bir satıra dokununca son bir yılın grafiği açılır.", pairs(m.indices.filter(g => g.rows.length).map(indexTable))));
@@ -327,10 +331,10 @@ function marketsBoard(m) {
       fxTable("Para birimi, yönetilen", fx.managed, fx.date)));
   }
   if (m.yields) {
-    push("Tahviller", section("Tahvil faizleri", "Değişimler baz puan. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
+    push("Tahviller", section("Tahvil faizleri", "Değişimler % puan: faiz %5,00'ten %5,25'e çıkarsa 0,25 yazar. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
       const last = newest(g.rows);
       const cols = [{ head: g.name, cell: r => label(r.name, g.monthly ? periodName("ay", r.date) : late(r, last)) }, { head: "Faiz", cls: "n", cell: r => cell("%" + num(r.last, 2)) }];
-      cols.push(...changeCols(0, " bp").filter((c, i) => !g.monthly || i > 1).map(c => g.monthly ? { ...c, cls: "n" } : c));
+      cols.push(...changeCols(2, " %").filter((c, i) => !g.monthly || i > 1).map(c => ({ ...c, cls: g.monthly ? "n" : c.cls, cell: r => c.cell(yieldMoves(r)) })));
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
   }
