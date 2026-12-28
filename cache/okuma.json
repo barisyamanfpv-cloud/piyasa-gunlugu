@@ -1,6 +1,10 @@
 {
-"www.cnbc.com": {
-"hata": "metin bulunamadı",
+"www.dunya.com": {
+"hata": "robots.txt HTTP 403",
+"ok": 0
+},
+"www.ekonomim.com": {
+"hata": "robots.txt HTTP 403",
 "ok": 0
 }
 }
