@@ -17,7 +17,7 @@ def item(n, source="AA"):
 
 class RakamDenetimi(unittest.TestCase):
     def run_check(self, text, **kw):
-        r = {"baslik": "B", "ozet": "", "kritik": [], "etki": "", **kw}
+        r = {"baslik_tr": "B", "ozet": "", "kritik": [], "etki": "", **kw}
         return ozet.check(r, text)
 
     def test_ayrac_farki_kabul(self):
@@ -57,7 +57,7 @@ class Ozetleme(unittest.TestCase):
     def reply(self, req, timeout):
         ids = json.loads(json.loads(req.data)["contents"][0]["parts"][0]["text"].split("HABERLER:\n")[1])
         self.assertNotIn("deneme", req.full_url)
-        out = [{"id": x["id"], "baslik": "Çeviri", "ozet": "Özet " + x["baslik"], "kritik": [], "etki": ""} for x in ids]
+        out = [{"id": x["id"], "baslik_tr": "Çeviri", "ozet": "Özet " + x["kaynak_baslik"], "kritik": [], "etki": ""} for x in ids]
         return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
 
     def test_ozetler_ve_onbellek(self):
@@ -114,6 +114,13 @@ class Ozetleme(unittest.TestCase):
         with mock.patch("urllib.request.urlopen", side_effect=self.reply) as u:
             self.assertIn("günlük", ozet.summarize({"dunya": [item(1)]}))
             u.assert_not_called()
+
+    def test_cevrilmeyen_baslik_kullanilmaz(self):
+        self.assertFalse(ozet.turkish("Fed holds rates", "Fed holds rates"))
+        self.assertFalse(ozet.turkish("Markets brace for the Fed", "Another headline"))
+        self.assertFalse(ozet.turkish(None, "x"))
+        self.assertTrue(ozet.turkish("Fed faizi sabit tuttu", "Fed holds rates"))
+        self.assertTrue(ozet.turkish("Trump'tan Çin'e 'AI for all' mesajı", "Trump to China"))
 
     def test_anahtar_yoksa(self):
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": ""}):

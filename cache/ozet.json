@@ -1,11 +1,4 @@
 {
-"https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html": {
-"title_tr": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-"text": "Yatırımcılar için yoğun bir Pazartesi günü başlarken Küba strike, chip stocks ve yeni değerlendirmeler öne çıkıyor. Investing Club her hafta içi saat 10:20 ET'de Morning Meeting düzenliyor.",
-"facts": [],
-"impact": "",
-"from": null
-},
 "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177": {
 "title_tr": "Borsa günü düşüşle kapattı",
 "text": "BIST 100 endeksi küresel piyasalardaki negatif seyre paralel olarak düşüşle kapanırken, ABD ile Çin arasındaki ticari gerilim endişeleri ve ABD'nin Küba'ya saldırısı satış baskısını artırdı. Piyasalar jeopolitik riskler ve artan risk algısıyla hareket ediyor.",
@@ -34,16 +27,6 @@
 "impact": "",
 "from": "Cumhuriyet"
 },
-"https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories": {
-"title_tr": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-"text": "Çin'e yönelik yeni ihracat kontrolleri ve AI çip ihracatını kısıtlayan yasa tasarısına dair açıklamalar, Çin'den gelebilecek misilleme endişeleriyle geniş yapay zeka ticaretini etkileyebilir. Bu gelişmelerle optical stocks düşerken rare earth stocks rallidiyor.",
-"facts": [
-"Etkilenen sektörler: Optical stocks, rare earth stocks, AI trade",
-"Etkilenen ülke: Çin"
-],
-"impact": "Trump’ın AI çip exports kısıtlamaları tasarısına ilişkin açıklamaları ve Çin'in olası misilleme riskleri nedeniyle optical stocks düşüyor, rare earth stocks rallidiyor.",
-"from": null
-},
 "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307": {
 "title_tr": "Alaattin Aktaş'tan 2027 dolar tahmini: Merkez Bankası buna izin vermeyecektir",
 "text": "Alaattin Aktaş, 2027 yılı için dolar kurunun izleyebileceği seyri, Merkez Bankası'nın faiz indirimlerine ne zaman başlayabileceğini ve dövize yönelimi engellemek amacıyla gündeme gelebilecek stopaj düzenlemesini değerlendirdi. Bu değerlendirmeler, yatırımcıların geleceğe yönelik kur ve para politikası beklentilerini şekillendirmesi açısından önem taşıyor.",
@@ -64,13 +47,6 @@
 ],
 "impact": "",
 "from": "Sözcü"
-},
-"https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main": {
-"title_tr": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-"text": "2026 yılında altın, geleneksel güvenli liman olma özelliğinden uzaklaşarak genellikle bir hisse senedi gibi işlem gördü. Kıymetli maden, eylül ayından bu yana genellikle S&P 500 ile birlikte değer kaybetti.",
-"facts": [],
-"impact": "Değerli metal genellikle S&P 500 ile birlikte düştü.",
-"from": null
 },
 "https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955": {
 "title_tr": "TCMB'den \"Yapay Zeka Yatırımları Türkiye'nin Küresel İhracattaki Payını Nasıl Etkiliyor?\" analizi",
@@ -94,16 +70,6 @@
 "facts": [],
 "impact": "",
 "from": "TRT Haber"
-},
-"https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-"text": "ABD Başkanı Donald Trump, yapay zeka çip ihracatına katı sınırlamalar getiren tasarıyı imzalamayacağını, bu adımın ABD-Çin ilişkilerine ciddi zarar vereceğini ve bir ticaret savaşını tetikleyebileceğini belirtti. Kongre'den oybirliğiyle geçen tasarıyı veto etmeyerek imzasız yürürlüğe bırakacağını açıklayan Trump, kararın ulusal güvenlik ve tarım sektörü üzerinde riskler barındırdığını vurguladı.",
-"facts": [
-"Export Controls Modernization Act",
-"ASML etkilenecek şirketler arasında"
-],
-"impact": "Global yarı iletken tedarik zincirinde aksamalara ve kıtlıkların şiddetlenmesine yol açabileceği, ayrıca ABD, Avrupa ve diğer ekonomileri olumsuz etkileyebileceği belirtildi.",
-"from": "BBC"
 },
 "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html": {
 "title_tr": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
@@ -139,13 +105,6 @@
 "impact": "Türkiye'nin gösterge borsa endeksi eylül ayında yaklaşık yüzde 17 gerileyerek 2008’den bu yana en kötü aylık performansını kaydetti.",
 "from": "Cumhuriyet"
 },
-"https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main": {
-"title_tr": "These Chip Stocks Offer AI Rewards Without All the Risk",
-"text": "Otomobil, tıbbi cihaz ve akıllı telefonlarda eski tip analog çip kullanımının hızla arttığı bildirildi. Bu çip hisseleri, yapay zeka yatırımlarında daha az riskle getiri sunma potansiyeli taşıyor.",
-"facts": [],
-"impact": "",
-"from": null
-},
 "https://www.aa.com.tr/tr/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi/4173031": {
 "title_tr": "Sıfır Atık Projesi ile ekonomiye 365 milyar lira kazandırıldı",
 "text": "Cumhurbaşkanlığı himayelerinde yürütülen Sıfır Atık Projesi ile ülke ekonomisine önemli bir kazanç sağlandı. Proje kapsamında geri dönüşüm ve çevre koruma çalışmaları ülke genelinde yaygınlaştırıldı.",
@@ -169,13 +128,6 @@
 "impact": "",
 "from": "Sözcü"
 },
-"https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1": {
-"title_tr": "The Cuban drones that Trump claims threatened the US",
-"text": "Trump, Küba'ya ait droneların ABD'yi tehdit ettiğini iddia ederken, Washington yönetimi Havana'nın programının ulusal güvenliğe tehdit oluşturduğunu belirtti. Uzmanlar ise bu birliklerin kabiliyetlerinin sınırlı olduğunu öne sürdü.",
-"facts": [],
-"impact": "",
-"from": null
-},
 "https://www.ekonomim.com/ekonomi/altin-fiyatlarinda-aksam-hareketliligi-iste-28-aralik-2026-gram-ceyrek-ve-yarim-altin-fiyatlari-haberi-940299": {
 "title_tr": "Altın fiyatlarında akşam hareketliliği: İşte 28 Aralık 2026 gram, çeyrek ve yarım altın fiyatları...",
 "text": "Altın fiyatlarında 28 Aralık 2026 tarihinde hareketlilik yaşanırken ons altın ve gram altın günlük bazda düşüş kaydetti. Çeşitli altın türleri serbest piyasada farklı alış ve satış seviyelerinden işlem görüyor.",
@@ -198,22 +150,6 @@
 "facts": [],
 "impact": "",
 "from": "Cumhuriyet"
-},
-"https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html": {
-"title_tr": "The housing market is still struggling, but prices keep rising. Here's why",
-"text": "Konut satışları ve ipotek talebi düşüş gösterirken mortgage rate oranları yüksek seyretmeye devam ediyor. Ulusal bazda satışlar azalmasına rağmen konut arzı sıkıntısı ve zenginlik etkisi gibi faktörler fiyatların düşmesini engelliyor.",
-"facts": [
-"Kasım ayı yeni konut satışları: Önceki yılın Kasım ayına göre yaklaşık %26 daha düşük, son 4 yılın en düşük seviyesi",
-"Yeni konut median fiyatı: Bir önceki yıla göre %2'den biraz daha yüksek",
-"Konut başlangıçları (Housing starts) yıllık bazda değişim: %15 düşüş",
-"İnşaat ruhsatları (Building permits) yıllık bazda değişim: %18 düşüş",
-"Homebuilder sentiment (Aralık): 15 yılın en düşük seviyesi",
-"İkinci el konut satışları (Kasım): Temmuz 2010'dan bu yana en yavaş tempo",
-"Yıl sonu toplam satış tahmini: 4 milyonun altında (1995'ten bu yana en düşük seviye)",
-"Kasım ayı ikinci el konut median fiyatı: Bir önceki yıla göre yatay"
-],
-"impact": "Piyasa üzerinde mortgage rate oranlarının yüksek kalması alım gücünü ve talebi sınırlarken, konut arzı yetersizliği ulusal endeksin pozitif kalmasını ve fiyatların düşmesini engellemektedir.",
-"from": "CNBC"
 },
 "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088": {
 "title_tr": "Piyasa özeti: 28 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
@@ -240,15 +176,6 @@
 "impact": "",
 "from": "TRT Haber"
 },
-"https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main": {
-"title_tr": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
-"text": "Yatırımcıların güvenli varlıklara yönelmesiyle U.S. Treasury yields artış gösterdi. Bu hareket, kısa tatil haftası ve az sayıda ekonomik gösterge takvimi ortamında gerçekleşti.",
-"facts": [
-"U.S. Treasury yields: Higher"
-],
-"impact": "U.S. Treasury yields higher as investors seek safer assets.",
-"from": null
-},
 "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914": {
 "title_tr": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
 "text": "Ekonomi Koordinasyon Kurulu yılın son toplantısını gerçekleştirerek küresel ekonomik gelişmeleri ve dış ticaret etkilerini değerlendirdi. Toplantı sonrasında, uygulanan ekonomi programı sayesinde makroekonomik temellerin dayanıklılığını koruduğu ve dezenflasyon sürecinin sürdüğü vurgulandı.",
@@ -262,22 +189,6 @@
 "facts": [],
 "impact": "",
 "from": "Hürriyet"
-},
-"https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html": {
-"title_tr": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-"text": "Wall Street 2026 yılında yapay zeka yatırımları, İran savaşı kaynaklı petrol şokları ve Federal Reserve'ün para politikasındaki değişikliklerle çalkantılı bir dönem geçirdi. S&P 500 endeksi mart ayındaki diplerinden yükselerek 6 Ekim'de 7,818.93 ile rekor kapanış seviyesine ulaştı ancak kasım ayında correction sürecine girdi. Federal Reserve, enflasyon hedefi doğrultusunda eylül ve aralık aylarında faiz artırımlarına giderek benchmark overnight lending rate oranını %4.00-%4.25 aralığına yükseltti.",
-"facts": [
-"S&P 500 rekor kapanış: 7,818.93 (6 Ekim)",
-"S&P 500 dip seviyelerden ralli: %20'den fazla",
-"Amazon, Meta, Alphabet, Microsoft ve Oracle 2026 toplam capital expenditures beklentisi: $800 billion",
-"Amazon, Meta, Alphabet, Microsoft ve Oracle 2027 toplam capital expenditures beklentisi: $1.2 trillion",
-"Oracle fiscal 2027 capital spending projeksiyonu: $90 billion'dan fazla",
-"Oracle hisse değişimi (24 Aralık'a kadar): %38'den fazla düşüş",
-"CoreWeave borç yükü ve capital spending incelemeleri: %20'den fazla düşüş",
-"Anthropic kasım ayı halka arz değerlemesi: Yaklaşık $1.5 trillion"
-],
-"impact": "İran savaşı küresel enerji arzı güzergahlarını aksatarak ham petrol fiyatlarını yukarı itti, finansal piyasaları sarstı ve enflasyon endişelerini yeniden alevlendirdi.",
-"from": "CNBC"
 },
 "https://www.ekonomim.com/ekonomi/bbva-stratejistinden-faiz-indirimi-icin-20-milyar-dolarlik-rezerv-uyarisi-haberi-940293": {
 "title_tr": "BBVA stratejistinden faiz indirimi için 20 milyar dolarlık rezerv uyarısı",
@@ -333,18 +244,6 @@
 "impact": "",
 "from": "TRT Haber"
 },
-"https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-"text": "Ukrayna Devlet Başkanı Zelenskiy, ülkesinin ilk kez yalnızca yerli üretim füze ve balistik silahlar kullanarak Rusya topraklarındaki bir hedefi vurduğunu açıkladı. Saldırının hedefi Karachev'deki Elektrodetal fabrikası olurken, Ukrayna genelinde Rus saldırıları ve kısa süreli ateşkes süreçleri devam ediyor.",
-"facts": [
-"Hedef tesis: Elektrodetal plant (Karachev, Bryansk)",
-"Kullanılan füzeler: FP-5, Neptune cruise missiles, Sapsan, FP-7 ballistic missiles",
-"Yaralı sayısı (Bryansk Valisi açıklaması): 3 kişi",
-"Rusya saldırı istatistiği (son bir hafta): 1.750'den fazla attack drones, yaklaşık 1.000 guided aerial bombs"
-],
-"impact": "",
-"from": "BBC"
-},
 "https://www.bloomberght.com/tmb-baskani-eren-ulastirma-projeleri-one-cikti-3799065": {
 "title_tr": "TMB Başkanı Eren: Uluslararası projelerde ulaştırma öne çıktı",
 "text": "Türkiye Müteahhitler Birliği Başkanı Erdal Eren, ocak-kasım döneminde 43 ülkede 8,5 milyar dolarlık 142 yeni proje üstlenildiğini açıkladı. Sektör, 2027 yılında yıllık yeni proje hacmini 25-30 milyar dolara çıkarmayı hedeflerken, teminat mektubu teminindeki sorunların giderilmesini öncelikli görüyor.",
@@ -392,13 +291,6 @@
 "facts": [],
 "impact": "",
 "from": "Cumhuriyet"
-},
-"https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-"text": "ABD Başkanı Donald Trump, Küba'da saldırıların düzenlendiğini ve bu bölgede saldırı dronlarının inşa edilip test edildiğini açıkladı. ABD tarafından paylaşılan drone fotoğrafları analistler tarafından yetersiz bulunurken, Küba hükümeti saldırıyı tamamen haksız olarak nitelendirdi.",
-"facts": [],
-"impact": "",
-"from": "BBC"
 },
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html": {
 "title_tr": "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
@@ -452,13 +344,6 @@
 "impact": "ABD ordusuna ait F-35 savaş uçakları Havana Limanı'ndaki askeri tesisi ve donanma tersanesini vurdu.",
 "from": "AA"
 },
-"https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main": {
-"title_tr": "Profiting From Wild Swings in Asian Markets",
-"text": "Asya piyasalarındaki dalgalanmalardan kar elde etme üzerine yatırım ve varlık yönetimi analizleri sunulmaktadır.",
-"facts": [],
-"impact": "",
-"from": null
-},
 "https://www.ekonomim.com/ekonomi/altinda-4-bin-500-dolar-beklentisi-icin-uzman-isimden-2027-tahmini-haberi-940294": {
 "title_tr": "Altında 4 bin 500 dolar beklentisi için uzman isimden 2027 tahmini",
 "text": "Uzman isim Mehmet Ali Yıldırımtürk, 2027 yılında altın fiyatlarının ilk yarıda sınırlı hareket edeceğini, ikinci yarıda ise yükseleceğini öngörüyor. Bu beklentide Fed'in faiz politikası ve merkez bankalarının altın alımları etkili oluyor.",
@@ -480,15 +365,6 @@
 ],
 "impact": "",
 "from": "TRT Haber"
-},
-"https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main": {
-"title_tr": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
-"text": "Belediye tahvilleri (munis), son yaklaşık 20 yılın en yüksek seviyesindeki yield oranları ile hisse senedi piyasasına rakip getiri sunuyor. Bu yüksek getiri, çok daha düşük bir risk profili ile sağlanıyor.",
-"facts": [
-"Yield seviyesi: nearly 20 years'in en yükseği"
-],
-"impact": "",
-"from": null
 },
 "https://www.ekonomim.com/ekonomi/lazard-fedin-ilk-ceyrekte-faiz-artirimlarini-sonlandirmasini-bekliyor-haberi-940289": {
 "title_tr": "Lazard, Fed’in ilk çeyrekte faiz artırımlarını sonlandırmasını bekliyor",
@@ -542,20 +418,6 @@
 "impact": "",
 "from": "Cumhuriyet"
 },
-"https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html": {
-"title_tr": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-"text": "ABD Başkanı Donald Trump, Federal Reserve'ü ülkenin en tehlikeli düşmanı olarak nitelendirerek faiz indirimi taleplerini yineledi. Trump, merkez bankasının Amerikan servetini yok ettiğini ve faiz maliyetlerinin ülkenin askeri harcamalarını geride bırakarak en büyük harcama kalemlerinden biri haline geldiğini belirtti.",
-"facts": [
-"Federal funds rate: 4%-4.25%",
-"Faiz artışı: 25 basis point (9 Aralık 2026)",
-"CPI: %3,7 (Kasım)",
-"Fed hedef enflasyon: %2",
-"Faiz maliyetleri (Eylül 2026'da sona eren mali yıl): $1,05 trilyon",
-"Ulusal savunma harcamaları: $965 milyar"
-],
-"impact": "",
-"from": "CNBC"
-},
 "https://www.ekonomim.com/ekonomi/hakan-guldag-sanayicinin-geldigi-noktayi-anlatti-dededen-babadan-kalma-isletmelerini-satiyorlar-haberi-940309": {
 "title_tr": "Hakan Güldağ sanayicinin geldiği noktayı anlattı: Dededen, babadan kalma işletmelerini satıyorlar",
 "text": "Hakan Güldağ, rekabet gücünü yitiren sanayicilerin kuşaklar boyunca faaliyet gösteren aile işletmelerini elden çıkarmak zorunda kaldığını açıkladı. Bu durum, sanayi sektöründeki zorlukların derinleştiğini ve geleneksel üretim yapıcılığının baskı altında olduğunu gösteriyor.",
@@ -569,19 +431,6 @@
 "facts": [],
 "impact": "",
 "from": "Cumhuriyet"
-},
-"https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-"text": "Singapur, Nvidia çip skandalının merkezinde yer alan teknoloji firması Megaspeed'e karşı cezai soruşturma kapsamında suç duyurusunda bulunan ilk ülke oldu. Şirket, yasadışı yollarla elde edilen bilgisayar sunucularının transferi ve anti-korrupsiyon yasalarının ihlali ile suçlanıyor.",
-"facts": [
-"Yasadışı transfer edilen sunucu sayısı: 576 adet",
-"Nvidia çip içeren sunucu değeri: Yaklaşık $162m (£126m)",
-"Mahkeme duruşma ertelenmesi: 8 hafta",
-"Şirket için cezai para cezası sınırı: 1m Singapur doları (£602,000; $770,000) veya suç gelirlerinin iki katı",
-"Soruşturma kapsamındaki suçlanan birey sayısı: 5"
-],
-"impact": "",
-"from": "BBC"
 },
 "https://www.bloomberght.com/tofas-uretime-gecici-olarak-ara-verecek-3799097": {
 "title_tr": "Tofaş, üretime geçici olarak ara verecek",
@@ -601,22 +450,6 @@
 "facts": [],
 "impact": "",
 "from": "Cumhuriyet"
-},
-"https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham": {
-"title_tr": "London has had biggest exodus of residents among global capitals, says OECD",
-"text": "OECD raporuna göre Londra, sanayileşmiş dünyadaki başkentler arasında 2006'dan bu yana en büyük yerleşik nüfus çıkışını yaşadı. Yüksek konut maliyetlerinin ortalama gelir artışını geride bırakması, Birleşik Krallık içindeki iç göçü ve büyük şehirlerden kaçışları artırırken, Oxford Economics IT hizmetleri ve yapay zeka büyümesiyle Londra'nın verimliliğinin toparlanabileceğini öngördü.",
-"facts": [
-"Net nüfus kaybı (2006-2025): 1,8 milyon yerleşik sakin",
-"Yıllık net nüfus kaybı (2025 ortasına kadar olan yıl): 130.000'den fazla",
-"South-west England net kazanç (2006-2025): 572.000 sakin",
-"Devon net kazanç: +144.000",
-"Cornwall net kazanç: +101.000",
-"Manchester net kayıp (2006-2025): Yaklaşık 81.000 sakin",
-"Manchester yıllık net kayıp (2025 ortasına kadar olan yıl): Yaklaşık 12.000",
-"Birmingham net kayıp (2006-2025): 208.000"
-],
-"impact": "",
-"from": "Guardian"
 },
 "https://www.aa.com.tr/tr/ekonomi/turkiye-dondurulmus-gidada-500-milyon-dolar-ihracat-potansiyeline-sahip/4173078": {
 "title_tr": "Türkiye, dondurulmuş gıdada 500 milyon dolar ihracat potansiyeline sahip",
