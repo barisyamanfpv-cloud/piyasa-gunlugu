@@ -49,8 +49,13 @@ button.item.active { background: var(--tint); }
 .meta { display: block; margin-top: 7px; color: var(--muted); font-size: 17px; line-height: 1.4; }
 #more { width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: 5px; background: none; color: var(--accent); font-size: 18px; font-weight: 600; }
 .empty { color: var(--muted); }
-.rated { margin: 22px 0 0; color: var(--muted); font-size: 16px; }
+.rated { margin: 24px 0 0; color: var(--muted); font-size: 16px; }
+.rated p { margin: 0; }
+.rated p:empty { display: none; }
+.tools { display: flex; flex-wrap: wrap; gap: 0 22px; }
 .rated button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; }
+.rated textarea { display: block; width: 100%; margin: 4px 0; padding: 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--text); font: 16px/1.4 ui-monospace, Consolas, monospace; }
+.rated [hidden] { display: none; }
 
 .story { font-size: 22px; line-height: 1.58; overflow-wrap: anywhere; }
 .story h3 { margin: 0; font-size: 32px; line-height: 1.22; font-weight: 700; }

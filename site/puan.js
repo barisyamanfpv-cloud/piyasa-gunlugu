@@ -43,6 +43,25 @@ const Puan = (() => {
     return weight;
   }
 
+  // Yedek metni: sürüm ve puanlar. Başlık (b), yedeği insan da okuyabilsin diye yazılır.
+  const backup = () => JSON.stringify({ piyasaPuan: 1, puanlar: ratings });
+
+  // Yapıştırılan metin güvenilir sayılmaz: yalnızca beklenen biçimdeki kayıtlar alınır.
+  function restore(text) {
+    let data;
+    try { data = JSON.parse(text); } catch (e) { return null; }
+    if (!data || data.piyasaPuan !== 1 || !data.puanlar || typeof data.puanlar !== "object") return null;
+    let added = 0;
+    for (const [url, r] of Object.entries(data.puanlar)) {
+      const ok = /^https?:\/\//.test(url) && r && Number.isInteger(r.p) && r.p >= 0 && r.p <= 10 && typeof r.s === "string" &&
+        Array.isArray(r.w) && r.w.every(w => typeof w === "string") && Number.isFinite(r.t);
+      if (!ok || (ratings[url] && ratings[url].t >= r.t)) continue; // cihazdaki daha yeniyse korunur
+      ratings[url] = { p: r.p, b: String(r.b || "").slice(0, 300), s: r.s.slice(0, 60), w: r.w.slice(0, 80).map(w => w.slice(0, 5)), t: Math.min(r.t, Date.now()) };
+      added++;
+    }
+    return { added, saved: save() };
+  }
+
   // Sıralama puanına eklenecek kişisel katkı; yaklaşık -6 ile +6 arası.
   function boost(n) {
     if (!Object.keys(ratings).length) return 0;
@@ -56,11 +75,13 @@ const Puan = (() => {
     get: n => (ratings[n.link] ? ratings[n.link].p : null),
     set(n, p) {
       if (p === null) delete ratings[n.link];
-      else ratings[n.link] = { p, s: n.source, w: words(n), t: Date.now() };
+      else ratings[n.link] = { p, b: n.title_tr || n.title, s: n.source, w: words(n), t: Date.now() };
       return save();
     },
     count: () => Object.keys(ratings).length,
     clear() { ratings = {}; return save(); },
+    backup,
+    restore,
     boost,
     sort: items => items.map(n => ({ n, v: n.score + boost(n) })).sort((a, b) => b.v - a.v).map(x => x.n),
   };

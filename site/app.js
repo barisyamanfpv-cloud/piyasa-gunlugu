@@ -187,6 +187,7 @@ function rateBox(n) {
       const next = Puan.get(n) === p ? null : p;
       const ok = Puan.set(n, next);
       paint();
+      document.querySelector(".rated").replaceWith(ratingTools()); // sayı ve düğmeler güncel kalsın
       info.textContent = !ok ? "Puan bu cihaza kaydedilemedi."
         : next === null ? "Puan geri alındı."
         : "Kaydedildi, sıralama sonraki yenilemede değişir. Geri almak için aynı puana dokunun.";
@@ -244,6 +245,77 @@ function item(n, i) {
   return li;
 }
 
+// Puanların yedeği: kopyala, geri yükle, sıfırla.
+function ratingTools(message) {
+  const box = el("div", "rated");
+  const count = Puan.count();
+  const row = el("div", "tools");
+  const info = el("p", "", message || "");
+  info.setAttribute("role", "status");
+  const area = el("textarea");
+  area.rows = 4;
+  area.spellcheck = false;
+  area.hidden = true;
+  const confirmBtn = el("button", "", "Yükle");
+  confirmBtn.type = "button";
+  confirmBtn.hidden = true;
+  const add = (text, fn) => {
+    const b = el("button", "", text);
+    b.type = "button";
+    b.addEventListener("click", fn);
+    row.append(b);
+  };
+  const open = (label, value, loading) => {
+    area.setAttribute("aria-label", label);
+    area.placeholder = loading ? label : "";
+    area.value = value;
+    area.readOnly = !loading;
+    area.hidden = false;
+    confirmBtn.hidden = !loading;
+    area.focus();
+    if (!loading) area.select();
+  };
+  if (count) {
+    add("Puanları kopyala", async () => {
+      const text = Puan.backup();
+      try {
+        await navigator.clipboard.writeText(text);
+        area.hidden = confirmBtn.hidden = true;
+        info.textContent = count + " puan kopyalandı. Saklamak için Notlar uygulamasına yapıştırın.";
+      } catch (e) {
+        open("Puan yedeği", text, false);
+        info.textContent = "Otomatik kopyalanamadı. Seçili metni elle kopyalayın.";
+      }
+    });
+  }
+  add("Geri yükle", () => {
+    open("Kopyaladığınız yedek metnini buraya yapıştırın", "", true);
+    info.textContent = "";
+  });
+  if (count) {
+    add("Sıfırla", () => {
+      if (!confirm("Verdiğiniz tüm puanlar silinsin mi? Yedeğiniz yoksa geri alınamaz.")) return;
+      Puan.clear();
+      renderList();
+    });
+  }
+  confirmBtn.addEventListener("click", () => {
+    const r = Puan.restore(area.value.trim());
+    if (!r) {
+      info.textContent = "Bu metin bir puan yedeği değil. Yedeğin tamamını yapıştırdığınızdan emin olun.";
+      return;
+    }
+    renderList();
+    const text = !r.saved ? "Puanlar bu cihaza kaydedilemedi."
+      : r.added ? r.added + " puan yüklendi, sıralama güncellendi."
+      : "Yedekte yeni puan yok; bu cihazdaki puanlar korundu.";
+    document.querySelector(".rated").replaceWith(ratingTools(text));
+  });
+  box.append(el("p", "", count ? count + " haber puanladınız. Puanlar yalnızca bu cihazda saklanır." : "Henüz haber puanlamadınız."),
+    row, area, confirmBtn, info);
+  return box;
+}
+
 function renderList() {
   const items = Puan.sort(window.NEWS.news[state.tab] || []);
   const shown = state.all[state.tab] ? items : items.slice(0, FIRST);
@@ -270,16 +342,7 @@ function renderList() {
     });
     out.push(more);
   }
-  if (Puan.count()) {
-    const p = el("p", "rated", Puan.count() + " haber puanladınız. Puanlar yalnızca bu cihazda saklanır. ");
-    const b = el("button", "", "Puanları sıfırla");
-    b.type = "button";
-    b.addEventListener("click", () => {
-      if (confirm("Verdiğiniz tüm puanlar silinsin mi? Bu işlem geri alınamaz.")) { Puan.clear(); renderList(); }
-    });
-    p.append(b);
-    out.push(p);
-  }
+  out.push(ratingTools());
   $("list").replaceChildren(...out);
   tabs.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === state.tab));
   showStory();
