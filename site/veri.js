@@ -40,7 +40,8 @@ function delta(v, dec, plain) {
   if (plain) { td.textContent = (v > 0 ? "+" : "-") + text; return td; }
   const arrow = el("span", "arrow", v > 0 ? "▲" : "▼");
   arrow.setAttribute("aria-hidden", "true");
-  td.append(arrow, el("span", "sign", v > 0 ? "+" : "-"), text);
+  // Eksi görünür; artı yalnızca ekran okuyucu içindir, çünkü yeşil ok yeterli.
+  td.append(arrow, ...(v > 0 ? [el("span", "sign", "+"), text] : ["-" + text]));
   return td;
 }
 
