@@ -40,6 +40,12 @@ Her haber için:
   vergi, tarife ve yaptırımlar, etkilenen şirket, sektör ve ülkeler, belirtilen riskler. Yoksa boş liste.
 - etki: Haberin metninde açıkça belirtilen piyasa etkisi, tek cümle. Metinde yoksa boş metin.
 
+Dil: Haber hangi dilde olursa olsun baslik, ozet, kritik ve etki Türkçe cümlelerle yazılır. Finans terimlerini ise
+Türkçeleştirme, kaynakta geçtiği özgün haliyle bırak: yield, futures, spread, swap, hawkish, dovish, guidance, rally, sell-off,
+short squeeze, carry trade, safe haven, Treasury, CPI, core PCE, payrolls, EPS, basis point gibi. Kurum, endeks, şirket ve
+ürün adlarını da çevirme. Terim olmayan sıradan kelimeleri (faiz, enflasyon, büyüme, hisse, petrol, altın) Türkçe yaz.
+Örnek: "10 yıllık Treasury yield 5 basis point yükseldi, Nasdaq futures geriledi." Türkçe haberlerde terimleri haberdeki gibi bırak.
+
 Kurallar: Yalnızca verilen metindeki bilgiyi kullan. Rakamları, birimleri ve para birimlerini yuvarlamadan, çevirmeden aynen yaz.
 Beklenti ile gerçekleşeni karıştırma. Tahmin yürütme, yatırım tavsiyesi verme. Metin kısaysa özet de kısa olsun.
 
