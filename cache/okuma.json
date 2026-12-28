@@ -1,14 +1,10 @@
 {
+"www.aa.com.tr": {
+"hata": null,
+"ok": 1
+},
 "www.cnbc.com": {
 "hata": "metin bulunamadı",
 "ok": 0
-},
-"www.cumhuriyet.com.tr": {
-"hata": null,
-"ok": 1
-},
-"www.ntv.com.tr": {
-"hata": null,
-"ok": 1
 }
 }

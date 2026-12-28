@@ -1248,7 +1248,8 @@
 "text": "Hisse senetleri piyasada çift yönlü bir baskıyla karşı karşıya kalırken, Investing Club her hafta içi seansın son saatinde güncel analizler yayınlıyor. Yazıda ayrıca Anthropic yatırım tezine yer veriliyor.",
 "facts": [],
 "impact": "Stocks are hit with a double-whammy",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ntv.com.tr/turkiye/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-1757682": {
 "title_tr": "Bakan Ersoy ve Bakan Çiftçi'den Vize Zirvesi",
@@ -1256,5 +1257,16 @@
 "facts": [],
 "impact": "",
 "from": "NTV"
+},
+"https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042": {
+"title_tr": "Belçika'da Fransızca Konuşan Topluluğun Hükümeti Siber Saldırıya Uğradı",
+"text": "Valonya Brüksel Federasyonu Başbakanı'nın ofisi, kurumun siber saldırıya uğradığını ve önlem olarak 1800 sunucunun kapatıldığını açıkladı. Veri sızıntısına dair henüz kanıt bulunmazken, hizmetlerin takvimi ve sistem güvenliği çalışmaları sürdürülüyor.",
+"facts": [
+"Kapatılan sunucu sayısı: 1800",
+"Etkilenen kurum: Valonya Brüksel Federasyonu",
+"Belçika Federal Maliye İdaresi veri sızıntısı (18 Aralık): Yaklaşık 600 bin kişinin kişisel verileri çalındı, 27 bin kişinin adres ve banka hesap bilgileri ele geçirildi"
+],
+"impact": "",
+"from": "AA"
 }
 }
