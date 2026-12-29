@@ -1754,10 +1754,15 @@
 "from": "NTV"
 },
 "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main": {
-"title_tr": "ABD-İran Görüşmelerine Dair Azalan Umutlarla Petrol Yükseldi",
-"text": "Orta Doğu'daki çatışmayı sonlandırmaya yönelik diplomatik çabaların sonuçsuz kalması ve İran'ın doğrudan müzakere girişimlerini reddetmesi sonrasında petrol fiyatları Asya seansında yükseliş kaydetti.",
-"facts": [],
-"impact": "",
+"title_tr": "Oil futures Orta Doğu odaklı olarak düşüşünü sürdürüyor",
+"text": "Piyasanın Orta Doğu'ya odaklanmasıyla oil futures düşüşünü uzattı. İran'ın ABD'nin doğrudan görüşme teklifini yaptırımların ve liman ablukasının kaldırılması şartıyla reddetmesi piyasa tarafından sınırlı karşılandı ve oil futures düşük seviyede kapandı.",
+"facts": [
+"Oil futures: Düşüşünü sürdürdü",
+"İran'ın tutumu: ABD'nin doğrudan görüşme teklifini yaptırımların ve liman ablukasının kaldırılması şartıyla reddetti"
+],
+"impact": "Oil futures gerileyerek kapandı.",
+"importance": 6,
+"scale": 2,
 "from": null
 },
 "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss": {
@@ -4606,5 +4611,72 @@
 "importance": 5,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572": {
+"title_tr": "Ya söylenenler ezber ya bu veriler boş!",
+"text": "Yazara göre, TÜİK tarafından açıklanan 2026 yılı yoksulluk ve yaşam koşulları istatistikleri ile genel söylemler arasında uyumsuzluk bulunmaktadır. Yazar, çalışmanın yöntemine ve verilerin güvenilirliğine dikkat çekmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
+"title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+"text": "İletişim Başkanı Burhanettin Duran, Türkiye'nin küresel çatışmalarda barış diplomasisi yürüttüğünü ve 2027 yılında müzakere arayışlarının süreceğini belirtti. Ayrıca 'Terörsüz Türkiye' sürecinin yasal çerçevede ilerlediğini ve 2027'de somut sonuçlar alınmasının hedeflendiğini ifade etti.",
+"facts": [
+"Meclis Desteği: 467",
+"Yürürlük Süreci: MGK kararı ile 6 aylık süreç"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571": {
+"title_tr": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı",
+"text": "Kalyon İnşaat ve Kalyon PV Başkanı Murathan Kalyoncu, 2027 hedefleri kapsamında Suriye'de enerji yatırımlarına başlanacağını açıkladı. Şirket ayrıca BAE hızlı tren projesi ve ABD'deki Kalyon PV yatırımlarına odaklanıyor.",
+"facts": [
+"Suriye Enerji Yatırımı: 7 milyar dolar",
+"Hedef Yıl: 2027"
+],
+"impact": "Kalyon İnşaat'ın bölgesel ve uluslararası projelerdeki büyüme hamlelerini destekler.",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
+"title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
+"text": "Sanayiciler, yüksek finansman maliyetleri ve daralan talep ortamında 2027'de üretim gücünü korumayı hedefliyor. Sanayi odası başkanları, uygun koşullu finansman ve yatırım teşviklerinin hızla devreye alınmasını talep ediyor.",
+"facts": [],
+"impact": "Sanayi sektöründe üretim ve istihdam kayıplarının önlenmesi için politika desteği beklentisi yaratmaktadır.",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
+"title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
+"text": "Merkez Bankası 2027 para politikası metni ile finansal risklere daha hızlı tepki verebilmek adına esnek bir çerçeveye yöneliyor. Bu kapsamda, bu yıl 594,6 milyar liraya ulaşan tahvil alımlarının yeni yılda para politikası aracı olarak daha aktif kullanılabilmesi öngörülüyor.",
+"facts": [
+"2027 tahvil alımları: Para politikası aracı olarak daha aktif kullanılacak",
+"Bu yılki tahvil alımları: 594,6 milyar lira"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/norvec-teslimatlari-ile-ihracat-rekor-kiriyor-ama-gemi-ve-yat-sektorunde-karamsarlik-hakim-haberi-940567": {
+"title_tr": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim",
+"text": "Gemi ve yat sektörü 2026'nın ilk 11 ayında rekor ihracata ulaşsa da, tersanelerin yaklaşık bir yıldır yeni kontrat imzalayamaması 2027 ve sonrası için karamsarlık yaratıyor. Norveç teslimatlarının desteklediği ihracat artışı, sektör temsilcilerine göre gelecek dönemde olumsuz etkilenebilir.",
+"facts": [
+"2025 yılı gemi ve yat ihracatı: 2 milyar 243 milyon dolar",
+"2026'nın ilk 11 ayı gemi ve yat ihracatı: 2 milyar 572 milyon dolar",
+"Tersanelerin yeni kontrat imzalayamadığı süre: Yaklaşık 1 yıl"
+],
+"impact": "Yeni kontrat imzalanamamasının 2027 ve sonrası ihracatı olumsuz etkilemesi bekleniyor.",
+"importance": 5,
+"scale": 2,
+"from": null
 }
 }
