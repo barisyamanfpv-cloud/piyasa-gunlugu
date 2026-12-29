@@ -3,8 +3,10 @@ const LEADS = 3, OTHERS = 20;  // "Öne çıkanlar" ve "Diğer haberler" sayıs�
 const FIRST = { yazarlar: 10 };  // köşe yazılarında başta gösterilen sayı
 const $ = id => document.getElementById(id);
 const wide = matchMedia("(min-width: 1000px)");
-const tabs = document.querySelectorAll("nav button");
-const state = { tab: "dunya", selected: {}, all: {} };
+const tabs = document.querySelectorAll("nav button, #sections button");
+const SECTIONS = [...document.querySelectorAll("#sections button")].map(b => b.dataset.tab); // Haberler sekmesinin bölümleri
+const state = { tab: SECTIONS[0], section: SECTIONS[0], selected: {}, all: {} };
+try { if (SECTIONS.includes(localStorage.getItem("bolum"))) state.tab = localStorage.getItem("bolum"); } catch (e) { /* saklama kapalı */ }
 let rows = new Map(); // bağlantı -> { n, li, btn }
 
 // "yüzde 0,65" -> "%0,65". "0,09 yüzde puan" ayrı bir birimdir, % yapılmaz.
@@ -305,12 +307,14 @@ function renderList() {
 
 // Haber sekmeleri listeyi, veri sekmeleri tabloları gösterir.
 function show() {
-  const board = state.tab in BOARDS;
-  $("list").hidden = $("reader").hidden = board;
+  const board = state.tab in BOARDS, news = SECTIONS.includes(state.tab);
+  if (news) state.section = state.tab; // Haberler'e dönünce son bakılan bölüm açılır
+  $("news").hidden = $("reader").hidden = board;
+  $("sections").hidden = !news;
   $("board").hidden = !board;
   document.querySelector("main").classList.toggle("full", board);
   tabs.forEach(b => {
-    const on = b.dataset.tab === state.tab, bar = b.parentElement;
+    const on = b.dataset.tab === state.tab || (news && b.dataset.tab === "haber"), bar = b.parentElement;
     b.setAttribute("aria-pressed", on);
     if (on) bar.scrollLeft = b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2; // telefonda seçili sekme görünür kalır
   });
@@ -482,7 +486,8 @@ if (/^#haber=/.test(location.hash)) {
 checkPush().catch(() => {});
 
 tabs.forEach(b => b.addEventListener("click", () => {
-  state.tab = b.dataset.tab;
+  state.tab = b.dataset.tab === "haber" ? state.section : b.dataset.tab;
+  if (SECTIONS.includes(state.tab)) try { localStorage.setItem("bolum", state.tab); } catch (e) { /* saklama kapalı */ }
   show();
   scrollTo(0, 0);
 }));

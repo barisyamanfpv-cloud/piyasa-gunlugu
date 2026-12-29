@@ -26,9 +26,7 @@
 </header>
 <section id="push" aria-label="Bildirimler" hidden></section>
 <nav aria-label="Bölümler">
-  <button type="button" data-tab="dunya">Dünya</button>
-  <button type="button" data-tab="ekonomi">Türkiye ekonomi</button>
-  <button type="button" data-tab="siyaset">Türkiye siyaset</button>
+  <button type="button" data-tab="haber">Haberler</button>
   <button type="button" data-tab="yazarlar">Köşe yazıları</button>
   <button type="button" data-tab="piyasa">Piyasalar</button>
   <button type="button" data-tab="veri">Veriler</button>
@@ -36,7 +34,14 @@
   <button type="button" data-tab="ulke">Ülkeler</button>
 </nav>
 <main>
-  <section id="list" aria-label="Haberler"></section>
+  <div id="news">
+    <div id="sections" class="spans" role="group" aria-label="Haber bölümleri">
+      <button type="button" class="span" data-tab="dunya">Dünya</button>
+      <button type="button" class="span" data-tab="ekonomi">Türkiye ekonomi</button>
+      <button type="button" class="span" data-tab="siyaset">Türkiye siyaset</button>
+    </div>
+    <section id="list" aria-label="Haberler"></section>
+  </div>
   <section id="reader" aria-label="Haber özeti"></section>
   <section id="board" aria-label="Piyasa ve ekonomi verileri" hidden></section>
 </main>

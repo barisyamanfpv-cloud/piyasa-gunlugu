@@ -76,6 +76,15 @@ class Siralama(unittest.TestCase):
         self.assertEqual(tuple(map(int, re.search(r"const LEADS = (\d+), OTHERS = (\d+)", js).groups())), (topla.LEADS, topla.OTHERS))
 
 
+class Sayfa(unittest.TestCase):
+    def test_haber_bolumleri_haberler_sekmesinde(self):
+        page = (Path(topla.__file__).parent / "site" / "index.html").read_text("utf-8")
+        nav, main = page[page.index("<nav"):page.index("</nav>")], page[page.index("<main>"):]
+        tabs = lambda part: re.findall(r'data-tab="(\w+)"', part)
+        self.assertEqual(tabs(nav), ["haber", "yazarlar", "piyasa", "veri", "takvim", "ulke"])
+        self.assertEqual(tabs(main), ["dunya", "ekonomi", "siyaset"])
+
+
 class Akis(unittest.TestCase):
     def test_akistan_dusen_haber_hatirlanir(self):
         def feed(title, hours, source="Dünya", img=""):
