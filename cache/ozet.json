@@ -2666,7 +2666,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2835,7 +2836,8 @@
 "impact": "Mevduat faiz oranlarındaki değişimler yatırımcıların TL mevduat tercihlerini ve bankaların fonlama maliyetlerini etkilemektedir.",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -3199,7 +3201,8 @@
 "impact": "",
 "importance": 9,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
@@ -3218,7 +3221,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
 "title_tr": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış",
@@ -3233,7 +3237,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3827,7 +3831,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
 "title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
@@ -3911,7 +3915,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
 "title_tr": "Görüş: Kredi Kartı Faizlerine Üst Sınır Getirilmeli mi?",
@@ -4024,7 +4028,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
 "title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
@@ -4298,7 +4302,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.hurriyet.com.tr/gundem/bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-3uncu-kurucusu-olmustur-43431205": {
 "title_tr": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının 3’üncü kurucusu olmuştur",
@@ -4338,7 +4342,8 @@
 "impact": "Kripto para piyasalarında yatırımcı maliyetlerini ve işlemlerini doğrudan etkileyecek.",
 "importance": 7,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554": {
 "title_tr": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu",
@@ -4347,6 +4352,7 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 }
 }
