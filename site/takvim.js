@@ -51,10 +51,10 @@ function eventPeriod(item, e) {
 }
 
 // Takvimdeki olayları satırlara açar: bir açıklamada birden çok veri olabilir.
-function calendarRows(m, first, last, weekly) {
+function calendarRows(m, first, last) {
   const c = m.takvim, items = new Map(m.macro.flatMap(g => g.items.map(i => [i.id, i]))), out = [];
   const country = new Map((m.world ? m.world.countries : []).map(x => [x.id, x]));
-  c.events.filter(e => e.d >= first && e.d <= last && (weekly || !c.kinds[e.k].week)).forEach(e => {
+  c.events.filter(e => e.d >= first && e.d <= last).forEach(e => {
     const kind = c.kinds[e.k], known = kind.ids.map(id => items.get(id)).filter(Boolean);
     if (!known.length) out.push({ d: e.d, t: e.t, name: kind.ids.length ? kind.name : kind.name.replace(/^TCMB /, ""), small: kind.ids.length ? "" : "TCMB", report: true });
     known.forEach(i => {
@@ -218,7 +218,7 @@ function yearView(m, year) {
 
 function calendarNote(c) {
   return [cal.mode === "yil" ? "Rakamlar ayın günüdür, renkli olan sıradaki tarihtir. Satıra dokununca tarihler, saatler ve geçmiş açılır."
-    : "Saatler Türkiye saatidir. Satıra dokununca geçmişi açılır." + (cal.mode === "ay" ? " Haftalık veriler (TCMB rezervleri, ABD işsizlik başvuruları) Gün ve Hafta görünümündedir." : ""),
+    : "Saatler Türkiye saatidir. Satıra dokununca geçmişi açılır." + " Beklenen gün: resmî takvimi henüz yayımlanmamış haftalık veri.",
   c.waiting ? "Türkiye'nin " + c.year + " veri takvimi yayımlanınca eksik tarihler kendiliğinden eklenir." : "",
   c.stale.length ? "Son günlerde güncellenemeyen takvim: " + c.stale.join(", ") + "." : ""].filter(Boolean).join(" ");
 }
@@ -254,13 +254,13 @@ function calendarBoard(m) {
     const parts = [bar];
     if (cal.mode === "yil") parts.push(...yearView(m, first.slice(0, 4)));
     else {
-      const rows = calendarRows(m, first, last, cal.mode !== "ay"), left = el("div"), cols = el("div", "columns");
+      const rows = calendarRows(m, first, last), left = el("div"), cols = el("div", "columns");
       const key = el("span", "mark", "Merkez bankası kararı");
       key.prepend(el("i"));
       if (rows.some(r => r.bank)) bar.append(key);
       if (rows.length) left.append(eventTable(rows));
       else {
-        const next = calendarRows(m, last, c.to, true).find(r => r.d > last);
+        const next = calendarRows(m, last, c.to).find(r => r.d > last);
         left.append(el("p", "empty", (cal.mode === "gun" ? "Bu gün" : "Bu dönemde") + " için önemli veri ya da karar yok." + (next ? " Sıradaki: " + longDay(next.d) + ", " + next.name + "." : "")));
       }
       cols.append(left, nextDecisions(m));

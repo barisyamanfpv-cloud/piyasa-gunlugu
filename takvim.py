@@ -40,6 +40,8 @@ BANKS = [  # ülke kodu, ad, karar saati ve saat dilimi (saat yoksa açıklama),
 BANK_NOTES = {"IN": "Nisan ve sonrası henüz açıklanmadı.", "MX": "Basına göre bu yılki toplantılardan birinde faiz kararı alınmayacak; hangisi olduğu açıklanmadı."}
 NEXT = {"tr_cpi": "4.1", "tr_ppi": "4.1", "tr_ip": "8.1", "tr_gdp": "1.3"}  # TÜİK bültenlerindeki "bir sonraki yayın" tarihleri; 2027 listesi çıkınca kullanılmaz
 REPORT = "11.2 13.5 12.8 18.11"                            # TCMB Enflasyon Raporu
+# Türkiye'de hafta içine gelen tatiller, yarım günler dahil (bayramlar: 8-11 Mart, 17-19 Mayıs)
+HOLIDAYS = "1.1 8.3 9.3 10.3 11.3 23.4 17.5 18.5 19.5 15.7 30.8 28.10 29.10"
 US_CPI = "13.1 11.2 10.3 13.4 12.5 10.6 14.7 11.8 14.9 14.10 10.11 10.12"
 US_JOBS = "8.1 5.2 5.3 2.4 7.5 4.6 2.7 6.8 3.9 8.10 5.11 3.12"
 
@@ -52,7 +54,7 @@ KINDS = {
     "tr_jobless": {"area": "Türkiye", "name": "Türkiye işsizlik", "ids": ["tr_jobless"], "year": True},
     "tr_ca": {"area": "Türkiye", "name": "Türkiye cari denge", "ids": ["tr_ca"], "year": True},
     "tr_budget": {"area": "Türkiye", "name": "Türkiye bütçe dengesi", "ids": ["tr_budget"]},
-    "tr_week": {"area": "Türkiye", "name": "TCMB haftalık verileri", "ids": ["tr_gross", "tr_net_x", "tr_dth", "tr_flow"], "week": True},
+    "tr_week": {"area": "Türkiye", "name": "TCMB haftalık verileri", "ids": ["tr_gross", "tr_net_x", "tr_dth", "tr_flow"]},
     "tr_report": {"area": "Türkiye", "name": "TCMB Enflasyon Raporu", "ids": [], "year": True},
     "us_cpi": {"area": "ABD", "name": "ABD TÜFE", "ids": ["us_cpi", "us_core", "us_core_m"], "year": True},
     "us_jobs": {"area": "ABD", "name": "ABD istihdam", "ids": ["us_nfp", "us_jobless"], "year": True},
@@ -60,7 +62,7 @@ KINDS = {
     "us_gdp": {"area": "ABD", "name": "ABD büyüme (öncü)", "ids": ["us_gdp"], "year": True},
     "us_retail": {"area": "ABD", "name": "ABD perakende satışlar", "ids": ["us_retail"], "year": True},
     "us_ip": {"area": "ABD", "name": "ABD sanayi üretimi", "ids": ["us_ip"]},
-    "us_claims": {"area": "ABD", "name": "ABD işsizlik başvuruları", "ids": ["us_claims"], "week": True},
+    "us_claims": {"area": "ABD", "name": "ABD işsizlik başvuruları", "ids": ["us_claims"]},
     "ea_cpi": {"area": "Euro Bölgesi", "name": "Euro Bölgesi TÜFE (öncü)", "ids": ["ea_cpi", "ea_core"], "year": True},
     "ea_gdp": {"area": "Euro Bölgesi", "name": "Euro Bölgesi büyüme (öncü)", "ids": ["ea_gdp_q"], "year": True},
     "ea_jobless": {"area": "Euro Bölgesi", "name": "Euro Bölgesi işsizlik", "ids": ["ea_jobless"]},
@@ -137,7 +139,8 @@ TURKISH = {
 
 def turkish_period(text, day, kind):
     if kind == "tr_week":
-        return week(day, 3)
+        m = re.match(r"(\d+)\D+Hafta (\d{4})", text)
+        return date.fromisocalendar(int(m[2]), int(m[1]), 5) if m else week(day, 3)
     if m := re.match(r"(IV|I{1,3})\. Çeyrek\D+(\d{4})", text):
         return date(int(m[2]), 3 * ["I", "II", "III", "IV"].index(m[1]) + 1, 1)
     m = re.match(r"(\w+) (\d{4})", text)
@@ -159,10 +162,6 @@ def turkey(today):
         d = days(text)[0]
         if kind not in ahead and d >= today:
             out.append(event(d, "10:00", kind, quarter(d) if kind == "tr_gdp" else month(d, 2 if kind == "tr_ip" else 1)))
-    if not any(e["k"] == "tr_week" and e["d"] > (today + timedelta(days=7)).isoformat() for e in out):  # haftalık veriler perşembe günü yayımlanır
-        known = {e["d"] for e in out if e["k"] == "tr_week"}
-        first = today + timedelta(days=(3 - today.weekday()) % 7)
-        out += [event(d, "14:30", "tr_week", week(d, 3), True) for d in (first + timedelta(days=7 * i) for i in range(6)) if d.isoformat() not in known]
     return out, {"waiting": waiting}
 
 
@@ -222,6 +221,19 @@ def claims(today):
     return out
 
 
+def weekly(official):
+    """TCMB haftalık verileri: resmî listede olmayan haftalar için beklenen gün. Yayın haftanın dördüncü tam iş günündedir (tatil yoksa perşembe)."""
+    known, holidays, out, monday = {e.get("p") for e in official if e["k"] == "tr_week"}, set(days(HOLIDAYS)), [], START
+    while monday <= date(YEAR, 12, 31):
+        d, left = monday, 4
+        while left := left - (d.weekday() < 5 and d not in holidays):
+            d += timedelta(days=1)
+        if week(monday, 3).isoformat() not in known:
+            out.append(event(d, "14:30", "tr_week", week(monday, 3), True))
+        monday += timedelta(days=7)
+    return out
+
+
 def fixed(today):
     out = [event(d, "10:30", "tr_report") for d in days(REPORT)]
     for kind, text in (("us_cpi", US_CPI), ("us_jobs", US_JOBS)):
@@ -276,6 +288,7 @@ def collect(now=None):
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     failed = [name for _, _, name in got if name]
     stale = [name for name in failed if cache.get(name, {"day": ""})["day"] < (today - timedelta(days=7)).isoformat()]
-    events = merged([], fixed(today) + [e for have in cache.values() for e in have["events"]], START)
+    listed = [e for have in cache.values() for e in have["events"] if not (e["k"] == "tr_week" and e.get("e"))]
+    events = merged([], fixed(today) + listed + weekly(listed), START)
     return {"from": START.isoformat(), "to": max([date(YEAR, 12, 31).isoformat()] + [e["d"] for e in events]), "year": YEAR, "kinds": KINDS, "events": events, "banks": banks(),
             "waiting": bool(cache.get("Resmî İstatistik Programı", {}).get("waiting")), "failed": failed, "stale": stale}

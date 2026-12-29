@@ -49,7 +49,8 @@ class Takvim(unittest.TestCase):
         self.assertTrue(more["waiting"])
         self.assertEqual(got["2026-12-30", "tr_jobless"]["p"], "2026-11-01")
         self.assertEqual((got["2027-01-04", "tr_cpi"]["p"], got["2027-01-08", "tr_ip"]["p"], got["2027-03-01", "tr_gdp"]["p"]), ("2026-12-01", "2026-11-01", "2026-10-01"))
-        self.assertEqual((got["2026-12-31", "tr_week"].get("e"), got["2027-01-07", "tr_week"]["e"], got["2027-01-07", "tr_week"]["p"]), (None, 1, "2027-01-01"))
+        self.assertEqual(got["2026-12-31", "tr_week"]["p"], "2026-12-25")
+        self.assertEqual(t.turkish_period("43. Hafta 2026", date(2026, 11, 2), "tr_week"), date(2026, 10, 23))  # tatil yüzünden pazartesiye kalan yayın
         # Resmî liste yayımlanınca elle yazılan tarihler ve tahminler kullanılmaz.
         new = [listed("Tüketici Fiyat Endeksi (TÜFE)", "2027-01-05T10:00:00", "Aralık 2026"), listed("Dönemsel Gayrisafi Yurt İçi Hasıla", "2027-03-02T10:00:00", "IV. Çeyrek: Ekim-Aralık, 2026"),
                listed("Haftalık Para ve Banka İstatistikleri", "2027-01-08T14:30:00", "1. Hafta 2027", "TCMB")]
@@ -60,6 +61,18 @@ class Takvim(unittest.TestCase):
         self.assertFalse(any(e.get("e") for e in out))
         with mock.patch.object(t, "fetch", side_effect=lambda u: json.dumps(new if u.endswith("2027") else [])):  # 2028 listesinin boş olması beklenir
             self.assertFalse(t.turkey(date(2027, 2, 1))[1]["waiting"])
+
+    def test_tcmb_haftalik_beklenen_gunler(self, _):
+        got = {e["p"]: e["d"] for e in t.weekly([{"d": "2026-12-31", "k": "tr_week", "p": "2026-12-25"}])}
+        self.assertNotIn("2026-12-25", got)  # resmî listede olan hafta yinelenmez
+        self.assertEqual((got["2027-01-01"], got["2027-07-09"], got["2027-08-27"]), ("2027-01-07", "2027-07-16", "2027-09-03"))
+        self.assertEqual((got["2027-03-05"], got["2027-03-12"], got["2027-05-14"], got["2027-10-22"]), ("2027-03-17", "2027-03-18", "2027-05-25", "2027-11-01"))
+        self.assertEqual((len(got), max(got.values())), (52, "2027-12-30"))
+        # Kural geçmişte de tutuyor: 2026 tatilleri ve resmî yayın günleri.
+        with mock.patch.multiple(t, YEAR=2026, START=date(2026, 1, 5), HOLIDAYS="19.3 20.3 23.4 1.5 19.5 26.5 27.5 28.5 29.5 15.7 28.10 29.10"):
+            got = {e["p"]: e["d"] for e in t.weekly([])}
+        self.assertEqual([got[p] for p in ("2026-03-13", "2026-04-17", "2026-05-15", "2026-05-22", "2026-05-29", "2026-07-10", "2026-10-23")],
+                         ["2026-03-23", "2026-04-24", "2026-05-22", "2026-06-03", "2026-06-04", "2026-07-17", "2026-11-02"])
 
     def test_yabanci_takvimler(self, _):
         ics = "".join(f"BEGIN:VEVENT\r\nDTSTART;VALUE=DATE:{d}\r\nSUMMARY:{s}\r\nX-CATEGORY:{c}\r\nEND:VEVENT\r\n" for d, s, c in (
