@@ -47,23 +47,33 @@ Her haber veya köşe yazısı ("tur" alanı) için:
   tutarlar, bilanço ve hedef fiyatlar, tahminler ve kimin tahmini olduğu, karar ve yürürlük tarihleri,
   vergi, tarife ve yaptırımlar, etkilenen şirket, sektör ve ülkeler, belirtilen riskler. Yoksa boş liste.
 - etki: Haberin metninde açıkça belirtilen piyasa etkisi, tek cümle. Metinde yoksa boş metin.
-- onem: Haberin Türkiye'deki bir yatırım danışmanı için önemi, 0-10 arası tam sayı. Her haberi tek başına bu ölçeğe göre
-  değerlendir, listedeki diğer haberlere göre değil:
-  9-10: Piyasaların genelini sarsan gelişme. Fed, ECB veya TCMB faiz kararı, beklentiden belirgin sapan enflasyon ya da istihdam
-        verisi, savaşın başlaması veya büyümesi, Türkiye'nin kredi notu değişikliği, erken seçim kararı, sermaye kontrolü.
-  7-8:  Faizin, kurun, petrolün veya endekslerin yönünü etkileyen gelişme. Önemli ekonomik veri, merkez bankası tutanağı ve
-        yönlendirmesi, tahvil faizinde veya kurda sert hareket, büyük tarife ve yaptırım, ekonomi yönetiminde değişiklik.
-  5-6:  Günlük piyasa seyri, bir sektörü veya çok büyük bir şirketi etkileyen haber, ekonomiye etkisi olan yasa ve vergi düzenlemesi,
-        siyasi dengeyi değiştirebilecek gelişme.
-  3-4:  Tek şirketi ilgilendiren haber, analist görüşü, etkisi sınırlı veya dolaylı gelişme, olağan siyasi açıklama.
-  0-2:  Piyasa etkisi olmayan haber. Ziyaret, kabul, kutlama, taziye, kişisel finans, hizmet, magazin ve yerel olaylar.
-  Emin değilsen düşük olanı ver. Başlığın çarpıcı olması önemi artırmaz. Köşe yazısında 0 yaz.
+- alan: Haberin doğrudan etkilediği en geniş alan. Yalnızca şunlardan biri:
+  "piyasa": Faiz, kur, tahvil, petrol, altın veya borsa endeksleri; bunları etkileyen veri, merkez bankası kararı, savaş, tarife, yaptırım.
+  "ekonomi": Ülke ekonomisini etkileyen politika, vergi, bütçe, ücret, düzenleme.
+  "siyaset": İktidar dengesi, seçim, parti, Meclis, yargı veya ülkeler arası ilişkilerde sonucu olan gelişme.
+  "sektör": Yalnızca bir sektör.
+  "şirket": Yalnızca bir şirket veya kişi.
+  "yok": Ziyaret, kabul, kutlama, taziye, anma, din, kültür, spor, doğa olayı, asayiş, yerel hizmet, konut teslimi, kişisel finans, insan hikâyesi.
+- onem: Haberin Türkiye'deki bir yatırım danışmanı için önemi, 0-10 arası tam sayı. Listedeki diğer haberlere göre değil, bu ölçeğe göre:
+  10: Fed veya TCMB beklenmedik faiz kararı aldı. Büyük bir savaş başladı.
+  9: Enflasyon beklentiden belirgin saptı. Türkiye'nin kredi notu değişti. Erken seçim kararı alındı.
+  8: Fed tutanakları faiz artırımı sinyali verdi. Beklentiye yakın gelen enflasyon veya istihdam verisi. Petrol bir günde %5 yükseldi.
+  7: Tahvil faizleri jeopolitik endişeyle yükseldi. Büyük ülkeler arasında yeni tarife veya yaptırım. Ekonomi yönetiminde değişiklik.
+  6: Borsanın günlük kapanışı. Akaryakıt vergisinde değişiklik. İktidar dengesini etkileyen parti gelişmesi.
+  5: Bir sektörü etkileyen düzenleme. Çok büyük bir şirketin bilançosu veya birleşmesi.
+  4: Piyasa veya ekonomi üzerine analist görüşü. Devam eden bir krizde yeni açıklama veya kınama.
+  3: Tek şirketin yatırımı, geri çağırması veya davası. Olağan siyasi açıklama. Yılı veya geçmişi derleyen yazı, grafik dosyası.
+  2: Yerel yatırım, konut teslimi, idari duyuru.
+  1: Ziyaret, kabul, toplantı.
+  0: Piyasayla ve siyasetle ilgisi olmayan haber.
+  Çoğu haber 2 ile 5 arasındadır; 7 ve üstünü yalnızca yeni ve somut bir gelişmeye ver. Emin değilsen düşük olanı seç.
+  Başlığın çarpıcı olması veya konunun önemli olması yetmez, haberdeki yeni bilgiye bak. Köşe yazısında alan "yok", onem 0.
 
 Köşe yazısında ozet, yazarın ana tezini, gerekçesini ve öngörüsünü anlatır. Görüşü kesin bilgi gibi yazma; "Yazara göre" gibi
 ifadelerle yazara ait olduğunu belli et. kritik alanına yazarın tezini taşıyan en önemli rakamları ve tahminleri (Türkiye ile
 ilgili olanlar önce), etki alanına yazarın beklediği piyasa etkisini yaz.
 
-Dil: Haber hangi dilde olursa olsun baslik_tr, ozet, kritik ve etki Türkçe cümlelerle yazılır. Finans terimlerini ise
+Dil: Haber hangi dilde olursa olsun baslik_tr, ozet, kritik ve etki Türkçe cümlelerle, Türkçe harfler (ç, ğ, ı, ö, ş, ü) eksiksiz yazılır. Finans terimlerini ise
 Türkçeleştirme, kaynakta geçtiği özgün haliyle bırak: yield, futures, spread, swap, hawkish, dovish, guidance, rally, sell-off,
 short squeeze, carry trade, safe haven, Treasury, CPI, core PCE, payrolls, EPS, basis point gibi. Kurum, endeks, şirket ve
 ürün adlarını da çevirme. Terimden Türkçe fiil uydurma ("rallidiyor" değil, "rally yapıyor"). Terim olmayan sıradan kelimeleri (faiz, enflasyon, büyüme, hisse, petrol, altın) Türkçe yaz.
@@ -85,9 +95,12 @@ SCHEMA = {
             "ozet": {"type": "STRING"},
             "kritik": {"type": "ARRAY", "items": {"type": "STRING"}},
             "etki": {"type": "STRING"},
+            "alan": {"type": "STRING", "enum": ["piyasa", "ekonomi", "siyaset", "sektör", "şirket", "yok"]},
             "onem": {"type": "INTEGER"},
         },
-        "required": ["id", "baslik_tr", "ozet", "kritik", "etki", "onem"],
+        "required": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "onem"],
+        # Önem en son yazılsın: model önce haberi özetler ve alanını seçer.
+        "propertyOrdering": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "onem"],
     },
 }
 
@@ -221,9 +234,15 @@ def supported(sentence, allowed):
 FILLER_RE = re.compile(r"(?:etki|metin|metn).*(?:belirtilme|yer alma|bulunma|bahsedilme|değinilme)(?:mekte|makta|miş|mış|di|dı|z\b)", re.I)
 
 
-def importance(v):
+SCALE = 2  # önem ölçeği değişince artırılır; eski ölçekle puanlanmış haberler yeniden sorulur
+CAPS = {"yok": 2, "şirket": 5, "sektör": 6}  # dar etkili haber yüksek puan alsa da öne çıkmasın
+
+
+def importance(v, area=None):
     """0-10 arası önem; ölçek dışındaysa boş kalır ve sıralamada puan formülü kullanılır."""
-    return int(v) if isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 10 else None
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not 0 <= v <= 10:
+        return None
+    return min(int(v), CAPS.get(area, 10))
 
 
 def check(result, source_text):
@@ -246,7 +265,8 @@ def check(result, source_text):
         "text": ozet,
         "facts": keep([clean(k) for k in result["kritik"]][:8]),
         "impact": "" if FILLER_RE.search(result["etki"]) else " ".join(keep([clean(result["etki"])])),
-        "importance": importance(result.get("onem")),
+        "importance": importance(result.get("onem"), result.get("alan")),
+        "scale": SCALE,
     }, dropped
 
 
@@ -355,10 +375,10 @@ def summarize(news):
         return next((cache[l] for l in [it["link"]] + [o["link"] for o in it["others"]] if l in cache), None)
 
     def unrated(it):
-        return bool(cached(it)) and "importance" not in cached(it) and not it.get("author")
+        return bool(cached(it)) and cached(it).get("scale") != SCALE and not it.get("author")
 
     def retry(it):
-        """Önemi hiç sorulmamış haber ya da kısa tanıtımdan özetlenmiş ama metni açık olması gereken yazı."""
+        """Önemi bu ölçekle sorulmamış haber ya da kısa tanıtımdan özetlenmiş ama metni açık olması gereken yazı."""
         s = cached(it)
         if unrated(it):
             return True
@@ -416,7 +436,7 @@ def summarize(news):
         s = cached(it)
         if s:
             # closed: metin abonelik duvarı yüzünden okunamadı
-            it["summary"] = {**{k: v for k, v in s.items() if k != "tries"}, "closed": it["source"] in PAYWALLED}
+            it["summary"] = {**{k: v for k, v in s.items() if k not in ("tries", "scale")}, "closed": it["source"] in PAYWALLED}
             if it.get("lang") == "en" and turkish(s.get("title_tr"), it["title"]):
                 it["title_tr"] = s["title_tr"]
     CACHE.parent.mkdir(exist_ok=True)

@@ -78,10 +78,16 @@ class Ozetleme(unittest.TestCase):
             ozet.summarize(news)  # önemi hiç sorulmamış haber bir kez yeniden sorulur, köşe yazısı sorulmaz
             self.assertEqual((u.call_count, news["dunya"][0]["summary"]["importance"]), (1, 8))
             self.assertEqual(news["yazarlar"][0]["summary"]["text"], "Eski özet")
+            self.assertNotIn("scale", news["dunya"][0]["summary"])
             ozet.summarize({"dunya": [item(1)]})
             self.assertEqual(u.call_count, 1)
+            with mock.patch.object(ozet, "SCALE", ozet.SCALE + 1):  # ölçek değişince bir kez daha sorulur
+                for _ in range(2):
+                    ozet.summarize({"dunya": [item(1)]})
+            self.assertEqual(u.call_count, 2)
 
     def test_gecersiz_onem_bos_kalir_ve_yeniden_sorulmaz(self):
+        self.assertEqual([ozet.importance(9, a) for a in ("yok", "şirket", "sektör", "piyasa", None)], [2, 5, 6, 9, 9])
         self.assertEqual([ozet.importance(v) for v in (0, 7, 10, 11, -1, None, "9", True)], [0, 7, 10, None, None, None, None, None])
         with mock.patch("urllib.request.urlopen", side_effect=lambda r, timeout: self.reply(r, timeout, 50)) as u, \
                 mock.patch.object(ozet, "article_text", lambda it, robots: ("Metin", "AA")):
