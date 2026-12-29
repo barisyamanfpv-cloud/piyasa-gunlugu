@@ -93,6 +93,8 @@ class Akis(unittest.TestCase):
         n = lambda title, source: {"title": title, "link": title, "source": source, "date": NOW, "desc": "", "img": ""}
         got = topla.rank([n("Borsa günü yükselişle kapattı", "AA"), n("Son dakika... Danıştay kararını verdi", "Dünya"), n("Son dakika haberi", "TRT Haber")], "ekonomi", NOW)
         self.assertEqual([x["source"] for x in got], ["Dünya", "AA", "TRT Haber"])
+        rated = [{**x, "summary": {"importance": 5 if x["source"] == "AA" else 4}} for x in got]
+        self.assertEqual([x["source"] for x in topla.arrange(rated, "ekonomi", NOW)], ["Dünya", "AA", "TRT Haber"])
 
     def test_ekonomi_bolumundeki_haber_kelime_gecmese_de_alinir(self):
         rss = "<rss><channel>" + "".join(f"<item><title>{t}</title><link>{l}</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate></item>" for t, l in (

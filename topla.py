@@ -258,9 +258,10 @@ def rank(items, category, now):
         front = len({i["source"] for i in g["items"] if i.get("manset")})  # kaç sitenin manşetinde
         if front:
             score += 3 + front
-        # Manşetini göremediğimiz sitelerin kendi önem işareti.
+        # Manşetini göremediğimiz sitelerin kendi önem işareti; öne çıkarken manşet gibi sayılır.
         if any(i["source"] in SHORT_FEEDS and lower_tr(i["title"]).startswith("son dakika") for i in g["items"]):
             score += 2
+            front = max(front, 1)
         topic = max(sorted(g["tokens"] & seen.keys()), key=lambda t: len(seen[t]), default=None)
         heat = 1.5 * (len(seen[topic]) - 1) if topic else 0
         result.append({
