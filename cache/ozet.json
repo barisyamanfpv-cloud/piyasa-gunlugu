@@ -2445,7 +2445,7 @@
 ],
 "impact": "Vatandaşın şekere ve tatlıya daha az bütçe ayırması firmanın cirosunu olumsuz etkiledi.",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
 "title_tr": "Borsa Gündemi: Yatırımcıların Küba Saldırılarını Önemsememesiyle Treasury Yields Yükseldi",
@@ -2659,7 +2659,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2826,7 +2826,8 @@
 "Tarih: 29 Aralık 2026"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -2882,6 +2883,93 @@
 "Beklenen dönem: 2027 yılının ilk yarısında baskı, ikinci yarısında yükseliş",
 "Altın tahminleri: 3 bin dolara gerileme ve 5 bin 600 dolarlık tarihi zirveyi yeniden test etme ihtimali",
 "Etkilenen metaller: Altın ve gümüş"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/bankacilikta-kar-tablosu-degisti-kasim-ayinda-guclu-artis-haberi-940492": {
+"title_tr": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
+"text": "BDDK verilerine göre Türkiye'de bankacılık sektörünün ocak-kasım dönemindeki net kârı yıllık yüzde 14,3 artışla 963 milyar TL oldu. Sektörün toplam kredi hacmi 29,7 trilyon TL'ye ulaşırken, takipteki alacak oranı yüzde 3,35 olarak kaydedildi.",
+"facts": [
+"Sektör toplam net kârı: 963 milyar TL",
+"Net kâr yıllık artış: %14,3",
+"Toplam kredi hacmi: 29,7 trilyon TL",
+"Takipteki alacak (NPL) oranı: %3,35",
+"Ortalama çekirdek sermaye yeterlilik oranı: %12",
+"Ortalama standart sermaye yeterlilik oranı: %16,7"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.sozcu.com.tr/cumhurbaskani-erdogan-bilim-odulleri-nde-konusuyor-p394667": {
+"title_tr": "Cumhurbaşkanı Erdoğan Bilim Ödülleri'nde konuşuyor",
+"text": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada yapay zekanın dönüştürücü etkilerine ve bilgi güvenliği ile hakikat krizine dikkat çekti. Tekno-oligarkların gelecek tasarımlarındaki risklerin ve enformasyon bombardımanının insanı veri odaklı bir nesneye dönüştürme tehlikesine vurgu yaptı.",
+"facts": [
+"TÜBA ödül sayısı: 38 (5 uluslararası akademi, 28 üstün başarılı genç bilim insanı, 5 telif eser)",
+"Toplam verilen TÜBA ödülü: 1023",
+"TÜBİTAK ödül sayısı: 19 (4 bilim, 3 hizmet, 12 teşvik)",
+"TÜBA-TEKNOFEST Doktora Bilim Ödülleri: 12 üniversiteden 15 bilim insanı",
+"Yılın kelimesi (uluslararası bir yayınevi): human",
+"Yılın kelimesi (diğer yayınevi): slopaganda"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/kose-yazisi/asgari-ucret-cebe-girmeden-eriyor/940497": {
+"title_tr": "Asgari ücret cebe girmeden eriyor",
+"text": "Yazara göre yeni belirlenen asgari ücret yıl boyunca tek zamla uygulanmaya mahkum edilirken, henüz zamlı maaş alınmadan enflasyon karşısında erimeye başladı. 2027 yılında 36 bin 521 lira aylıkla geçinmesi beklenen asgari ücretlinin alım gücü hızla düşüyor.",
+"facts": [],
+"impact": "Asgari ücretlinin alım gücünün düşmesi ve artan yaşam maliyetleri tüketici harcamalarını baskılayabilir.",
+"from": null
+},
+"https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
+"title_tr": "Rekor gaz fiyatları, AI ve enflasyon: Altı grafikte 2026 ABD ekonomisi",
+"text": "2026 yılı ABD ekonomisinde Orta Doğu'daki savaş, rekor enerji fiyatları, yapay zeka harcamaları kaynaklı büyük hisse satışları ve yüksek enflasyonla çalkantılı geçti. Federal Reserve enflasyonla mücadele için faiz artırırken, yapay zeka yatırımları ve güçlü tüketici harcamaları GSYH büyümesini destekledi.",
+"facts": [
+"Gas fiyatları ortalaması: $3,37 per gallon",
+"Gas fiyatları zirvesi (Mayıs): $4,48 per gallon",
+"Gas fiyatları sonbahar seviyesi: $4,41 per gallon",
+"California gas fiyatları zirvesi (Ekim): $6,44 per gallon",
+"Enflasyon oranı zirvesi (Mayıs): %4,2",
+"Enflasyon oranı aralığı: %3,4 - %3,7",
+"Core inflation: %3'ün altında",
+"Faiz oranı aralığı: %4 - %4,25"
+],
+"impact": "Yüksek faiz oranları ve enerji maliyetleri yatırımcıları temkinli olmaya iterken, yapay zeka yatırımları ve tüketici harcamaları ekonomide büyümeyi desteklemeye devam etti.",
+"from": "Guardian"
+},
+"https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main": {
+"title_tr": "Wall Street, Megacap Tech Hisselerini Yeniden Zirveye Taşıdı",
+"text": "Wall Street, yatırım, servet yönetimi ve benzeri konularda en iyi analiz ve içgörüleri sunarak Megacap Tech hisselerini yeniden en üst sıraya yerleştirdi.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html": {
+"title_tr": "Akaryakıtta ÖTV Artışı Uygulanmayacak",
+"text": "Hazine ve Maliye Bakanlığı, dezenflasyon sürecine katkı sağlamak amacıyla ocak ayı başında yapılması planlanan otomatik akaryakıt ÖTV artışını uygulamamayı değerlendiriyor. Bu adım ile akaryakıtta ÖTV gelirinden vazgeçilecek.",
+"facts": [
+"Ulaştırma başlığı TÜİK tüketici fiyat endeksi sepeti ağırlığı: yaklaşık yüzde 17",
+"Eşel Mobil sistemi devreye alma tarihi: 4 Mart",
+"Eşel Mobil düzenlemesi ÖTV indirim oranı: yüzde 75",
+"Son akaryakıt ÖTV düzenleme tarihi: 16 Aralık"
+],
+"impact": "Dezenflasyon sürecine katkı sağlaması amaçlanıyor.",
+"from": "TRT Haber"
+},
+"https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-1757818": {
+"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zekanın Sınırları Ele Alınmalı",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, yapay zekanın sağladığı kolaylıkların yanı sıra hakikat krizi, etik ve hukuki sorunlar gibi tehlikeleri de beraberinde getirdiğini belirtti. Yapay zekanın sınırlarının tüm yönleriyle ele alınması gerektiğini vurgulayan Erdoğan, TÜBİTAK tarafından geliştirilen Türkçe yapay zeka modeli BİLGE'ye dikkat çekti.",
+"facts": [],
+"impact": "",
+"from": "NTV"
+},
+"https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1": {
+"title_tr": "ABD, Trump Belirsizliğine Rağmen Private Capital Fundraising Alanında Rekor Pay Aldı",
+"text": "ABD merkezli fonlar, Trump dönemindeki çalkantılara rağmen 2026 yılında private capital alanına ayrılan yeni nakdin üçte ikisinden fazlasını alarak rekor bir pay elde etti.",
+"facts": [
+"ABD merkezli fonların aldığı yeni nakit oranı: üçte ikisinden fazla",
+"Dönem: 2026"
 ],
 "impact": "",
 "from": null

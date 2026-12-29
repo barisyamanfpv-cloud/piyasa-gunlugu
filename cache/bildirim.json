@@ -1,8 +1,15 @@
 {
 "day": "2026-12-29",
 "morning": true,
-"count": 1,
+"count": 2,
 "list": [
+{
+"id": "2026-12-29T11:57:46+00:00",
+"time": "2026-12-29T11:57:46+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı\nBDDK verilerine göre Türkiye'de bankacılık sektörünün ocak-kasım dönemindeki net kârı yıllık %14,3 artışla 963 milyar TL oldu. Sektörün toplam kredi hacmi 29,7…",
+"link": "https://www.ekonomim.com/ekonomi/bankacilikta-kar-tablosu-degisti-kasim-ayinda-guclu-artis-haberi-940492"
+},
 {
 "id": "2026-12-29T10:05:39+00:00",
 "time": "2026-12-29T10:05:39+00:00",
@@ -78,6 +85,20 @@
 "ucuz",
 "yatır",
 "yeni"
+]
+},
+{
+"time": "2026-12-29T11:57:46+00:00",
+"link": "https://www.ekonomim.com/ekonomi/bankacilikta-kar-tablosu-degisti-kasim-ayinda-guclu-artis-haberi-940492",
+"topic": null,
+"words": [
+"963",
+"aylık",
+"banka",
+"kârı",
+"milya",
+"sektö",
+"ulaşt"
 ]
 }
 ],
