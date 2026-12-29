@@ -88,10 +88,11 @@
 "from": "TRT Haber"
 },
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez-968163.html": {
-"title_tr": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-"text": "AK Parti Sözcüsü Ömer Çelik, MYK toplantısı sonrasında yaptığı açıklamada Küba'ya yönelik saldırıları kınayarak uluslararası hukuka vurgu yaptı. Çelik ayrıca Gazze'deki duruma, bölgesel çatışmalara ve Türkiye'nin dış politika gündemine ilişkin değerlendirmelerde bulundu.",
+"title_tr": "AK Parti Sözcüsü Çelik: Küba'nın Egemenliğine ve Toprak Bütünlüğüne Dönük Saldırılar Kabul Edilemez",
+"text": "AK Parti Sözcüsü Ömer Çelik, MYK toplantısının ardından yaptığı açıklamada Venezuela, İran ve Küba'ya yönelik saldırıları eleştirerek ülkelerin egemenliğine saygı gösterilmesi gerektiğini vurguladı. Çelik ayrıca Gazze'deki soykırıma dikkat çekerek yeni yılın ilk saatlerinde Galata Köprüsü'nde düzenlenecek yürüyüşe çağrı yaptı ve bölgesel krizlerin diplomasiyle çözülmesi gerektiğini belirtti.",
 "facts": [],
-"impact": "Venezuela'ya, İran'a ve Küba'ya yapılan saldırıların hem bölgesel hem de küresel barış açısından ciddi problemler doğuracağı belirtildi.",
+"impact": "",
+"importance": 4,
 "from": "TRT Haber"
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-abd-basinina-yazdi-fon-skandali-erdogan-in-yonetim-modelinin-bir-rontgeni-niteliginde-2568760": {
@@ -744,19 +745,18 @@
 "from": null
 },
 "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham": {
-"title_tr": "OECD'ye Göre Londra Küresel Başkentler Arasında En Büyük Nüfus Çıkışını Yaşadı",
-"text": "OECD raporuna göre Londra, 2006'dan bu yana sanayileşmiş dünya başkentleri arasında en büyük yerli nüfus çıkışını yaşadı. Yüksek konut maliyetleri, artan gelir avantajını gölgede bırakırken, Oxford Economics ise IT hizmetleri ve yapay zeka büyümesiyle Londra'nın verimliliğinin toparlandığını öngörüyor.",
+"title_tr": "OECD Raporuna Göre Londra Küresel Başkentler Arasında En Büyük Göçü Yaşadı",
+"text": "OECD raporuna göre, artan konut maliyetleri nedeniyle Londra 2006'dan bu yana İngiltere'nin diğer bölgelerine net 1,8 milyon yerleşik nüfus kaybetti. Yüksek konut fiyatları ve yaşam maliyetleri, Londra'nın gelir avantajını baskılarken, kırsal ve kıyı bölgeler nüfus artışı kaydetti.",
 "facts": [
-"Net nüfus kaybı (2006-2025): 1,8 milyon yerli sakin",
+"Net nüfus kaybı (2006-2025): 1,8 milyon",
 "Yıllık net nüfus kaybı (mid-2025'e kadar): 130.000'den fazla",
-"Güneybatı İngiltere net nüfus kazancı: 572.000",
-"Devon net nüfus kazancı: +144.000",
-"Cornwall net nüfus kazancı: +101.000",
-"Manchester net nüfus kaybı (2006-2025): yaklaşık 81.000",
-"Manchester yıllık net nüfus kaybı (mid-2025'e kadar): yaklaşık 12.000",
-"Birmingham net nüfus kaybı (2006-2025): 208.000"
+"Gelir ve konut maliyeti kıyaslaması (2023): Londra'da disposable incomes %28 daha yüksek, housing costs %52 daha yüksek",
+"Verimlilik artışı (2008-2021): Londra %1,5, UK genelinde %6,9",
+"OECD üyesi ülke içi iç göç oranı sıralaması: UK, 38 ülke arasında en yüksek düzeyde",
+"Oxford Economics öngörüsü: IT hizmetleri ve yapay zeka büyümesiyle Londra'da işçi başına ekonomik büyümenin yıllık %0,8'e yükselmesi bekleniyor"
 ],
-"impact": "Londra'nın yüksek konut maliyetleri ve göreceli düşüşü iç göçü tetiklerken, güçlü IT sektörü büyümesi ve yapay zeka gelişmeleri Birleşik Krallık ekonomisi ve Londra'nın verimliliği için olumlu bir toparlanma sinyali veriyor.",
+"impact": "İngiltere'de gayrimenkul piyasası dinamiklerini ve bölgesel ekonomik dengeleri etkilemektedir.",
+"importance": 4,
 "from": "Guardian"
 },
 "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main": {
@@ -1708,7 +1708,8 @@
 "Core PCE: %3,4, önceki %3,3"
 ],
 "impact": "Fed tutanaklarının yeni rate hike beklentilerini desteklemesi durumunda Dollar ve Treasury yields yükselebilir.",
-"from": "CNBC"
+"from": "CNBC",
+"tries": 1
 },
 "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1": {
 "title_tr": "Çin Hisse Senedi Piyasaları 2026 Yılında Oldukça Sert Teknoloji Sell-Off'una Uğradı",
@@ -1720,10 +1721,11 @@
 "from": null
 },
 "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main": {
-"title_tr": "Altın Yükseliyor; Piyasa Dikkatini Fed Tutanaklarına Çevirdi",
-"text": "Altın, Asya işlemlerinde değer kazandı. ICM MENA'ya göre, altının yakın zamanda zayıf seyretmesine rağmen Hindistan'daki perakende talep ve küresel altın destekli exchange-traded funds girişleri fiyatları destekleyebilir.",
+"title_tr": "Gold Futures Yükselen Yields ve Dolar Sebebiyle Geriledi",
+"text": "Yields ve güçlü U.S. dollar seviyelerinin yukarı yönlü hareket etmesi Gold futures üzerinde baskı yarattı. Kıymetli maden bu gelişmeler neticesinde aşağı yönlü seyir izledi.",
 "facts": [],
-"impact": "Altın Asya trade seansında yükseldi.",
+"impact": "Gold futures baskı altında kaldı ve geriledi.",
+"importance": 5,
 "from": null
 },
 "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098": {
@@ -1734,15 +1736,16 @@
 "from": "AA"
 },
 "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html": {
-"title_tr": "İran Savaşı Kripto Piyasasını Sınadı: Dubai ve Bitcoin Nasıl Etkilendi?",
-"text": "İran ile ABD ve İsrail arasındaki çatışmalar Dubai ve İran'daki kripto faaliyetlerini etkilerken, uzmanlar BAE'den Asya merkezlerine kalıcı bir sermaye kayması olmadığını belirtiyor. Bitcoin, borsalar kapalıyken risk azaltmak için satılan likit bir varlık olarak öne çıktı ve yıl sonunda yaklaşık $49,000 seviyesinde işlem gördü. ABD Hazine Bakanlığı'nın İran borsalarına yönelik yaptırımları ve Fed'in faiz kararları piyasa tarafından yakından izleniyor.",
+"title_tr": "İran Savasi Kripto Piyasasini Nasil Etkiledi?",
+"text": "İran ve ABD-İsrail çatışmalarının ardından Dubai ve kripto piyasalarının tepkisi incelendi. Bitcoin savaşın ilk günlerinde sert hareketler sergilerken, ABD Hazine Bakanligi'nin İran borsalarina yaptirimlari ve Fed'in faiz karari takip ediliyor.",
 "facts": [
-"Bitcoin fiyatı: Şubat sonundaki ilk saldırılarda yaklaşık $63,000 seviyesine geriledi, pazartesi günü toparlanarak yaklaşık $69,100 oldu, 29 Aralık itibarıyla yaklaşık $49,000 seviyesinde işlem gördü",
-"Stablecoin mevduatları: Savaşın ilk haftasındaki Gulf işlem saatlerinde borsalarda çekilişleri aşarak yaklaşık $1.3 milyar oldu",
-"İran içindeki bitcoin işlemleri: Hükümetin internet kesintisi sırasında yaklaşık %80 düştü, kesinti bitiminde eski seviyesinin dörtte üçüne ulaştı",
-"Fed faiz oranı: Aralık ayında çeyrek yüzde puan artırılarak %4 ile %4.25 aralığına yükseltildi"
+"Bitcoin dip seviye (28 Subat): $63,000",
+"Bitcoin toparlanma seviyesi (Pazartesi sonu): $69,100",
+"Bitcoin yil sonu seviyesi (29 Aralik): $49,000",
+"Federal Reserve faiz orani araligi (Aralik): %4 - %4,25"
 ],
-"impact": "Olası petrol sevkiyatı aksamaları enerji fiyatlarını ve enflasyon baskısını artırabilir; aksi takdirde piyasanın odağı tamamen Fed'in adımlarında olacak.",
+"impact": "Jeopolitik gerilimler ve enerji arzindaki olasi aksamalar enflasyon baskisi yaratirken piyasalar Fed'in adimlarina odaklandi.",
+"importance": 6,
 "from": "CNBC"
 },
 "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698": {
@@ -1833,14 +1836,11 @@
 "from": "Hürriyet"
 },
 "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main": {
-"title_tr": "Gelişmekte Olan Piyasa Hisse Senetleri, Kazanç Büyümesi ve Cazip Değerlemeler Sayesinde Yükselişe Hazır",
-"text": "William Blair'e göre, gelişmekte olan piyasa hisse senetleri, ABD hisselerine kıyasla cazip değerlemeler, kazanç büyümesi ve küresel sermayenin sürdürülebilir yeniden tahsis potansiyeli sayesinde 2027 yılına girerken fayda sağlayabilir.",
-"facts": [
-"Hedef dönem: 2027",
-"İlgili kurum: William Blair",
-"Destekleyici faktörler: Cazip değerlemeler, kazanç büyümesi, küresel sermayenin sürdürülebilir yeniden tahsisi"
-],
-"impact": "Gelişmekte olan piyasa hisse senetlerinin kazanç büyümesi ve cazip değerlemelerle desteklenmesi beklenmektedir.",
+"title_tr": "Avrupa Hisse Senedi Piyasaları Enerji Sektörünün Desteğiyle Yüksek Açıldı",
+"text": "Avrupa hisse senedi piyasaları, artan petrol fiyatlarının öncülük ettiği enerji sektörünün desteğiyle güne yükselişle başladı. Bu gelişme piyasalarda olumlu bir açılış dalgası yarattı.",
+"facts": [],
+"impact": "European stock markets opened in the green, led by the energy sector on higher oil prices.",
+"importance": 5,
 "from": null
 },
 "https://www.bloomberght.com/dolartlde-son-durum-ne-29-aralik-2026-euro-ve-doviz-fiyatlari-pkh2-3799112": {
@@ -2473,25 +2473,26 @@
 "from": "TRT Haber"
 },
 "https://www.aa.com.tr/tr/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi/4174368": {
-"title_tr": "SRC-Kurye Belgesi için süre 1 Temmuz 2027'ye uzatıldı",
-"text": "Karayolu Taşıma Yönetmeliği kapsamında kuryelere getirilen mesleki yeterlilik belgesi zorunluluğu için tanınan süre 1 Temmuz 2027'ye uzatıldı. Bakan Uraloğlu, hizmetlerin aksamaması ve hazırlıkların tamamlanması amacıyla bu ek sürenin tanındığını belirtirken, dijital takip sistemlerinin etkin kullanımına yönelik yönetmelik hazırlıklarının sürdüğünü ifade etti.",
+"title_tr": "SRC-Kurye Belgesi için Süre 1 Temmuz 2027'ye Uzatıldı",
+"text": "Bakan Uraloğlu, Karayolu Taşıma Yönetmeliği kapsamında kuryelere getirilen mesleki yeterlilik belgesi zorunluluğunun süresinin uzatıldığını açıkladı. Hizmetlerin aksamaması amacıyla kuryelere ek süre tanındığını belirten bakanlık, dijital takip sistemleri için de yönetmelik hazırlığında. Bu düzenleme kuryecilik sektörünün düzenlenmesi açısından önem taşıyor.",
 "facts": [
-"Son tarih: 1 Temmuz 2027"
+"Karar: SRC-Kurye Mesleki Yeterlilik Belgesi alma zorunluluğu süresi uzatıldı",
+"Yeni Son Tarih: 1 Temmuz 2027",
+"İlgili Düzenleme: Karayolu Taşıma Yönetmeliği"
 ],
 "impact": "",
+"importance": 5,
 "from": "AA"
 },
 "https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": {
 "title_tr": "Adalet ve Kültür bakanlıkları arasında hükümlüler için iş birliği",
-"text": "Adalet Bakanlığı ile Kültür ve Turizm Bakanlığı arasında imzalanan protokolle, açık ceza infaz kurumlarındaki iyi halli hükümlülerin müze, ören yeri, kazı başkanlıkları ve laboratuvarlarda çalışabilmesine imkan tanındı. Bu iş birliğiyle hükümlülerin mesleki becerilerini geliştirmeleri ve kültürel mirasın korunmasına destek olmaları hedeflenirken, ilk pilot uygulama Denizli'de başlatılacak.",
+"text": "Adalet Bakanlığı ile Kültür ve Turizm Bakanlığı arasında hükümlülerin müze ve kazı alanlarında çalışmasını sağlayacak bir protokol imzalandı. Proje ilk olarak Denizli'de pilot uygulama olarak hayata geçirilecek.",
 "facts": [
-"Toplam kamu kurumu iş birliği sayısı: 148",
-"Kütüphanelerdeki toplam yayın sayısı: 24 milyon",
-"Geleceğe Miras Projesi 2024 kapsamı: 58 ilde 227 kazı alanı",
-"Geleceğe Miras Projesi 2026 kapsamı: 67 ilde 261 kazı alanı",
-"Geleceğe Miras Projesi toplam istihdam: 10.000+"
+"Geleceğe Miras Projesi kazı alanı: 2024 yılında 58 ilde 227 alan, 2026 yılında 67 ilde 261 alan",
+"Geleceğe Miras Projesi istihdam: 2024-2026 döneminde 3 bin 500'den fazla uzman ve 6 bin 500'den fazla destek personeli olmak üzere 10 bini aşkın kişi"
 ],
 "impact": "",
+"importance": 1,
 "from": "TRT Haber"
 },
 "https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-vergi-artisina-mudahale-hazirligi-otv-karari-gundemde-haberi-940464": {
@@ -2522,19 +2523,20 @@
 "from": "AA"
 },
 "https://www.cumhuriyet.com.tr/siyaset/asal-arastirma-dan-2026-nin-son-anketi-siyasi-partilerin-bir-yillik-oy-degisimi-ortaya-cikti-akp-ve-mhp-de-dikkat-ceken-gerileme-2568940": {
-"title_tr": "ASAL Araştırma'dan 2026'nın son anketi: Siyasi partilerin bir yıllık oy değişimi ortaya çıktı",
-"text": "ASAL Araştırma'nın Aralık 2026 dönemi milletvekili genel seçimi anketi, siyasi partilerin bir yıllık oy değişimlerini ve son oy oranlarını ortaya koydu. Araştırmada AKP ve MHP'nin oy oranlarında gerileme yaşanırken, bazı partilerde artış ve dalgalanmalar görüldü.",
+"title_tr": "ASAL Araştırma'dan 2026'nın son anketi... Siyasi partilerin bir yıllık oy değişimi ortaya çıktı: AKP ve MHP'de dikkat çeken gerileme",
+"text": "ASAL Araştırma'nın aralık 2026 anketine göre siyasi partilerin oy oranlarında son bir yılda değişimler yaşandı. AKP ve MHP'nin oy oranlarında gerileme görülürken, çeşitli partilerin oy oranlarında farklı oranlarda artış ve düşüşler kaydedildi.",
 "facts": [
-"AKP oy oranı (Aralık 2025): %31,3",
-"AKP oy oranı (Aralık 2026): %30,5",
-"AKP 2026 en yüksek oy oranı (Mart): %34,6",
-"AKP 2026 en düşük oy oranı (Kasım): %29,7",
-"AKP 14 Mayıs 2023 seçimi oy oranı: %35,3",
-"YENİ Parti oy oranı (Ağustos 2026): %21,2",
-"YENİ Parti oy oranı (Kasım 2026): %25,4",
-"YENİ Parti oy oranı (Aralık 2026): %24,3"
+"AKP Aralık 2025: %31,3",
+"AKP Aralık 2026: %30,5",
+"YENİ Parti Aralık 2026: %24,3",
+"CHP Aralık 2025: %33,8",
+"CHP Aralık 2026: %5,6",
+"DEM Parti Aralık 2025: %9,1",
+"DEM Parti Aralık 2026: %9,8",
+"MHP Aralık 2025: %7,2"
 ],
 "impact": "",
+"importance": 5,
 "from": "Cumhuriyet"
 },
 "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521": {
@@ -2547,13 +2549,11 @@
 "from": "Bloomberg HT"
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-tbmm-gundeminde-hakan-fidan-a-kritik-sorular-saray-iktidari-herhangi-bir-rol-ustlendi-mi-2568924": {
-"title_tr": "ABD'nin Küba'ya saldırısı TBMM gündeminde... Hakan Fidan'a kritik sorular: 'Saray iktidarı herhangi bir rol üstlendi mi?'",
-"text": "Emep milletvekilleri İskender Bayhan ve Sevda Karaca, ABD'nin Küba'ya yönelik silahlı saldırılarını ve ablukasını TBMM gündemine taşıyarak Dışişleri Bakanı Hakan Fidan'ın yanıtlaması istemiyle soru önergesi verdi. Önergede, Türkiye'nin ABD'ye olan bağımlılığı ve doğal kaynaklar konusundaki olası taahhütleri sorgulandı.",
-"facts": [
-"Hedeflenen stratejik kaynaklar: Küba'nın kobalt ve nikel kaynakları",
-"Türkiye'deki stratejik kaynaklar: Eskişehir-Beylikova'daki nadir toprak elementleri"
-],
+"title_tr": "ABD'nin Kuba'ya Saldirisi TBMM Gündeminde",
+"text": "ABD'nin Kuba'ya yönelik askeri ve ekonomik müdahaleleri ile Turkiye'nin bu konudaki tutumu TBMM gündemine tasindi. Milletvekilleri, dis politika bagimliligi ve stratejik dogal kaynaklar konusunda Dısisleri Bakanligi'na sorular yöneltti.",
+"facts": [],
 "impact": "",
+"importance": 2,
 "from": "Cumhuriyet"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-43430624": {
@@ -2642,20 +2642,12 @@
 "from": "Cumhuriyet"
 },
 "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main": {
-"title_tr": "Treasury Yields Rise, Dow Opens Flat",
-"text": "Yatırımcılar 44 milyar dolarlık 7 yıllık tahvil ihalesini ve Federal Reserve'ün aralık ayı toplantı tutanaklarını beklerken Treasury yield'leri yükseldi. Geçtiğimiz hafta açıklanan kasım ayı PCE enflasyonu ve core PCE verilerinin beklentilerin üzerine çıkması parasal sıkılaşma odaklı duruşu destekliyor. Piyasalar 2027 yılındaki olası faiz artışlarına ve Fed'in para politikası adımlarına odaklanmış durumda.",
-"facts": [
-"7-year notes ihale tutarı: $44 billion",
-"10-year Treasury note yield: %5,06 (2 basis point yükseldi)",
-"30-year Treasury bond yield: %5,46 (2 basis point yükseldi)",
-"2-year Treasury note yield: %4,87 (1 basis point'ten az yükseldi)",
-"2-year ihale tutarı: $69 billion",
-"5-year ihale tutarı: $70 billion",
-"Kasım PCE inflation: %3,8 (beklenti %3,7)",
-"Core PCE: %3,4 (önceki %3,3)"
-],
-"impact": "Dow açılışta yatay seyretti.",
-"from": "CNBC"
+"title_tr": "ABD Hisseleri Treasury Yields Artışıyla Geriledi",
+"text": "Yatırımcıların artan borçlanma maliyetlerini tartması ve Asya'daki yapay zeka hisselerinin güçlü seyrini izlemesiyle ABD hisseleri geriledi. Gelişme piyasalarda genel bir temkinlilik yarattı.",
+"facts": [],
+"impact": "ABD hisseleri geriledi, Treasury yields yükseldi.",
+"importance": 5,
+"from": null
 },
 "https://www.dunya.com/ekonomi/milli-piyangonun-1-milyar-tllik-buyuk-ikramiyesiyle-neler-satin-alinabilir-200-konut-5-ada-165-kilogram-altin-haberi-852530": {
 "title_tr": "Milli Piyango'nun 1 milyar TL'lik büyük ikramiyesiyle neler satın alınabilir? 200 konut, 5 ada, 165 kilogram altın...",
@@ -2728,14 +2720,15 @@
 "from": "TRT Haber"
 },
 "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": {
-"title_tr": "e-Ruhsat Uygulaması Konut Üretiminde Hızı Artıracak ve Bürokratik Yükü Azaltacak",
-"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hayata geçirilecek e-Ruhsat uygulamasıyla yapı ve iskan belgelerinin imza ve onay süreçlerinin bir güne düşürülmesi hedefleniyor. Sektör temsilcileri bu dijitalleşme adımının bürokrasiyi azaltarak konut arzını destekleyeceğini ve finansman yükünü hafifleteceğini belirtiyor.",
+"title_tr": "e-Ruhsat Uygulamasının Konut Üretiminde Hızı Artırması ve Bürokratik Yükü Azaltması Bekleniyor",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hayata geçirilecek e-Ruhsat uygulamasıyla imza ve onay süreçlerinin bir güne indirilmesi amaçlanıyor. Sektör temsilcileri, dijitalleşmenin konut arzını destekleyeceğini, maliyetleri azaltacağını ve kentsel dönüşümü hızlandıracağını belirtiyor.",
 "facts": [
 "Uygulama tarihi: 1 Temmuz 2027",
-"İmza ve onay süresi hedefi: 1 güne kadar düşüş",
+"İmza ve onay süresi hedefi: 1 gün",
 "Mevcut imza tamamlama süresi: 7-10 gün"
 ],
-"impact": "İnşaat sektöründe bürokratik süreçleri hızlandırarak maliyetleri azaltması ve konut arzını desteklemesi bekleniyor.",
+"impact": "Ruhsat ve izin süreçlerinin hızlanması konut arzını destekleyecek, maliyetleri azaltacak ve vatandaşların konuta erişimini kolaylaştıracak.",
+"importance": 5,
 "from": "AA"
 },
 "https://www.cumhuriyet.com.tr/siyaset/disisleri-nin-kuba-aciklamasi-zayif-bulundu-buyuk-agabeye-seslerini-yukseltemiyorlar-2568907": {
@@ -2865,10 +2858,11 @@
 "from": "AA"
 },
 "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
-"title_tr": "UK Küba'ya Yönelik ABD Saldırılarını Destekleyemez, Diyor Miliband",
-"text": "İngiltere Dışişleri Bakanı Miliband, ülkesinin bu askeri harekâtı uluslararası hukukta haklı çıkaracak kanıtlar görmediğini belirterek ABD'nin Küba'ya yönelik saldırılarına destek veremeyeceklerini açıkladı.",
+"title_tr": "Rusya ve Çin'den ABD'nin Küba'ya saldırılarına kınama",
+"text": "Rusya ve Çin, ABD'nin Küba'ya düzenlediği saldırıları kınarken Putin Küba lideri ile telefon görüşmesinde dayanışma ifade etti ve BM Güvenlik Konseyi acil oturum düzenledi.",
 "facts": [],
 "impact": "",
+"importance": 8,
 "from": null
 },
 "https://www.ekonomim.com/sirketler/balsunun-findik-kabugundan-aktif-karbon-uretecek-hendex-tesisinde-seri-uretim-mart-2027de-baslayacak-haberi-940469": {
@@ -2933,45 +2927,46 @@
 "tries": 3
 },
 "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
-"title_tr": "Rekor gaz fiyatları, AI ve enflasyon: Altı grafikte 2026 ABD ekonomisi",
-"text": "2026 yılı ABD ekonomisinde Orta Doğu'daki savaş, rekor enerji fiyatları, yapay zeka harcamaları kaynaklı büyük hisse satışları ve yüksek enflasyonla çalkantılı geçti. Federal Reserve enflasyonla mücadele için faiz artırırken, yapay zeka yatırımları ve güçlü tüketici harcamaları GSYH büyümesini destekledi.",
+"title_tr": "Rekor Kıran Benzin Fiyatları, Yapay Zeka ve Enflasyon: Altı Grafikte 2026 ABD Ekonomisi",
+"text": "2026 yılı ABD ekonomisi için Orta Doğu'daki savaş, rekor benzin fiyatları, yapay zeka yatırımları ve yüksek enflasyonla çalkantılı geçti. Artan enerji maliyetleri enflasyonu yukarı iterken ABD Federal Reserve yıl içinde iki kez faiz artırdı. S&P 500 rekor kırmasına rağmen yatırımcılar yüksek faizler ve yapay zeka balonu endişeleriyle temkinli seyretti.",
 "facts": [
-"Gas fiyatları ortalaması: $3,37 per gallon",
-"Gas fiyatları zirvesi (Mayıs): $4,48 per gallon",
-"Gas fiyatları sonbahar seviyesi: $4,41 per gallon",
-"California gas fiyatları zirvesi (Ekim): $6,44 per gallon",
-"Enflasyon oranı zirvesi (Mayıs): %4,2",
-"Enflasyon oranı aralığı: %3,4 - %3,7",
-"Core inflation: %3'ün altında",
-"Faiz oranı aralığı: %4 - %4,25"
+"Gas prices (ortalama): $3.37 per gallon",
+"Gas prices (zirve): $4.48 per gallon (Mayıs)",
+"Gas prices (California zirve): $6.44 per gallon (Ekim)",
+"CPI (Enflasyon, üç yılın zirvesi): %4,2 (Mayıs)",
+"CPI (Enflasyon aralığı): %3,4 - %3,7 (yılın geri kalanı)",
+"Core inflation: %3 altında",
+"Interest rates (Fed faiz aralığı): %4 - %4,25",
+"Fed faiz artışları: Eylül ve Aralık aylarında olmak üzere iki kez"
 ],
-"impact": "Yüksek faiz oranları ve enerji maliyetleri yatırımcıları temkinli olmaya iterken, yapay zeka yatırımları ve tüketici harcamaları ekonomide büyümeyi desteklemeye devam etti.",
+"impact": "Yüksek enflasyon, enerji maliyetleri ve Fed'in faiz artışları piyasalarda dalgalanmaya yol açarken yatırımcılar yapay zeka sektörü ve faiz oranlarındaki gelişmeleri yakından takip ediyor.",
+"importance": 9,
 "from": "Guardian"
 },
 "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main": {
-"title_tr": "Wall Street, Megacap Tech Hisselerini Yeniden Zirveye Taşıdı",
-"text": "Wall Street, yatırım, servet yönetimi ve benzeri konularda en iyi analiz ve içgörüleri sunarak Megacap Tech hisselerini yeniden en üst sıraya yerleştirdi.",
+"title_tr": "Wall Street Megacap Tech Hisselerini Yeniden Zirveye Yerleştirdi",
+"text": "Wall Street, megacap tech hisselerini yeniden piyasanın zirvesine taşıdı. Gelişme, yatırım ve varlık yönetimi işine dair önemli analiz ve öngörüler sunuyor.",
 "facts": [],
 "impact": "",
+"importance": 3,
 "from": null
 },
 "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html": {
 "title_tr": "Akaryakıtta ÖTV Artışı Uygulanmayacak",
-"text": "Hazine ve Maliye Bakanlığı, dezenflasyon sürecine katkı sağlamak amacıyla ocak ayı başında yapılması planlanan otomatik akaryakıt ÖTV artışını uygulamamayı değerlendiriyor. Bu adım ile akaryakıtta ÖTV gelirinden vazgeçilecek.",
+"text": "Hazine ve Maliye Bakanlığı, dezenflasyon sürecine katkı sağlamak amacıyla ocak ayı başında yapılması gereken otomatik akaryakıt ÖTV artışını uygulamamayı değerlendirmektedir. Bu adım neticesinde ÖTV gelirinden vazgeçilecektir. Ulaştırma başlığı TÜİK tüketici fiyat endeksi sepetinde yaklaşık yüzde 17 ağırlığa sahiptir.",
 "facts": [
-"Ulaştırma başlığı TÜİK tüketici fiyat endeksi sepeti ağırlığı: yaklaşık yüzde 17",
-"Eşel Mobil sistemi devreye alma tarihi: 4 Mart",
-"Eşel Mobil düzenlemesi ÖTV indirim oranı: yüzde 75",
-"Son akaryakıt ÖTV düzenleme tarihi: 16 Aralık"
+"Ulaştırma başlığının TÜİK TÜFE sepetindeki ağırlığı: Yüzde 17"
 ],
-"impact": "Dezenflasyon sürecine katkı sağlaması amaçlanıyor.",
+"impact": "Dezenflasyon sürecine akaryakıttan destek gelmesi beklenmektedir.",
+"importance": 6,
 "from": "TRT Haber"
 },
 "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-1757818": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zekanın Sınırları Ele Alınmalı",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, yapay zekanın sağladığı kolaylıkların yanı sıra hakikat krizi, etik ve hukuki sorunlar gibi tehlikeleri de beraberinde getirdiğini belirtti. Yapay zekanın sınırlarının tüm yönleriyle ele alınması gerektiğini vurgulayan Erdoğan, TÜBİTAK tarafından geliştirilen Türkçe yapay zeka modeli BİLGE'ye dikkat çekti.",
+"title_tr": "Cumhurbaskani Erdogan: Yapay Zekanin Sinirlari Ele Alinmali",
+"text": "Cumhurbaşkanı Erdoğan, yapay zekanın sağladığı kolaylıkların yanı sıra veri güvenliği, hakikat krizi ve etik riskler barındırdığını vurguladı. Akademik ve toplumsal alanda yapay zekanın sınırlarının ve yasal çerçevesinin belirlenmesi gerektiğine dikkat çekildi.",
 "facts": [],
 "impact": "",
+"importance": 3,
 "from": "NTV"
 },
 "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1": {
@@ -3017,10 +3012,14 @@
 "from": "Hürriyet"
 },
 "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main": {
-"title_tr": "Jeopolitik Riskler Nedeniyle Treasury ve Avrupa Tahvil Getirileri Yükseldi",
-"text": "Orta Doğu'daki yeni saldırılar ve ABD'nin Küba'daki saldırıları jeopolitik endişeleri yeniden canlandırdı. Bu gelişmelerin ardından Treasury yields ve Avrupa tahvil getirileri tırmandı.",
-"facts": [],
-"impact": "Jeopolitik endişeler nedeniyle Treasury ve Avrupa tahvil getirileri yükseldi.",
+"title_tr": "Jeopolitik Endişeler Nedeniyle Treasury ve Avrupa Tahvil Faizleri Yükseldi",
+"text": "Orta Doğu'daki yeni saldırılar ve ABD'nin Küba'ya düzenlediği operasyonlar jeopolitik riskleri yeniden alevlendirdi. Bu gelişmelerin ardından Treasury yield ve Avrupa tahvil faizleri tırmanışa geçti. Artan risk algısı tahvil piyasalarında satış baskısı yarattı.",
+"facts": [
+"Treasury yields: Yükseldi",
+"European bond yields: Yükseldi"
+],
+"impact": "Artan jeopolitik endişeler sonucunda Treasury ve Avrupa tahvil faizleri yükseldi.",
+"importance": 7,
 "from": null
 },
 "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories": {
@@ -3060,59 +3059,63 @@
 "from": "Bloomberg HT"
 },
 "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html": {
-"title_tr": "Körfez Ülkelerinden AB'ye Enerji Tedarik Güvenliği Uyarısı",
-"text": "KİK, AB'nin tek taraflı düzenlemelerinin ekonomik ilişkilere zarar verebileceği konusunda uyarıda bulundu. Körfez ülkeleri, söz konusu düzenlemelerin enerji tedarik maliyetlerini, güvenliğini ve rekabet gücünü olumsuz etkileyebileceğini belirtti.",
+"title_tr": "Korfez Ulkelerinden AB'ye Enerji Tedarik Guvenligi Uyarisi",
+"text": "Körfez İşbirliği Konseyi, Avrupa Birliği'nin tek taraflı çevre ve emisyon düzenlemelerinin ticaret, yatırım ve enerji tedarik güvenliğine zarar verebileceğini bildirdi. Söz konusu tedbirlerin maliyetleri artırarak şirketlerin rekabet gücünü olumsuz etkileyebileceği vurgulandı.",
 "facts": [
-"Etkilenen ülkeler: Katar, Suudi Arabistan, Birleşik Arap Emirlikleri (BAE), Kuveyt, Bahreyn, Umman",
-"Etkilenen kurum: KİK (Körfez İşbirliği Konseyi)",
-"İlgili AB mekanizmaları: Sınırda Karbon Düzenleme Mekanizması, Emisyon Ticaret Sistemi"
+"Etkilenen ülkeler: Katar, Suudi Arabistan, Birleşik Arap Emirlikleri, Kuveyt, Bahreyn, Umman",
+"Etkilenen düzenlemeler: Sınırda Karbon Düzenleme Mekanizması, Emisyon Ticaret Sistemi, metan emisyonu düzenlemeleri"
 ],
-"impact": "AB'nin tek taraflı düzenlemelerinin ticaret, yatırım, tedarik zincirleri, turizm, lojistik ve havacılık sektörlerinde maliyetleri artırabileceği, rekabet koşullarını bozabileceği ve büyük şirketlerin Avrupa pazarından çekilmesine yol açabileceği belirtildi.",
+"impact": "AB'nin tek taraflı karbon ve emisyon düzenlemelerinin Körfez şirketlerinin rekabet gücünü düşürmesi, enerji maliyetlerini artırması ve bazı büyük şirketlerin Avrupa pazarından çekilmesine yol açması bekleniyor.",
+"importance": 5,
 "from": "TRT Haber"
 },
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Türkiye'ye Çok Nitelikli, Çok Şahsiyetli Ufuk ve Vizyon Sahibi Güçlü Bir Nesil Kazandırdık",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada bilim insanlarına ve yürütülen projelere verilen destekleri vurguladı. Ayrıca yapay zekanın kontrolsüz büyümesinin ve dijital mecralardaki enformasyon kirliliğinin dünyayı bir hakikat kriziyle karşı karşıya bıraktığına dikkat çekti.",
+"title_tr": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni Gerçekleşti",
+"text": "Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada yapay zekanın kontrolsüz büyümesine ve yaratabileceği hakikat krizine dikkat çekti. Ayrıca son 24 yılda araştırma-geliştirme faaliyetlerine ve bilim insanlarına sağlanan mali destek rakamlarını paylaştı.",
 "facts": [
-"Son 24 yılda sağlanan destek: Araştırma geliştirme destek programları kapsamında 39 bin 500 projeye toplam 202 milyar lira",
-"Bilim insanlarına kaynak tahsisi: Aynı dönemde yaklaşık 448 bin bilim insanımıza 63 milyar lira",
-"Özel sektör projeleri: 2002'den bugüne özel sektörde yürütülen 30 bin 302 projeye 180 milyar lira"
+"TÜBA ödül sayısı: 38 (Toplam: 1023)",
+"TÜBİTAK ödül sayısı: 19",
+"Bilim insanlarına tahsis edilen kaynak (son 24 yıl): 448 bin bilim insanına 63 milyar lira"
 ],
 "impact": "",
+"importance": 2,
 "from": "TRT Haber"
 },
 "https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html": {
-"title_tr": "Telefon Numarası Taşıma Sayısı Türkiye Nüfusunun 2,5 Katını Geçti",
-"text": "Ulaştırma ve Altyapı Bakanlığı Bilgi Teknolojileri ve İletişim Kurumu verilerine göre Türkiye'de mobil telefon abone sayısı 2026 yılının üçüncü çeyreği itibarıyla 103,8 milyona ulaştı. Toplam numara taşıma sayısı ise 86 milyon 502 bin 286 olan ülke nüfusunun 2,5 katını geride bıraktı.",
+"title_tr": "Türkiye'de Telefon Numarası Taşıma Sayısı Nüfusun 2,5 Katını Aştı",
+"text": "Ulaştırma ve Altyapı Bakanlığı BTK verilerine göre, Türkiye'deki mobil telefon abonesi sayısı 2026 yılının üçüncü çeyreğinde 103,8 milyona ulaştı. Mobil hatlarda toplam numara taşıma işlemi ülke nüfusunun 2,5 katını geçerken, faturalı abonelerin oranındaki artış dikkat çekti.",
 "facts": [
-"Mobil telefon abone sayısı: 103,8 milyon",
-"Mobil gerçek kullanıcı sayısı: 87 milyon 745 bin 254 (Eylül 2026 sonu itibarıyla, M2M hariç)",
-"Mobil yaygınlık oranı (M2M ve 0-9 yaş hariç): %116,9",
+"Mobil telefon abonesi (3. çeyrek): 103,8 milyon",
+"Mobil gerçek kullanıcı (Eylül 2026 sonu): 87 milyon 745 bin 254",
+"Mobil yaygınlık oranı (M2M ve 0-9 yaş hariç): yüzde 116,9",
 "Ön ödemeli mobil genişbant abone sayısı: 11 milyon 413 bin 918",
 "Faturalı mobil genişbant abone sayısı: 67 milyon 197 bin 286",
-"Faturalı abonelerin oranı: %83,2 (son bir yılda %80,5'ten yükseldi)",
-"Toplam numara taşıma sayısı (cep telefonu, geçen yılın sonu itibarıyla): 216 milyon 359 bin 240",
-"2026 yılı mobil numara taşıma işlemleri: Birinci çeyrekte 3 milyon 461 bin 563, ikinci çeyrekte 2 milyon 782 bin 985, üçüncü çeyrekte 2 milyon 280 bin 647"
+"Faturalı abone oranı: yüzde 83,2",
+"Toplam numara taşıma sayısı: 216 milyon 359 bin 240",
+"Türkiye nüfusu: 86 milyon 502 bin 286"
 ],
-"impact": "",
+"impact": "Telekomünikasyon sektöründeki mobil abone dinamiklerini ve operatörler arası geçiş hacmini gösteriyor.",
+"importance": 5,
 "from": "TRT Haber"
 },
 "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor, Dünya Bir Hakikat Krizi ile Karşı Karşıya",
-"text": "Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'ndeki konuşmasında yapay zekanın sağladığı faydaların yanı sıra getirdiği risklere ve hakikat krizine dikkat çekti. Tekno-oligarkların gelecek tasarımlarındaki tehlikelere vurgu yaparak akademik dünyanın bu dönüşüme uyum sağlaması gerektiğini belirtti.",
+"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor ve Hakikat Krizi Yaratıyor",
+"text": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'ndeki konuşmasında yapay zekanın getirdiği risklere ve tekno oligarkların etkisine vurgu yaptı. Konuşmasında ayrıca bilimsel araştırmalara ve Ar-ge projelerine aktarılan geçmiş dönem finansal destek tutarlarını paylaştı.",
 "facts": [
-"Ar-Ge destek programları toplamı: Son 24 yılda 39 bin 500 projeye 202 milyar lira",
-"Bilim insanı kaynak tahsisi: Yaklaşık 448 bin bilim insanına 63 milyar lira",
-"Özel sektör proje desteği: 2002'den bugüne 30 bin 302 projeye 180 milyar lira"
+"TÜBA ödül sayısı: 38 (Toplam: 1023)",
+"TÜBİTAK ödül sayısı: 19",
+"Bilim insanlarına tahsis edilen kaynak (son 24 yıl): 448 bin bilim insanına 63 milyar lira"
 ],
 "impact": "",
+"importance": 2,
 "from": "Hürriyet"
 },
 "https://www.cumhuriyet.com.tr/siyaset/chp-genel-baskanligina-aday-olan-salici-dan-yeni-parti-mesaji-birlesme-icin-niyet-var-2568957": {
-"title_tr": "CHP Genel Başkan Adayı Salıcı'dan 'YENİ Parti' ve Kurultay Mesajı",
-"text": "CHP İstanbul Milletvekili ve genel başkan adayı Oğuz Kaan Salıcı, CHP'nin kurultaya kendi seçilmiş yönetimiyle gitmesi için erken aday olduğunu açıkladı. Muhalefetin toparlanması gerektiğini belirten Salıcı, YENİ Parti ile tabanların ve muhalefetin birleştirilmesi için bir niyet bulunduğunu ifade etti.",
+"title_tr": "CHP Genel Başkan Adayı Salıcı'dan 'Yeni Parti' ve Birleşme Mesajı",
+"text": "CHP İstanbul Milletvekili ve genel başkan adayı Oğuz Kaan Salıcı, partinin kurumsal kimliğini korumak ve kurultayı kendi seçilmiş yönetimiyle gerçekleştirmek için aday olduğunu belirtti. Yazara göre muhalefetin toparlanması gerektiğini vurgulayan Salıcı, tabanların ve muhalefetin birleşmesi için niyet olduğunu ifade etti. Ayrıca Kemal Kılıçdaroğlu'nun yeniden aday olmayacağı kanaatinde olduğunu kaydetti.",
 "facts": [],
 "impact": "",
+"importance": 3,
 "from": "Cumhuriyet"
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440": {
@@ -3124,18 +3127,18 @@
 },
 "https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html": {
 "title_tr": "Küresel Kömür Talebinde Rekor Beklentisi",
-"text": "Uluslararası Enerji Ajansı'nın Kömür 2026 raporuna göre jeopolitik gelişmeler ve yükselen doğal gaz fiyatları kömür talebini artırıyor. Türkiye'de yıl sonunda kömür talebinin gerilemesi beklenirken, küresel talebin uzun yıllar yüksek seviyelerini koruyacağı öngörülüyor.",
+"text": "Uluslararası Enerji Ajansı'nın raporuna göre jeopolitik gelişmeler ve artan doğal gaz fiyatları kömür talebini yüksek tutuyor. Türkiye'de ise hidroelektrik üretiminin artmasıyla kömür talebinin gerilemesi beklenirken, sanayi kaynaklı talep güçlü kalmaya devam ediyor.",
 "facts": [
-"Küresel kömür talebi (2031): 8,64 milyar ton",
-"Küresel kömür üretimi değişimi (2031): %-1,8",
-"Küresel kömür üretimi (2031): yaklaşık 8,76 milyar ton",
-"Türkiye kömür talebi değişimi (yıl sonu): yaklaşık %-7",
-"Türkiye kömür talebi (yıl sonu): 112 milyon ton",
-"Türkiye çelik üretiminde büyüme: %6",
-"Küresel kömür talebi 5 yıllık dönem azalış beklentisi: %2,9",
-"Türkiye'nin 2025 yılı elektrik üretiminde ithal kömür payı: yaklaşık %63"
+"Küresel kömür talebi tahmini (2031): 8,64 milyar ton",
+"Küresel üretim tahmini (2031): Yüzde 1,8 azalışla yaklaşık 8,76 milyar ton",
+"Türkiye kömür talebi beklentisi (yıl sonu): Yüzde 7 düşüşle 112 milyon ton",
+"Türkiye çelik üretim büyümesi: Yüzde 6",
+"Türkiye çimento üretimi büyümesi: Çift haneli",
+"Türkiye'de elektrik üretiminde ithal kömür payı (2025): Yaklaşık yüzde 63",
+"Küresel talepte 5 yıllık öngörülen düşüş: Yüzde 2,9"
 ],
-"impact": "Kömür talebinin rekor seviyede kalması, enerji arz güvenliği ve stratejik planlamalar açısından piyasalarda yakından izlenmektedir.",
+"impact": "Enerji, madencilik, çelik ve çimento sektörlerinin maliyetleri ile arz güvenliği politikalarını etkilemektedir.",
+"importance": 6,
 "from": "TRT Haber"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-parti-den-akp-iktidarina-kuba-sessizligi-elestirisi-en-buyuk-milli-guvenlik-sorunu-2569011": {
@@ -3207,7 +3210,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 4
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3317,9 +3320,10 @@
 },
 "https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048": {
 "title_tr": "Erdoğan, DSP Genel Başkanı Aksakal'la görüştü",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Sarayı'nda DSP Genel Başkanı Önder Aksakal'ı kabul etti. Görüşmenin içeriğine dair resmi bir açıklama yapılmadı.",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, DSP Genel Başkanı Önder Aksakal'ı Cumhurbaşkanlığı Sarayı'nda kabul etti. Görüşmenin içeriğine ilişkin herhangi bir resmi açıklama yapılmadı.",
 "facts": [],
 "impact": "",
+"importance": 1,
 "from": "Cumhuriyet"
 },
 "https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561": {
@@ -3384,19 +3388,20 @@
 "from": "Bloomberg HT"
 },
 "https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530": {
-"title_tr": "Takasbank'ın 2027 Tarifesi Belli Oldu, Hangi Hizmetin Ücreti Ne Kadar?",
-"text": "Adalet Bakanlığı tarafından hazırlanan 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi Resmi Gazete'de yayımlanarak arabuluculuk hizmet bedelleri belirlendi. Yeni tarife 1 Ocak 2027 tarihinde yürürlüğe girecektir.",
+"title_tr": "Takasbank'ın 2027 tarifesi belli oldu, hangi hizmetin ücreti ne kadar?",
+"text": "Resmi Gazete'de yayımlanan 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ile arabuluculuk hizmetlerinin saatlik ve oran bazlı ücretleri yeniden belirlendi. Yeni tarife 1 Ocak 2027 tarihinde yürürlüğe girecek.",
 "facts": [
-"Konusu para olmayan uyuşmazlıklar ilk 2 saat: 6 bin lira",
-"Konusu para olmayan uyuşmazlıklar sonraki her saat: 2 bin lira",
-"Ek taraf başına eklenecek tutar: 300 lira",
-"Parasal uyuşmazlıklar ilk 800 bin lira için oran: %7",
-"Parasal uyuşmazlıklar sonra gelen 800 bin lira için oran: %6,5",
-"Parasal uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için oran: %5,5",
-"Parasal uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için oran: %4,5",
-"Parasal uyuşmazlıklar sonra gelen 2 milyon 400 bin lira için oran: %3,5"
+"Para olmayan uyuşmazlıklar ilk 2 saat: 6 bin lira",
+"Para olmayan uyuşmazlıklar sonraki her saat: 2 bin lira",
+"Para olmayan uyuşmazlıklar ek taraf başı eklenecek tutar: 300 lira",
+"Para olan uyuşmazlıklar ilk 800 bin lira için: yüzde 7",
+"Para olan uyuşmazlıklar sonra gelen 800 bin lira için: yüzde 6,5",
+"Para olan uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için: yüzde 5,5",
+"Para olan uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için: yüzde 4,5",
+"Para olan uyuşmazlıklar sonra gelen 2 milyon 400 bin lira için: yüzde 3,5"
 ],
 "impact": "",
+"importance": 2,
 "from": "TRT Haber"
 },
 "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories": {
@@ -3410,17 +3415,19 @@
 },
 "https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-haberi-852557": {
 "title_tr": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
-"text": "Altın piyasasında standart altının kilogram fiyatı önceki kapanışa göre yüzde 0,13 azalarak 6 milyon 12 bin liraya geriledi. KMKTP'de toplam işlem hacmi 8 milyar 200 milyon 862 bin 623,42 lira olarak gerçekleşti.",
+"text": "Standart altının kilogram fiyatı önceki kapanışa göre yüzde 0,13 azalarak 6 milyon 12 bin lira oldu. Piyasada toplam işlem hacmi 8 milyar 200 milyon 862 bin 623,42 lira olarak gerçekleşti.",
 "facts": [
-"Standart altının kilogram fiyatı (Önceki Kapanış): 6.020.000,00 TL",
-"Standart altının kilogram fiyatı (En Düşük): 6.005.000,00 TL",
-"Standart altının kilogram fiyatı (En Yüksek): 6.060.000,00 TL",
-"Standart altının kilogram fiyatı (Kapanış): 6.012.000,00 TL",
-"Standart altının kilogram fiyatı (Ağırlıklı Ortalama): 6.041.936,24 TL",
-"KMKTP Toplam İşlem Hacmi (TL): 8.200.862.623,42 TL",
-"KMKTP Toplam İşlem Miktarı (Kg): 1362,16 kg"
+"Önceki Kapanış TL/Kg: 6.020.000,00",
+"Önceki Kapanış Dolar/Ons: 3.640,00",
+"En Düşük TL/Kg: 6.005.000,00",
+"En Düşük Dolar/Ons: 3.559,00",
+"En Yüksek TL/Kg: 6.060.000,00",
+"En Yüksek Dolar/Ons: 3.653,00",
+"Kapanış TL/Kg: 6.012.000,00",
+"Kapanış Dolar/Ons: 3.610,00"
 ],
-"impact": "Altın fiyatlarındaki hafif gerileme ve işlem hacmi verileri piyasada işlem yapan kurumların hareketliliğini yansıttı.",
+"impact": "",
+"importance": 5,
 "from": "TRT Haber"
 },
 "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html": {
@@ -3445,13 +3452,14 @@
 "from": "CNBC"
 },
 "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1": {
-"title_tr": "Wall Street bankaları fee bonanza ile IPO işlem zayıflığını unutturdu",
-"text": "Yatırım bankalarının halka arz gelirleri önceki yıla göre yüzde 55 oranında artış kaydetti. Bu artış IPO işlemlerindeki zayıflığın etkisini telafi etti.",
+"title_tr": "Wall Street bankaları halka arz ticaretindeki zayıflığı komisyon rallisi ile atlattı",
+"text": "Wall Street bankaları, halka arz gelirlerindeki artış sayesinde zorlukları geride bıraktı. Yatırım bankalarının halka arzlardan elde ettiği gelirler geçen yıla göre yüzde 55 artarak 3,7 milyar dolara ulaştı.",
 "facts": [
-"Yatırım bankalarının halka arz gelir artışı: Yüzde 55",
+"Yatırım bankalarının halka arz gelirleri artışı: %55",
 "Yatırım bankalarının halka arz gelirleri: 3,7 milyar dolar"
 ],
-"impact": "Artan halka arz gelirleri bankaların finansal performansını destekledi.",
+"impact": "",
+"importance": 5,
 "from": null
 },
 "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830": {
@@ -3486,14 +3494,16 @@
 "from": "TRT Haber"
 },
 "https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758": {
-"title_tr": "Türk Yatırım Fonu'ndan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
-"text": "Türk Yatırım Fonu, Özbekistan'daki bir bankaya sağlanan 50 milyon dolarlık sendikasyon finansmanına 10 milyon dolar ile katıldı. Bu kaynak, üye devletler arasında ticaret ve yatırımlara öncülük eden KOBİ'lerin orta vadeli sermaye ihtiyaçlarını karşılamayı amaçlıyor.",
+"title_tr": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere Yönelik 10 Milyon Dolarlık Finansman",
+"text": "Türk Yatırım Fonu, Özbekistan'da bir bankaya sağlanan 50 milyon dolarlık sendikasyon finansmanı paketine 10 milyon dolarla katıldı. OPEC Fonu'nun da 40 milyon dolarla destek verdiği bu eş finansman yapısı, üye devletler arasındaki KOBİ'lerin orta vadeli finansman ihtiyaçlarını karşılamayı ve sınır ötesi ticareti hızlandırmayı amaçlıyor.",
 "facts": [
 "TYF finansman tutarı: 10 milyon dolar",
 "Toplam sendikasyon paketi: 50 milyon dolar",
-"OPEC Fonu katkısı: 40 milyon dolar"
+"OPEC Fonu katkısı: 40 milyon dolar",
+"Hedef kitle: Özbekistan'daki mikro, küçük ve orta ölçekli işletmeler (KOBİ)"
 ],
-"impact": "",
+"impact": "Özbekistan'daki KOBİ'lerin finansmana erişimi artacak ve Türk dünyası genelinde ekonomik entegrasyon ile sınır ötesi ticaret desteklenecek.",
+"importance": 5,
 "from": "AA"
 },
 "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790": {
@@ -3545,51 +3555,55 @@
 },
 "https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
 "title_tr": "Borsa günü yükselişle kapattı",
-"text": "BIST 100 endeksi önceki kapanışa göre artış kaydederken, işlem hacmi da önemli bir seviyeye ulaştı. ABD-Küba geriliminin kontrol edilebilir kalabileceği beklentisi jeopolitik risk algısını hafifletti.",
+"text": "BIST 100 endeksi önceki kapanışa göre artış kaydederken, işlem hacmi 12 Kasım'dan bu yana en yüksek seviyesine ulaştı. Bankacılık ve holding endeksleri önderliğinde turizm sektörü en çok kazandıran sektör oldu.",
 "facts": [
-"BIST 100 artış: 432,58 puan",
-"İşlem hacmi: 138,3 milyar lira",
+"BIST 100 değişim: 432,58 puan artış",
+"Toplam işlem hacmi: 138,3 milyar lira",
 "Bankacılık endeksi değişim: %2,84",
 "Holding endeksi değişim: %2,87",
-"Turizm endeksi değişim: %5,66",
-"Menkul kıymet yatırım ortaklığı endeksi değişim: %-0,13",
+"Turizm sektörü değişim: %5,66",
+"Menkul kıymet yatırım ortaklığı değişim: %-0,13",
 "BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
 "BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
 ],
-"impact": "",
+"impact": "Borsa İstanbul'da artan işlem hacmi ve pozitif getiri piyasa genelinde moral sağladı.",
+"importance": 5,
 "from": "AA"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi-43431095": {
-"title_tr": "Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi",
-"text": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüşerek güvenlik ve organize suçlarla mücadele konularını değerlendirdi. Görüşme sonrasında çeşitli iş birliği belgeleri imzalandı.",
+"title_tr": "Bakan Çiftçi, Katarlı Mevkidaşı ile Bir Araya Geldi",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile bir araya gelerek güvenlik alanındaki çalışmaları ve ortak adımları değerlendirdi. Görüşmede '2027-2028 Ortak Eylem Planı' ve 'Karşılıklı İş Birliği Faaliyetleri Yol Haritası' imzalandı.",
 "facts": [],
 "impact": "",
+"importance": 1,
 "from": "Hürriyet"
 },
 "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1": {
-"title_tr": "Milyarder trader Chris Rokos bu yıl 132 milyon sterlin kazandı",
-"text": "Hedge fund yöneticisi Chris Rokos'un bu yılki ödemesi, firmasının genel kâr havuzunun daralması nedeniyle geçen yıla göre azaldı.",
+"title_tr": "Milyarder Trader Chris Rokos Bu Yıl 132 Milyon Sterlin Kazandı",
+"text": "Milyarder trader Chris Rokos, bu yıl kendisine 132 milyon sterlin ödeme yaptı. Hedge fund yöneticisinin ödemesi, firmanın ortaklarına dağıtılabilir toplam kâr havuzunun daralması nedeniyle önceki yıla kıyasla yüzde 72 düştü.",
 "facts": [
-"Chris Rokos ödeme: £132mn",
-"Ödeme değişim: %-72"
+"Ödeme: £132mn",
+"Payout düşüşü: %72"
 ],
 "impact": "",
+"importance": 3,
 "from": null
 },
 "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171": {
-"title_tr": "Piyasa özeti: 29 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
-"text": "BIST 100 endeksi günü yükselişle tamamlarken, serbest piyasada döviz kurları sınırlı artış kaydetti. Altın fiyatlarında ise düşüş görüldü.",
+"title_tr": "Piyasa Özeti: 29 Aralik 2026 Borsa, Döviz, Altın ve Kripto Piyasalarındaki Son Durum",
+"text": "BIST 100 endeksi günü yükselişle tamamlarken, döviz kurlarinda sınırlı artis görüldü. Altin ve brent petrol fiyatlarinda gerileme yaşanırken kripto para piyasalarinda dusus izlendi.",
 "facts": [
-"BIST 100 kapanış: 11.475,92 puan",
-"BIST 100 değişim: %3,92",
-"BIST 100 en yüksek: 11.475,92 puan",
-"BIST 100 en düşük: 11.070,16 puan",
-"ASELS işlem hacmi: 21.449.120.006 TL",
-"ZRGYO işlem hacmi: 15.112.568.823 TL",
-"ISCTR işlem hacmi: 14.705.913.949 TL",
-"Dolar/TL saat 18:30: 51.68 TL"
+"BIST 100: 11.475,92 puandan kapandi (%3,92 artis)",
+"BIST 100 en yüksek: 11.475,92",
+"BIST 100 en düşük: 11.070,16",
+"Dolar/TL: 51.68 TL (%0,05 artis)",
+"Euro/TL: 55.21 TL (%0,08 artis)",
+"Ons altin: 3,561 dolar (%-0,91 degisim)",
+"Gram altin: 5.940,94 TL (%-0,45 dusus)",
+"Çeyrek altin alis: 9.504,34 TL"
 ],
-"impact": "",
+"impact": "Borsa İstanbul'da teknoloji, turizm ve insaat sektorleri yükselirken ulastirma, spor ve sigorta sektorleri dusus yasadi.",
+"importance": 5,
 "from": "Bloomberg HT"
 },
 "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": {
@@ -3672,92 +3686,99 @@
 "from": "Hürriyet"
 },
 "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
-"title_tr": "Alphabet'in yapay zeka açığı sonrasında siber güvenlik hisseleri yükseldi",
-"text": "Alphabet'in yapay zeka açığı haberinin ardından siber güvenlik hisseleri değer kazandı. Investing Club, Anthropic ve SpaceX yatırımlarına yönelik sonraki hamlelerini değerlendiriyor.",
+"title_tr": "Alphabet'in Yapay Zeka İhlali Sonrası Siber Güvenlik Hisseleri Yükseldi",
+"text": "Alphabet'in yapay zeka alanındaki veri ihlali haberinin ardından siber güvenlik hisseleri değer kazandı. Investing Club her hafta içi doğu saatine göre 10:20'de sabah toplantısı gerçekleştiriyor.",
 "facts": [],
-"impact": "Alphabet'in yapay zeka açığı sonrasında cyber stocks yukarı yönlü hareket etti.",
+"impact": "Cyber stocks are up on Alphabet's AI breach",
+"importance": 4,
 "from": null
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
-"title_tr": "YENİ Partili Yücel'den 'doğalgazda kademeli tarife' tepkisi",
-"text": "YENİ Parti İzmir Milletvekili Deniz Yücel, doğalgaz kademeli tarife uygulamasının tüketicilere aşırı fatura yükü getirdiğini belirterek Enerji ve Bakanı Alparslan Bayraktar'ın yanıtlaması istemiyle soru önergesi verdi. Sınırların 1 metreküp aşılmasıyla faturanın tamamının üst kademeden hesaplanmasının haksızlık yarattığını vurguladı.",
+"title_tr": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi",
+"text": "Dogalgazda kademeli tarife uygulamasinin faturalari katladigini belirten muhalefet milletvekili, Enerji ve Tabii Kaynaklar Bakanligi'na sorular yöneltti. Sinir asimlarinda uygulanan fiyat farklarinin vatandasa yuk olusturdugu ifade edildi.",
 "facts": [
-"Ankara Kademe-1 doğalgaz fiyatı: 17 TL (metreküp)",
-"Ankara Kademe-2 doğalgaz fiyatı: 27 TL (metreküp)"
+"Ankara Kademe-1 dogalgaz fiyatı: 17 TL / metreküp",
+"Ankara Kademe-2 dogalgaz fiyatı: 27 TL / metreküp"
 ],
-"impact": "",
+"impact": "Artan dogalgaz faturalari dar gelirli hanelerin butcesi uzerinde baskı yaratiyor.",
+"importance": 3,
 "from": "Cumhuriyet"
 },
 "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183": {
 "title_tr": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
-"text": "Japon üretici Nissan, geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bin 617 aracı geri çağırıyor. Söz konusu hata kaza riskini artırırken, yetkili bayiler AV Kontrol Ünitesi yazılımını ücretsiz güncelleyecek.",
+"text": "Japon otomobil üreticisi Nissan, geri görüş kamerasındaki yazılım sorunu nedeniyle ABD'de 196 bin 617 aracını geri çağırıyor. Yaşanan bu hata kaza riskini artırırken, yetkili bayiler AV Kontrol Ünitesi yazılımını ücretsiz güncelleyecek.",
 "facts": [
-"Etkilenen modeller: 2026 model Kicks ve Sentra"
+"Etkilenen modeller: 2026 model bazı Kicks ve Sentra araçları"
 ],
 "impact": "",
+"importance": 4,
 "from": "Bloomberg HT"
 },
 "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "11 Yaşındaki Çocuk Moğolistan'ın En Yüksek Rütbeli Budist Lideri Oldu",
-"text": "ABD'de doğan 11 yaşındaki bir çocuk, Moğolistan'ın başkentindeki bir manastırda düzenlenen törenle Jebtsundamba Khutuktu'nun 10. reenkarnasyonu olarak tahta çıktı. Dalai Lama tarafından tanınan bu çocuk, Tibet'i yöneten Çin'in tepkisini çekerken, Pekin yönetimi Moğolistan'ı dış müdahalelere karşı uyardı.",
+"title_tr": "11 Yaşındaki ABD Doğumlu Çocuk Moğolistan'ın En Yüksek Rütbeli Budist Lideri Oldu",
+"text": "Moğolistan'da ABD doğumlu 11 yaşındaki bir çocuk, Dalai Lama tarafından tanınmasının ardından ülkenin en yüksek rütbeli Budist lideri olarak tahta çıktı. Bu gelişme, Dalai Lama'yı ayrılıkçı olarak gören Çin'in tepkisine ve Moğolistan'a dış müdahalelere karşı uyarıda bulunmasına yol açtı.",
 "facts": [
-"Çocuk, Mayıs 2015 doğumlu ve A. Altannar olarak tanımlanıyor.",
-"Dalai Lama çocuğu 2023 yılında kamuoyuna açık şekilde tanıdı, ilk tanıma ise 2016'da Moğolistan ziyareti sırasında gerçekleşti.",
-"Tören, Qing hanedanlığından bağımsızlığın 115. yılı kutlamalarıyla eş zamanlı yapıldı."
+"Liderin unvanı: 10. Jebtsundamba Khutuktu (Bogd)",
+"Liderin yaşı: 11 (Mayıs 2015 doğumlu)",
+"Moğolistan nüfusunun Qing hanedanından bağımsızlığı: 115 yıl"
 ],
-"impact": "Çin'in Moğolistan'a yönelik dış politika baskılarını artırması ve geçmişte olduğu gibi ticari rotalarda kısıtlamalara gitme riski bulunuyor.",
+"impact": "",
+"importance": 5,
 "from": "BBC"
 },
 "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Hawaii Volkanı 2024'ten Bu Yana 59. Püskürmesiyle Rekor Kırdı",
-"text": "Hawaii'nin Big Island bölgesindeki Kilauea yanardağı, 28 Aralık'taki 59. püskürme epizodunda havaya 198m yüksekliğinde lav fıskiyeleri fırlattı. US Geological Survey verilerine göre erüpsiyon, tepe lav çıkış hızı bakımından yeni bir rekor kırdı.",
+"title_tr": "Hawaii Volkanı 2024'ten Beri 59. Patlamasıyla Rekor Kırdı",
+"text": "Hawaii'deki Kilauea Yanardağı, 28 Aralık'taki 59. patlama epizodunda lav fıskiyeleriyle zirve lav çıkış hızı rekorunu kırdı. ABD Jeolojik Araştırmalar Kurumu saniyede yaklaşık 1.600 metreküp oran kaydetti. Bilim insanları patlama serisinin ne kadar süreceğini henüz bilmemektedir.",
 "facts": [
 "Tarih: 28 Aralık",
 "Lav fıskiyesi yüksekliği: 198m (650ft)",
-"Peak lava effusion rate: Saniyede yaklaşık 1.600 metreküp",
-"Sürekli lav fıskiyelemesi yerel saatle 06:15'te başladı ve iki saat sürdü"
+"Zirve lav çıkış hızı: Saniyede yaklaşık 1.600 metreküp"
 ],
 "impact": "",
+"importance": 1,
 "from": "BBC"
 },
 "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Finlandiya Devlet Başkanı, Putin'in Düşürülen Rus Füzesi İçin Özür Dilediğini Açıkladı",
-"text": "Finlandiya Devlet Başkanı Alexander Stubb, Rusya Devlet Başkanı Vladimir Putin'in geçen hafta Finlandiya hava sahasına giren ve düşürülen cruise missile için bir arıza olduğunu belirterek özür dilediğini açıkladı. Stubb, bu tür bir özür dilenmesinin Rusya için oldukça nadir olduğunu belirtti.",
+"title_tr": "Finlandiya Cumhurbaşkanı, Putin'in Düşürülen Rus Füzesi İçin Özür Dilediğini Açıkladı",
+"text": "Finlandiya Cumhurbaşkanı Alexander Stubb, Rus mevkidaşı Vladimir Putin'in geçen hafta Finlandiya hava sahasına giren ve düşürülen Rus seyir füzesi için bir arıza olduğunu belirterek özür dilediğini açıkladı. Putin, olayla ilgili kapsamlı bir soruşturma başlatılacağını garanti etti.",
 "facts": [
 "Olay tarihi: 23 Aralık",
-"Düşürülen nesne: Rus Kh-101 cruise missile olduğu düşünülen bir cisim",
-"Görüşme şekli: Doğrudan ve profesyonel telefon görüşmesi"
+"Füze tipi: Kh-101 cruise missile"
 ],
 "impact": "",
+"importance": 4,
 "from": "BBC"
 },
 "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978": {
-"title_tr": "ABD'de Önde Gelen Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak",
-"text": "Temsilciler Meclisi Enerji ve Ticaret Komitesi, ABD'nin önde gelen yapay zeka şirketlerinin yöneticilerini dinlemek üzere 9 Şubat 2027'de bir oturum düzenleyeceğini açıkladı. Komite başkanı Frank Pallone, Amerikan halkının yapay zeka için kurallar talep ettiğini ve güçlü güvenlik önlemleri getirmeye hazır olduklarını belirtti.",
+"title_tr": "ABD'de Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak",
+"text": "Temsilciler Meclisi Enerji ve Ticaret Komitesi, önde gelen yapay zeka şirketlerinin yöneticilerinin katılımıyla bir oturum düzenleyecek. 9 Şubat 2027'de gerçekleştirilecek toplantıda, yapay zeka sektörü için düzenleyici kurallar ve güvenlik önlemleri ele alınacak.",
 "facts": [
-"Oturum tarihi: 9 Şubat 2027",
-"Katılacak isimler: Anthropic CEO'su Dario Amodei, Google ve Alphabet CEO'su Sundar Pichai, Meta CEO'su Mark Zuckerberg, OpenAI CEO'su Sam Altman, SpaceX CEO'su Elon Musk",
-"Düzenleyen kurum: Temsilciler Meclisi Enerji ve Ticaret Komitesi"
+"Tarih: 9 Şubat 2027",
+"Katılımcılar: Anthropic CEO'su Dario Amodei, Google ve Alphabet CEO'su Sundar Pichai, Meta CEO'su Mark Zuckerberg, OpenAI CEO'su Sam Altman, SpaceX CEO'su Elon Musk",
+"Düzenleyici kurum: Temsilciler Meclisi Enerji ve Ticaret Komitesi"
 ],
-"impact": "Kongre'nin yapay zeka sektörüne yönelik olası düzenleyici kurallar ve yasal güvenlik önlemleri getirme süreci piyasada takip ediliyor.",
+"impact": "Yapay zeka sektöründe faaliyet gösteren büyük teknoloji şirketlerinin hisseleri üzerinde olası regülasyon baskısı yaratabilir.",
+"importance": 6,
 "from": "AA"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti-43431151": {
-"title_tr": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını ziyaret etti",
-"text": "Milli Eğitim Bakanı Yusuf Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığı'nı ziyaret ederek yürütülen eğitim faaliyetleri ve ortak projeleri değerlendirdi. Ziyaret sırasında kütüphanenin salonları gezinilerek kaynaklar hakkında bilgi alındı.",
+"title_tr": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını Ziyaret Etti",
+"text": "Milli Eğitim Bakanı Yusuf Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığı'nı ziyaret ederek yürütülen eğitim faaliyetleri ve kültür mirasının aktarılması çalışmalarını değerlendirdi. Görüşmede bakanlık ile başkanlık arasında geliştirilebilecek işbirlikleri ve ortak projeler ele alındı.",
 "facts": [],
 "impact": "",
+"importance": 1,
 "from": "Hürriyet"
 },
 "https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548": {
-"title_tr": "55 yıllık sanayi şirketi için konkordato kararı",
-"text": "Otomotivden beyaz eşyaya kadar birçok sektöre üretim yapan Normsan Basınçlı Döküm hakkında konkordato davasında bir yıl kesin mühlet kararı verildi.",
+"title_tr": "55 Yıllık Sanayi Şirketi Normsan Basınçlı Döküm İçin Konkordato Kararı",
+"text": "Otomotiv ve beyaz eşya sektörlerine üretim yapan köklü sanayi şirketi Normsan Basınçlı Döküm hakkında bir yıl kesin mühlet kararı verildi. Bu gelişme, şirketin finansal sıkıntılarla karşı karşıya olduğunu ve tedarik zincirini etkileyebileceğini gösteriyor.",
 "facts": [
 "Şirket: Normsan Basınçlı Döküm",
-"Karar: Bir yıl kesin mühlet",
-"Süreç: Konkordato davası"
+"Karar: 1 yıl kesin mühlet",
+"Faaliyet alanları: Otomotiv ve beyaz eşya üretimi"
 ],
-"impact": "",
+"impact": "Şirketin faaliyet gösterdiği otomotiv ve beyaz eşya sektörlerindeki tedarik zincirini olumsuz etkileyebilir.",
+"importance": 5,
 "from": null
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
@@ -3774,33 +3795,38 @@
 "from": "TRT Haber"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-gunaydin-dan-muradiye-cagrisi-esnafin-borclari-ertelensin-2569081": {
-"title_tr": "YENİ Partili Günaydın'dan Muradiye çağrısı: Esnafın borçları ertelensin",
-"text": "YENİ Grup Başkanvekili Gökhan Günaydın, Van'ın Muradiye ilçesindeki deprem sonrası barınma, hasar tespiti ve koordinasyon sorunlarına dikkat çekti. Günaydın, ilçe nüfusu için konteynerlerin yetersiz kaldığını belirterek elektrik, kredi ve kredi kartı borçlarının ertelenmesi çağrısında bulundu.",
+"title_tr": "YENİ Partili Günaydın'dan Muradiye'de Borçların Ertelenmesi Çağrısı",
+"text": "YENİ Parti Grup Başkanvekili Gökhan Günaydın, depremden etkilenen Van'ın Muradiye ilçesini ziyaret ederek barınma sorununa ve koordinasyon eksikliklerine dikkat çekti. Bölgede esnaf kredileri ve elektrik faturalarının gelmeye devam ettiğini belirterek ödemelerin acilen ertelenmesi gerektiğini ifade etti.",
 "facts": [
-"Hasar tespiti resmi veriler: Yaklaşık 600 bina orta, 1.400 bina ağır hasarlı",
-"İlçe nüfusu: Yaklaşık 35 bin",
-"Planlanan konteyner: 1.200 adet (700'ü ulaştı)"
+"Van Muradiye nüfusu: 35 bin",
+"Orta hasarlı bina sayısı: 600",
+"Ağır hasarlı bina sayısı: 1.400",
+"Planlanan konteyner sayısı: 1.200",
+"Ulaşan konteyner sayısı: 700"
 ],
 "impact": "",
+"importance": 5,
 "from": "Cumhuriyet"
 },
 "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1": {
-"title_tr": "Yapay zeka odaklı büyük anlaşmalar küresel M&A hacmini 5 trilyon doların üzerine taşıdı",
-"text": "Yapay zeka yeteneklerini artırma çabaları, küresel M&A faaliyetlerinin tarihin en yüksek ikinci yılına ulaşmasını sağladı. Bu büyük anlaşmalar toplam hacmi 5 trilyon doların üzerine çıkardı.",
+"title_tr": "Yapay Zeka Odaklı Büyük Anlaşmalar Küresel M&A Hacmini 5 Trilyon Doların Üzerine Taşıdı",
+"text": "Yapay zeka yeteneklerini artırma çabaları, küresel birleşme ve satın alma (M&A) işlemlerini tarihin en yüksek ikinci yılına taşıyarak 5 trilyon doların üzerine çıkmasını sağladı.",
 "facts": [
 "Küresel M&A hacmi: 5 trilyon doların üzerinde"
 ],
-"impact": "",
+"impact": "Yapay zeka odaklı megadeals, küresel M&A hacmini rekor seviyeye yakın bir noktaya taşıdı.",
+"importance": 6,
 "from": null
 },
 "https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937": {
-"title_tr": "Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor",
-"text": "ABD Ulusal Kara Yolu Trafik Güvenliği İdaresi, yazılım hatası nedeniyle geri görüş kamerasının bozulabileceğini ve kaza riskini artırabileceğini açıkladı. Nissan, 2026 model bazı Kicks ve Sentra araçlarını geri çağırarak bayiler aracılığıyla ücretsiz yazılım güncellemesi yapacak.",
+"title_tr": "Nissan Yazılım Hatası Nedeniyle ABD'de 196 Binden Fazla Aracı Geri Çağırıyor",
+"text": "ABD Ulusal Kara Yolu Trafik Güvenliği İdaresi, Nissan'ın geri görüş kamerasındaki yazılım hatası nedeniyle 196 binden fazla aracı geri çağırdığını açıkladı. Yetkili bayiler AV Kontrol Ünitesi yazılımını ücretsiz olarak güncelleyecek.",
 "facts": [
-"Geri çağrılan araç sayısı: 196 bini aşkın",
-"Etkilenen modeller: 2026 model bazı Kicks ve Sentra araçları"
+"Geri çağrılan araç modeli: 2026 model bazı Kicks ve Sentra araçları",
+"Geri çağrılan araç sayısı: 196 bini aşkın"
 ],
 "impact": "",
+"importance": 3,
 "from": "AA"
 },
 "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": {
@@ -3820,20 +3846,224 @@
 "from": "CNBC"
 },
 "https://www.ekonomim.com/ekonomi/turk-sirketlerinin-siparisleri-milyar-dolari-asti-abd-iki-urune-8-milyar-dolar-harciyor-haberi-940541": {
-"title_tr": "Türk şirketlerinin siparişleri milyar doları aştı: ABD iki ürüne 8 milyar dolar harcıyor",
-"text": "ABD'nin yapay zeka yatırımları Türk sanayicileri için yeni ihracat fırsatları yaratıyor. İki ürün grubundaki 8 milyar doları aşan ithalat pazarı ve Türk şirketlerinin aldığı milyar dolarlık siparişler önemli bir büyüme potansiyeli sunuyor.",
+"title_tr": "Türk Şirketlerinin Siparişleri Milyar Doları Aştı: ABD İki Ürüne 8 Milyar Dolar Harcıyor!",
+"text": "ABD'nin yapay zekâ yatırımları Türk sanayicilerine yeni ihracat fırsatları sunuyor. İki ürün grubunda 8 milyar doları aşan ithalat pazarı dikkat çekerken Türk şirketlerinin ABD'den aldığı milyar dolarlık siparişler büyüme potansiyelini gösteriyor.",
 "facts": [
-"ABD'nin iki ürüne harcaması: 8 milyar dolar",
-"Türk şirketlerinin siparişleri: 1 milyar doları aştı"
+"ABD ithalat pazarı: 8 milyar dolar (iki ürün grubunda)",
+"Türk şirketlerinin siparişleri: Milyar doları aştı"
 ],
-"impact": "",
+"impact": "Türk sanayicileri ve ilgili şirketler için ihracat ve büyüme potansiyeli yaratmaktadır.",
+"importance": 5,
 "from": null
 },
 "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
-"title_tr": "Görüş: Kredi Kartı Faiz Oranlarına Üst Sınır Getirilmeli mi?",
-"text": "Yazara göre okurlar, hükümet tarafından dayatılan bir üst sınırın tüketici borçlarına çözüm olup olmadığını tartışıyor. Bu tartışma, artan tüketici borçlarına karşı olası devlet müdahalelerinin etkinliğini ve doğurabileceği sonuçları ele alıyor.",
+"title_tr": "Kredi Karti Faiz Oranlarina Sinir Getirilmeli mi?",
+"text": "Yazara göre, tüketici borçlarına karşı devlet müdahalesiyle bir tavan fiyat getirilip getirilmemesi okuyucular arasında tartışılıyor. Metinde kesin bir veri veya öngörü yer almıyor.",
 "facts": [],
 "impact": "",
+"importance": 0,
 "from": null
+},
+"https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories": {
+"title_tr": "Aptiv Hisseleri S&P 500 Endeksinden Çıkarıldı",
+"text": "Aptiv'in bu yılki hisse satış dalgası, şirketin S&P 500 endeksinden çıkarılarak S&P SmallCap 600 endeksine düşmesine yol açtı. Yaşanan bu gelişme yatırımcılar için olumsuz bir haber olarak değerlendiriliyor.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"from": null
+},
+"https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html": {
+"title_tr": "Tahmin Piyasalarında Uzmanların Kaçınılmasını Önerdiği 4 Bahis Türü",
+"text": "Tahmin piyasalarındaki işlem hacmi ve katılımcı sayısı hızla artarken, uzmanlar içeriden öğrenenlerin avantajı bulunan, kuralları belirsiz olan, düşük işlem hacmine sahip ve çoklu kombine bahis türlerinden kaçınılması gerektiğini belirtiyor. Kumarın güvenilir bir para kazanma yöntemi olmadığı ve eğlence amaçlı değerlendirilmesi gerektiği vurgulanıyor.",
+"facts": [
+"Eylül 2026: Federal olarak düzenlenen tahmin piyasalarında 1 milyondan fazla event contracts mevcut",
+"Aralık verisi: Benzersiz trader sayısı yaklaşık on kat artarak 6,8 milyona ulaştı",
+"Yılın işlem hacmi: Spor bahisleri ve parlay kombinasyonları toplam trading volume yaklaşık %86'sını oluşturdu"
+],
+"impact": "",
+"importance": 2,
+"from": "CNBC"
+},
+"https://www.sozcu.com.tr/bakan-kurum-dan-yarisi-bizden-paylasimi-p394726": {
+"title_tr": "Bakan Kurum’dan Yarısı Bizden Kampanyası Paylaşımı",
+"text": "İstanbul'da kentsel dönüşüm kapsamında yürütülen Yarısı Bizden Kampanyası ile Bahçelievler'de 3 bloktan oluşan 72 bağımsız bölüm tamamlanarak hak sahiplerine teslim edildi. Vatandaşlar sağlanan hibe, kredi ve taşınma desteğiyle deprem riskine karşı güvenle evlerini dönüştürdüklerini belirtiyor.",
+"facts": [
+"Hibe desteği: 875 bin TL",
+"Kredi desteği: 875 bin TL",
+"Taşınma desteği: 125 bin TL",
+"Tamamlanan proje: Bahçelievler ilçesi Kocasinan Merkez Mahallesi, 3 blok, 72 bağımsız bölüm",
+"Teslim süresi: 18 ay"
+],
+"impact": "",
+"importance": 5,
+"from": "Sözcü"
+},
+"https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-vanda-deprem-konutlari-2027-eylulde-teslim-edilecek-1757846": {
+"title_tr": "İçişleri Bakanı Çiftçi: Van'da Deprem Konutları 2027 Eylül'de Teslim Edilecek",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından kalıcı konutların 2027 eylül ayından itibaren teslim edileceğini açıkladı. Bölgeye toplam 190 milyon lira kaynak aktarıldığını belirten Çiftçi, afet yönetiminde risk odaklı bütüncül bir yaklaşım izlendiğini ifade etti.",
+"facts": [
+"Van Muradiye depremleri: 20 ve 21 Aralık'ta meydana geldi",
+"Hasarlı bağımsız bölüm: 669 konut ve 667 ahır olmak üzere toplam 1336 adet orta ve üzeri derecede hasarlı",
+"Kalıcı konut teslim hedefi: 2027 yılının eylül ayı",
+"Aktarılan kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 50 milyon, Aile ve Sosyal Hizmetler Bakanlığınca 40 milyon, İçişleri Bakanlığınca AFAD aracılığıyla 100 milyon olmak üzere toplam 190 milyon lira",
+"Gazze yardımları: 7 Ekim 2023'ten bugüne 14 uçak ve 22 gemiyle 114 bin tonu aşkın insani yardım malzemesi ulaştırıldı"
+],
+"impact": "",
+"importance": 6,
+"from": "NTV"
+},
+"https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591": {
+"title_tr": "Avrupa borsaları, Fransa hariç yükselişle kapandı",
+"text": "Avrupa borsaları, yıl sonu tatili ve düşük işlem hacmi nedeniyle haftanın ikinci işlem gününü Fransa dışında yükselişle tamamladı.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"from": null
+},
+"https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
+"title_tr": "Bu yıl da Santa Claus rally yaşanmazsa ne olur? Yatırımcılar neden 2027 için panik yapmamalı?",
+"text": "Yılbaşı döneminde Santa Claus rally yaşanmaması durumunda bile yatırımcıların 2027 yılı için endişelenmemesi gerektiği vurgulanıyor. Noel ile yeni yıl arasındaki stock-market düşüşlerinin kesin bir ölüm fermanı olmadığı belirtiliyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"from": null
+},
+"https://www.hurriyet.com.tr/gundem/bahceliden-kibris-sorununa-iliskin-aciklama-turk-milletinin-dogu-akdenizdeki-tarihi-varligi-ve-guvenligi-acisindan-stratejik-bir-43431194": {
+"title_tr": "MHP lideri Bahçeli'den Kıbrıs sorununa ilişkin açıklama: Türk milletinin Doğu Akdeniz'deki tarihi varlığı ve güvenliği açısından stratejik bir meseledir",
+"text": "MHP Lideri Devlet Bahçeli, Kıbrıs meselesinin teknik bir hukuk uyuşmazlığı değil, Doğu Akdeniz'de jeoekonomik bir kuşatma mücadelesi olduğunu belirtti. Türkiye'nin haklarının gözetilmesi ve iki devletli çözümün en gerçekçi yol olduğunu vurguladı.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"from": "Hürriyet"
+},
+"https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1": {
+"title_tr": "Demokratların Trump'ın Küba kampanyasını hızla durdurmak için sınırlı seçenekleri var",
+"text": "Analistlere göre, Kongre'deki yeni muhalefet çoğunluğunun mart ortasındaki bütçe mücadelesine kadar strikes işlemlerini durduracak kesin bir yolu bulunmuyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"from": null
+},
+"https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553": {
+"title_tr": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle!",
+"text": "Koç Holding, Otokar ve RMK Marine şirketlerine sermaye desteği sağlayarak bu şirketlerdeki payını artırdı. Bu hamle, holdingin savunma sanayiindeki varlığını güçlendirdiğini gösteriyor.",
+"facts": [
+"Destek sağlanan şirketler: Otokar, RMK Marine",
+"Etkilenen şirket: Koç Holding"
+],
+"impact": "Koç Holding'in savunma sanayiindeki ağırlığını artırması ilgili şirketlerin hisseleri üzerinde olumlu değerlendirilebilir.",
+"importance": 5,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
+"title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
+"text": "ABD'de Ekim ayında konut fiyat artışları yıllık bazda yavaşlama kaydetti. Enflasyonun konut fiyat artışının üzerinde kalmasıyla reel bazda konut fiyatlarındaki düşüş serisi devam etti.",
+"facts": [
+"Ulusal konut fiyat endeksi Ekim yıllık değişim: %1,9",
+"Ulusal konut fiyat endeksi Eylül yıllık değişim: %2,1",
+"20 büyük kent konut fiyat endeksi Ekim yıllık değişim: %2,4 (beklentiye paralel)",
+"20 büyük kent konut fiyat endeksi Eylül yıllık değişim: %2,6",
+"Chicago konut fiyatları Ekim yıllık değişim: %6,5",
+"New York konut fiyatları Ekim yıllık değişim: %5,3",
+"Miami konut fiyatları Ekim yıllık değişim: %4,7",
+"Seattle konut fiyatları Ekim yıllık değişim: %-2,8"
+],
+"impact": "ABD konut piyasasındaki yavaşlama ve reel fiyat düşüşleri gayrimenkul ve konut sektörü görünümünü etkiliyor.",
+"importance": 6,
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-940542": {
+"title_tr": "New York borsası güne düşüşle başladı",
+"text": "BIST 100 endeksi önceki kapanışa göre artışla başlarken, küresel piyasalarda jeopolitik ve ticari gerilimler risk algısını artırıyor. ABD ve İsrail-İran savaşı, Rusya-Ukrayna savaşı ile ABD'nin Küba'ya düzenlediği saldırı izlenen ana risk unsurları arasında yer alıyor.",
+"facts": [
+"BIST 100 endeksi önceki kapanışa göre: 26,82 puan ve yüzde 0,24 artışla 11.070,16 puana çıktı",
+"BIST 100 önceki kapanış: yüzde 0,27 değer kaybederek 11.043,34 puan",
+"Bankacılık endeksi: yüzde 0,32 değer kazandı",
+"Holding endeksi: yüzde 0,24 değer kazandı",
+"En fazla kazandıran sektör endeksi: yüzde 1,37 ile orman kağıt basım",
+"En çok kaybettiren sektör endeksi: yüzde 1,15 ile finansal kiralama faktoring",
+"BIST 100 direnç seviyeleri: 11.100 ve 11.200 puan",
+"BIST 100 destek seviyeleri: 10.900 ve 10.800 puan"
+],
+"impact": "Küresel piyasalarda artan jeopolitik ve ticari gerilimler risk algısının artmasına neden olurken, BIST 100 endeksi güne alıcılı başladı.",
+"importance": 6,
+"from": "TRT Haber"
+},
+"https://www.ntv.com.tr/turkiye/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-1757807": {
+"title_tr": "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti",
+"text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığına seçilen Muhterem İnce'yi ziyaret etti. Görüşmede kurumlar arası dayanışma ve kültürel mirasın korunması konuları ele alındı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"from": "NTV"
+},
+"https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179": {
+"title_tr": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
+"text": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz bütçe gelirlerinin hedefin 1 trilyon ruble altında kalacağını, buna karşın petrol ve doğalgaz dışı gelirlerin tahminleri aştığını açıkladı. Gelecek yılın bütçesinin politika faizinin yüzde 13 olacağı varsayımıyla hazırlandığını belirten Siluanov, devlet tahvillerinde yaklaşık yüzde 16'lık getiriyi uygun gördüklerini kaydetti.",
+"facts": [
+"Petrol ve doğalgaz gelirleri sapma: 1 trilyon ruble (yaklaşık 12,1 milyar dolar) hedef altı",
+"Petrol ve doğalgaz dışı gelirler sapma: 3,2 trilyon ruble hedef üstü",
+"Katma değer vergisi payı: 860 milyar ruble",
+"Özelleştirme geliri: 391 milyar ruble",
+"Devlet tahvilleri uygun görülen getiri: Yaklaşık yüzde 16",
+"Borç servisi giderleri: Toplam bütçe harcamalarının yaklaşık yüzde 7,5'i",
+"Gelecek yıl politika faizi varsayımı: Yüzde 13"
+],
+"impact": "",
+"importance": 5,
+"from": "Bloomberg HT"
+},
+"https://www.hurriyet.com.tr/gundem/iran-lideri-hamaneyden-abdnin-kuba-saldirisina-tepki-43431187": {
+"title_tr": "İran lideri Hamaney’den ABD’nin Küba saldırısına tepki",
+"text": "İran lideri Hamaney, ABD'nin Küba'ya yönelik askeri saldırısını eleştirerek zorbalık ve vahşetin Amerikan zihniyetinin parçası olduğunu belirtti. ABD Başkanı Donald Trump, saldırının Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla düzenlendiğini duyururken, Küba Dışişleri Bakanlığı Washington ile diplomatik ilişkilerin kesildiğini bildirdi.",
+"facts": [],
+"impact": "",
+"importance": 8,
+"from": "Hürriyet"
+},
+"https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160": {
+"title_tr": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu",
+"text": "İGA İstanbul Havalimanı CEO'su Selahattin Bilgen, Orta Doğu'daki savaş nedeniyle bu yıl yaklaşık 5 milyon yolcu kaybı yaşadıklarını ve yılı 86 milyon yolcuyla kapattıklarını açıkladı. Bilgen, 2027 yılı için 87,3 milyon yolcu planlaması yaptıklarını, iyimser senaryoda ise 90 milyon yolcuya ulaşmayı öngördüklerini belirtti.",
+"facts": [
+"Yıl sonu yolcu sayısı: Yaklaşık 86 milyon",
+"Savaş kaynaklı yolcu kaybı: Yaklaşık 5 milyon",
+"Tarifeli yolcu hava yolu sayısı: 121",
+"Toplam hava yolu sayısı (kargo ve charter dahil): 200'ü aşkın",
+"2027 planlanan yolcu sayısı: 87,3 milyon",
+"2027 iyimser senaryo yolcu sayısı: 90 milyon",
+"Kargo hacmi: 2 milyon tonu aşkın"
+],
+"impact": "Orta Doğu'daki savaşın etkileri havacılık sektöründe yolcu kayıplarına yol açarken, 2027'nin ilk çeyreğinde de düşüş beklentisinin devam edeceği öngörülüyor.",
+"importance": 5,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992": {
+"title_tr": "Guterres, ABD'nin Küba'ya Yönelik Saldırısını Kınadı ve Uluslararası Hukuka Saygı Çağrısı Yaptı",
+"text": "BM Genel Sekreteri Guterres, ABD'nin Küba'daki askeri tesisleri hedef alan saldırılarını uluslararası hukukun ihlali olarak nitelendirip kınadı. Taraflara itidal ve diplomasi çağrısı yapan Guterres, krizin askeri yöntemlerle çözülemeyeceğini vurguladı. Bu gelişme, bölgedeki jeopolitik gerilimleri artırması açısından önem taşıyor.",
+"facts": [
+"Tarih: 28 Aralık",
+"Hedef: Küba'nın başkenti Havana'daki askeri tesis ve askeri tersane, İHA ve füze programı",
+"Gelişme: Küba, ABD ile diplomatik ilişkilerini kesti"
+],
+"impact": "ABD'nin Küba'ya yönelik saldırıları ve sonrasında Küba'nın diplomatik ilişkileri kesmesi jeopolitik endişeleri ve piyasalardaki risk algısını artırdı.",
+"importance": 7,
+"from": "AA"
+},
+"https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html": {
+"title_tr": "Kamu Konutlarinin 2027 Aylik Kira Bedelleri Belirlendi",
+"text": "Resmi Gazete'de yayımlanan Milli Emlak Genel Tebliği ile 2027 yılı kamu konutlarının aylık kira, yakıt ve ek hizmet bedelleri metrekare bazında yeniden tespit edildi. Bu düzenleme, kamu konutlarında oturanlar için barınma ve yan gider maliyetlerinin önümüzdeki dönemde uygulanacak tarifelerini belirliyor.",
+"facts": [
+"Kerpiç, ahşap, bağdadi konutlar kira bedeli: metrekaresi 13,08 lira",
+"Kalorifersiz konutlar kira bedeli: metrekaresi 20,44 lira",
+"Kaloriferli konutlar kira bedeli: metrekaresi 26,81 lira",
+"Kaloriferci ve kapıcı hizmeti ilave kira bedeli: metrekaresi 3,14 lira",
+"Elektrik sayacı ayrılamayan konutlar ilave bedel: metrekaresi 5,96 lira",
+"Su sayacın ayrılamayan konutlar ilave bedel: metrekaresi 5,16 lira",
+"Elektrik ve su sayacın her ikisi de ayrılamayan konutlar ilave bedel: metrekaresi 11,10 lira",
+"Yakıtı kurumca tedarik edilen cihaz montajsız kaloriferli konutlar yakıt bedeli: metrekaresi 10,71 lira"
+],
+"impact": "",
+"importance": 2,
+"from": "TRT Haber"
 }
 }
