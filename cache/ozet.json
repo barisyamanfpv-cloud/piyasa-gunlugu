@@ -4619,7 +4619,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
 "title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
@@ -4643,7 +4644,8 @@
 "impact": "Kalyon İnşaat'ın bölgesel ve uluslararası projelerdeki büyüme hamlelerini destekler.",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
 "title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
@@ -4652,7 +4654,8 @@
 "impact": "Sanayi sektöründe üretim ve istihdam kayıplarının önlenmesi için politika desteği beklentisi yaratmaktadır.",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
 "title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
@@ -4664,7 +4667,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/norvec-teslimatlari-ile-ihracat-rekor-kiriyor-ama-gemi-ve-yat-sektorunde-karamsarlik-hakim-haberi-940567": {
 "title_tr": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim",
@@ -4676,6 +4680,189 @@
 ],
 "impact": "Yeni kontrat imzalanamamasının 2027 ve sonrası ihracatı olumsuz etkilemesi bekleniyor.",
 "importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/belirsizlik-ve-yikicilik-golgesinde-2027/940578": {
+"title_tr": "Belirsizlik ve yıkıcılık gölgesinde 2027",
+"text": "Yazara göre geride kalan iki yıl ve 2026 yılı büyük bir belirsizlik ve yıkıcılık içinde geçti. Yazar, yılın son yazısında dünya ve Türkiye ekonomisine yönelik değerlendirmeler ile gelecek yıla ilişkin öngörülerini paylaşıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/2027-vizeli-dunya/940576": {
+"title_tr": "2027: Vizeli dünya",
+"text": "Yazara göre yıl biterken dünya ticaretinin geleceğini etkileyen dört önemli gelişme yaşandı. AB çelik ithalatı kotalarının dağılımını süre koymadan yayımlarken, ABD Kongresi Çin'in gelişmiş çiplere erişimini zorlaştıracak bir düzenlemeyi kabul etti.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
+"title_tr": "Üreten unsurlarımız kan ağlıyor",
+"text": "Yazara göre tüketerek büyümenin tercih edilmesi ekonomik krizin baş müsebbiplerinden biridir. Yazar, tüketim ithalatının yatırım ithalatının üzerine yerleşmesinin ekonomik istikrarı olumsuz etkilediğini savunuyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
+"title_tr": "Yorumsuz ama yoruma açık",
+"text": "Yazara göre 2026 yılı içeride ve dışarıda büyük fırtınalar, bireysel ve toplumsal zorluklarla geride kaldı. Yazar, yılın son gününde karmaşık ve zor geçen bu dönemin ardından ekonomi odaklı değerlendirmelerde bulunuyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
+"title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
+"text": "Yazara göre yeni yıla büyüyerek giren bazı şirketler satışlarını ve faaliyet kârlılıklarını artırmayı başardı. Kıraç Galvaniz ve Borusan Boru güçlü marjlarıyla öne çıkarken, Türk Hava Yolları ve Pegasus maliyet baskısı yaşadı.",
+"facts": [
+"Satış büyümesi: %15'in üzerinde",
+"Kıraç Galvaniz ve Borusan Boru: Güçlü marj",
+"Türk Hava Yolları ve Pegasus: Artan maliyet baskısı"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
+"title_tr": "ABD'nin politik agorafobisi",
+"text": "Yazar, devletlerin dış politika yaklaşımlarının kurumsallaşmış geleneklerin ve tarihsel tecrübelerin bir ürünü olduğunu belirtiyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
+"title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
+"text": "Yazara göre en alttakiler daha da yoksullaşırken konut giderleri bütçeyi zorladı. Göreli yoksulluk oranı ve derin yoksul sayısında artış yaşandı.",
+"facts": [
+"Göreli yoksulluk oranı artış: 0,3 puan",
+"Göreli yoksulluk oranı: %13,3",
+"Yoksul sayısı artış: 286 bin kişi",
+"Toplam yoksul sayısı: 11 milyon 216 bin",
+"Derin yoksul sayısı artış: 600 bin",
+"Derin yoksul sayısı: 5 milyon 833 bin"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
+"title_tr": "Kim bu yapay zekâ?",
+"text": "Yazar, yapay zekânın hayatımıza hızla girdiğini ve bilgisayar programından akıllı asistana kadar farklı biçimlerde karşımıza çıktığını ele alıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
+"title_tr": "Verimsiz 2026'dan Alınan Dersler, Verimli 2027'ye Vesile Olur Mu?",
+"text": "Yazara göre reel sektör 2027 yılı beklentilerini dile getirirken, unutulmak istenen 2026'nın ardından 2027 başında güvenin yeniden inşa edilmesi hedefleniyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
+"title_tr": "2026'da Dünya ve Türkiye Ekonomisine Damga Vuran 10 Gelişme, 2027'ye Devreden Sorunlar",
+"text": "Yazar 2026 yılını ekonomik dengelerin değiştiği, savaş maliyetlerinin mutfaklara ulaştığı ve dünyanın enflasyonla mücadele ettiği bir dönem olarak özetliyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
+"title_tr": "Hedeflerle Gerçekler Arasında 2026: Sabır Testinden Geçen Ekonomi",
+"text": "Yazara göre yumuşak iniş ve dezenflasyon vaadiyle girilen 2026 yılı dış enerji şokları, hizmet enflasyonu katılığı ve sanayideki ivme kaybıyla tamamlandı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
+"title_tr": "Yeşil Bursa'dan Gri Bursa'ya: Bu Şehir Nereye Gidiyor?",
+"text": "Yazar iki yıldır yaşadığı Bursa'daki değişimleri ve şehirdeki dönüşümü ele alıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
+"title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
+"text": "Yazara göre, Ozempic ve Mounjaro gibi GLP-1 grubu ilaçlar dünya genelinde bedenleri küçültürken, modanın geleceğini de bu ilaç şirketlerinin belirleyip belirlemediği sorusunu gündeme getiriyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
+"title_tr": "Avrupa'nın 2027 bekleyişi",
+"text": "Yazar, Avrupa Birliği'nin birçok ülkesinde 2027 yılının aynı zamanda seçim yılı olacağına dikkat çekerek önümüzdeki dönemde Fransa, İtalya, Yunanistan, Polonya, Slovakya, Finlandiya, Estonya ve büyük olasılıkla diğer ülkelerde yaşanacak süreçleri ele alıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
+"title_tr": "2027'de rekabet gücümüzü nasıl koruyacağız?",
+"text": "UTİKAD Başkanı Bilgehan Engin'in yazısına göre, 2026 yılı geride bırakılırken Türkiye ekonomisi ve iş dünyası enerji ithalatı gibi unsurlar nedeniyle zorlu bir döneme giriyor ve 2027'de rekabet gücünün nasıl korunacağı önem kazanıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
+"title_tr": "2027'ye devreden kalkınma",
+"text": "Yazar, yılın son günlerinde ekonomilerin büyüme oranlarının, kazanç sağlayan sektörlerin ve beklentileri aşan yatırım araçlarının konuşulduğunu belirterek kalkınmanın 2027'ye devreden yönlerini ele alıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
+"title_tr": "Sirketlerin 2027 sinavi",
+"text": "Yazara gore dunya 2026 yilini rekor bir borcla kapatmaya hazirlaniyor. Uluslararasi Finans Enstitusu verilerine atifta bulunan yazar, kuresel borcun ucuncu ceyrekte yuksek seviyelere ulastigini ve bu artisin baslica kaynaklarinin ABD ve Cin oldugunu belirtiyor. Yazara gore bu yuksek borclanma egrisi sirketler icin 2027 yilinda onemli bir sinav olusturacak.",
+"facts": [
+"Kuresel borc: 372 trilyon dolar"
+],
+"impact": "Kuresel borc artisinin devam etmesi piyasalarda risk istahini baskilayabilir.",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
+"title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
+"text": "Sermaye Piyasasi Kurulu, yatırım fonu tasfiye süreçlerinde gelinen son durumu paylaştı. Buna göre 7 portföy yönetim şirketine ait 131 fondan 97'sinin tasfiye süreci tamamlandı. Kalan fonlarda ise yıl sonu itibarıyla son aşamaya geçilmesi ve yatırımcılara ödemelerin başlaması planlanıyor.",
+"facts": [
+"Toplam fon sayisi: 131",
+"Tasfiye edilen fon sayisi: 97",
+"Portfoy yonetim sirketi sayisi: 7",
+"Kalan fon sayisi: 34",
+"Yil sonu itibariyla tasfiye surecinin son asamasina gecilecek fon sayisi: 12",
+"Mutabakat calismasi tamamlanan fon sayisi: 26",
+"Yatirimcilara odeme yapilmaya baslanan fon sayisi: 6"
+],
+"impact": "Fon tasfiyelerinin tamamlanmasi ilgili portfoy yonetim sirketleri ve sigasi piyasa guveni acisindan yakindan izleniyor.",
+"importance": 4,
 "scale": 2,
 "from": null
 }
