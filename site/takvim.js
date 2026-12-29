@@ -82,6 +82,8 @@ function dateList(days) {
 function bankDetail(b, country) {
   const box = el("div");
   box.append(el("h4", "", "Karar tarihleri, " + window.MARKETS.takvim.year), dateList(b.days));
+  const hope = expectationText(window.MARKETS, b, country, b.days.find(([d, t]) => !passed(d, t)));
+  if (hope) box.append(el("p", "about", hope));
   if (b.note) box.append(el("p", "about", b.note));
   if (country && country.rate) {
     const from = Date.now() - 10 * 365.25 * DAY, p = points(country.rate), before = p.filter(x => x[0] < from).pop();
@@ -144,19 +146,40 @@ function eventTable(rows) {
   return t;
 }
 
+// Sıradaki toplantı için beklenen değişim. Anketler faizin düzeyini verir: son karar kaynağa yansımadan fark hesaplanamaz.
+function expectation(m, b, country, next) {
+  const e = (m.beklenti || {})[b.id], rate = country && country.rate, last = b.days.filter(([d, t]) => passed(d, t)).pop();
+  if (!e || !rate) return null;
+  if (e.d) return e.d === next[0] ? { bp: e.bp, small: "%" + e.p + " olasılık" } : null;
+  const level = e.path.find(([d]) => d === next[0]);
+  if (!level || (last && decision(b.id, rate, ...last).now === null)) return null;
+  return { bp: Math.round((level[1] - rate.last) * 100), small: (e.on ? longDay(e.on) : when(e.month, { month: "long" }).toLocaleLowerCase("tr")) + " anketi" };
+}
+const change = bp => Math.abs(bp) < 5 ? "sabit" : (bp > 0 ? "+" : "-") + Math.abs(bp) + " bp";
+
+function expectationText(m, b, country, next) {
+  const e = (m.beklenti || {})[b.id], x = next && expectation(m, b, country, next);
+  if (!x) return "";
+  const path = (e.path || []).filter(([d]) => d >= next[0]);
+  return longDay(next[0]) + " için beklenti: " + change(x.bp) + (e.d ? ", " + x.small : "") + ". Kaynak: " + e.source + ", " + (e.on ? when(e.on, { day: "numeric", month: "long", year: "numeric" }) : when(e.month, { month: "long", year: "numeric" })) + "."
+    + (path.length ? " Ankette beklenen faiz: " + path.map(([d, v]) => longDay(d) + " " + valued(v, "%", 2)).join(", ") + "." : "");
+}
+
 function nextDecisions(m) {
   const today = Date.parse(trNow().slice(0, 10)), country = new Map((m.world ? m.world.countries : []).map(x => [x.id, x]));
   const list = m.takvim.banks.map(b => ({ b, next: b.days.find(([d, t]) => !passed(d, t)) })).filter(x => x.next).sort((x, y) => x.next[0] < y.next[0] ? -1 : x.next[0] > y.next[0] ? 1 : 0);
   const box = el("div", "decisions"), t = el("table"), body = el("tbody");
-  t.append(headRow([["Merkez bankası"], ["Tarih", "n"], ["Faiz", "n"]]), body);
+  t.append(headRow([["Merkez bankası"], ["Tarih", "n"], ["Faiz", "n"], ["Beklenti", "n"]]), body);
   list.forEach(({ b, next }) => {
     const tr = el("tr"), name = el("th", "", b.name), days = Math.round((Date.parse(next[0]) - today) / DAY), when = cell(longDay(next[0])), c = country.get(b.id);
     name.scope = "row";
     when.append(el("small", "", days < 1 ? "bugün" : days === 1 ? "yarın" : days + " gün sonra"));
-    tr.append(name, when, cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"));
+    const x = expectation(m, b, c, next), hope = cell(x ? change(x.bp) : "–");
+    if (x) hope.append(el("small", "", x.small));
+    tr.append(name, when, cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"), hope);
     body.append(tr);
   });
-  box.append(el("h2", "", "Sıradaki faiz kararları"), t);
+  box.append(el("h2", "", "Sıradaki faiz kararları"), t, el("p", "about", "Beklenti, kararda beklenen değişimdir (100 bp = 1 puan). Olasılık yazanlar vadeli işlem fiyatlarından hesaplanır, ötekiler merkez bankalarının anketleridir. Ücretsiz kaynağı olmayanlar boştur."));
   return box;
 }
 

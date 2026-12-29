@@ -1,0 +1,107 @@
+"""Çalıştırma: python -m unittest"""
+import json
+import tempfile
+import unittest
+import urllib.error
+from datetime import date, datetime, timezone
+from pathlib import Path
+from unittest import mock
+
+import beklenti as b
+
+TODAY = date(2026, 12, 29)
+
+
+def pages(table):
+    """Adresin içinde geçen parçaya göre sayfa verir; bilinmeyen adres 404'tür."""
+    def fetch(url):
+        for part, page in table.items():
+            if part in url:
+                return page
+        raise urllib.error.HTTPError(url, 404, "yok", {}, None)
+    return mock.patch.object(b, "fetch", side_effect=fetch)
+
+
+@mock.patch("builtins.print")
+class Beklenti(unittest.TestCase):
+    def test_en_olasi_karar(self, _):
+        for bp, want in ((21, (25, 84)), (2.3, (0, 91)), (-9, (0, 64)), (-20, (-25, 80)), (30, (25, 80)), (45, (50, 80)), (0, (0, 100)), (-25, (-25, 100))):
+            self.assertEqual(tuple(b.likely(bp).values()), want, bp)
+
+    def test_toplanti_oncesi_ve_sonrasi(self, _):
+        self.assertEqual(b.ahead("US", TODAY), (date(2027, 1, 27), None))
+        self.assertEqual(b.ahead("US", date(2027, 1, 27))[0], date(2027, 1, 27))
+        self.assertEqual(b.ahead("US", date(2027, 1, 28)), (date(2027, 3, 17), date(2027, 1, 27)))
+        # Sonraki ay toplantısızsa onun ortalaması, değilse toplantı ayının ortalaması ayrıştırılır.
+        self.assertEqual(b.after(date(2027, 1, 27), 4, lambda y, m: {(2027, 2): 4.25}[y, m], "US"), 4.25)
+        self.assertAlmostEqual(b.after(date(2027, 3, 17), 4, lambda y, m: {(2027, 3): (17 * 4 + 14 * 4.25) / 31}[y, m], "US"), 4.25)
+        self.assertRaises(ValueError, b.after, date(2027, 10, 27), 4, lambda y, m: 4, "US")
+
+    def test_fed(self, _):
+        with mock.patch.object(b.k, "fred", return_value={"DFF": [(date(2026, 12, 25), 4.14)]}), mock.patch.object(b.k, "yahoo", return_value=[(TODAY, 95.65)]) as yahoo:
+            self.assertEqual(b.fed(TODAY, {}), {"on": "2026-12-29", "d": "2027-01-27", "bp": 25, "p": 84})
+            self.assertEqual(yahoo.call_args[0][0], "ZQG27.CBT")
+        with mock.patch.object(b.k, "fred", return_value={"DFF": [(date(2027, 1, 27), 4.14)]}):  # yeni faiz henüz gecelik orana yansımadı
+            self.assertRaises(ValueError, b.fed, date(2027, 1, 28), {})
+
+    def test_kanada(self, _):
+        row = lambda month, code, price: f"<td>{month} ({code})</td><td>{price}</td><td>{100 - price:.3f}%</td>"
+        with pages({"m-x.ca": row("December 2026", "COAZ26", 97.285) + row("January 2027", "COAF27", 97.225) + row("February 2027", "COAG27", 97.205)}):
+            r = b.canada(TODAY, {})  # aralıkta da toplantı vardı; o ayın ortalaması kullanılmaz
+        self.assertEqual((r["d"], r["bp"], r["p"], r["before"]), ("2027-01-27", 0, 91, 2.772))
+        with pages({"m-x.ca": row("February 2027", "COAG27", 97.25) + row("March 2027", "COAH27", 97.02)}):
+            r = b.canada(date(2027, 2, 10), {})
+        self.assertEqual((r["d"], r["bp"], r["before"]), ("2027-03-03", 25, 2.75))
+        with pages({"m-x.ca": row("March 2027", "COAH27", 97.02)}):
+            self.assertEqual(b.canada(date(2027, 3, 2), r)["bp"], 25)
+            self.assertRaises(ValueError, b.canada, date(2027, 3, 2), {})
+
+    def test_avustralya(self, _):
+        page = lambda p: json.dumps({"Nxt_RBA_Mtng_Dt": "2027-02-09", "Crnt_Stlmnt_Dt": "2026-12-24", "Mkt_Exptn_Rate": p, "Ftre_Cash_Rate_Change": -0.25})
+        for p, want in ((9, (0, 91)), (70, (-25, 70))):
+            with pages({"asx": page(p)}):
+                r = b.australia(TODAY, {})
+            self.assertEqual((r["d"], r["on"], r["bp"], r["p"]), ("2027-02-09", "2026-12-24", *want))
+
+    def test_tcmb_anketinde_ilk_toplanti(self, _):
+        def survey(day):
+            return mock.patch.object(b.k, "evds", side_effect=lambda codes, *_: {c: [(day, v)] for c, v in zip(codes, (36.0, 35.5, 34.8))})
+        for day, first in ((date(2026, 12, 1), "2026-12-10"), (date(2027, 1, 1), "2027-01-21"), (date(2027, 2, 1), "2027-03-18")):
+            with survey(day):
+                self.assertEqual(b.turkey(TODAY, {})["path"][0], [first, 36.0])
+
+    def test_ecb(self, _):
+        csv = ("measure,item,frequency,time_stamp,vintage_date,value\nMEDIAN,DFR,GC,31/12/2026 00:00,01/12/2026 00:00,2.75\nMEDIAN,DFR,GC,28/02/2027 00:00,01/12/2026 00:00,2.75\n"
+               "MEDIAN,DFR,GC,31/03/2027 00:00,01/12/2026 00:00,3\nMEDIAN,DFR,Q,31/03/2027 00:00,01/12/2026 00:00,9\nP25,DFR,GC,31/03/2027 00:00,01/12/2026 00:00,9\n")
+        with pages({"index.en": '"ecb.smar261030_october.en.pdf" "ecb.smar261218_december.pdf?x"', "ecb.smar261218_december.en.csv": csv,
+                    "round_dates": "29/10/2026,12/10/2026,14/10/2026,30/10/2026\r\n17/12/2026,30/11/2026,02/12/2026,18/12/2026\r\n", "all-releases": "<td>04-Feb-27</td> <td>18-Jan-27</td> <td>20-Jan-27</td>"}):
+            self.assertEqual(b.ecb(TODAY, {}), {"month": "2026-12-01", "on": "2026-12-02", "path": [["2027-02-04", 2.75], ["2027-03-18", 3.0]]})
+        self.assertEqual(b.numeric("9-Sep-27"), date(2027, 9, 9))
+
+    def test_ingiltere_son_yayimlanan_ay(self, _):
+        page = ("The survey was open from 2–4 December 2026 with responses. most likely expectation for Bank Rate after the following MPC meetings? 17 December 2026 MPC 4.00 4.25 4.25 87 "
+                "4 February 2027 MPC 4.25 4.25 4.25 87 18 March 2027 MPC 4.25 4.50 4.50 87 Other table 4 February 2027 MPC 1.00 1.00 1.00 87")
+        with pages({"december-2026": page}):
+            self.assertEqual(b.england(date(2027, 2, 3), {}), {"on": "2026-12-04", "path": [["2027-02-04", 4.25], ["2027-03-18", 4.5]]})
+        with pages({}):
+            self.assertRaises(ValueError, b.england, TODAY, {})
+
+    def test_brezilya(self, _):
+        rows = [{"Data": d, "Reuniao": r, "Mediana": v} for d, r, v in (("2026-12-24", "R1/2027", 13.75), ("2026-12-24", "R2/2027", 13.5), ("2026-12-24", "R1/2028", 9), ("2026-12-23", "R3/2027", 9))]
+        with pages({"olinda": json.dumps({"value": rows})}):
+            self.assertEqual(b.brazil(TODAY, {}), {"on": "2026-12-24", "path": [["2027-01-27", 13.75], ["2027-03-17", 13.5]]})
+
+    def test_toplama(self, _):
+        good, now = mock.Mock(return_value={"on": "2026-12-29", "d": "2027-01-27", "bp": 0, "p": 91, "before": 2.7}), lambda *a: datetime(*a, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(b, "CACHE", Path(d) / "b.json"), mock.patch.object(b, "SOURCES", {"CA": (good, "Kaynak", 7)}):
+            self.assertEqual(b.collect(now(2026, 12, 29, 12)), {"CA": {"on": "2026-12-29", "d": "2027-01-27", "bp": 0, "p": 91, "source": "Kaynak"}})
+            b.collect(now(2026, 12, 29, 14))
+            self.assertEqual(good.call_count, 1)  # birkaç saatte bir okunur
+            good.side_effect = OSError
+            self.assertIn("CA", b.collect(now(2026, 12, 30, 12)))   # açılmayan kaynağın eski değeri kalır
+            self.assertEqual(good.call_count, 2)
+            self.assertEqual(b.collect(now(2027, 1, 10, 12)), {})   # ama eskiyince gösterilmez
+
+
+if __name__ == "__main__":
+    unittest.main()

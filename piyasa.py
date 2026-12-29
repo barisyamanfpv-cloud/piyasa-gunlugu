@@ -18,6 +18,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import bulten
+import beklenti
 import kaynaklar as k
 import takvim
 
@@ -674,6 +675,7 @@ def main():
             "europe": (2, "Eurostat", europe),
             "world": (6, "BIS, OECD ve IMF", lambda: world(other)),
             "takvim": (0, "Takvim", lambda: takvim.collect(now)),
+            "beklenti": (0, "Faiz beklentileri", lambda: beklenti.collect(now)),
         }
         got = {n: outer.submit(part, n, *j) for n, j in jobs.items()}
         got = {n: f.result() for n, f in got.items()}
