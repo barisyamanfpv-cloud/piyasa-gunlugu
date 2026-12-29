@@ -2655,8 +2655,8 @@
 "from": null
 },
 "https://www.dunya.com/ekonomi/milli-piyangonun-1-milyar-tllik-buyuk-ikramiyesiyle-neler-satin-alinabilir-200-konut-5-ada-165-kilogram-altin-haberi-852530": {
-"title_tr": "Milli Piyango'nun 1 milyar TL'lik büyük ikramiyesiyle neler satın alınabilir? 200 konut, 5 ada, 165 kilogram altın...",
-"text": "Milli Piyango yılbaşı çekilişinin 1 milyar TL'lik büyük ikramiyesi konut, otomobil ve gayrimenkul gibi alanlarda geniş bir satın alma gücü sunuyor. Yapılan hesaplamalara göre bu tutarla farklı alternatifler tercih edilebiliyor.",
+"title_tr": "Milli Piyango'nun 1 Milyar TL'lik Büyük İkramiyesiyle Neler Satın Alınabilir?",
+"text": "Milli Piyango yılbaşı çekilişinin 1 milyar TL'lik büyük ikramiyesi ile ortalama fiyatlar üzerinden yapılabilecek gayrimenkul ve varlık alımları hesaplandı. İkramiye ile 200 daire, 8 yalı dairesi veya 5 özel ada alınabiliyor.",
 "facts": [
 "Büyük ikramiye tutarı: 1 milyar TL",
 "Konut karşılığı: 200 daire",
@@ -2664,8 +2664,9 @@
 "Karayipler özel ada karşılığı: 5 özel ada"
 ],
 "impact": "",
-"from": null,
-"tries": 2
+"importance": 0,
+"scale": 2,
+"from": null
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2824,17 +2825,17 @@
 "from": "Guardian"
 },
 "https://www.dunya.com/foto-galeri/ekonomi/1-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852525": {
-"title_tr": "1 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-"text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları yüzde 45 seviyesine ulaşırken, 1 milyon TL'nin 32 günlük net getirisi yatırımcılar tarafından merak ediliyor. Bankaların sunduğu oranlar net kazançta farklılık yaratırken en düşük ve en yüksek getiri arasındaki makas dikkat çekti.",
+"title_tr": "1 Milyon TL'nin Aylık Getirisi Ne Kadar? Aralık Ayı Mevduat Faizleri",
+"text": "",
 "facts": [
-"Mevduat faiz oranları (Aralık 2026): %45'e ulaştı",
-"Yatırım tutarı: 1.000.000 TL",
-"Vade: 32 gün",
-"Tarih: 29 Aralık 2026"
+"Mevduat faiz oranları: yüzde 45",
+"Anapara: 1 milyon TL",
+"Vade: 32 günlük"
 ],
-"impact": "",
-"from": null,
-"tries": 1
+"impact": "Mevduat faiz oranlarındaki değişimler yatırımcıların TL mevduat tercihlerini ve bankaların fonlama maliyetlerini etkilemektedir.",
+"importance": 3,
+"scale": 2,
+"from": null
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -3096,20 +3097,21 @@
 "from": "TRT Haber"
 },
 "https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html": {
-"title_tr": "Türkiye'de Telefon Numarası Taşıma Sayısı Nüfusun 2,5 Katını Aştı",
-"text": "Ulaştırma ve Altyapı Bakanlığı BTK verilerine göre, Türkiye'deki mobil telefon abonesi sayısı 2026 yılının üçüncü çeyreğinde 103,8 milyona ulaştı. Mobil hatlarda toplam numara taşıma işlemi ülke nüfusunun 2,5 katını geçerken, faturalı abonelerin oranındaki artış dikkat çekti.",
+"title_tr": "Telefon Numarası Taşıma Sayısı Türkiye Nüfusunun 2,5 Katını Geçti",
+"text": "Ulaştırma ve Altyapı Bakanlığı BTK verilerine göre Türkiye'de mobil telefon abonesi sayısı 103,8 milyona ulaştı. Faturalı abonelerin oranı artış gösterirken, toplam numara taşıma sayısı ülke nüfusunun 2,5 katını aştı.",
 "facts": [
-"Mobil telefon abonesi (3. çeyrek): 103,8 milyon",
-"Mobil gerçek kullanıcı (Eylül 2026 sonu): 87 milyon 745 bin 254",
-"Mobil yaygınlık oranı (M2M ve 0-9 yaş hariç): yüzde 116,9",
+"Mobil telefon abonesi: 103,8 milyon",
+"Gerçek kullanıcı sayısı: 87 milyon 745 bin 254",
+"Mobil yaygınlık oranı: %101,9",
+"M2M ve 0-9 yaş hariç mobil yaygınlık oranı: %116,9",
 "Ön ödemeli mobil genişbant abone sayısı: 11 milyon 413 bin 918",
 "Faturalı mobil genişbant abone sayısı: 67 milyon 197 bin 286",
-"Faturalı abone oranı: yüzde 83,2",
-"Toplam numara taşıma sayısı: 216 milyon 359 bin 240",
-"Türkiye nüfusu: 86 milyon 502 bin 286"
+"Faturalı abonelerin oranı: %83,2",
+"Toplam numara taşıma sayısı: 216 milyon 359 bin 240"
 ],
-"impact": "Telekomünikasyon sektöründeki mobil abone dinamiklerini ve operatörler arası geçiş hacmini gösteriyor.",
-"importance": 5,
+"impact": "",
+"importance": 3,
+"scale": 2,
 "from": "TRT Haber"
 },
 "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716": {
@@ -3186,17 +3188,18 @@
 "from": "TRT Haber"
 },
 "https://www.ekonomim.com/ekonomi/ekonomistler-hesapladi-2026-yili-enflasyonu-kac-olacak-haberi-940517": {
-"title_tr": "Ekonomistler hesapladı: 2026 yılı enflasyonu kaç olacak?",
-"text": "Ekonomistlerin yıl sonu ve gelecek dönem enflasyon beklentileri netleşti. TÜİK'in aralık ayı verisi öncesinde aylık ve yıllık enflasyon öngörüleri paylaşıldı.",
+"title_tr": "Ekonomistler Hesapladı: 2026 Yılı Enflasyonu Kaç Olacak?",
+"text": "Ekonomistlerin beklentilerine göre aralık ayında aylık enflasyonun yüzde 0,75, yıllık enflasyonun ise yüzde 29,89 olması öngörülüyor. 2027 yıl sonu enflasyon beklentisi ise yüzde 23,74 olarak belirlendi.",
 "facts": [
 "Aylık enflasyon beklentisi: %0,75",
 "Yıllık enflasyon beklentisi: %29,89",
 "2027 yıl sonu enflasyon beklentisi: %23,74",
-"Veri açıklama tarihi: 4 Ocak (TÜİK)"
+"TÜİK aralık ayı enflasyon veri açıklama tarihi: 4 Ocak"
 ],
 "impact": "",
-"from": null,
-"tries": 1
+"importance": 9,
+"scale": 2,
+"from": null
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
@@ -3206,13 +3209,15 @@
 "from": "Cumhuriyet"
 },
 "https://www.ekonomim.com/finans/haberler/altin/altin-yatirimcisi-son-3-4-yili-unutsun-gram-altinda-2027-senaryosu-haberi-940508": {
-"title_tr": "Altın yatırımcısı son 3-4 yılı unutsun! Gram altında 2027 senaryosu",
-"text": "Altın piyasasında 2027 beklentileri değerlendirilirken, uzmanlar gram altın için olası seviyeleri paylaştı. Değerlendirmelerde dolar/TL kuru ve ons altının etkisi öne çıktı.",
+"title_tr": "Altın Yatırımcısı Son 3-4 Yılı Unutsun! Gram Altında 2027 Senaryosu",
+"text": "Uzmanlar Tonguç Erbaş ve Prof. Dr. Volkan Öngel, dolar/ons altın hareketleri ve 2027 yılı beklentileri çerçevesinde gram altın için öngörülerini paylaştı. Değerlendirmelerde yatırımcıların beklediği 8 bin ile 8 bin 500 TL seviyeleri öne çıktı.",
 "facts": [
-"Yatırımcıların beklediği gram altın seviyeleri: 8 bin-8 bin 500 TL",
-"Tahminde bulunan uzmanlar: Tonguç Erbaş ve Prof. Dr. Volkan Öngel"
+"Gram altın 2027 beklenti seviyesi: 8 bin - 8 bin 500 TL",
+"Görüş bildiren uzmanlar: Tonguç Erbaş, Prof. Dr. Volkan Öngel"
 ],
 "impact": "",
+"importance": 4,
+"scale": 2,
 "from": null
 },
 "https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
@@ -3227,7 +3232,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3721,7 +3727,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
 "title_tr": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi",
@@ -3820,7 +3826,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
 "title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
@@ -3903,7 +3910,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
 "title_tr": "Görüş: Kredi Kartı Faizlerine Üst Sınır Getirilmeli mi?",
@@ -3974,7 +3982,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
 "title_tr": "Bu Yıl Yine Santa Claus Rally Yaşanmazsa Ne Olur? Yatırımcılar 2027 İçin Neden Panik Yapmamalı?",
@@ -4015,7 +4023,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
 "title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
@@ -4287,6 +4296,56 @@
 "facts": [],
 "impact": "",
 "importance": 4,
+"scale": 2,
+"from": null,
+"tries": 1
+},
+"https://www.hurriyet.com.tr/gundem/bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-3uncu-kurucusu-olmustur-43431205": {
+"title_tr": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının 3’üncü kurucusu olmuştur",
+"text": "Milli Eğitim Bakanı Yusuf Tekin, Mamak Anadolu İmam Hatip Lisesi'nin vefa buluşmasında yaptığı konuşmada, Cumhurbaşkanı Recep Tayyip Erdoğan'ın imam hatip okullarının orta kısmının açılması ve katsayı engelinin kaldırılması gibi düzenlemeleri hayata geçirdiğini belirtti. Bu kapsamda Tekin, Cumhurbaşkanı Erdoğan'ı imam hatip okullarının üçüncü kurucusu olarak nitelendirdi. Etkinlikte ayrıca okulların tarihi ve gelişim süreçleri ele alındı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.bloomberght.com/2026-nin-servetini-en-cok-artiran-milyarderleri-3799127": {
+"title_tr": "2026'nın servetini en çok artıran milyarderleri",
+"text": "Bloomberg Milyarderler Endeksi verilerine göre 2026 yılında servetini en çok artıran isimler açıklandı. Yapay zekâ, teknoloji, e-ticaret ve finans sektörlerindeki dev şirketlerin kurucuları listede üst sıralarda yer aldı. Listenin başında milyarlarca dolarlık artışlarla Elon Musk ve Jeff Bezos gibi isimler bulunuyor.",
+"facts": [
+"Jeff Yass: Servet artışı 27 milyar dolar, mevcut servet 90,3 milyar dolar",
+"Aliko Dangote: Servet artışı 32,9 milyar dolar, mevcut servet 62,9 milyar dolar",
+"Jack Clark: Servet artışı 34,0 milyar dolar, mevcut servet 36,9 milyar dolar",
+"Jared Kaplan: Servet artışı 34,0 milyar dolar, mevcut servet 36,9 milyar dolar",
+"Christopher Olah: Servet artışı 34,1 milyar dolar, mevcut servet 37,0 milyar dolar",
+"Sam McCandlish: Servet artışı 34,2 milyar dolar, mevcut servet 37,1 milyar dolar",
+"Tom Brown: Servet artışı 34,3 milyar dolar, mevcut servet 37,2 milyar dolar",
+"Dario Amodei: Servet artışı 34,4 milyar dolar, mevcut servet 37,3 milyar dolar"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/putin-kripto-varliklarda-vergi-kesintisi-duzenlemesini-imzaladi-haberi-940507": {
+"title_tr": "Putin'den kripto yatırımcılarını ilgilendiren vergi kararı",
+"text": "Rusya Devlet Başkanı Vladimir Putin, kripto para kazançlarının vergilendirilmesine yönelik yeni yasayı imzaladı. Düzenlemeye göre borsalar ve aracı kurumlar otomatik vergi kesintisi yapacak ve 2028'den itibaren vergiler doğrudan ruble bakiyelerinden tahsil edilecek.",
+"facts": [
+"Vergi oranları: Yüzde 13 ila 22",
+"Yürürlük yılı: 2027",
+"Tahsilat yöntemi: 2028'den itibaren yatırımcıların ruble bakiyelerinden doğrudan tahsilat"
+],
+"impact": "Kripto para piyasalarında yatırımcı maliyetlerini ve işlemlerini doğrudan etkileyecek.",
+"importance": 7,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554": {
+"title_tr": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu",
+"text": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın şüpheli ölümüne ilişkin yürütülen soruşturmada, tutuklanan şüpheliler ve olayla ilgili iddialar gündeme gelmeye devam ediyor. Maktulün eşi konuyla ilgili ilk kez açıklamalarda bulundu.",
+"facts": [],
+"impact": "",
+"importance": 0,
 "scale": 2,
 "from": null
 }

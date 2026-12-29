@@ -1,7 +1,11 @@
 {
-"www.bloomberght.com": {
+"www.aa.com.tr": {
 "hata": null,
 "ok": 1
+},
+"www.bloomberght.com": {
+"hata": null,
+"ok": 3
 },
 "www.cnbc.com": {
 "hata": "metin bulunamadı",
@@ -14,5 +18,13 @@
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
+},
+"www.hurriyet.com.tr": {
+"hata": null,
+"ok": 1
+},
+"www.trthaber.com": {
+"hata": null,
+"ok": 2
 }
 }
