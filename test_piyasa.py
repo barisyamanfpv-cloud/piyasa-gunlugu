@@ -110,6 +110,18 @@ class Akis(unittest.TestCase):
             yahoo.side_effect = OSError()
             self.assertEqual(p.indices(pool, None)[0]["rows"][0]["last"], 100.0)
 
+    def test_ilk_aciklanan_deger_saklanir(self):
+        with mock.patch.object(p, "state", {}):
+            items = {"us_nfp": {"date": "2026-11-01", "last": -6.0}, "tr_gross": {"date": "2026-12-18", "last": 143.3}}
+            p.first_values(items)
+            self.assertEqual(items["us_nfp"]["first"], {"2026-09-01": 29, "2026-10-01": 165, "2026-11-01": -6.0})
+            self.assertNotIn("first", items["tr_gross"])  # haftalık TCMB verisi izlenmez
+            items["us_nfp"]["last"] = 12.0  # revizyon ilk değeri değiştirmez
+            p.first_values(items)
+            items["us_nfp"].update(date="2026-12-01", last=50.0)
+            p.first_values(items)
+            self.assertEqual((items["us_nfp"]["first"]["2026-11-01"], items["us_nfp"]["first"]["2026-12-01"]), (-6.0, 50.0))
+
     def test_butun_kaynaklar_kapaliyken_sayfa_bozulmaz(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(p, "OUT", Path(d) / "a/piyasa.js"), mock.patch.object(p, "STATE", Path(d) / "b/piyasa.json"), \
                 mock.patch.object(p.takvim, "CACHE", Path(d) / "c/takvim.json"), mock.patch.object(p.beklenti, "CACHE", Path(d) / "c/beklenti.json"), \

@@ -14,7 +14,7 @@ from pathlib import Path
 import kaynaklar as k
 
 CACHE = Path(__file__).parent / "cache" / "takvim.json"
-START = date(2026, 12, 28)  # takvimin başladığı gün
+START = date(2026, 10, 1)  # saklanan ilk gün; ekranda içinde bulunulan ay ve önceki iki ay görünür
 MONTHS = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 ENGLISH = "January February March April May June July August September October November December".split()
 
@@ -37,6 +37,13 @@ BANKS = [  # ülke kodu, ad, karar saati ve saat dilimi (saat yoksa açıklama),
     ("ZA", "Güney Afrika", "gün içi", "", "28.1 18.3 27.5 22.7 29.9 25.11"),
     ("RU", "Rusya", "13:30", "TR", "12.2 19.3 30.4 11.6 30.7 10.9 22.10 17.12"),
 ]
+# Geçen yılın gerçekleşen günleri. Yıl sonunda: YEAR ve yukarıdaki listeler yenilenir, biten yılın son çeyreği buraya yazılır.
+EARLIER = 2026
+PAST_BANKS = {"TR": "22.10 10.12", "US": "28.10 9.12", "XM": "29.10 17.12", "GB": "5.11 17.12", "JP": "30.10 18.12", "CH": "10.12", "CA": "28.10 9.12", "AU": "3.11 8.12",
+              "BR": "4.11 9.12", "MX": "5.11 17.12", "IN": "7.10 4.12", "KR": "22.10 26.11", "ZA": "19.11", "RU": "23.10 18.12"}
+PAST = {"us_cpi": "14.10 10.11 10.12", "us_jobs": "2.10 6.11 4.12", "us_retail": "15.10 17.11 16.12", "jp_gdp": "16.11", "tr_report": "12.11"}
+# İlk açıklanan değerler (BLS, BEA ve Census bültenleri). Sonrakileri piyasa.py kendisi saklar.
+FIRST = {"us_nfp": {"2026-09-01": 29, "2026-10-01": 165}, "us_gdp": {"2026-07-01": 3.4}, "us_retail": {"2026-09-01": 0.8, "2026-10-01": 0.2}}
 BANK_NOTES = {"IN": "Nisan ve sonrası henüz açıklanmadı.", "MX": "Basına göre bu yılki toplantılardan birinde faiz kararı alınmayacak; hangisi olduğu açıklanmadı."}
 NEXT = {"tr_cpi": "4.1", "tr_ppi": "4.1", "tr_ip": "8.1", "tr_gdp": "1.3"}  # TÜİK bültenlerindeki "bir sonraki yayın" tarihleri; 2027 listesi çıkınca kullanılmaz
 REPORT = "11.2 13.5 12.8 18.11"                            # TCMB Enflasyon Raporu
@@ -117,8 +124,8 @@ def event(d, clock, kind, period=None, expected=False):
     return {"d": d.isoformat(), "t": clock, "k": kind, **({"p": period.isoformat()} if period else {}), **({"e": 1} if expected else {})}
 
 
-def days(text):
-    return [date(YEAR, int(x.split(".")[1]), int(x.split(".")[0])) for x in text.split()]
+def days(text, year=None):
+    return [date(year or YEAR, int(x.split(".")[1]), int(x.split(".")[0])) for x in text.split()]
 
 
 def plain(page):
@@ -231,7 +238,7 @@ def claims(today):
     """ABD işsizlik başvuruları her perşembe açıklanır; perşembe resmî tatilse bir gün önce."""
     out, d = [], START + timedelta(days=(3 - START.weekday()) % 7)
     while d <= max(date(YEAR, 12, 31), today + timedelta(days=60)):
-        holiday = (d.month, d.day) in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25)) or (d.month == 11 and 22 <= d.day <= 28)
+        holiday = (d.month, d.day) in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25)) or (d.month == 11 and 22 <= d.day <= 28) or d == date(2026, 12, 24)  # o yıl arifede açıklanmadı
         day = d - timedelta(days=holiday)
         out.append(event(*local(day, "8:30", "ET"), "us_claims", week(day, 2), True))
         d += timedelta(days=7)
@@ -240,7 +247,7 @@ def claims(today):
 
 def weekly(official):
     """TCMB haftalık verileri: resmî listede olmayan haftalar için beklenen gün. Yayın haftanın dördüncü tam iş günündedir (tatil yoksa perşembe)."""
-    known, holidays, out, monday = {e.get("p") for e in official if e["k"] == "tr_week"}, set(days(HOLIDAYS)), [], START
+    known, holidays, out, monday = {e.get("p") for e in official if e["k"] == "tr_week"}, set(days(HOLIDAYS)), [], START - timedelta(days=START.weekday())
     while monday <= date(YEAR, 12, 31):
         d, left = monday, 4
         while left := left - (d.weekday() < 5 and d not in holidays):
@@ -252,16 +259,17 @@ def weekly(official):
 
 
 def fixed(today):
-    out = [event(d, "10:30", "tr_report") for d in days(REPORT)]
-    for kind, text in (("us_cpi", US_CPI), ("us_jobs", US_JOBS)):
-        out += [event(*local(d, "8:30", "ET"), kind, month(d, 1)) for d in days(text)]
+    out = [event(d, "10:30", "tr_report") for d in days(PAST["tr_report"], EARLIER) + days(REPORT)]
+    for kind, text in (("us_cpi", US_CPI), ("us_jobs", US_JOBS), ("us_retail", "")):  # perakende satışların yeni tarihleri Census'tan okunur
+        out += [event(*local(d, "8:30", "ET"), kind, month(d, 1)) for d in days(PAST[kind], EARLIER) + days(text)]
+    out += [event(*local(d, "8:50", "JP"), "jp_gdp", quarter(d)) for d in days(PAST["jp_gdp"], EARLIER)]
     return out + claims(today)
 
 
 def banks():
     out = []
     for code, name, clock, zone, text in BANKS:
-        when = [local(d, clock, zone) if zone else (d, clock) for d in days(text)]
+        when = [local(d, clock, zone) if zone else (d, clock) for d in days(PAST_BANKS[code], EARLIER) + days(text)]
         out.append({"id": code, "name": name, "days": [[d.isoformat(), t] for d, t in when], **({"note": BANK_NOTES[code]} if code in BANK_NOTES else {})})
     return out
 
@@ -287,13 +295,13 @@ def collect(now=None):
 
     def load(name):
         have = cache.get(name, {"day": "", "events": []})
-        if have["day"] == today.isoformat():  # günde bir kez yeterli
+        if have["day"] == today.isoformat() and have.get("since") == START.isoformat():  # günde bir kez yeterli
             return name, have, None
         try:
             new, more = SOURCES[name](today)
             if not any(e["d"] >= today.isoformat() for e in new):
                 raise ValueError("ileri tarih yok")
-            return name, {"day": today.isoformat(), "events": merged(have["events"], new, today), **more}, None
+            return name, {"day": today.isoformat(), "since": START.isoformat(), "events": merged(have["events"], new, today), **more}, None
         except Exception as e:  # bir kaynağın bozulması ötekileri durdurmasın
             print(f"::warning title=Takvim::{name}: {type(e).__name__} {str(e)[:200]}")
             return name, have, name
@@ -307,5 +315,7 @@ def collect(now=None):
     stale = [name for name in failed if cache.get(name, {"day": ""})["day"] < (today - timedelta(days=7)).isoformat()]
     listed = [e for have in cache.values() for e in have["events"] if not (e["k"] == "tr_week" and e.get("e"))]
     events = merged([], fixed(today) + listed + weekly(listed), START)
-    return {"from": START.isoformat(), "to": max([date(YEAR, 12, 31).isoformat()] + [e["d"] for e in events]), "year": YEAR, "kinds": KINDS, "events": events, "banks": banks(),
+    first = max(START, month(today, 2)).isoformat()
+    events = [e for e in events if e["d"] >= first]
+    return {"from": first, "to": max([date(YEAR, 12, 31).isoformat()] + [e["d"] for e in events]), "year": YEAR, "kinds": KINDS, "events": events, "banks": banks(),
             "waiting": bool(cache.get("Resmî İstatistik Programı", {}).get("waiting")), "failed": failed, "stale": stale}

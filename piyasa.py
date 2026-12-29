@@ -544,12 +544,19 @@ IMF = {"growth": "NGDP_RPCH", "ca": "BCA_NGDPD", "debt": "GGXWDG_NGDP", "budget"
 ELSEWHERE = {"gb": ("GB", "İngiltere", "GBR"), "jp": ("JP", "Japonya", "JPN"), "cn": ("CN", "Çin", "CHN"), "in": ("IN", "Hindistan", "IND"), "kr": ("KR", "Güney Kore", "KOR")}
 
 
+# BIS'in geç işlediği kararlar; BIS o güne ulaşınca kullanılmaz. Hindistan verisi 19 Ekim 2026'da kalmıştı, 4 Aralık kararı RBI duyurusundan.
+LATE_RATES = {"IN": [(date(2026, 12, 4), 6.0)]}
+
+
 def world(pool):
     start = date.today().year - 11
     cpi, rate, gdp = pool.submit(k.bis, "WS_LONG_CPI", "M", f"{start}-01", "771"), pool.submit(k.bis, "WS_CBPOL", "D", f"{start}-01-01"), pool.submit(
         k.oecd, "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,1.1", f"Q..{'+'.join(c[0] for c in COUNTRIES.values())}.S1..B1GQ......GY.", f"{start}-Q1")
     outlook = {n: pool.submit(k.imf, code) for n, code in IMF.items()}
     cpi, rate, gdp, outlook = cpi.result(), rate.result(), gdp.result(), {n: f.result() for n, f in outlook.items()}
+    for code, known in LATE_RATES.items():
+        if rate.get(code):
+            rate[code] = rate[code] + [x for x in known if x[0] > rate[code][-1][0]]
     year, out = date.today().year, []
     for code, (iso, name, developed) in COUNTRIES.items():
         c = {"id": code, "name": name, "developed": bool(developed)}
@@ -610,6 +617,15 @@ def released(groups, now):
             state["seen"][i["id"]] = known
             i["released"] = i["date"] if i["kind"] == "step" else known["r"]
     return fresh
+
+
+def first_values(items):
+    """Takvimdeki verilerin ilk açıklanan değerini saklar; sonraki revizyonlar bunu değiştirmez."""
+    kept = state.setdefault("first", {})
+    for id in sorted({x for n, kind in takvim.KINDS.items() if n != "tr_week" for x in kind["ids"]} & items.keys()):
+        mine = kept.get(id) or dict(takvim.FIRST.get(id, {}))
+        mine.setdefault(items[id]["date"], items[id]["last"])
+        items[id]["first"] = kept[id] = dict(sorted(mine.items())[-20:])
 
 
 def load_old():
@@ -686,6 +702,7 @@ def main():
     items = {i["id"]: i for g in groups for i in g["items"]}
     freshen(w["countries"], items)
     fresh = released(groups, now)
+    first_values(items)
     data = {**{n: v for n, v in got.items() if v}, "macro": groups, "fresh": fresh, "failed": sorted(problems), "updated": now.isoformat(timespec="seconds"), "times": times}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(PREFIX + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")

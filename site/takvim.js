@@ -31,17 +31,19 @@ const passed = (d, t) => trNow() >= d + "T" + (/^\d/.test(t) ? t : "23:59");
 // Verinin takvimdeki dönemine ait değeri ve bir öncekini bulur.
 function eventValues(item, e) {
   const p = points(item), at = Date.parse(e.p), i = passed(e.d, e.t) ? p.findIndex(x => x[0] === at) : -1;
-  const before = p.filter(x => x[0] < at).pop();
-  return { now: i < 0 ? null : p[i][1], prev: before ? before[1] : null };
+  const before = p.filter(x => x[0] < at).pop(), first = (item.first || {})[e.p], prev = before ? before[1] : null;
+  if (i < 0) return { now: null, prev, revised: "" };
+  const now = first === undefined ? p[i][1] : first, last = valued(p[i][1], item.unit, item.dec); // ilk açıklanan değer; değiştiyse altında revizesi
+  return { now, prev, revised: last === valued(now, item.unit, item.dec) ? "" : "revize " + last };
 }
 
-// Karar günündeki faiz. Değişiklik kaynakta TCMB'de aynı gün, Fed'de ertesi gün, ötekilerde bir haftaya kadar sonra görünür;
-// kaynak o güne yetişmeden faizin sabit kaldığı söylenemez, karar boş kalır.
-const LAG = { TR: 1, US: 2 };
+// Karar günündeki faiz. Yeni faiz çoğunda en geç ertesi gün yürürlüğe girer; cuma karar alan Japonya ve Rusya'da pazartesi, ECB'de sonraki hafta.
+// Kaynak o güne yetişmeden faizin sabit kaldığı söylenemez, karar boş kalır.
+const LAG = { US: 2, JP: 3, RU: 3, XM: 8 };
 function decision(id, rate, d, t) {
   const p = points(rate), day = Date.parse(d), before = p.filter(x => x[0] < day).pop();
   const change = p.find(x => x[0] >= day && x[0] <= day + 10 * DAY);
-  const settled = rate.checked && Date.parse(rate.checked) >= day + (LAG[id] || 8) * DAY;
+  const settled = rate.checked && Date.parse(rate.checked) >= day + (LAG[id] || 1) * DAY;
   return { prev: before ? before[1] : null, now: !passed(d, t) ? null : change ? change[1] : settled && before ? before[1] : null };
 }
 
@@ -75,8 +77,8 @@ function calendarRows(m, first, last) {
     if (!known.length) out.push({ d: e.d, t: e.t, name: kind.ids.length ? kind.name : kind.name.replace(/^TCMB /, ""), small: kind.ids.length ? "" : "TCMB", report: true });
     known.forEach(i => {
       const v = eventValues(i, e), hope = dataHope(m, i, e);
-      out.push({ d: e.d, t: e.t, name: i.name.trim(), small: [kind.area, eventPeriod(i, e), unitNote(i), e.e ? "beklenen gün" : ""].filter(Boolean).join(" · "),
-        prev: valued(v.prev, i.unit, i.dec), now: valued(v.now, i.unit, i.dec), hope, key: i.id + e.d, detail: () => dataDetail(i, hope) });
+      out.push({ d: e.d, t: e.t, name: i.name.trim(), small: [kind.area, eventPeriod(i, e), unitNote(i), e.e && !passed(e.d, e.t) ? "beklenen gün" : ""].filter(Boolean).join(" · "),
+        prev: valued(v.prev, i.unit, i.dec), now: valued(v.now, i.unit, i.dec), revised: v.revised, hope, key: i.id + e.d, detail: () => dataDetail(i, hope) });
     });
   });
   c.banks.forEach(b => b.days.filter(([d]) => d >= first && d <= last).forEach(([d, t]) => {
@@ -98,7 +100,7 @@ function dateList(days) {
 
 function bankDetail(b, country) {
   const box = el("div");
-  box.append(el("h4", "", "Karar tarihleri, " + window.MARKETS.takvim.year), dateList(b.days));
+  box.append(el("h4", "", "Karar tarihleri, " + window.MARKETS.takvim.year), dateList(b.days.filter(([d]) => d.startsWith(window.MARKETS.takvim.year))));
   const hope = expectationText(window.MARKETS, b, country, b.days.find(([d, t]) => !passed(d, t)));
   if (hope) box.append(el("p", "about", hope));
   if (b.note) box.append(el("p", "about", b.note));
@@ -157,8 +159,10 @@ function eventTable(rows, ahead) {
     if (!i || rows[i - 1].d !== r.d) date.append(el("strong", "", longDay(r.d)), el("small", r.d === today ? "now" : "", r.d === today ? "Bugün" : weekday(r.d)));
     else date.classList.add("same");
     if (rows[i + 1] && rows[i + 1].d === r.d) tr.classList.add("more");
+    const now = cell(r.report ? "" : r.now, "strong");
     what.scope = "row";
-    tr.append(date, el("td", "time", r.t), what, cell(r.report ? "" : r.prev, "wide-only"), hopeCell(r.report ? { text: "" } : r.hope), cell(r.report ? "" : r.now, "strong"));
+    tr.append(date, el("td", "time", r.t), what, cell(r.report ? "" : r.prev, "wide-only"), hopeCell(r.report ? { text: "" } : r.hope), now);
+    if (r.revised) now.append(el("small", "", r.revised));
     body.append(tr);
     if (r.detail) {
       const btn = el("button", "name");
@@ -200,7 +204,9 @@ function nextDecisions(m) {
     name.scope = "row";
     when.append(el("small", "", days < 1 ? "bugün" : days === 1 ? "yarın" : days + " gün sonra"));
     const x = expectation(m, b, c, next), hope = hopeCell(x && { text: change(x.bp), small: x.small });
-    tr.append(name, when, cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"), hope);
+    const rate = cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"), last = b.days.filter(([d, t]) => passed(d, t)).pop();
+    if (c && c.rate && last && decision(b.id, c.rate, ...last).now === null) rate.append(el("small", "", longDay(last[0]) + " öncesi")); // son karar kaynağa henüz yansımadı
+    tr.append(name, when, rate, hope);
     body.append(tr);
   });
   box.append(el("h2", "", "Sıradaki faiz kararları"), t, el("p", "about", "Beklenti, kararda beklenen değişimdir (100 bp = 1 puan). Olasılık yazanlar vadeli işlem fiyatlarından hesaplanır. Yaklaşık yazanda birden çok toplantı aynı vadeliye düştüğü için o dönemin ortalaması gösterilir. Ötekiler merkez bankalarının anketleridir. Ücretsiz kaynağı olmayanlar boştur."));
@@ -240,9 +246,10 @@ function yearView(m, year) {
   return [yearTable("Faiz kararları", year, banks), yearTable("Önemli veriler", year, kinds)];
 }
 
-function calendarNote(c) {
+function calendarNote(c, first) {
   return [cal.mode === "yil" ? "Rakamlar ayın günüdür, renkli olan sıradaki tarihtir. Satıra dokununca tarihler, saatler ve geçmiş açılır."
     : "Saatler Türkiye saatidir. Satıra dokununca geçmişi açılır." + " Beklenen gün: resmî takvimi henüz yayımlanmamış haftalık veri. Verilerde beklenti Türkiye TÜFE için TCMB anketi, ABD enflasyonu için Cleveland Fed, ABD büyümesi için Atlanta Fed modelidir; ötekilerin ücretsiz kaynağı yoktur.",
+  cal.mode !== "yil" && first < "2027" ? "Ekim-aralık 2026'da Açıklanan sütunu, ABD istihdamı, büyümesi ve perakende satışları dışında, verinin bugünkü değeridir; sonraki aylarda ilk açıklanan rakam, değişirse altında revizesi yazar." : "",
   c.waiting ? "Türkiye'nin " + c.year + " veri takvimi yayımlanınca eksik tarihler kendiliğinden eklenir." : "",
   c.stale.length ? "Son günlerde güncellenemeyen takvim: " + c.stale.join(", ") + "." : ""].filter(Boolean).join(" ");
 }
@@ -290,7 +297,7 @@ function calendarBoard(m) {
       cols.append(left, nextDecisions(m));
       parts.push(cols);
     }
-    parts.push(el("p", "about", calendarNote(c)));
+    parts.push(el("p", "about", calendarNote(c, first)));
     box.replaceChildren(...parts);
   };
   draw();

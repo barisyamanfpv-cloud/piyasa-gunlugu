@@ -38,7 +38,8 @@ class Takvim(unittest.TestCase):
             self.assertEqual(days, sorted(set(days)), b[1])
             self.assertTrue(all(d.weekday() < 5 for d in days), b[1])
         got = {b["id"]: b for b in t.banks()}
-        self.assertEqual((len(got), got["TR"]["days"][0], got["US"]["days"][-1], got["BR"]["days"][0]), (14, ["2027-01-21", "14:00"], ["2027-11-17", "22:00"], ["2027-01-27", "gece"]))
+        self.assertEqual((len(got), got["TR"]["days"][2], got["US"]["days"][-1], got["BR"]["days"][2]), (14, ["2027-01-21", "14:00"], ["2027-11-17", "22:00"], ["2027-01-27", "gece"]))
+        self.assertEqual((got["US"]["days"][:2], got["XM"]["days"][1], got["IN"]["days"][1]), ([["2026-10-28", "21:00"], ["2026-12-09", "22:00"]], ["2026-12-17", "16:15"], ["2026-12-04", "sabah"]))  # geçen yılın son kararları
 
     def test_turkiye_listesi(self, _):
         year = [listed("Tüketici Fiyat Endeksi (TÜFE)", "2026-12-03T10:00:00", "Kasım 2026"), listed("İşgücü İstatistikleri", "2026-12-30T10:00:00", "Kasım 2026"),
@@ -63,7 +64,8 @@ class Takvim(unittest.TestCase):
             self.assertFalse(t.turkey(date(2027, 2, 1))[1]["waiting"])
 
     def test_tcmb_haftalik_beklenen_gunler(self, _):
-        got = {e["p"]: e["d"] for e in t.weekly([{"d": "2026-12-31", "k": "tr_week", "p": "2026-12-25"}])}
+        with mock.patch.object(t, "START", date(2026, 12, 28)):
+            got = {e["p"]: e["d"] for e in t.weekly([{"d": "2026-12-31", "k": "tr_week", "p": "2026-12-25"}])}
         self.assertNotIn("2026-12-25", got)  # resmî listede olan hafta yinelenmez
         self.assertEqual((got["2027-01-01"], got["2027-07-09"], got["2027-08-27"]), ("2027-01-07", "2027-07-16", "2027-09-03"))
         self.assertEqual((got["2027-03-05"], got["2027-03-12"], got["2027-05-14"], got["2027-10-22"]), ("2027-03-17", "2027-03-18", "2027-05-25", "2027-11-01"))
@@ -99,6 +101,8 @@ class Takvim(unittest.TestCase):
 
     def test_haftalik_basvurular_tatilde_one_alinir(self, _):
         got = {e["d"] for e in t.claims(TODAY)}
+        self.assertTrue({"2026-10-01", "2026-11-25", "2026-12-23"} <= got)
+        self.assertFalse({"2026-11-26", "2026-12-24"} & got)
         self.assertTrue({"2026-12-31", "2027-01-07", "2027-11-10", "2027-11-24"} <= got)
         self.assertFalse({"2027-11-11", "2027-11-25"} & got)
 
@@ -116,6 +120,17 @@ class Takvim(unittest.TestCase):
                     self.assertEqual((c["failed"], c["stale"], any(e["k"] == "us_pce" for e in c["events"])), (["BEA"], stale, True))
             with mock.patch.object(t, "SOURCES", {"BEA": lambda today: ([t.event(date(2026, 12, 1), "16:30", "us_pce")], {})}):  # ileri tarihi olmayan liste bozuk sayılır
                 self.assertEqual(t.collect(datetime(2027, 1, 8, tzinfo=timezone.utc))["failed"], ["BEA"])
+
+    def test_onceki_iki_ay(self, _):
+        source = mock.Mock(return_value=([t.event(date(2026, 10, 5), "10:00", "tr_cpi", date(2026, 9, 1)), t.event(date(2027, 3, 3), "10:00", "tr_cpi", date(2027, 2, 1))], {}))
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(t, "CACHE", Path(d) / "takvim.json"), mock.patch.object(t, "SOURCES", {"Kaynak": source}):
+            t.CACHE.write_text(json.dumps({"Kaynak": {"day": "2026-12-29", "events": []}}), "utf-8")
+            c = t.collect(datetime(2026, 12, 29, 12, tzinfo=timezone.utc))  # başlangıç günü değişince aynı gün de yeniden okunur
+            self.assertEqual((c["from"], source.call_count), ("2026-10-01", 1))
+            got = {(e["d"], e["k"]) for e in c["events"]}
+            self.assertTrue({("2026-10-05", "tr_cpi"), ("2026-10-02", "us_jobs"), ("2026-12-10", "us_cpi"), ("2026-10-15", "us_retail"), ("2026-11-16", "jp_gdp"), ("2026-11-12", "tr_report")} <= got)
+            c = t.collect(datetime(2027, 2, 3, 12, tzinfo=timezone.utc))
+            self.assertEqual((c["from"], min(e["d"] for e in c["events"]) >= "2026-12-01"), ("2026-12-01", True))
 
     def test_gecmis_gunler_silinmez(self, _):
         e = lambda d, clock="10:00": t.event(date(*d), clock, "tr_cpi")

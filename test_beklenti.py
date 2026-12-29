@@ -170,11 +170,12 @@ class Beklenti(unittest.TestCase):
         with pages({"clevelandfed": page}):
             r = b.nowcast(TODAY)
         dec, jan = date(2026, 12, 1), date(2027, 1, 1)
-        self.assertEqual(r, {"us_core_m": {jan: {"v": 0.25}}, "us_cpi": {jan: {"v": 3.1}}, "us_core": {jan: {"v": 2.8}}, "us_pce": {jan: {"v": 3.3}, dec: {"v": 3.38}}})
+        self.assertEqual(r["us_cpi"][date(2026, 11, 1)], {"v": 3.73})  # geçmiş ayların son tahmini
+        self.assertEqual({i: {m: v for m, v in x.items() if m >= dec} for i, x in r.items()}, {"us_core_m": {jan: {"v": 0.25}}, "us_cpi": {jan: {"v": 3.1}}, "us_core": {jan: {"v": 2.8}}, "us_pce": {jan: {"v": 3.3}, dec: {"v": 3.38}}})
         with pages({"clevelandfed": page.replace("Core PCE", "Services")}):
             self.assertRaises(ValueError, b.nowcast, TODAY)  # sütunlar değişirse yanlış değer yazılmaz
-        with mock.patch.object(b.k, "fred", return_value={"GDPNOW": [(date(2026, 7, 1), 3.3), (date(2026, 10, 1), 0.7758)]}):
-            self.assertEqual(b.growth(TODAY), {"us_gdp": {date(2026, 10, 1): {"v": 0.7758}}})
+        with mock.patch.object(b.k, "fred", return_value={"GDPNOW": [(date(2026, 4, 1), 1.5), (date(2026, 7, 1), 3.3), (date(2026, 10, 1), 0.7758)]}):
+            self.assertEqual(b.growth(TODAY), {"us_gdp": {date(2026, 7, 1): {"v": 3.3}, date(2026, 10, 1): {"v": 0.7758}}})
 
     def test_aciklanan_verinin_beklentisi_kalir(self, _):
         dec, jan, source = date(2026, 12, 1), date(2027, 1, 1), mock.Mock(return_value={"us_cpi": {date(2026, 12, 1): {"v": 3.4041}}})

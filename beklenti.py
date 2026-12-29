@@ -222,27 +222,34 @@ SOURCES = {  # kod, kaynağın adı, değerin en çok kaç gün eski olabileceğ
 # --- Takvimdeki verilerin beklentisi: {veri: {dönem: değer}} ---
 
 def prices(today):
-    """TCMB anketi: anket ayının ve sonraki iki ayın aylık TÜFE'si. Yıllığı endeksten hesaplanır; aralıkta anketin yıl sonu beklentisidir."""
+    """TCMB anketi: anket ayının ve sonraki iki ayın aylık TÜFE'si; aynı ay için son anket geçerlidir. Yıllığı endeksten hesaplanır; aralıkta anketin yıl sonu beklentisidir."""
     codes, index = [f"TP.PKAUO.S01.{x}.U" for x in "ABCD"], "TP.TUKFIY2025.GENEL"
     got = {c: dict(s) for c, s in k.evds(codes + [index], today - timedelta(days=500), "ay").items()}
-    on, level, out = max(got[codes[0]]), got[index], {"tr_cpi_m": {}, "tr_cpi": {}}
-    for i, c in enumerate(codes[:3]):
-        m, v = month(on, -i), got[c].get(on)
-        if v is None:
-            break
-        out["tr_cpi_m"][m] = {"v": v, "survey": on.isoformat()}
-        if m.month == 12 and on in got[codes[3]]:
-            out["tr_cpi"][m] = {"v": got[codes[3]][on], "survey": on.isoformat()}
-        if month(m, 1) in level and month(m, 12) in level:
-            expected = level[month(m, 1)] * (1 + v / 100)
-            out["tr_cpi"].setdefault(m, {"v": 100 * (expected / level[month(m, 12)] - 1), "survey": on.isoformat(), "calc": 1})
-            level.setdefault(m, expected)
+    out = {"tr_cpi_m": {}, "tr_cpi": {}}
+    for on in [d for d in sorted(got[codes[0]]) if d >= month(today, 4)]:
+        level = dict(got[index])
+        for i, c in enumerate(codes[:3]):
+            m, v = month(on, -i), got[c].get(on)
+            if v is None:
+                break
+            out["tr_cpi_m"][m] = {"v": v, "survey": on.isoformat()}
+            if month(m, 1) in level and month(m, 12) in level:
+                expected = level[month(m, 1)] * (1 + v / 100)
+                out["tr_cpi"][m] = {"v": 100 * (expected / level[month(m, 12)] - 1), "survey": on.isoformat(), "calc": 1}
+                level.setdefault(m, expected)
+            if m.month == 12 and on in got[codes[3]]:
+                out["tr_cpi"][m] = {"v": got[codes[3]][on], "survey": on.isoformat()}
     return out
+
+
+# Modelin geçmiş aylar için açıklamadan önceki son tahminleri (aynı sayfadaki grafik verisinden bir kez alındı): eylül, ekim, kasım 2026
+NOWCASTS = {"us_cpi": (3.6, 3.741, 3.73), "us_core": (2.39, 2.482, 2.873), "us_core_m": (0.201, 0.211, 0.211), "us_pce": (3.052, 3.213, 3.359)}
 
 
 def nowcast(today):
     """Cleveland Fed'in günlük enflasyon modeli. Açıklanan verinin hücresi boşalır."""
-    page, out = fetch("https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"), {}
+    page = fetch("https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting")
+    out = {i: {date(2026, 9 + n, 1): {"v": v} for n, v in enumerate(row)} for i, row in NOWCASTS.items()}
     for caption, columns in (("month-over-month", {2: "us_core_m"}), ("year-over-year", {1: "us_cpi", 2: "us_core", 4: "us_pce"})):
         table = re.search(rf"(?s)<caption>[^<]*{caption}.*?</table>", page)[0]
         if "Month CPI Core CPI PCE Core PCE Updated" not in " ".join(plain(table).split()):
@@ -257,8 +264,7 @@ def nowcast(today):
 
 
 def growth(today):
-    day, v = k.fred(["GDPNOW"], today - timedelta(days=200))["GDPNOW"][-1]
-    return {"us_gdp": {day: {"v": v}}}
+    return {"us_gdp": {day: {"v": v} for day, v in k.fred(["GDPNOW"], today - timedelta(days=200))["GDPNOW"][-2:]}}
 
 
 DATA = {"TCMB Piyasa Katılımcıları Anketi": prices, "Cleveland Fed enflasyon modeli": nowcast, "Atlanta Fed GDPNow modeli": growth}
