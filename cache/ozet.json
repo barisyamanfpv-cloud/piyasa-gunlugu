@@ -2445,7 +2445,7 @@
 ],
 "impact": "Vatandaşın şekere ve tatlıya daha az bütçe ayırması firmanın cirosunu olumsuz etkiledi.",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
 "title_tr": "Borsa Gündemi: Yatırımcıların Küba Saldırılarını Önemsememesiyle Treasury Yields Yükseldi",
@@ -2920,7 +2920,8 @@
 "text": "Yazara göre yeni belirlenen asgari ücret yıl boyunca tek zamla uygulanmaya mahkum edilirken, henüz zamlı maaş alınmadan enflasyon karşısında erimeye başladı. 2027 yılında 36 bin 521 lira aylıkla geçinmesi beklenen asgari ücretlinin alım gücü hızla düşüyor.",
 "facts": [],
 "impact": "Asgari ücretlinin alım gücünün düşmesi ve artan yaşam maliyetleri tüketici harcamalarını baskılayabilir.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
 "title_tr": "Rekor gaz fiyatları, AI ve enflasyon: Altı grafikte 2026 ABD ekonomisi",
@@ -2971,6 +2972,335 @@
 "ABD merkezli fonların aldığı yeni nakit oranı: üçte ikisinden fazla",
 "Dönem: 2026"
 ],
+"impact": "",
+"from": null
+},
+"https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories": {
+"title_tr": "Wall Street Küba Saldırılarını Sakin Karşıladı",
+"text": "Wall Street, Küba saldırılarını sakin bir şekilde karşıladı ve piyasalarda büyük bir şok yaratmadı. 10-year Treasury yield oranının %5'in üzerine çıkmasıyla ekonominin ne kadar yük kaldırabileceği tartışılıyor.",
+"facts": [
+"10-year Treasury yield: %5'in üzerinde"
+],
+"impact": "",
+"from": null
+},
+"https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html": {
+"title_tr": "Treasury Yields Yükseldi, 10-Year Yield %5'in Üzerinde Kaldı",
+"text": "Yatırımcıların Fed tutanaklarını beklemesi ve borç ihraç endişeleriyle Treasury yields yükseldi ve 10-year Treasury note yield %5.054 seviyesine ulaştı. Kasım ayı PCE enflasyonunun beklentileri aşması, gelecekteki rate hikes beklentilerini canlı tutuyor.",
+"facts": [
+"7-year notes ihale tutarı: $44 milyar",
+"10-year Treasury note yield: %5.054 (yaklaşık 2 basis point artış)",
+"30-year Treasury bond yield: %5.456 (yaklaşık 2 basis point artış)",
+"2-year Treasury note yield: %4.868 (1 basis point'ten az artış)",
+"Pazartesi 2-year ihale tutarı: $69 milyar",
+"Pazartesi 5-year ihale tutarı: $70 milyar",
+"November PCE inflation: %3.8 (beklenti %3.7)",
+"Core PCE: %3.4 (önceki %3.3)"
+],
+"impact": "Piyasalar Çarşamba günü yayımlanacak Fed aralık ayı toplantısı tutanaklarını izliyor.",
+"from": "CNBC"
+},
+"https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-durandan-suriye-mesaji-teror-orgutlerine-yer-yok-43430720": {
+"title_tr": "İletişim Başkanı Burhanettin Duran'dan Suriye Mesajı",
+"text": "İletişim Başkanı Burhanettin Duran, dünyanın belirsiz bir döneme evrildiğini belirterek Türkiye'nin bölgesel sahiplenme ve terörden arınmış bir Suriye inşasını öncelediğini vurguladı. Türkiye'nin Suriye'nin toprak bütünlüğünü ve egemenliğini desteklemeye devam edeceğini ifade etti.",
+"facts": [],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main": {
+"title_tr": "Jeopolitik Riskler Nedeniyle Treasury ve Avrupa Tahvil Getirileri Yükseldi",
+"text": "Orta Doğu'daki yeni saldırılar ve ABD'nin Küba'daki saldırıları jeopolitik endişeleri yeniden canlandırdı. Bu gelişmelerin ardından Treasury yields ve Avrupa tahvil getirileri tırmandı.",
+"facts": [],
+"impact": "Jeopolitik endişeler nedeniyle Treasury ve Avrupa tahvil getirileri yükseldi.",
+"from": null
+},
+"https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories": {
+"title_tr": "Zayıf U.S. Treasury İhaleleri Küresel Bond Piyasalarını Nasıl Aşağı Çekiyor",
+"text": "Zayıf U.S. Treasury ihaleleri, küresel bond piyasalarının gerilemesinde etkili oluyor. Bond piyasaları, artan enflasyon baskıları, rekor devlet açıkları ve hyperscaler'lardan gelen yoğun talep nedeniyle zorlu bir yıl geçiriyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/ekonomi/memur-ve-emeklinin-gozu-4-ocakta-aralik-ayi-enflasyon-beklentisi-belli-oldu-haberi-852552": {
+"title_tr": "Memur ve Emeklinin Gözü 4 Ocak'ta! Aralık Ayı Enflasyon Beklentisi Belli Oldu",
+"text": "AA Finans'ın 20 ekonomistin katılımıyla gerçekleştirdiği anket sonucunda aralık ayı enflasyon beklentileri açıklandı. Ekonomistler aralıkta aylık enflasyonun yüzde 0,75 olmasını beklerken, yıllık enflasyonun yüzde 29,89'a gerileyeceğini öngörüyor.",
+"facts": [
+"Aralık ayı aylık enflasyon beklentisi ortalaması: %0,75",
+"Aralık ayı aylık enflasyon beklentisi aralığı: %0,50 - %1,80",
+"Önceki ay yıllık enflasyon (kasım): %30,08",
+"Aralık ayı yıllık enflasyon öngörüsü: %29,89",
+"2027 sonu enflasyon beklentisi ortalaması: %23,74",
+"Kasım ayı Tüketici Fiyat Endeksi artışı: %1,11",
+"Ekonomist katılım sayısı: 20"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.dunya.com/ekonomi/bankacilik-sektorunun-net-kari-1-trilyon-tlye-yaklasti-haberi-852543": {
+"title_tr": "Bankacılık Sektörünün Net Kârı 1 Trilyon TL'ye Yaklaştı",
+"text": "BDDK verilerine göre, Türkiye'de bankacılık sektörünün toplam net kârı ocak-kasım döneminde yıllık bazda artış gösterdi. Sektörün toplam kredi hacmi büyüme kaydederken, takipteki alacak oranı ve sermaye yeterlilik oranları açıklandı.",
+"facts": [
+"Ocak-kasım dönemi toplam net kâr: 963 milyar TL",
+"Yıllık net kâr artış oranı: %14,3",
+"Toplam kredi hacmi: 29,7 trilyon TL",
+"Takipteki alacak (NPL) oranı: %3,35",
+"Ortalama çekirdek sermaye yeterlilik oranı: %12",
+"Ortalama standart sermaye yeterlilik oranı: %16,7"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html": {
+"title_tr": "Körfez Ülkelerinden AB'ye Enerji Tedarik Güvenliği Uyarısı",
+"text": "KİK, AB'nin tek taraflı düzenlemelerinin ekonomik ilişkilere zarar verebileceği konusunda uyarıda bulundu. Körfez ülkeleri, söz konusu düzenlemelerin enerji tedarik maliyetlerini, güvenliğini ve rekabet gücünü olumsuz etkileyebileceğini belirtti.",
+"facts": [
+"Etkilenen ülkeler: Katar, Suudi Arabistan, Birleşik Arap Emirlikleri (BAE), Kuveyt, Bahreyn, Umman",
+"Etkilenen kurum: KİK (Körfez İşbirliği Konseyi)",
+"İlgili AB mekanizmaları: Sınırda Karbon Düzenleme Mekanizması, Emisyon Ticaret Sistemi"
+],
+"impact": "AB'nin tek taraflı düzenlemelerinin ticaret, yatırım, tedarik zincirleri, turizm, lojistik ve havacılık sektörlerinde maliyetleri artırabileceği, rekabet koşullarını bozabileceği ve büyük şirketlerin Avrupa pazarından çekilmesine yol açabileceği belirtildi.",
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html": {
+"title_tr": "Cumhurbaşkanı Erdoğan: Türkiye'ye Çok Nitelikli, Çok Şahsiyetli Ufuk ve Vizyon Sahibi Güçlü Bir Nesil Kazandırdık",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada bilim insanlarına ve yürütülen projelere verilen destekleri vurguladı. Ayrıca yapay zekanın kontrolsüz büyümesinin ve dijital mecralardaki enformasyon kirliliğinin dünyayı bir hakikat kriziyle karşı karşıya bıraktığına dikkat çekti.",
+"facts": [
+"Son 24 yılda sağlanan destek: Araştırma geliştirme destek programları kapsamında 39 bin 500 projeye toplam 202 milyar lira",
+"Bilim insanlarına kaynak tahsisi: Aynı dönemde yaklaşık 448 bin bilim insanımıza 63 milyar lira",
+"Özel sektör projeleri: 2002'den bugüne özel sektörde yürütülen 30 bin 302 projeye 180 milyar lira"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html": {
+"title_tr": "Telefon Numarası Taşıma Sayısı Türkiye Nüfusunun 2,5 Katını Geçti",
+"text": "Ulaştırma ve Altyapı Bakanlığı Bilgi Teknolojileri ve İletişim Kurumu verilerine göre Türkiye'de mobil telefon abone sayısı 2026 yılının üçüncü çeyreği itibarıyla 103,8 milyona ulaştı. Toplam numara taşıma sayısı ise 86 milyon 502 bin 286 olan ülke nüfusunun 2,5 katını geride bıraktı.",
+"facts": [
+"Mobil telefon abone sayısı: 103,8 milyon",
+"Mobil gerçek kullanıcı sayısı: 87 milyon 745 bin 254 (Eylül 2026 sonu itibarıyla, M2M hariç)",
+"Mobil yaygınlık oranı (M2M ve 0-9 yaş hariç): %116,9",
+"Ön ödemeli mobil genişbant abone sayısı: 11 milyon 413 bin 918",
+"Faturalı mobil genişbant abone sayısı: 67 milyon 197 bin 286",
+"Faturalı abonelerin oranı: %83,2 (son bir yılda %80,5'ten yükseldi)",
+"Toplam numara taşıma sayısı (cep telefonu, geçen yılın sonu itibarıyla): 216 milyon 359 bin 240",
+"2026 yılı mobil numara taşıma işlemleri: Birinci çeyrekte 3 milyon 461 bin 563, ikinci çeyrekte 2 milyon 782 bin 985, üçüncü çeyrekte 2 milyon 280 bin 647"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716": {
+"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor, Dünya Bir Hakikat Krizi ile Karşı Karşıya",
+"text": "Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'ndeki konuşmasında yapay zekanın sağladığı faydaların yanı sıra getirdiği risklere ve hakikat krizine dikkat çekti. Tekno-oligarkların gelecek tasarımlarındaki tehlikelere vurgu yaparak akademik dünyanın bu dönüşüme uyum sağlaması gerektiğini belirtti.",
+"facts": [
+"Ar-Ge destek programları toplamı: Son 24 yılda 39 bin 500 projeye 202 milyar lira",
+"Bilim insanı kaynak tahsisi: Yaklaşık 448 bin bilim insanına 63 milyar lira",
+"Özel sektör proje desteği: 2002'den bugüne 30 bin 302 projeye 180 milyar lira"
+],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/chp-genel-baskanligina-aday-olan-salici-dan-yeni-parti-mesaji-birlesme-icin-niyet-var-2568957": {
+"title_tr": "CHP Genel Başkan Adayı Salıcı'dan 'YENİ Parti' ve Kurultay Mesajı",
+"text": "CHP İstanbul Milletvekili ve genel başkan adayı Oğuz Kaan Salıcı, CHP'nin kurultaya kendi seçilmiş yönetimiyle gitmesi için erken aday olduğunu açıkladı. Muhalefetin toparlanması gerektiğini belirten Salıcı, YENİ Parti ile tabanların ve muhalefetin birleştirilmesi için bir niyet bulunduğunu ifade etti.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440": {
+"title_tr": "Cumhurbaşkanı Erdoğan: Türkiye'nin Potansiyelini Küçümseyen Kibir Abidelerine En Güzel Cevabı KAAN'ımızla Verdik",
+"text": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada yapay zeka kullanımının akademik çalışmalardaki risklerine dikkat çekti. TÜBİTAK'ın geliştirdiği BİLGE sisteminin veri güvenliğini tahkim edeceğini belirten Erdoğan, Türkiye'nin teknolojik alanda önemli bir gelişim kaydettiğini vurguladı.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html": {
+"title_tr": "Küresel Kömür Talebinde Rekor Beklentisi",
+"text": "Uluslararası Enerji Ajansı'nın Kömür 2026 raporuna göre jeopolitik gelişmeler ve yükselen doğal gaz fiyatları kömür talebini artırıyor. Türkiye'de yıl sonunda kömür talebinin gerilemesi beklenirken, küresel talebin uzun yıllar yüksek seviyelerini koruyacağı öngörülüyor.",
+"facts": [
+"Küresel kömür talebi (2031): 8,64 milyar ton",
+"Küresel kömür üretimi değişimi (2031): %-1,8",
+"Küresel kömür üretimi (2031): yaklaşık 8,76 milyar ton",
+"Türkiye kömür talebi değişimi (yıl sonu): yaklaşık %-7",
+"Türkiye kömür talebi (yıl sonu): 112 milyon ton",
+"Türkiye çelik üretiminde büyüme: %6",
+"Küresel kömür talebi 5 yıllık dönem azalış beklentisi: %2,9",
+"Türkiye'nin 2025 yılı elektrik üretiminde ithal kömür payı: yaklaşık %63"
+],
+"impact": "Kömür talebinin rekor seviyede kalması, enerji arz güvenliği ve stratejik planlamalar açısından piyasalarda yakından izlenmektedir.",
+"from": "TRT Haber"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-parti-den-akp-iktidarina-kuba-sessizligi-elestirisi-en-buyuk-milli-guvenlik-sorunu-2569011": {
+"title_tr": "YENİ Parti'den AKP İktisadına 'Küba Sessizliği' Eleştirisi",
+"text": "YENİ Parti Grup Başkanvekili Murat Emir, TBMM'deki basın toplantısında iktidarın ekonomi politikalarını, soru önergelerinin yanıtlanma oranlarını ve fon krizine ilişkin iddiaları eleştirdi. Asgari ücret ve emekli maaşları üzerinden hükümete tepki gösteren Emir, borsa spekülasyonları ve Tera Fonu ile ilgili iddiaları paylaştı.",
+"facts": [
+"Meclis soru önergelerinin yanıtlanma oranı: %43",
+"TÜİK sosyal dışlanma riski altındaki çocuk oranı (%36,8): Her üç çocuktan biri",
+"Tera Fonu kredi tutarı: 250 milyon lira",
+"SPK'nın Ekrem Korkmaz'a kestiği ceza: 3 milyon lira",
+"Tera Fonu borçlanma izni: 1 milyar lira"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html": {
+"title_tr": "Bakan Kacır: 2027'de Bilim ve Teknoloji Yolculuğumuzda Yeni Adımlar Atacağız",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde Türkiye'nin son 24 yıldaki bilim ve teknoloji alanındaki gelişimini anlattı. AR-GE harcamaları ve teknoloji yatırımlarının arttığını belirten Kacır, 2027 yılı hedeflerini paylaştı.",
+"facts": [
+"Türkiye adresli yıllık bilimsel yayın sayısı (2002): 9 bin",
+"Türkiye adresli yıllık bilimsel yayın sayısı (güncel): 66 bin",
+"Yerli patent başvuruları (2002): 414",
+"Üniversitelerde patent alan buluş sayısı (geçen yıl): 1.173",
+"Yıllık AR-GE harcamaları: 24,8 milyar dolar",
+"AR-GE harcamalarının milli gelir içindeki payı: %1,55",
+"Türkiye'nin AR-GE ordusu büyüklüğü: 318 bin kişi"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/ekonomistler-hesapladi-2026-yili-enflasyonu-kac-olacak-haberi-940517": {
+"title_tr": "Ekonomistler hesapladı: 2026 yılı enflasyonu kaç olacak?",
+"text": "Ekonomistlerin yıl sonu ve gelecek dönem enflasyon beklentileri netleşti. TÜİK'in aralık ayı verisi öncesinde aylık ve yıllık enflasyon öngörüleri paylaşıldı.",
+"facts": [
+"Aylık enflasyon beklentisi: %0,75",
+"Yıllık enflasyon beklentisi: %29,89",
+"2027 yıl sonu enflasyon beklentisi: %23,74",
+"Veri açıklama tarihi: 4 Ocak (TÜİK)"
+],
+"impact": "",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
+"title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
+"text": "YENİ Parti Genel Başkanı Özgür Özel, Sincan Ceza İnfaz Kurumu'nda tutuklu bulunan Manisa İl Başkanı İlksen Özalper'i ziyaret etti. Yaklaşık iki saat süren görüşmenin ardından Özel herhangi bir açıklama yapmadan ayrıldı.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.ekonomim.com/finans/haberler/altin/altin-yatirimcisi-son-3-4-yili-unutsun-gram-altinda-2027-senaryosu-haberi-940508": {
+"title_tr": "Altın yatırımcısı son 3-4 yılı unutsun! Gram altında 2027 senaryosu",
+"text": "Altın piyasasında 2027 beklentileri değerlendirilirken, uzmanlar gram altın için olası seviyeleri paylaştı. Değerlendirmelerde dolar/TL kuru ve ons altının etkisi öne çıktı.",
+"facts": [
+"Yatırımcıların beklediği gram altın seviyeleri: 8 bin-8 bin 500 TL",
+"Tahminde bulunan uzmanlar: Tonguç Erbaş ve Prof. Dr. Volkan Öngel"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
+"title_tr": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış",
+"text": "KONUTDER'in anketine göre üreticilerin önümüzdeki dönemde konut kredisi faizlerinde düşüş beklentisi arttı. Maliyetlerin ve konut fiyatlarının artacağı öngörülürken, yeni proje planlayanların oranı da yükseldi.",
+"facts": [
+"Önümüzdeki altı ayda konut kredisi faizlerinin düşmesini bekleyen üreticilerin oranı: %65",
+"Maliyetlerin artacağını öngören üreticilerin oranı: %87",
+"Konut fiyatlarının artacağını veya mevcut seviyesini koruyacağını öngören üreticilerin oranı: %96",
+"Yeni proje geliştirmeyi planlayanların oranı: %65"
+],
+"impact": "",
+"from": null
+},
+"https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
+"title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
+"text": "Sağlık Bakanı Kemal Memişoğlu, 2026 yılında dijital sağlık altyapısının geliştirildiğini ve MHRS üzerinden 458 milyon randevu sağlandığını açıkladı. e-Nabız ve TeleNabız gibi sistemlerle milyonlarca reçete, rapor ve uzaktan hekim görüşmesi gerçekleştirildi.",
+"facts": [
+"MHRS randevu sayısı: 458 milyon",
+"Elektronik reçete sayısı: 450 milyondan fazla",
+"Rapor sayısı: 98 milyonu aşkın",
+"HYP tarama ve izlem sayısı: 118 milyon",
+"TeleNabız uzaktan hekim görüşmesi: 221 binden fazla",
+"Mamografi taraması görüntü sayısı: 1 milyon 413 bin",
+"Organ bağışı yapan vatandaş sayısı: 212 binden fazla"
+],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816": {
+"title_tr": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+"text": "Sağlık Bakanlığı'nın sözleşmeli personel pozisyonları için KPSS 2026/3 tercih kılavuzu yayımlandı. Adaylar tercihlerini ÖSYM üzerinden 30 Aralık 2026-7 Ocak 2027 tarihleri arasında yapabilecek.",
+"facts": [
+"Toplam sözleşmeli personel alımı: 29 bin 61",
+"Hemşire kontenjanı: 12 bin 966",
+"Ebe kontenjanı: 3 bin 246",
+"Sağlık lisansiyeri kontenjanı: 1221",
+"Sağlık teknikeri/teknisyeni kontenjanı: 9 bin 678",
+"Diğer hizmet sınıfları kontenjanı: 1950",
+"Tercih tarihleri: 30 Aralık 2026 saat 11.00 - 7 Ocak 2027 saat 23.59"
+],
+"impact": "",
+"from": "NTV"
+},
+"https://www.trthaber.com/haber/gundem/bakan-kurum-dijital-donusumle-mulkiyet-haklarini-guclendiren-adimlari-bir-yila-sigdirdik-968287.html": {
+"title_tr": "Bakan Kurum: Dijital dönüşümle mülkiyet haklarını güçlendiren adımları bir yıla sığdırdık",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, tapu ve kadastro alanında dijital dönüşüm ve mülkiyet haklarına yönelik 2026 yılında atılan adımları açıkladı. Değer Bilgi Merkezi uygulaması ile taşınmaz piyasasında şeffaflık sağlanması ve fiyat manipülasyonlarının önlenmesi hedefleniyor.",
+"facts": [
+"2B ile hazineye ait tarım arazilerinin satışı ile tapu alan hak sahibi: 1 milyon 250 bin",
+"Tarım ve hayvancılık için arazi kiralanan çiftçi sayısı: 103 bin",
+"2B arazilerinde bugüne kadar tapu alan toplam kişi sayısı: 5 milyon",
+"Değer Bilgi Merkezi yayım takvimi: 2026 yılında İstanbul'da başladı, 2027'de 81 il geneline yayılacak"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/turkiye-ekonomisinde-2026in-kirilma-noktalari-fon-krizi-piyasalarin-seyrini-degistirdi-haberi-940522": {
+"title_tr": "Türkiye ekonomisinde 2026'nın kırılma noktaları: Fon krizi piyasaların seyrini değiştirdi",
+"text": "Türkiye ekonomisi 2026 yılında enflasyon, faiz, rezervler, borsa ve yatırım fonlarında yaşanan kriz gibi zorlu gelişmelerle sınav verdi. Savaşın etkileri, yabancı yatırımcı çıkışları ve değişen ekonomi politikaları yılın seyrini belirledi.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/kultur/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor/4174542": {
+"title_tr": "TRT 2 Yeni Yılı İki Özel Konserle Karşılıyor",
+"text": "TRT 2, yılbaşı gecesi ve yeni yılın ilk gününde iki özel konser yayınlayacak. Cumhurbaşkanlığı Senfoni Orkestrası'nın İstanbul yeni yıl konseri ile Viyana Filarmoni Orkestrasının geleneksel yeni yıl konseri izleyiciyle buluşacak.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/otomotiv-ve-agir-sanayide-teknolojik-gecis-tedarikci-ekosisteminde-degisen-dengeler-haberi-940521": {
+"title_tr": "Otomotiv ve Ağır Sanayide Teknolojik Geçiş: Tedarikçi Ekosisteminde Değişen Dengeler",
+"text": "Elektrikli tahrik sistemleri, dijitalleşme ve düşük karbonlu üretim standartları otomotiv ve ağır sanayi üreticilerinin alt katmanlarını etkilemektedir. Parça ve malzeme sağlayıcıları, değişen talep yapısı ile yatırım gereklilikleri doğrultusunda yeni konumlar aramaktadır.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldiri-icin-gerekce-gosterdigi-silahlar-tartisma-konusu-oldu/4174486": {
+"title_tr": "ABD'nin Küba'ya Saldırı İçin Gerekçe Gösterdiği Silahlar Tartışma Konusu Oldu",
+"text": "ABD'nin Küba'ya düzenlediği askeri saldırının ardından Havana'nın askeri kabiliyetleri ve envanterindeki silahlar tartışma konusu haline gelmiştir. Washington yönetimi saldırıyı Küba'nın İHA ve füze programı ile gerekçelendirirken, uzmanlar ve yayınlanan görsellerdeki silahların tehdit oluşturamayacak kadar küçük ve eski olduğunu belirtmektedir.",
+"facts": [
+"Küba'nın aldığı İHA sayısı: 300'den fazla",
+"Fotoğraftaki İHA ağırlığı: 6,8 kilogram",
+"İHA fiyatı: 200 doların altında",
+"S-5 roket başlığı: Yaklaşık 1 kilogram",
+"Şahid-136 savaş başlığı: 50 kilogram"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/foto-galeri/saglik/surekli-yorgun-hissediyorsaniz-dikkat-demir-eksikligi-bu-belirtilerle-ortaya-cikabiliyor-s1-galeri-940520": {
+"title_tr": "Sürekli Yorgun Hissediyorsanız Dikkat! Demir Eksikliği Bu Belirtilerle Ortaya Çıkabiliyor",
+"text": "Demir eksikliği sürekli yorgunluk, halsizlik, baş dönmesi, nefes darlığı ve saç dökülmesi gibi belirtilerle kendini göstermektedir. Vücudun oksijen taşıma işlevini etkileyen bu durumun nedenleri arasında yetersiz demir alımı, yoğun adet kanaması ve emilim sorunları yer almaktadır.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": {
+"title_tr": "İçişleri Bakanlığından yaklaşık 107 bin motokuryeye \"güvenli sürüş\" uyarısı",
+"text": "İçişleri Bakanlığı, kış şartlarında sürüş güvenliğini artırmak amacıyla yaklaşık 107 bin P1 yetki belgesi sahibi motokuryeye kısa mesajla uyarıda bulundu. Bakanlık, 2026-2027 Motosiklet Denetimleri Eylem Planı çerçevesinde motosiklet kazalarını ve can kayıplarını azaltmaya yönelik çalışmalar yürütüyor.",
+"facts": [
+"P1 yetki belgesine sahip motokurye sayısı: yaklaşık 107 bin",
+"Geçen yıl meydana gelen toplam kaza sayısı: 288 bin 318",
+"Geçen yıl motosikletlerin karıştığı kaza sayısı: 144 bin 631",
+"Geçen yıl motosiklet kazalarının toplam kazalar içindeki oranı: yüzde 50,2",
+"1 Ocak-10 Aralık döneminde motosikletlerin karıştığı ölümlü ve yaralanmalı kaza sayısı: 138 bin 468",
+"Ölümlü ve yaralanmalı kaza sayısındaki değişim: yüzde 0,6 artış",
+"Motosikletlerin karıştığı ölümlü kaza sayısı: 350",
+"Ölümlü kaza sayısındaki değişim: yüzde 19,5 azalış"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518": {
+"title_tr": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
+"text": "Yurt dışına çıkış yasağına rağmen TIR dorsesinin altında gizlenerek Bulgaristan'a geçmek isterken yakalanıp tutuklanan YouTuber Arif Kocabıyık, Antalya'da yargılandığı davada tahliye edildi.",
+"facts": [],
 "impact": "",
 "from": null
 }
