@@ -35,11 +35,13 @@ function eventValues(item, e) {
   return { now: i < 0 ? null : p[i][1], prev: before ? before[1] : null };
 }
 
-// Karar günündeki faiz. Yeni oran birkaç gün sonra yürürlüğe girebilir; kaynak o günlere yetişmediyse karar boş kalır.
-function decision(rate, d, t) {
+// Karar günündeki faiz. Değişiklik kaynakta TCMB'de aynı gün, Fed'de ertesi gün, ötekilerde bir haftaya kadar sonra görünür;
+// kaynak o güne yetişmeden faizin sabit kaldığı söylenemez, karar boş kalır.
+const LAG = { TR: 1, US: 2 };
+function decision(id, rate, d, t) {
   const p = points(rate), day = Date.parse(d), before = p.filter(x => x[0] < day).pop();
   const change = p.find(x => x[0] >= day && x[0] <= day + 10 * DAY);
-  const settled = rate.checked && Date.parse(rate.checked) >= day + 8 * DAY;
+  const settled = rate.checked && Date.parse(rate.checked) >= day + (LAG[id] || 8) * DAY;
   return { prev: before ? before[1] : null, now: !passed(d, t) ? null : change ? change[1] : settled && before ? before[1] : null };
 }
 
@@ -62,7 +64,7 @@ function calendarRows(m, first, last, weekly) {
     });
   });
   c.banks.forEach(b => b.days.filter(([d]) => d >= first && d <= last).forEach(([d, t]) => {
-    const x = country.get(b.id), v = x && x.rate ? decision(x.rate, d, t) : { prev: null, now: null };
+    const x = country.get(b.id), v = x && x.rate ? decision(b.id, x.rate, d, t) : { prev: null, now: null };
     out.push({ d, t, bank: true, name: bankName(b), small: x ? x.name + " · politika faizi" : "", prev: valued(v.prev, "%", 2), now: valued(v.now, "%", 2), key: b.id + d, detail: () => bankDetail(b, x) });
   }));
   const order = t => ({ sabah: "05:00", "gün içi": "15:59", gece: "24:00" }[t] || t);
