@@ -1,8 +1,11 @@
 """Çalıştırma: python -m unittest"""
+import json
 import re
+import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
 import topla
 
@@ -58,6 +61,33 @@ class Siralama(unittest.TestCase):
     def test_one_cikan_sayisi_sayfayla_ayni(self):
         js = (Path(topla.__file__).parent / "site" / "app.js").read_text("utf-8")
         self.assertEqual(tuple(map(int, re.search(r"const LEADS = (\d+), OTHERS = (\d+)", js).groups())), (topla.LEADS, topla.OTHERS))
+
+
+class Akis(unittest.TestCase):
+    def test_akistan_dusen_haber_hatirlanir(self):
+        def feed(title, hours, source="Dünya", img=""):
+            return {"title": title, "link": "https://x.test/" + title, "source": source, "date": NOW - timedelta(hours=hours), "desc": "", "img": img}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(topla, "FEED_CACHE", Path(d) / "akis.json"):
+            first = topla.remember([feed("a", 1), feed("a", 1, img="r"), feed("b", 34), feed("c", 1, "AA")], NOW)
+            self.assertEqual([(i["title"], i["img"]) for i in first], [("a", "r"), ("b", ""), ("c", "")])
+            later = topla.remember([feed("a", 1), feed("d", 0)], NOW + timedelta(hours=1))
+            self.assertEqual([(i["title"], i["img"]) for i in later], [("a", "r"), ("d", ""), ("b", "")])  # AA'nın akışı uzundur, hatırlanmaz
+            self.assertEqual([i["title"] for i in topla.remember([], NOW + timedelta(hours=3))], ["a", "d"])  # 36 saati geçen düşer
+            topla.FEED_CACHE.write_text("bozuk", "utf-8")
+            self.assertEqual(topla.remember([], NOW), [])
+
+    def test_son_dakika_one_gecer(self):
+        n = lambda title, source: {"title": title, "link": title, "source": source, "date": NOW, "desc": "", "img": ""}
+        got = topla.rank([n("Borsa günü yükselişle kapattı", "AA"), n("Son dakika... Danıştay kararını verdi", "Dünya"), n("Son dakika haberi", "TRT Haber")], "ekonomi", NOW)
+        self.assertEqual([x["source"] for x in got], ["Dünya", "AA", "TRT Haber"])
+
+    def test_ekonomi_bolumundeki_haber_kelime_gecmese_de_alinir(self):
+        rss = "<rss><channel>" + "".join(f"<item><title>{t}</title><link>{l}</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate></item>" for t, l in (
+            ("Kavcıoğlu kararı", "https://www.dunya.com/ekonomi/a"), ("Futbolcunun acı günü", "https://www.dunya.com/gundem/b"),
+            ("Faiz kararı", "https://www.dunya.com/gundem/c"))) + "</channel></rss>"
+        with mock.patch.object(topla, "fetch", return_value=rss.encode()):
+            _, got, _ = topla.load_feed(("ekonomi", "Dünya", "u", "ekonomi_tr"), NOW)
+        self.assertEqual([i["title"] for i in got], ["Kavcıoğlu kararı", "Faiz kararı"])
 
 
 if __name__ == "__main__":

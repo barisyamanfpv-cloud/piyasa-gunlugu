@@ -24,6 +24,8 @@ import yazarlar
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site" / "data" / "news.js"
 CACHE = ROOT / "cache" / "ceviri.json"
+FEED_CACHE = ROOT / "cache" / "akis.json"
+SHORT_FEEDS = {"Dünya", "Ekonomim"}  # akışı yalnızca son 5-10 saati tutan siteler
 STANDALONE = ROOT / "piyasa-gunlugu.html"
 
 MAX_AGE_HOURS = 36
@@ -47,8 +49,11 @@ FEEDS = [
     ("ekonomi", "AA", "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", None),
     ("ekonomi", "Bloomberg HT", "https://www.bloomberght.com/rss", None),
     ("ekonomi", "TRT Haber", "https://www.trthaber.com/ekonomi_articles.rss", None),
+    # İlk akış 25 haber ve resim, ikincisi 50 haber verir.
     ("ekonomi", "Ekonomim", "https://www.ekonomim.com/rss", "ekonomi_tr"),
+    ("ekonomi", "Ekonomim", "https://www.ekonomim.com/export/rss", "ekonomi_tr"),
     ("ekonomi", "Dünya", "https://www.dunya.com/rss", "ekonomi_tr"),
+    ("ekonomi", "Dünya", "https://www.dunya.com/export/rss", "ekonomi_tr"),
     ("siyaset", "Cumhuriyet", "https://www.cumhuriyet.com.tr/rss/siyaset", None),
     ("siyaset", "AA", "https://www.aa.com.tr/tr/rss/default?cat=guncel", "siyaset_tr"),
     ("siyaset", "TRT Haber", "https://www.trthaber.com/gundem_articles.rss", "siyaset_tr"),
@@ -84,6 +89,8 @@ GENERIC = set("trump marke stock share price inves rates rate year years more fi
               "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk "
               "strik struc attac kille missi troop milit leade presi minis offic gover peopl repor warns calls deal talks plan plans".split())
 KEYWORD_RE = {k: re.compile(r"(?<!\w)(?:" + v + ")", re.I) for k, v in KEYWORDS.items()}
+# Başlığında bu kelimeler geçmese de sitenin kendi ekonomi ve finans bölümündeki haber alınır.
+SECTION_RE = re.compile(r"^https://www\.(?:dunya|ekonomim)\.com/(?:ekonomi|finans|emtia|kuresel-ekonomi)/")
 CATEGORY_KEYWORDS = {"dunya": "piyasa_en", "ekonomi": "ekonomi_tr", "siyaset": "siyaset_tr"}
 
 STOPWORDS = set(
@@ -174,20 +181,36 @@ def load_feed(feed, now):
             continue
         if "/kose-yazisi/" in link or "/yazarlar/" in link:  # köşe yazıları ayrı bölümde
             continue
-        if filt and not KEYWORD_RE[filt].search(fold(title, category)):
+        if filt and not KEYWORD_RE[filt].search(fold(title, category)) and not SECTION_RE.search(link):
             continue
         out.append({"title": title, "link": link, "source": source, "date": min(date, now),
                     "desc": short_desc(r.get("desc", ""), title), "img": r["img"]})
     return feed, out, None
 
 
-def headline_item(source, link, info, now):
-    """Akışta olmayan manşet haberini diğer haberlerin biçimine getirir; eski ya da eksikse boş döner."""
-    date = parse_date(info.get("date"))
-    if not info.get("title") or not date or now - date > timedelta(hours=MAX_AGE_HOURS):
-        return None
-    return {"title": info["title"], "link": link, "source": source, "date": min(date, now),
-            "desc": short_desc(info.get("desc", ""), info["title"]), "img": info.get("img", "")}
+def remember(items, now):
+    """Akışı kısa olan sitelerin haberlerini MAX_AGE_HOURS boyunca hatırlar; akıştan düşen haber listeden de düşmesin."""
+    try:
+        old = json.loads(FEED_CACHE.read_text("utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    out, seen = [], {}
+    for it in items:  # aynı haber sitenin iki akışında da olabilir; resmi olan akıştan tamamlanır
+        if it["link"] in seen:
+            seen[it["link"]]["img"] = seen[it["link"]]["img"] or it["img"]
+        else:
+            seen[it["link"]] = it
+            out.append(it)
+    for link, it in old.items():
+        date = datetime.fromisoformat(it["date"])
+        if link in seen:
+            seen[link]["img"] = seen[link]["img"] or it["img"]
+        elif now - date <= timedelta(hours=MAX_AGE_HOURS):
+            out.append({**it, "date": date})
+    kept = {it["link"]: {**it, "date": it["date"].isoformat()} for it in out if it["source"] in SHORT_FEEDS}
+    FEED_CACHE.parent.mkdir(exist_ok=True)
+    FEED_CACHE.write_text(json.dumps(kept, ensure_ascii=False, indent=0), "utf-8")
+    return out
 
 
 def tokens(title, category):
@@ -234,6 +257,9 @@ def rank(items, category, now):
         front = len({i["source"] for i in g["items"] if i.get("manset")})  # kaç sitenin manşetinde
         if front:
             score += 3 + front
+        # Manşetini göremediğimiz sitelerin kendi önem işareti.
+        if any(i["source"] in SHORT_FEEDS and lower_tr(i["title"]).startswith("son dakika") for i in g["items"]):
+            score += 2
         topic = max(sorted(g["tokens"] & seen.keys()), key=lambda t: len(seen[t]), default=None)
         heat = 1.5 * (len(seen[topic]) - 1) if topic else 0
         result.append({
@@ -368,7 +394,8 @@ def main():
             pools[category].extend(items)
     if not any(pools.values()):
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
-    failed += manset.add(pools["ekonomi"], fetch, lambda source, link, info: headline_item(source, link, info, now))
+    pools["ekonomi"] = remember(pools["ekonomi"], now)
+    failed += manset.mark(pools["ekonomi"], fetch)
     news = {k: rank(v, k, now) for k, v in pools.items()}
     resim.fill([n for lst in news.values() for n in lst])
     news["yazarlar"], failed_columns = yazarlar.collect(fetch, parse_feed, now)

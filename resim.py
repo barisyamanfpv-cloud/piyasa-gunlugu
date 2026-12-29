@@ -24,6 +24,7 @@ SMALLER = [
     (r"^(https://images\.(?:wsj|mktw)\.net/im-\d+)(?:\?.*)?$", r"\1?width=300&height=200"),
     (r"^(https://images\.ntv\.com\.tr/[^?]+)(?:\?.*)?$", r"\1?width=300&format=webp"),
     (r"^(https://image\.dunya\.com/rcman/)Cw\d+h\d+q\d+gc/", r"\1Cw320h180q90gc/"),
+    (r"^(https://img\.ekonomim\.com/rcman/)Cw\d+h\d+q\d+gc/", r"\1Cw320h180q90gc/"),
     (r"^(https://img\.ekonomim\.com/)storage/", r"\1rcman/Cw320h180q90gc/storage/"),
     (r"^(https://cdnuploads\.aa\.com\.tr/.*/thumbs)_b_c_", r"\1_s_c_"),
     (r"^(https://image\.cnbcfm\.com/.*[?&]w=)\d+(&h=)\d+", r"\g<1>300\g<2>169"),
@@ -57,6 +58,11 @@ def from_feed(entry):
         url = safe(url)
         if url:
             found.append((name, int(width) if width.isdigit() else 0, url))
+    if not found:  # bazı akışlar resmi tanıtım metninin içinde verir
+        for el in entry:
+            if el.tag.rsplit("}", 1)[-1] == "description":
+                m = re.search(r"<img\b[^>]*\bsrc=[\"']([^\"']+)", el.text or "")
+                return safe(m.group(1)) if m else ""
     big = [f for f in found if f[1] >= MIN_WIDTH]
     if big:
         return min(big, key=lambda f: f[1])[2]
