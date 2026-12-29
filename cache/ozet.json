@@ -1734,16 +1734,16 @@
 "from": "AA"
 },
 "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html": {
-"title_tr": "İran Savasi Kripto Piyasasini Nasil Etkiledi?",
-"text": "İran ve ABD-İsrail çatışmalarının ardından Dubai ve kripto piyasalarının tepkisi incelendi. Bitcoin savaşın ilk günlerinde sert hareketler sergilerken, ABD Hazine Bakanligi'nin İran borsalarina yaptirimlari ve Fed'in faiz karari takip ediliyor.",
+"title_tr": "İran Savaşı Kripto Piyasasını Test Etti",
+"text": "Şubat ayındaki çatışmaların ardından Dubai'nin kripto merkezi olarak geleceği ve bitcoin'in güvenli liman işlevi test edildi. Analistler, stablecoin akışlarının hızla toparlandığını ancak bitcoin'in bir değer saklama aracı olarak beklentileri tam karşılayamadığını belirtiyor. ABD'nin İran borsalarına yönelik yaptırımları ve Fed'in faiz kararları piyasa tarafından yakından izleniyor.",
 "facts": [
-"Bitcoin dip seviye (28 Subat): $63,000",
-"Bitcoin toparlanma seviyesi (Pazartesi sonu): $69,100",
-"Bitcoin yil sonu seviyesi (29 Aralik): $49,000",
-"Federal Reserve faiz orani araligi (Aralik): %4 - %4,25"
+"Talos Verisi: Krizin ilk haftasında stablecoin mevduatları çekilişleri yaklaşık 1,3 milyar dolar aştı",
+"Bitcoin Fiyat Hareketi: Şubat sonundaki saldırılarda yaklaşık 63.000 dolara gerileyen bitcoin, pazartesi günü 69.100 dolara, aralık sonunda ise yaklaşık 49.000 dolara işlem gördü",
+"Fed Faiz Kararı: Aralık ayında benchmark faiz oranı çeyrek puan artırılarak yüzde 4 ile yüzde 4,25 aralığına yükseltildi"
 ],
-"impact": "Jeopolitik gerilimler ve enerji arzindaki olasi aksamalar enflasyon baskisi yaratirken piyasalar Fed'in adimlarina odaklandi.",
-"importance": 6,
+"impact": "Jeopolitik gerilimler ve enerji arzındaki olası kesintiler petrol fiyatlarını yükselterek enflasyon baskısı yaratabilir ve Fed politikalarını etkileyebilir.",
+"importance": 7,
+"scale": 2,
 "from": "CNBC"
 },
 "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698": {
@@ -1835,12 +1835,12 @@
 },
 "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main": {
 "title_tr": "Avrupa Hisse Senedi Piyasaları Enerji Sektörünün Desteğiyle Yüksek Açıldı",
-"text": "Avrupa hisse senedi piyasaları, artan petrol fiyatlarının öncülük ettiği enerji sektörünün desteğiyle güne yükselişle başladı. Bu gelişme piyasalarda olumlu bir açılış dalgası yarattı.",
+"text": "Avrupa stock markets, artan oil prices öncülüğündeki energy sector desteğiyle güne yükselişle başladı.",
 "facts": [],
-"impact": "European stock markets opened in the green, led by the energy sector on higher oil prices.",
+"impact": "Artan oil prices sayesinde European stock markets güne yeşil bölgede (higher) başladı.",
 "importance": 5,
-"from": null,
-"tries": 1
+"scale": 2,
+"from": null
 },
 "https://www.bloomberght.com/dolartlde-son-durum-ne-29-aralik-2026-euro-ve-doviz-fiyatlari-pkh2-3799112": {
 "title_tr": "Dolar/TL'de son durum ne? 29 Aralık 2026 Euro ve döviz fiyatları…",
@@ -2420,19 +2420,18 @@
 "from": null
 },
 "https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html": {
-"title_tr": "Sanayi yatırımlarının yeni belirleyicisi temiz ve ucuz elektrik olacak",
-"text": "Sürdürülebilir Ekonomi ve Finans Araştırmaları Derneği (SEFiA) Direktörü Bengisu Özenç, sanayide elektrifikasyonun enerji güvenliği, rekabetçilik ve sanayi politikası açısından hayati önem taşıdığını belirtti. Küresel ve ulusal karbon düzenlemeleri nedeniyle temiz ve rekabetçi maliyetli elektriğe erişim, gelecekteki sanayi yatırımlarının coğrafi dağılımını belirleyen temel eksenlerden biri haline gelecek.",
+"title_tr": "Sanayi Yatırımlarının Yeni Belirleyicisi Temiz ve Ucuz Elektrik Olacak",
+"text": "Sanayide elektrifikasyonun enerji güvenliği ve rekabetçilik açısından kritik hale geldiği belirtiliyor. Sınırda Karbon Düzenleme Mekanizması ve Emisyon Ticaret Sistemi, temiz ve ucuz elektrik kullanımını ihracat için zorunlu kılıyor. Şebekenin karbonsuzlaştırılmaması durumunda ihracat kaybı ve ek maliyet riskleri doğabileceği vurgulanıyor.",
 "facts": [
-"COP31 elektrik tüketim payı hedefi (2035): yüzde 35",
-"Türkiye elektrik tüketim payı hedefi (2040): yüzde 36",
-"Sanayinin faturalı elektrik tüketimindeki payı: yüzde 40",
-"Sanayide toplam enerji tüketiminde yüksek sıcaklıklı üretim süreçlerinin payı: yüzde 44",
-"Sanayide elektrifikasyon hedefi (2040): yüzde 33",
-"Türkiye'nin ihracatında gömülü emisyonun yurt içinde üretilen oranı: yüzde 70",
-"Gömülü emisyonların kömür ve doğal gaz kaynaklı elektrik üretiminden kaynaklanan oranı: yüzde 18",
-"Çeliğin toplam üretim zincirindeki karbon ayak izinin tesis dışında oluşan oranı: yaklaşık yüzde 78"
+"COP31 Hedefleri: Elektriğin nihai enerji tüketimindeki payı 2035'e kadar yüzde 35, Türkiye için 2040 itibarıyla yüzde 36",
+"Sanayi Tüketimi: Faturalı elektrik tüketiminin yaklaşık yüzde 40'ı sanayiye ait",
+"Sektörel Dönüşüm Beklentisi: Gıda, içecek ve hafif imalatta hızlı; makine ve beyaz eşyada orta hızda; çimento, cam ve kimyasallarda 2030 sonrasına sarkması bekleniyor",
+"Gömülü Emisyon: İhracattaki gömülü emisyonun yüzde 70'i yurt içinde üretiliyor, yüzde 18'i kömür ve doğal gaz kaynaklı elektrikten geliyor",
+"Çelik Sektörü: Üretilen çeliğin karbon ayak izinin yaklaşık yüzde 78'i tesis dışında oluşuyor"
 ],
-"impact": "Karbonsuzlaşmada geride kalmanın ihracat kaybı, sermaye maliyeti artışı ve atıl varlık riski taşıdığı vurgulandı.",
+"impact": "Temiz ve rekabetçi maliyetli elektriğe erişim, sanayi yatırımlarının coğrafi dağılımını ve finansmana erişimi belirleyen ana eksenlerden biri haline gelecek.",
+"importance": 5,
+"scale": 2,
 "from": "TRT Haber"
 },
 "https://www.ekonomim.com/kose-yazisi/sekerin-tadi-kacsa-da-yatirima-devam-etti-14-magazayi-17-milyon-liraya-susledi/940437": {
@@ -2485,14 +2484,17 @@
 "from": "AA"
 },
 "https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": {
-"title_tr": "Adalet ve Kültür bakanlıkları arasında hükümlüler için iş birliği",
-"text": "Adalet Bakanlığı ile Kültür ve Turizm Bakanlığı arasında hükümlülerin müze ve kazı alanlarında çalışmasını sağlayacak bir protokol imzalandı. Proje ilk olarak Denizli'de pilot uygulama olarak hayata geçirilecek.",
+"title_tr": "Adalet ve Kültür Bakanlıkları Arasında Hükümlüler İçin İş Birliği",
+"text": "Adalet Bakanlığı ile Kültür ve Turizm Bakanlığı, hükümlülerin topluma kazandırılması ve meslek edinmesi amacıyla yeni bir protokol imzaladı. Protokol kapsamında iyi halli hükümlüler müze, ören yeri ve kazı alanlarındaki destek hizmetlerinde görevlendirilecek.",
 "facts": [
-"Geleceğe Miras Projesi kazı alanı: 2024 yılında 58 ilde 227 alan, 2026 yılında 67 ilde 261 alan",
-"Geleceğe Miras Projesi istihdam: 2024-2026 döneminde 3 bin 500'den fazla uzman ve 6 bin 500'den fazla destek personeli olmak üzere 10 bini aşkın kişi"
+"Yararlanılan yayım sayısı: 24 milyonun üzerinde",
+"İş birliği yapılan kamu kurum ve kuruluşu sayısı: 148",
+"Geleceğe Miras Projesi kapsamındaki kazı alanı (2026): 67 ilde 261 alan",
+"Geleceğe Miras Projesi istihdamı (2024-2026 dönemi): 10 binden fazla kişi"
 ],
 "impact": "",
-"importance": 1,
+"importance": 2,
+"scale": 2,
 "from": "TRT Haber"
 },
 "https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-vergi-artisina-mudahale-hazirligi-otv-karari-gundemde-haberi-940464": {
@@ -3109,15 +3111,14 @@
 "from": "TRT Haber"
 },
 "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor ve Hakikat Krizi Yaratıyor",
-"text": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'ndeki konuşmasında yapay zekanın getirdiği risklere ve tekno oligarkların etkisine vurgu yaptı. Konuşmasında ayrıca bilimsel araştırmalara ve Ar-ge projelerine aktarılan geçmiş dönem finansal destek tutarlarını paylaştı.",
+"title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor",
+"text": "Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada yapay zekanın kontrolsüz büyümesine ve dünyanın karşı karşıya olduğu hakikat krizine dikkat çekti. Bilimsel bilginin temelinde gözlem ve deneyin yer aldığını vurgulayan Erdoğan, son 24 yılda araştırma-geliştirme projelerine sağlanan destek rakamlarını paylaştı.",
 "facts": [
-"TÜBA ödül sayısı: 38 (Toplam: 1023)",
-"TÜBİTAK ödül sayısı: 19",
-"Bilim insanlarına tahsis edilen kaynak (son 24 yıl): 448 bin bilim insanına 63 milyar lira"
+"Bilim İnsanı Kaynağı: Aynı dönemde yaklaşık 448 bin bilim insanına 63 milyar lira kaynak tahsis edildi"
 ],
 "impact": "",
-"importance": 2,
+"importance": 3,
+"scale": 2,
 "from": "Hürriyet"
 },
 "https://www.cumhuriyet.com.tr/siyaset/chp-genel-baskanligina-aday-olan-salici-dan-yeni-parti-mesaji-birlesme-icin-niyet-var-2568957": {
@@ -3717,17 +3718,18 @@
 "impact": "Siber güvenlik hisseleri Alphabet'in yapay zeka ihlali sonrasında yükseliş gösterdi.",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
 "title_tr": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi",
-"text": "Dogalgazda kademeli tarife uygulamasinin faturalari katladigini belirten muhalefet milletvekili, Enerji ve Tabii Kaynaklar Bakanligi'na sorular yöneltti. Sinir asimlarinda uygulanan fiyat farklarinin vatandasa yuk olusturdugu ifade edildi.",
+"text": "YENİ Parti İzmir Milletvekili Deniz Yücel, doğalgazda kademeli tarife uygulamasının vatandaşlara ağır ekonomik yük getirdiğini belirtti. Tüketim sınırının 1 metreküp aşılmasıyla tüm faturanın üst kademeden hesaplanmasını eleştiren Yücel, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar'a yazılı soru önergesi sundu.",
 "facts": [
-"Ankara Kademe-1 dogalgaz fiyatı: 17 TL / metreküp",
-"Ankara Kademe-2 dogalgaz fiyatı: 27 TL / metreküp"
+"Ankara Fiyatları: Kademe-1 metreküp fiyatı 17 TL, Kademe-2 metreküp fiyatı 27 TL"
 ],
-"impact": "Artan dogalgaz faturalari dar gelirli hanelerin butcesi uzerinde baskı yaratiyor.",
-"importance": 3,
+"impact": "",
+"importance": 4,
+"scale": 2,
 "from": "Cumhuriyet"
 },
 "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183": {
@@ -3744,15 +3746,16 @@
 "from": "Bloomberg HT"
 },
 "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "11 Yaşındaki ABD Doğumlu Çocuk Moğolistan'ın En Yüksek Rütbeli Budist Lideri Oldu",
-"text": "Moğolistan'da ABD doğumlu 11 yaşındaki bir çocuk, Dalai Lama tarafından tanınmasının ardından ülkenin en yüksek rütbeli Budist lideri olarak tahta çıktı. Bu gelişme, Dalai Lama'yı ayrılıkçı olarak gören Çin'in tepkisine ve Moğolistan'a dış müdahalelere karşı uyarıda bulunmasına yol açtı.",
+"title_tr": "ABD Doğumlu 11 Yaşındaki Çocuk Moğolistan'ın En Üst Düzey Budist Lideri Oldu",
+"text": "ABD'de doğan 11 yaşındaki bir çocuk, Ulan Batur'daki bir manastırda düzenlenen törenle Moğolistan'ın en yüksek rütbeli Budist lideri olan 10. Jebtsundamba Khutuktu olarak tahta çıktı. Çin, Tibet'in ruhani lideri Dalai Lama'nın bu tanıma kararını eleştirerek Moğolistan'ı uyardı ve bu durum iki ülke arasında diplomatik hassasiyet yarattı.",
 "facts": [
-"Liderin unvanı: 10. Jebtsundamba Khutuktu (Bogd)",
-"Liderin yaşı: 11 (Mayıs 2015 doğumlu)",
-"Moğolistan nüfusunun Qing hanedanından bağımsızlığı: 115 yıl"
+"Tören tarihi: Salı",
+"Yeni liderin yaşı: 11",
+"Önceki liderin ölüm yılı: 2012"
 ],
 "impact": "",
-"importance": 5,
+"importance": 3,
+"scale": 2,
 "from": "BBC"
 },
 "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss": {
@@ -3968,16 +3971,17 @@
 "impact": "Avrupa borsaları Fransa hariç yükselişle kapandı.",
 "importance": 3,
 "scale": 2,
-"from": null
-},
-"https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
-"title_tr": "Bu yıl da Santa Claus rally yaşanmazsa ne olur? Yatırımcılar neden 2027 için panik yapmamalı?",
-"text": "Yılbaşı döneminde Santa Claus rally yaşanmaması durumunda bile yatırımcıların 2027 yılı için endişelenmemesi gerektiği vurgulanıyor. Noel ile yeni yıl arasındaki stock-market düşüşlerinin kesin bir ölüm fermanı olmadığı belirtiliyor.",
-"facts": [],
-"impact": "",
-"importance": 3,
 "from": null,
 "tries": 1
+},
+"https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
+"title_tr": "Bu Yıl Yine Santa Claus Rally Yaşanmazsa Ne Olur? Yatırımcılar 2027 İçin Neden Panik Yapmamalı?",
+"text": "Yazara göre, Noel ile Yeni Yıl arasındaki dönemde stock-market düşüşleri yaşanması piyasalar için kesin bir felaket anlamına gelmiyor ve yatırımcıların 2027 yılı için panik yapmasına gerek yok.",
+"facts": [],
+"impact": "Noel ve yeni yıl arasındaki olası düşüşler piyasalarda kalıcı bir panik yaratmayabilir.",
+"importance": 4,
+"scale": 2,
+"from": null
 },
 "https://www.hurriyet.com.tr/gundem/bahceliden-kibris-sorununa-iliskin-aciklama-turk-milletinin-dogu-akdenizdeki-tarihi-varligi-ve-guvenligi-acisindan-stratejik-bir-43431194": {
 "title_tr": "MHP Lideri Bahçeli'den Kıbrıs Sorununa İlişkin Açıklama",
@@ -3989,13 +3993,15 @@
 "from": "Hürriyet"
 },
 "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1": {
-"title_tr": "Demokratların Trump'ın Küba kampanyasını hızla durdurmak için sınırlı seçenekleri var",
-"text": "Analistlere göre, Kongre'deki yeni muhalefet çoğunluğunun mart ortasındaki bütçe mücadelesine kadar strikes işlemlerini durduracak kesin bir yolu bulunmuyor.",
-"facts": [],
+"title_tr": "Demokratların Trump'ın Küba Hamlesini Hızla Durdurmak İçin Sınırlı Seçeneği Var",
+"text": "Demokratlar, Kongre'deki muhalefet çoğunluğuna rağmen Trump'ın Küba hamlesini hızla durdurmakta zorlanıyor. Analistler, mart ortasındaki bütçe mücadelesine kadar bu adımları engellemenin kesin bir yolu olmadığını belirtiyor.",
+"facts": [
+"Zamanlama: Mart ortası bütçe showdown"
+],
 "impact": "",
-"importance": 4,
-"from": null,
-"tries": 1
+"importance": 3,
+"scale": 2,
+"from": null
 },
 "https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553": {
 "title_tr": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle",
@@ -4158,5 +4164,119 @@
 "importance": 1,
 "scale": 2,
 "from": "NTV"
+},
+"https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories": {
+"title_tr": "Net-zero ekonomi? 2026 sonunda GDP büyüme göstermeyebilir ancak aldanmayın",
+"text": "ABD ekonomisi, son üç yıldaki en hızlı büyüme hızının ardından 2026'nın son aylarında büyük bir düşüş yaşayabilir ve potansiyel olarak hiç büyüme göstermeyebilir. Bu durum net-zero ekonomi tartışmaları bağlamında dikkat çekmektedir.",
+"facts": [
+"GDP büyümesi: 2026 sonunda sıfır büyüme potansiyeli"
+],
+"impact": "ABD ekonomisinin 2026 sonunda büyüme durması piyasalarda beklentileri zayıflatabilir.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149": {
+"title_tr": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
+"text": "BDDK verilerine göre, ocak-kasım döneminde Türkiye'deki bankacılık sektörünün toplam net kârı yıllık bazda artış gösterdi. Sektörün toplam kredi hacmi ve sermaye yeterlilik oranları da aynı dönemde belirli seviyelerde gerçekleşti.",
+"facts": [
+"Ocak-kasım dönemi toplam net kâr: 963 milyar TL",
+"Net kâr yıllık artış oranı: %14,3",
+"Toplam kredi hacmi: 29,7 trilyon TL",
+"Takipteki alacak oranı (NPL): %3,35",
+"Ortalama çekirdek sermaye yeterlilik oranı: %12",
+"Ortalama standart sermaye yeterlilik oranı: %16,7"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184": {
+"title_tr": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor",
+"text": "OpenAI, Anthropic, Alphabet, Meta ve SpaceX üst yöneticileri, yapay zeka teknolojilerinin güvenliğini görüşmek üzere ABD Temsilciler Meclisi'ndeki komite oturumuna katılacak. Kongre üyeleri yapay zeka için temel kurallar ve daha sıkı güvenlik önlemleri getirmeyi hedefliyor.",
+"facts": [
+"Katılımcı şirketler: OpenAI, Anthropic, Alphabet, Meta, SpaceX",
+"Tarih: 9 Şubat",
+"Etkilenen sektör: Yapay zeka teknolojileri"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181": {
+"title_tr": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
+"text": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), akü voltajı düşüklüğü nedeniyle elektronik kapı kollarının çalışmadığı iddiaları üzerine Tesla'ya yönelik yürüttüğü soruşturmanın kapsamını genişletti. İnceleme kapsamına 2013-2026 yılları arasındaki farklı Tesla modellerinden oluşan yaklaşık 3,7 milyon araç dahil edildi.",
+"facts": [
+"Etkilenen şirket: Tesla",
+"İnceleme kapsamındaki modeller: 2013-2026 Model S, 2016-2026 Model X, 2017-2026 Model 3, 2020-2026 Model Y, 2023-2026 Cybertruck"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180": {
+"title_tr": "İran: ABD, Küba'ya itibar için saldırdı",
+"text": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, ABD'nin Küba'ya saldırarak İran'a karşı yürüttüğü savaşta yaşadığı çıkmazı ve kaybettiği itibarı telafi etmeye çalıştığını belirtti. Rızai, bu girişimin Washington'un uluslararası alandaki itibarını daha da zedelediğini savundu.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170": {
+"title_tr": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor",
+"text": "ABD'nin petrol yaptırımları ve deniz ablukası nedeniyle ihracatı azalan İran, ham petrolü Enerji Borsası üzerinden fonlayarak vatandaşların yatırımına sunmayı planlıyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı yatırım fonlarına yatırım tutarı 100 dolardan başlayacak.",
+"facts": [
+"Yatırım tutarı: 100 dolardan başlıyor",
+"Fon türü: Döviz bazlı yatırım fonları",
+"Kullanım amacı: Ham petrolün işlenmesi ve enerji projelerinin finansmanı",
+"Uygulama tarihi / Geçmiş: İlk kez 2018'de denendi, halka satış henüz başlamadı"
+],
+"impact": "ABD'nin petrol yaptırımları ve ablukası altındaki İran petrol ihracatını artırmak ve finansman sağlamak için yeni adımlar atıyor.",
+"importance": 4,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163": {
+"title_tr": "Hürmüz Boğazı'nda gerilim dinmiyor",
+"text": "Hürmüz Boğazı'nda Umman açıklarında seyreden bir petrol tankerine mühimmat isabet ederek yangın çıkarken, İran Devrim Muhafızları ise üç petrol tankerinin deniz mayınına çarparak patladığını öne sürdü. Yaşanan olaylar küresel petrol sevkiyatının kilit noktalarındaki jeopolitik riskleri artırdı.",
+"facts": [
+"Etkilenen bölge: Hürmüz Boğazı ve Umman'ın Hasab kenti yakınları",
+"Olaylar: Bir tankere mühimmat isabet etti, üç tanker mayına çarptı"
+],
+"impact": "Hürmüz Boğazı'ndaki mayın ve mühimmat olayları bölgedeki jeopolitik riskleri ve petrol sevkiyatı endişelerini artırıyor.",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/bakan-bolat-tan-is-orgutleri-ile-made-in-eu-mesaisi-3799162": {
+"title_tr": "Bakan Bolat'tan iş örgütleri ile Made in EU mesaisi",
+"text": "Ticaret Bakanlığı, AB'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası'na karşı Türkiye'nin ticari çıkarlarını korumak amacıyla başlıca iş dünyası temsilcileriyle bir araya geldi. Toplantıda Gümrük Birliği'nden doğan hakların korunması ve kamu-özel sektör ortak hareket etmesi konuları değerlendirildi.",
+"facts": [
+"Katılımcı kurumlar: TOBB, DEİK, TİM, MÜSİAD, TÜSİAD, YASED, ASKON, TÜMSİAD, İKV",
+"Gündem: AB Made in EU politikası ve Sanayi Hızlandırma Yasası"
+],
+"impact": "Türkiye ve AB sanayileri arasındaki tedarik ve değer zinciri bütünleşmesinin korunması için kamu ve özel sektör ortak hareket ediyor.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/2027-de-kuresel-politika-ve-diplomasinin-fay-hatlari-neler-olacak-3799156": {
+"title_tr": "2027'de Küresel Politika ve Diplometrinin Fay Hatları Neler Olacak?",
+"text": "2027 yılı küresel siyasi gündeminde Orta Doğu'daki savaş, Rusya-Ukrayna Barış arayışları, ABD Kongresi'ndeki dengeler ve Avrupa'daki seçimler ön planda olacak. ABD'nin İran'a yönelik baskıları sürerken, Türkiye ile AB arasındaki Made in EU yasası ticari ilişkiler açısından kritik bir sınav teşkil ediyor.",
+"facts": [
+"Türkiye'nin AB'ye 2026'nın ilk 11 ayındaki otomotiv ihracatı: 28,4 milyar dolar",
+"Otomotiv ihracatının toplam ihracattaki payı: %73,6",
+"Türkiye'nin 2025'te AB'nin birlik dışından gerçekleştirdiği taşıt ve parça ithalatındaki payı: %17,4",
+"AB'nin Ukrayna için kararlaştırdığı finansman desteği: 90 milyar euro",
+"Avrupa Komisyonu'nun önerdiği ek kredi: 45 milyar euro"
+],
+"impact": "Made in EU yasası ve ticari düzenlemeler otomotiv, çelik ve enerji teknolojileri başta olmak üzere yatırım kararlarını ve Türk sanayiinin rekabet gücünü etkileyecek.",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }
