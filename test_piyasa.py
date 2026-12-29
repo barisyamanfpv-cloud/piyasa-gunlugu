@@ -110,6 +110,13 @@ class Akis(unittest.TestCase):
             yahoo.side_effect = OSError()
             self.assertEqual(p.indices(pool, None)[0]["rows"][0]["last"], 100.0)
 
+    def test_yayinda_butun_bolumler_yeniden_okunur(self):
+        now, last = datetime(2026, 12, 29, 21, tzinfo=timezone.utc), "2026-12-29T16:00:00+00:00"
+        with mock.patch.dict(p.os.environ, {"GITHUB_EVENT_NAME": "schedule"}):
+            self.assertEqual((p.due(last, 6, now), p.due(last, 5, now), p.due(None, 6, now)), (False, True, True))
+        with mock.patch.dict(p.os.environ, {"GITHUB_EVENT_NAME": "push"}):
+            self.assertTrue(p.due(last, 6, now))
+
     def test_ilk_aciklanan_deger_saklanir(self):
         with mock.patch.object(p, "state", {}):
             items = {"us_nfp": {"date": "2026-11-01", "last": -6.0}, "tr_gross": {"date": "2026-12-18", "last": 143.3}}

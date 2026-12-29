@@ -628,6 +628,11 @@ def first_values(items):
         items[id]["first"] = kept[id] = dict(sorted(mine.items())[-20:])
 
 
+def due(last, hours, now):
+    """Bölümün yeniden okunma zamanı geldi mi? Yeni kod yayınlanınca beklenmez, sonucu hemen görünür."""
+    return not last or os.environ.get("GITHUB_EVENT_NAME") == "push" or now - datetime.fromisoformat(last) >= timedelta(hours=hours)
+
+
 def load_old():
     try:
         if os.environ.get("GITHUB_ACTIONS"):
@@ -661,8 +666,7 @@ def main():
 
     def part(name, hours, source, make):
         """Bölümü günceller; kaynağı aksarsa ya da henüz yeniyse öncekini kullanır."""
-        last = times.get(name)
-        if name in before and last and now - datetime.fromisoformat(last) < timedelta(hours=hours):
+        if name in before and not due(times.get(name), hours, now):
             return before[name]
         began = time.time()
         try:
