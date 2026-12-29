@@ -66,6 +66,13 @@ def series(pairs):
 
 # --- Piyasa ---
 
+QUOTED = {}  # sembol -> son işlemin borsadaki günü, Türkiye günü ve saati, seans açıksa bitişi
+
+
+def turkish(t):
+    return datetime.fromtimestamp(t, timezone(timedelta(hours=3))).strftime("%Y-%m-%dT%H:%M")
+
+
 def yahoo(symbol, days=410):
     """Günlük kapanışlar; seans sürüyorsa son değer anlıktır."""
     now = int(time.time())
@@ -76,6 +83,10 @@ def yahoo(symbol, days=410):
     days = [(datetime.fromtimestamp(t, zone).date(), v) for t, v in zip(r.get("timestamp") or [], close)]
     s = series((d, v) for d, v in days if v)
     price, traded = r["meta"].get("regularMarketPrice"), r["meta"].get("regularMarketTime")
+    if traded:
+        session = (r["meta"].get("currentTradingPeriod") or {}).get("regular") or {}
+        trading = session.get("start", now) <= traded and now < session.get("end", 0) and now - traded < 2700  # yarım gün ve tatilde fiyat eskir
+        QUOTED[symbol] = datetime.fromtimestamp(traded, zone).date(), turkish(traded), turkish(session["end"]) if trading else None
     if s and price and traded:  # son günün kapanışı listede geceleri boş kalabiliyor; son işlem fiyatı ayrıca verilir
         day = datetime.fromtimestamp(traded, zone).date()
         if day > s[-1][0]:

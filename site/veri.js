@@ -158,7 +158,7 @@ function chart(lines, { unit = "", dec = 2, freq = "gün", label }) {
 function table(caption, cols, rows, detail) {
   const t = el("table"), head = el("tr"), body = el("tbody");
   t.append(el("caption", "hidden-text", caption));
-  cols.forEach(c => { const th = el("th", c.cls || "", c.head); th.scope = "col"; head.append(th); });
+  cols.forEach(c => { const th = el("th", c.cls || "", c.head); if (c.note) th.append(el("small", "", c.note)); th.scope = "col"; head.append(th); });
   const thead = el("thead");
   thead.append(head);
   rows.forEach(r => {
@@ -224,12 +224,23 @@ function marketDetail(r, unit, dec, extra) {
     const low = valued(Math.min(...v), unit, dec), high = valued(Math.max(...v), unit, dec);
     extra = r.em ? extra.concat("Türkiye CDS'inin son bir yıldaki en düşüğü " + low + ", en yükseği " + high + ".") : ["Son bir yılın en düşüğü " + low + ", en yükseği " + high + "."].concat(extra || []);
   } else extra = ["Bu göstergenin geçmişi sayfa güncellendikçe birikiyor."].concat(extra || []);
-  box.append(el("p", "about", extra.concat("Son veri: " + (r.monthly ? periodName("ay", r.date, true) + " ortalaması" : fullDay(r.date)) + ".").join(" ")));
+  box.append(el("p", "about", extra.concat(r.at ? "Son fiyat: " + fullDay(r.at.slice(0, 10)) + " " + r.at.slice(11) + ", Türkiye saati." : "Son veri: " + (r.monthly ? periodName("ay", r.date, true) + " ortalaması" : fullDay(r.date)) + ".").join(" ")));
   return box;
 }
 
-const newest = rows => rows.reduce((a, r) => r.date > a ? r.date : a, "");
-const late = (r, last) => r.date < last ? shortDay(r.date) : ""; // diğerlerinden eski veri tarihiyle gösterilir
+// Fiyatın Türkiye saatiyle günü ve saati; günde bir yayımlanan verinin saati yoktur.
+const stamp = (r, month) => when((r.at || r.date).slice(0, 10), { day: "numeric", month }) + (r.at ? " " + r.at.slice(11) : "");
+const trading = r => Boolean(r && r.end && trNow() < r.end);
+
+// Satırların en az yarısı aynı zamana aitse o zaman tablonun başlığına, yalnızca farklı olanlar kendi satırına yazılır.
+function stamps(rows) {
+  const same = (a, b) => a.at && b.at ? Math.abs(Date.parse(a.at + "Z") - Date.parse(b.at + "Z")) <= 6e5 : !a.at && !b.at && a.date === b.date;
+  const count = r => rows.filter(x => same(x, r)).length;
+  let main = rows.reduce((a, r) => count(r) > count(a) ? r : a, rows[0]);
+  if (main && count(main) * 2 < rows.length) main = null;
+  return { head: main ? stamp(main, "long") + (trading(main) ? " · seans açık" : "") : "",
+    row: r => main && same(r, main) ? "" : stamp(r, "short") + (trading(r) && !trading(main) ? " · açık" : "") };
+}
 
 // Tahvil faizinde değişim baz puan gelir, % puan olarak gösterilir: 25 bp = 0,25.
 const points100 = v => v === null || v === undefined ? v : v / 100;
@@ -252,14 +263,14 @@ function rangeCols() {
 }
 
 function indexTable(g) {
-  const last = newest(g.rows);
-  return table(g.name, [{ head: g.name, cell: r => label(r.name, late(r, last)) },
+  const at = stamps(g.rows);
+  return table(g.name, [{ head: g.name, note: at.head, cell: r => label(r.name, at.row(r)) },
     { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 1000 ? 0 : r.dec)) }, ...changeCols(2, "%"), ...rangeCols()], g.rows, r => marketDetail(r, "", r.last >= 1000 ? 0 : r.dec));
 }
 
 function riskTable(g) {
-  const last = newest(g.rows);
-  const cols = [{ head: g.name, cell: r => label(r.name, [r.note, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 10000 ? 0 : r.dec)) }];
+  const at = stamps(g.rows);
+  const cols = [{ head: g.name, note: at.head, cell: r => label(r.name, [r.note, at.row(r)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.last >= 10000 ? 0 : r.dec)) }];
   const pt = changeCols(1), pct = changeCols(2, "%"); // CDS'in değişimi bu grupta da % gösterilir
   if (g.kind === "pt") cols.push(...pt.map((c, i) => ({ ...c, cell: r => (r.pct ? pct : pt)[i].cell(r) })), { head: "1 yıldaki yeri", cls: "n", cell: r => cell("%" + r.rank) });
   else cols.push(...pct);
@@ -304,8 +315,9 @@ function fxDetail(r) {
   return marketDetail(r, "", r.dec, [said].filter(Boolean));
 }
 
-function fxTable(name, rows, last, max) {
-  const cols = [{ head: name, cell: r => label(r.name, [r.pair, late(r, last)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.dec)) },
+function fxTable(name, rows, max) {
+  const at = stamps(rows);
+  const cols = [{ head: name, note: at.head, cell: r => label(r.name, [r.pair, at.row(r)].filter(Boolean).join(" · ")) }, { head: "Son", cls: "n", cell: r => cell(num(r.last, r.dec)) },
     ...changeCols(2, "%"), { head: "Hafta / olağan", cls: "n " + (max ? "wide-only" : ""), cell: versusUsual }];
   if (max) cols[5].cls += "wide-only"; // telefonda yer ayrışma sütununa kalır
   if (max) cols.push({ head: "EM ortalamasına fark", cls: "n", cell: gapCell(max) });
@@ -334,7 +346,7 @@ function tile(name, r, dec, unit, deltaDec, moveUnit) {
     pair.append(text + " ", s);
     change.append(pair);
   }
-  d.append(change);
+  d.append(change, el("span", "at", stamp(r, "long")));
   return d;
 }
 
@@ -352,16 +364,16 @@ function marketsBoard(m) {
   if (m.risk) push("Risk ve emtia", section("Risk iştahı ve emtia", "VIX, MOVE ve CDS yükseldikçe piyasadaki tedirginlik artar. VIX, MOVE ve ABD tahvil farkında değişim puan, diğerlerinde %.", pairs(m.risk.filter(g => g.rows.length).map(riskTable))));
   if (m.fx) {
     const fx = m.fx, max = Math.max(...fx.em.map(r => Math.abs(r.gap || 0)), 0.5);
-    push("Kurlar", section("Kurlar, dolara karşı", "Yeşil, para biriminin dolara karşı değer kazandığını gösterir. \"Hafta / olağan\", son haftadaki hareketin o kurun kendi olağan haftalık hareketine oranıdır; 1,5 katı ve üzeri vurgulanır.",
-      el("h3", "", "Gelişmekte olan ülkeler (EM)"), apartText(fx), fxTable("Para birimi, EM", fx.em, fx.date, max),
-      el("h3", "", "Gelişmiş ülkeler"), fxTable("Para birimi, gelişmiş", fx.dm, fx.date),
+    push("Kurlar", section("Kurlar, dolara karşı", "Yeşil, para biriminin dolara karşı değer kazandığını gösterir. \"Hafta / olağan\", son haftadaki hareketin o kurun kendi olağan haftalık hareketine oranıdır; 1,5 katı ve üzeri vurgulanır. Kurların çoğu ECB'nin günde bir kez belirlediği referans kurudur.",
+      el("h3", "", "Gelişmekte olan ülkeler (EM)"), apartText(fx), fxTable("Para birimi, EM", fx.em, max),
+      el("h3", "", "Gelişmiş ülkeler"), fxTable("Para birimi, gelişmiş", fx.dm),
       el("h3", "", "Yönetilen ve sabit kurlar"), el("p", "about", "EM ortalamasına katılmaz. " + fx.pegged.map(p => p.name + " (" + p.pair + ") " + num(p.last, p.last === 3.6725 ? 4 : 2)).join(", ") + " düzeyinde dolara sabittir."),
-      fxTable("Para birimi, yönetilen", fx.managed, fx.date)));
+      fxTable("Para birimi, yönetilen", fx.managed)));
   }
   if (m.yields) {
-    push("Tahviller", section("Tahvil faizleri", "Değişimler % puan: faiz %5,00'ten %5,25'e çıkarsa %0,25 yazar. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
-      const last = newest(g.rows);
-      const cols = [{ head: g.name, cell: r => label(r.name, g.monthly ? periodName("ay", r.date) : late(r, last)) }, { head: "Faiz", cls: "n", cell: r => cell("%" + num(r.last, 2)) }];
+    push("Tahviller", section("Tahvil faizleri", "Değişimler % puan: faiz %5,00'ten %5,25'e çıkarsa %0,25 yazar. Türkiye faizleri TCMB'nin günlük gösterge değerlerinden hesaplanan bileşik faizdir, ABD faizleri Hazine'nin günlük verisidir.", pairs(m.yields.filter(g => g.rows.length).map(g => {
+      const at = stamps(g.rows);
+      const cols = [{ head: g.name, note: g.monthly ? "" : at.head, cell: r => label(r.name, g.monthly ? periodName("ay", r.date) : at.row(r)) }, { head: "Faiz", cls: "n", cell: r => cell("%" + num(r.last, 2)) }];
       cols.push(...changeCols(2, "%").filter((c, i) => !g.monthly || i > 1).map(c => ({ ...c, cls: g.monthly ? "n" : c.cls, cell: r => c.cell(yieldMoves(r)) })));
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
@@ -529,7 +541,8 @@ function showBoard(tab) {
   if (boardTab === tab && drawn === m.updated) return;
   boardTab = tab;
   drawn = m.updated;
-  const t = new Date(m.updated), info = el("p", "about stamp", "Veriler " + t.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) + " itibarıyla."
+  const t = new Date(m.updated), at = t.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  const info = el("p", "about stamp", (tab === "piyasa" ? "Son yenilenme: " + at + ". Her fiyatın kendi günü ve saati yanında yazar (Türkiye saati); saati olmayanlar günde bir yayımlanır." : "Veriler " + at + " itibarıyla.")
     + (m.failed.length ? " Bu saatte alınamayan kaynak: " + m.failed.join(", ") + "; o satırlarda son iyi veri kendi tarihiyle duruyor." : ""));
   board.replaceChildren(...(tab === "takvim" ? [] : [info]), ...BOARDS[tab](m));
 }

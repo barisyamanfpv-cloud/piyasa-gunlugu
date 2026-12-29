@@ -114,6 +114,8 @@ button.item.active { background: var(--tint); }
 .tile strong { font-size: 21px; line-height: 1.3; }
 .tile .changes { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--muted); font-size: 15px; }
 .tile .changes .n { font-weight: 600; }
+.tile .at { margin-top: 3px; color: var(--muted); font-size: 14px; }
+#board thead small { display: block; margin-top: 1px; font-size: 14px; font-weight: 400; }
 .jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
 .pairs > :only-child { grid-column: 1 / -1; }
 .jump + .about { margin-top: 14px; }

@@ -183,14 +183,34 @@ class Kaynak(unittest.TestCase):
         self.assertEqual(self.yahoo([(24, 10.0), (25, 11.0)], 11.0, 25), [(24, 10.0), (25, 11.0)])
         self.assertEqual(self.yahoo([(28, 12.0)], 12.0, 28, 11.0), [(25, 11.0), (28, 12.0)])
 
+    def test_son_islemin_saati(self):
+        now = int(datetime(2026, 12, 29, 20, 57, tzinfo=timezone.utc).timestamp())
+        def ask(traded, start, end):
+            meta = {"gmtoffset": -18000, "regularMarketPrice": 5.0, "regularMarketTime": traded, "currentTradingPeriod": {"regular": {"start": start, "end": end}}}
+            chart = {"chart": {"result": [{"meta": meta, "timestamp": [now - 86400, traded], "indicators": {"quote": [{"close": [4.0, 5.0]}]}}]}}
+            with mock.patch.object(k, "get", return_value=json.dumps(chart)), mock.patch.object(k.time, "time", return_value=now):
+                s = k.yahoo("X")
+            return p.quoted(p.row("X", "X", s), "X", True)
+        r = ask(now - 60, now - 20000, now + 240)
+        self.assertEqual((r["date"], r["at"], r["end"]), ("2026-12-29", "2026-12-29T23:56", "2026-12-30T00:01"))
+        self.assertNotIn("end", ask(now - 60, now - 20000, now - 30))  # kapanmış
+        self.assertNotIn("end", ask(now - 9000, now - 20000, now + 240))  # yarım gün: işlem durmuş
+        self.assertNotIn("at", p.quoted({"date": "2026-12-28"}, "X"))  # saat başka güne ait
+        self.assertNotIn("at", p.quoted({"date": "2026-12-28"}, "Y"))
+
+    def test_gunluk_belirlenen_fiyatin_saati(self):
+        at = lambda d, *zone: p.fixing({"date": d}, *zone)["at"]
+        self.assertEqual([at("2026-12-29", "14:10", "CET"), at("2026-07-29", "14:10", "CET")], ["2026-12-29T16:10", "2026-07-29T15:10"])
+        self.assertEqual([at("2026-12-29", "15:30", "ET"), at("2026-07-29", "15:30", "ET")], ["2026-12-29T23:30", "2026-07-29T22:30"])
+
     def test_reddeden_site_zorlanmaz(self):
         with mock.patch.object(k.urllib.request, "urlopen", side_effect=urllib.error.HTTPError("u", 403, "x", {}, None)) as ask:
             self.assertRaises(urllib.error.HTTPError, k.get, "https://x.test")
             self.assertEqual(ask.call_count, 1)
 
 
-def bulletin(value, name="Türkiye 5 Yıllık CDS", lines=None, skew=0):
-    """Bültenin küçük bir benzeri: adlar harf numarasıyla, sayılar düz metinle yazılır. lines: grafikteki iki çizginin değerleri."""
+def bulletin(value, name="Türkiye 5 Yıllık CDS", lines=None, skew=0, last=date(2026, 12, 25)):
+    """Bültenin küçük bir benzeri: adlar harf numarasıyla, sayılar düz metinle yazılır. lines: grafikteki iki çizginin değerleri, last: son günü."""
     names = ("Türkiye 5 Yıl Vadeli CDS (bp)", "CDX EM 5 Yıl Vadeli CDS (bp, sağ eksen)")
     codes = {c: i + 1 for i, c in enumerate(sorted(set("".join(names) + name)))}
     chars = "".join(f"<{i:04X}> <{ord(c):04X}>\n" for c, i in codes.items())
@@ -199,7 +219,7 @@ def bulletin(value, name="Türkiye 5 Yıllık CDS", lines=None, skew=0):
     label = write(name)
     draw = [put(((1, 25, 95.4, f"<{label[:8]}>-7<{label[8:]}>"), (3, 690, 95.4, "(-3)"), (3, 441, 95.4, value), (3, 441, 52.6, "(5)9(,)5(03)")))]
     if lines:  # sol eksen 180-320, sağ eksen 100-240; bir gün 2 birim
-        n, last = len(lines[0]), date(2026, 12, 25)
+        n = len(lines[0])
         days = [last]
         while len(days) < n:
             days.append(bulten.close_day(days[-1]))
@@ -255,7 +275,7 @@ class Cds(unittest.TestCase):
         def get(url, **kw):
             if url == bulten.address(days[0]):
                 raise urllib.error.HTTPError("u", 404, "yok", {}, None)
-            return bulletin("(281)", lines=self.LINES)
+            return bulletin("(281)", lines=self.LINES, last=last)
         r, asked = self.run_cds({}, get)
         self.assertEqual((r["last"], r["date"], r["em"]["last"], r["em"]["date"], r["rank"], asked), (281, last.isoformat(), 173.0, last.isoformat(), 100, 2))
         self.assertEqual(len(p.unpacked(r)), 161)

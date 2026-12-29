@@ -149,6 +149,20 @@ def row(id, name, s, kind="pct", dec=2, **more):
             **changes(s, kind), **packed(s, 370), **more}
 
 
+def quoted(r, symbol, session=False):
+    """Son işlemin Türkiye saatiyle zamanı. Kaynağın son işlemi satırın gününe ait değilse saat yazılmaz."""
+    day, at, end = k.QUOTED.get(symbol) or (None, None, None)
+    if not day or day.isoformat() != r["date"]:
+        return r
+    return {**r, "at": at, **({"end": end} if session and end else {})}
+
+
+def fixing(r, clock, zone):
+    """Günde bir kez, belli saatte belirlenen fiyat."""
+    day, at = takvim.local(date.fromisoformat(r["date"]), clock, zone)
+    return {**r, "at": f"{day}T{at}"}
+
+
 def tried(source, id, make):
     """Bir satır alınamazsa eskisi (kendi tarihiyle) kalır."""
     try:
@@ -202,7 +216,7 @@ def indices(pool, usdtry):
             s = us[id] + [p for p in s if p[0] > us[id][-1][0]]
         if len(s) < 30:
             s = gather(id, s)
-        return row(id, name, s)
+        return quoted(row(id, name, s), OFFICIAL.get(id, id), True)
     out = []
     for group, items in INDICES.items():
         part = rows(pool, [("Yahoo Finance", id, lambda id=id, name=name: make(id, name)) for id, name in items])
@@ -210,7 +224,7 @@ def indices(pool, usdtry):
             tl = next((r for r in part if r["id"] == "XU100.IS"), None)
             if tl:  # dolar bazında: aynı günün kuruyla
                 s = [(d, v * at(usdtry, d)) for d, v in unpacked(tl) if at(usdtry, d)]
-                part.insert(1, row("BIST-USD", "BIST 100, dolar bazında", s))
+                part.insert(1, {**row("BIST-USD", "BIST 100, dolar bazında", s), **{x: tl[x] for x in ("at", "end") if x in tl}})
         out.append({"name": group, "rows": part})
     return out
 
@@ -227,7 +241,7 @@ def risk(pool, usdtry):
 
     def move():
         s = k.yahoo("^MOVE")
-        return percentile(row("MOVE", "MOVE", s, "pt", note="ABD tahvil oynaklığı"), s)
+        return quoted(percentile(row("MOVE", "MOVE", s, "pt", note="ABD tahvil oynaklığı"), s), "^MOVE")
 
     def spread():
         s = k.fred(["BAMLH0A0HYM2"], date.today() - timedelta(days=410))["BAMLH0A0HYM2"]
@@ -237,8 +251,8 @@ def risk(pool, usdtry):
     def gram():
         s = k.yahoo("GC=F")
         s = [(d, v / 31.1034768 / at(usdtry, d)) for d, v in s if at(usdtry, d)]
-        return row("GRAM", "Gram altın (TL)", s, note="ons ve USD/TRY'den hesaplanır")
-    y = lambda sym, name, dec=2, **more: ("Yahoo Finance", sym, lambda: row(sym, name, k.yahoo(sym), dec=dec, **more))
+        return quoted(row("GRAM", "Gram altın (TL)", s, note="ons ve USD/TRY'den hesaplanır"), "GC=F")
+    y = lambda sym, name, dec=2, **more: ("Yahoo Finance", sym, lambda: quoted(row(sym, name, k.yahoo(sym), dec=dec, **more), sym))
     return [
         {"name": "Oynaklık ve risk primi", "kind": "pt", "rows": rows(pool, [("CBOE", "VIX", vix), ("Yahoo Finance", "MOVE", move), ("FRED", "HY", spread), ("Halkbank bülteni", "TRCDS", cds)])},
         {"name": "Dolar, altın, petrol ve emtia", "kind": "pct", "rows": rows(pool, [
@@ -313,9 +327,9 @@ def fx(pool, e):
 
     def make(code, name):
         if code in e:
-            return currency(code, name, e[code])
+            return fixing(currency(code, name, e[code]), "14:10", "CET")  # ECB'nin duyurduğu olağan belirleme saati
         s = through_tcmb(code) if code in TCMB else [(d, 1 / v) for d, v in (LOCAL[code][1](start) if code in LOCAL else clean(k.yahoo(f"{code}=X")))]
-        return currency(code, name, [(d, v) for d, v in s if d <= end and d.weekday() < 5])
+        return quoted(currency(code, name, [(d, v) for d, v in s if d <= end and d.weekday() < 5]), f"{code}=X")
     source = lambda c: "ECB" if c in e else "TCMB EVDS" if c in TCMB else LOCAL[c][0] if c in LOCAL else "Yahoo Finance"
     group = lambda names: rows(pool, [(source(c), c, lambda c=c, n=n: make(c, n)) for c, n in names.items()])
     dm, em, managed = group(DM), group(EM), group(MANAGED)
@@ -390,7 +404,8 @@ def yields(pool):
         ("Güney Afrika Merkez Bankası", "ZA10", one("ZA10", "Güney Afrika", lambda: k.south_africa(start)))])
     us = []
     try:
-        us = [row({"2 Yr": "US2", "10 Yr": "US10"}[c], {"2 Yr": "ABD 2 yıl", "10 Yr": "ABD 10 yıl"}[c], s, "bp") for c, s in k.treasury().items()]
+        us = [fixing(row({"2 Yr": "US2", "10 Yr": "US10"}[c], {"2 Yr": "ABD 2 yıl", "10 Yr": "ABD 10 yıl"}[c], s, "bp"), "15:30", "ET")  # Hazine'nin fiyat topladığı saat
+              for c, s in k.treasury().items()]
     except Exception as e:
         problem("ABD Hazinesi", e)
         us = [old[i] for i in ("US2", "US10") if i in old]
