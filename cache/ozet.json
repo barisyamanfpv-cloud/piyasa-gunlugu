@@ -3633,7 +3633,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-o-goruntuler-ortaya-cikti-2569059": {
 "title_tr": "ABD, Küba'ya saldırdı: O görüntüler ortaya çıktı",
@@ -3654,5 +3654,186 @@
 ],
 "impact": "",
 "from": "Hürriyet"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ciftci-muradiyede-ilkbaharda-kalici-konutlarimizin-yapimina-baslayacagiz-43431147": {
+"title_tr": "Bakan Çiftçi: Muradiye’de ilkbaharda kalıcı konutların yapımına başlayacağız",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Van Muradiye'deki depremlerin ardından kalıcı konutların ilkbaharda başlayacağını ve 2027 Eylül'den itibaren teslim edileceğini açıkladı. Bölgedeki yaraları sarmak için toplam 190 milyon lira kaynak aktarıldığını ve Gazze başta olmak üzere uluslararası insani yardımların sürdüğünü belirtti.",
+"facts": [
+"Deprem bölgesi kaynak aktarımı: 190 milyon lira",
+"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tahsisatı: 50 milyon lira",
+"Aile ve Sosyal Hizmetler Bakanlığı tahsisatı: 40 milyon lira",
+"İçişleri Bakanlığı AFAD tahsisatı: 100 milyon lira",
+"Hasarlı bağımsız bölüm sayısı: 1336",
+"Orta ve üzeri hasarlı konut sayısı: 669",
+"Orta ve üzeri hasarlı ahır sayısı: 667",
+"Konut teslim hedef tarihi: 2027 Eylül"
+],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
+"title_tr": "Alphabet'in yapay zeka açığı sonrasında siber güvenlik hisseleri yükseldi",
+"text": "Alphabet'in yapay zeka açığı haberinin ardından siber güvenlik hisseleri değer kazandı. Investing Club, Anthropic ve SpaceX yatırımlarına yönelik sonraki hamlelerini değerlendiriyor.",
+"facts": [],
+"impact": "Alphabet'in yapay zeka açığı sonrasında cyber stocks yukarı yönlü hareket etti.",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
+"title_tr": "YENİ Partili Yücel'den 'doğalgazda kademeli tarife' tepkisi",
+"text": "YENİ Parti İzmir Milletvekili Deniz Yücel, doğalgaz kademeli tarife uygulamasının tüketicilere aşırı fatura yükü getirdiğini belirterek Enerji ve Bakanı Alparslan Bayraktar'ın yanıtlaması istemiyle soru önergesi verdi. Sınırların 1 metreküp aşılmasıyla faturanın tamamının üst kademeden hesaplanmasının haksızlık yarattığını vurguladı.",
+"facts": [
+"Ankara Kademe-1 doğalgaz fiyatı: 17 TL (metreküp)",
+"Ankara Kademe-2 doğalgaz fiyatı: 27 TL (metreküp)"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183": {
+"title_tr": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
+"text": "Japon üretici Nissan, geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bin 617 aracı geri çağırıyor. Söz konusu hata kaza riskini artırırken, yetkili bayiler AV Kontrol Ünitesi yazılımını ücretsiz güncelleyecek.",
+"facts": [
+"Etkilenen modeller: 2026 model Kicks ve Sentra"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "11 Yaşındaki Çocuk Moğolistan'ın En Yüksek Rütbeli Budist Lideri Oldu",
+"text": "ABD'de doğan 11 yaşındaki bir çocuk, Moğolistan'ın başkentindeki bir manastırda düzenlenen törenle Jebtsundamba Khutuktu'nun 10. reenkarnasyonu olarak tahta çıktı. Dalai Lama tarafından tanınan bu çocuk, Tibet'i yöneten Çin'in tepkisini çekerken, Pekin yönetimi Moğolistan'ı dış müdahalelere karşı uyardı.",
+"facts": [
+"Çocuk, Mayıs 2015 doğumlu ve A. Altannar olarak tanımlanıyor.",
+"Dalai Lama çocuğu 2023 yılında kamuoyuna açık şekilde tanıdı, ilk tanıma ise 2016'da Moğolistan ziyareti sırasında gerçekleşti.",
+"Tören, Qing hanedanlığından bağımsızlığın 115. yılı kutlamalarıyla eş zamanlı yapıldı."
+],
+"impact": "Çin'in Moğolistan'a yönelik dış politika baskılarını artırması ve geçmişte olduğu gibi ticari rotalarda kısıtlamalara gitme riski bulunuyor.",
+"from": "BBC"
+},
+"https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Hawaii Volkanı 2024'ten Bu Yana 59. Püskürmesiyle Rekor Kırdı",
+"text": "Hawaii'nin Big Island bölgesindeki Kilauea yanardağı, 28 Aralık'taki 59. püskürme epizodunda havaya 198m yüksekliğinde lav fıskiyeleri fırlattı. US Geological Survey verilerine göre erüpsiyon, tepe lav çıkış hızı bakımından yeni bir rekor kırdı.",
+"facts": [
+"Tarih: 28 Aralık",
+"Lav fıskiyesi yüksekliği: 198m (650ft)",
+"Peak lava effusion rate: Saniyede yaklaşık 1.600 metreküp",
+"Sürekli lav fıskiyelemesi yerel saatle 06:15'te başladı ve iki saat sürdü"
+],
+"impact": "",
+"from": "BBC"
+},
+"https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Finlandiya Devlet Başkanı, Putin'in Düşürülen Rus Füzesi İçin Özür Dilediğini Açıkladı",
+"text": "Finlandiya Devlet Başkanı Alexander Stubb, Rusya Devlet Başkanı Vladimir Putin'in geçen hafta Finlandiya hava sahasına giren ve düşürülen cruise missile için bir arıza olduğunu belirterek özür dilediğini açıkladı. Stubb, bu tür bir özür dilenmesinin Rusya için oldukça nadir olduğunu belirtti.",
+"facts": [
+"Olay tarihi: 23 Aralık",
+"Düşürülen nesne: Rus Kh-101 cruise missile olduğu düşünülen bir cisim",
+"Görüşme şekli: Doğrudan ve profesyonel telefon görüşmesi"
+],
+"impact": "",
+"from": "BBC"
+},
+"https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978": {
+"title_tr": "ABD'de Önde Gelen Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak",
+"text": "Temsilciler Meclisi Enerji ve Ticaret Komitesi, ABD'nin önde gelen yapay zeka şirketlerinin yöneticilerini dinlemek üzere 9 Şubat 2027'de bir oturum düzenleyeceğini açıkladı. Komite başkanı Frank Pallone, Amerikan halkının yapay zeka için kurallar talep ettiğini ve güçlü güvenlik önlemleri getirmeye hazır olduklarını belirtti.",
+"facts": [
+"Oturum tarihi: 9 Şubat 2027",
+"Katılacak isimler: Anthropic CEO'su Dario Amodei, Google ve Alphabet CEO'su Sundar Pichai, Meta CEO'su Mark Zuckerberg, OpenAI CEO'su Sam Altman, SpaceX CEO'su Elon Musk",
+"Düzenleyen kurum: Temsilciler Meclisi Enerji ve Ticaret Komitesi"
+],
+"impact": "Kongre'nin yapay zeka sektörüne yönelik olası düzenleyici kurallar ve yasal güvenlik önlemleri getirme süreci piyasada takip ediliyor.",
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti-43431151": {
+"title_tr": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını ziyaret etti",
+"text": "Milli Eğitim Bakanı Yusuf Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığı'nı ziyaret ederek yürütülen eğitim faaliyetleri ve ortak projeleri değerlendirdi. Ziyaret sırasında kütüphanenin salonları gezinilerek kaynaklar hakkında bilgi alındı.",
+"facts": [],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548": {
+"title_tr": "55 yıllık sanayi şirketi için konkordato kararı",
+"text": "Otomotivden beyaz eşyaya kadar birçok sektöre üretim yapan Normsan Basınçlı Döküm hakkında konkordato davasında bir yıl kesin mühlet kararı verildi.",
+"facts": [
+"Şirket: Normsan Basınçlı Döküm",
+"Karar: Bir yıl kesin mühlet",
+"Süreç: Konkordato davası"
+],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
+"title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
+"text": "İçişleri Bakanı Mustafa Çiftçi, AFAD İl Müdürleri Toplantısı'nda afet yönetimi hedeflerini ve Van'daki deprem çalışmalarını değerlendirdi. Çiftçi ayrıca 7 Ekim 2023'ten bu yana Gazze'ye 114 bin tonu aşkın insani yardım malzemesi ulaştırıldığını bildirdi.",
+"facts": [
+"Van depremi hasar tespiti: 669 konut ve 667 ahır olmak üzere toplam 1336 bağımsız bölüm orta ve üzeri derecede hasarlı",
+"Kalıcı konut teslim hedefi: 2027 yılının eylül ayı",
+"Aktarılan kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 50 milyon, Aile ve Sosyal Hizmetler Bakanlığınca 40 milyon, İçişleri Bakanlığı AFAD aracılığıyla 100 milyon, toplam 190 milyon lira",
+"Gazze yardımları: 14 uçak ve 22 gemiyle 114 bin tonu aşkın insani yardım malzemesi, 1136 tır",
+"Filistin toplam un yardımı (2010'dan bu yana): 285 bin tonu aşkın"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-gunaydin-dan-muradiye-cagrisi-esnafin-borclari-ertelensin-2569081": {
+"title_tr": "YENİ Partili Günaydın'dan Muradiye çağrısı: Esnafın borçları ertelensin",
+"text": "YENİ Grup Başkanvekili Gökhan Günaydın, Van'ın Muradiye ilçesindeki deprem sonrası barınma, hasar tespiti ve koordinasyon sorunlarına dikkat çekti. Günaydın, ilçe nüfusu için konteynerlerin yetersiz kaldığını belirterek elektrik, kredi ve kredi kartı borçlarının ertelenmesi çağrısında bulundu.",
+"facts": [
+"Hasar tespiti resmi veriler: Yaklaşık 600 bina orta, 1.400 bina ağır hasarlı",
+"İlçe nüfusu: Yaklaşık 35 bin",
+"Planlanan konteyner: 1.200 adet (700'ü ulaştı)"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1": {
+"title_tr": "Yapay zeka odaklı büyük anlaşmalar küresel M&A hacmini 5 trilyon doların üzerine taşıdı",
+"text": "Yapay zeka yeteneklerini artırma çabaları, küresel M&A faaliyetlerinin tarihin en yüksek ikinci yılına ulaşmasını sağladı. Bu büyük anlaşmalar toplam hacmi 5 trilyon doların üzerine çıkardı.",
+"facts": [
+"Küresel M&A hacmi: 5 trilyon doların üzerinde"
+],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937": {
+"title_tr": "Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor",
+"text": "ABD Ulusal Kara Yolu Trafik Güvenliği İdaresi, yazılım hatası nedeniyle geri görüş kamerasının bozulabileceğini ve kaza riskini artırabileceğini açıkladı. Nissan, 2026 model bazı Kicks ve Sentra araçlarını geri çağırarak bayiler aracılığıyla ücretsiz yazılım güncellemesi yapacak.",
+"facts": [
+"Geri çağrılan araç sayısı: 196 bini aşkın",
+"Etkilenen modeller: 2026 model bazı Kicks ve Sentra araçları"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": {
+"title_tr": "Amazon hisseleri alışılmadık bir seyir izliyor",
+"text": "Amazon hisselerindeki Kasım ayı dalgalanması yatışırken, realized volatility medyanın altına geriledi ancak options piyasası daha fazla hareket fiyatlamaya devam ediyor. Yazar, bu durumdan yararlanmak için Jan. 15 vadeli bir iron condor stratejisi uygulayarak nötr bir pozisyon alıyor.",
+"facts": [
+"Hisse kapanış fiyatı (Pazartesi): $274,04",
+"Ekim 30 düşüğünden bu yana yükseliş: yaklaşık %14",
+"30 günlük realized volatility: yaklaşık %26",
+"Nov. 27 realized volatility zirvesi: yaklaşık %48",
+"30 günlük implied volatility: %29,7",
+"Uygulanan işlem: Jan. 15 250/260 put spread ve 290/300 call spread (iron condor)",
+"Kredi geliri: yaklaşık $2,19",
+"Maksimum kâr: condor başına $219"
+],
+"impact": "",
+"from": "CNBC"
+},
+"https://www.ekonomim.com/ekonomi/turk-sirketlerinin-siparisleri-milyar-dolari-asti-abd-iki-urune-8-milyar-dolar-harciyor-haberi-940541": {
+"title_tr": "Türk şirketlerinin siparişleri milyar doları aştı: ABD iki ürüne 8 milyar dolar harcıyor",
+"text": "ABD'nin yapay zeka yatırımları Türk sanayicileri için yeni ihracat fırsatları yaratıyor. İki ürün grubundaki 8 milyar doları aşan ithalat pazarı ve Türk şirketlerinin aldığı milyar dolarlık siparişler önemli bir büyüme potansiyeli sunuyor.",
+"facts": [
+"ABD'nin iki ürüne harcaması: 8 milyar dolar",
+"Türk şirketlerinin siparişleri: 1 milyar doları aştı"
+],
+"impact": "",
+"from": null
+},
+"https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
+"title_tr": "Görüş: Kredi Kartı Faiz Oranlarına Üst Sınır Getirilmeli mi?",
+"text": "Yazara göre okurlar, hükümet tarafından dayatılan bir üst sınırın tüketici borçlarına çözüm olup olmadığını tartışıyor. Bu tartışma, artan tüketici borçlarına karşı olası devlet müdahalelerinin etkinliğini ve doğurabileceği sonuçları ele alıyor.",
+"facts": [],
+"impact": "",
+"from": null
 }
 }
