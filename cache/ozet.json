@@ -2642,11 +2642,20 @@
 "from": "Cumhuriyet"
 },
 "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main": {
-"title_tr": "Nasdaq Futures, Asya ve Avrupa'yı Takip Ederek Yükseldi",
-"text": "Nasdaq futures, önceki seansı ABD'nin Küba'ya düzenlediği saldırının ardından düşüşle kapatmasının ardından, Asya ve Avrupa piyasalarını takip ederek yükseliş kaydetti.",
-"facts": [],
-"impact": "Nasdaq futures Asya ve Avrupa piyasalarını takip ederek yükseldi.",
-"from": null
+"title_tr": "Treasury Yields Rise, Dow Opens Flat",
+"text": "Yatırımcılar 44 milyar dolarlık 7 yıllık tahvil ihalesini ve Federal Reserve'ün aralık ayı toplantı tutanaklarını beklerken Treasury yield'leri yükseldi. Geçtiğimiz hafta açıklanan kasım ayı PCE enflasyonu ve core PCE verilerinin beklentilerin üzerine çıkması parasal sıkılaşma odaklı duruşu destekliyor. Piyasalar 2027 yılındaki olası faiz artışlarına ve Fed'in para politikası adımlarına odaklanmış durumda.",
+"facts": [
+"7-year notes ihale tutarı: $44 billion",
+"10-year Treasury note yield: %5,06 (2 basis point yükseldi)",
+"30-year Treasury bond yield: %5,46 (2 basis point yükseldi)",
+"2-year Treasury note yield: %4,87 (1 basis point'ten az yükseldi)",
+"2-year ihale tutarı: $69 billion",
+"5-year ihale tutarı: $70 billion",
+"Kasım PCE inflation: %3,8 (beklenti %3,7)",
+"Core PCE: %3,4 (önceki %3,3)"
+],
+"impact": "Dow açılışta yatay seyretti.",
+"from": "CNBC"
 },
 "https://www.dunya.com/ekonomi/milli-piyangonun-1-milyar-tllik-buyuk-ikramiyesiyle-neler-satin-alinabilir-200-konut-5-ada-165-kilogram-altin-haberi-852530": {
 "title_tr": "Milli Piyango'nun 1 milyar TL'lik büyük ikramiyesiyle neler satın alınabilir? 200 konut, 5 ada, 165 kilogram altın...",
@@ -2921,7 +2930,7 @@
 "facts": [],
 "impact": "Asgari ücretlinin alım gücünün düşmesi ve artan yaşam maliyetleri tüketici harcamalarını baskılayabilir.",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
 "title_tr": "Rekor gaz fiyatları, AI ve enflasyon: Altı grafikte 2026 ABD ekonomisi",
@@ -3167,7 +3176,8 @@
 "Veri açıklama tarihi: 4 Ocak (TÜİK)"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
@@ -3196,7 +3206,8 @@
 "Yeni proje geliştirmeyi planlayanların oranı: %65"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3301,6 +3312,233 @@
 "title_tr": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
 "text": "Yurt dışına çıkış yasağına rağmen TIR dorsesinin altında gizlenerek Bulgaristan'a geçmek isterken yakalanıp tutuklanan YouTuber Arif Kocabıyık, Antalya'da yargılandığı davada tahliye edildi.",
 "facts": [],
+"impact": "",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048": {
+"title_tr": "Erdoğan, DSP Genel Başkanı Aksakal'la görüştü",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Sarayı'nda DSP Genel Başkanı Önder Aksakal'ı kabul etti. Görüşmenin içeriğine dair resmi bir açıklama yapılmadı.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561": {
+"title_tr": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
+"text": "Rusya Maliye Bakanı Siluanov, 2026 bütçe gerçekleşmeleri ve gelecek yıla ilişkin beklentileri paylaştı. Petrol ve doğal gaz dışı gelirlerin beklentileri aştığını, ancak petrol ve doğal gaz gelirlerinin bütçe yasasında öngörülenden 1 trilyon ruble düşük kaldığını belirtti. Gelecek yılın bütçesinin politika faizinin yüzde 13 olacağı varsayımıyla hazırlandığını aktardı.",
+"facts": [
+"Petrol ve doğal gaz dışı gelirler: bütçe yasasında öngörülenden 3,2 trilyon ruble daha yüksek",
+"Katma değer vergisi: 860 milyar ruble",
+"Petrol ve doğal gaz gelirleri: yasada öngörülenden 1 trilyon ruble daha düşük",
+"Özelleştirme gelirleri: 391 milyar ruble",
+"Devlet tahvillerinde getiri oranı: yüzde 13 civarı uygun bulunuyor",
+"Borç servisi giderleri: bu yıl toplam bütçe harcamalarının yaklaşık yüzde 7,5'i",
+"Gelecek yıl bütçe varsayımı politika faizi: yüzde 13"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.sozcu.com.tr/antalya-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-p394712": {
+"title_tr": "NATO boru hattı delindi, jet yakıtı mahalleye yayıldı! 3 kişi hastanelik oldu",
+"text": "Antalya'nın Kepez ilçesinde Orman Bölge Müdürlüğü ekiplerinin çalışması sırasında yanlışlıkla NATO'ya ait boru hattı delindi. Sızan jet yakıtı mahalle aralarına yayılırken, yoğun kokudan etkilenen 3 kişi hastaneye kaldırıldı.",
+"facts": [],
+"impact": "",
+"from": "Sözcü"
+},
+"https://www.hurriyet.com.tr/gundem/icisleri-bakani-mustafa-ciftci-katarli-mevkidasi-ile-gorustu-43430996": {
+"title_tr": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüştü",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Katar ile güvenlik alanındaki ortak çalışmaları değerlendirmek üzere Katarlı mevkidaşı ile bir araya geldi. Görüşme sonucunda '2027-2028 Ortak Eylem Planı' ve 'Karşılıklı İşbirliği Faaliyetleri Yol Haritası' imzalandı.",
+"facts": [
+"İmzalanan anlaşmalar: 2027-2028 Ortak Eylem Planı ve Karşılıklı İşbirliği Faaliyetleri Yol Haritası"
+],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right": {
+"title_tr": "Avrupa, Çin'in Ekonomik Tehdidiyle Mücadele Etmek İçin Uyum ve Cesarete İhtiyaç Duyuyor",
+"text": "Yazara göre ucuz ve adaletsiz Çin ithalat rekabeti, Avrupa işletmelerini ve istihdamını tehdit ederek sağ siyasetin yükselmesine katkıda bulunuyor. Çin Shock 2.0 olarak adlandırılan bu durum, aşırı kapasite ve zayıf iç talep üzerine kuruludur. Yazara göre Avrupa, ekonomik egemenliğini korumak için içeride güvenilir endüstriyel politikalar benimsemeli ve haksız rekabete karşı önlemler almalıdır.",
+"facts": [
+"Fransa üretim ihracat maruziyeti: %36",
+"İspanya üretim ihracat maruziyeti: %40",
+"İtalya üretim ihracat maruziyeti: %60",
+"Almanya üretim ihracat maruziyeti: %70",
+"Almanya Çin shock istihdam kaybı tahmini: ayda 10,000 iş",
+"EU Çin ticaret açığı: günde bir milyar avrodan fazla"
+],
+"impact": "",
+"from": "Guardian"
+},
+"https://www.bloomberght.com/abd-konut-fiyat-artisinda-yavaslama-3799168": {
+"title_tr": "ABD Konut Fiyat Artışında Yavaşlama",
+"text": "S&P Dow Jones Indices verilerine göre ABD'de ulusal konut fiyat artışı ekim ayında yavaşlama kaydetti. 20 büyük kenti kapsayan endeks piyasa beklentilerine paralel artış gösterirken, enflasyonun gerisinde kalan konut fiyatları reel bazda düşüşünü sürdürdü.",
+"facts": [
+"Ulusal konut fiyat endeksi yıllık bazda: %1,9",
+"Eylül ayı ulusal konut fiyat endeksi yıllık bazda: %2,1",
+"20 büyük kent konut fiyat endeksi yıllık bazda: %2,4",
+"Eylül ayı 20 büyük kent konut fiyat endeksi yıllık bazda: %2,6",
+"Chicago konut fiyatları yıllık artış: %6,5",
+"New York konut fiyatları yıllık artış: %5,3",
+"Miami konut fiyatları yıllık artış: %4,7",
+"Seattle konut fiyatları yıllık düşüş: %2,8"
+],
+"impact": "Konut fiyatlarındaki artışın enflasyonun altında kalmasıyla ABD'de konut fiyatları reel bazda üst üste 17. ayda geriledi.",
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530": {
+"title_tr": "Takasbank'ın 2027 Tarifesi Belli Oldu, Hangi Hizmetin Ücreti Ne Kadar?",
+"text": "Adalet Bakanlığı tarafından hazırlanan 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi Resmi Gazete'de yayımlanarak arabuluculuk hizmet bedelleri belirlendi. Yeni tarife 1 Ocak 2027 tarihinde yürürlüğe girecektir.",
+"facts": [
+"Konusu para olmayan uyuşmazlıklar ilk 2 saat: 6 bin lira",
+"Konusu para olmayan uyuşmazlıklar sonraki her saat: 2 bin lira",
+"Ek taraf başına eklenecek tutar: 300 lira",
+"Parasal uyuşmazlıklar ilk 800 bin lira için oran: %7",
+"Parasal uyuşmazlıklar sonra gelen 800 bin lira için oran: %6,5",
+"Parasal uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için oran: %5,5",
+"Parasal uyuşmazlıklar sonra gelen 1 milyon 600 bin lira için oran: %4,5",
+"Parasal uyuşmazlıklar sonra gelen 2 milyon 400 bin lira için oran: %3,5"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories": {
+"title_tr": "Gold Could Bottom Well Before the Fed Stops Raising Rates — If It Hasn’t Already",
+"text": "Yazara göre gold, Fed faiz artırımlarını durdurmadan çok önce dip seviyesini görebilir veya halihazırda görmüş olabilir. Kasım ayı düşük seviyesi bu durumun belirlenmesinde en önemli teknik referans noktasıdır.",
+"facts": [
+"Kasım ayı low: $3,426 an ounce"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-haberi-852557": {
+"title_tr": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
+"text": "Altın piyasasında standart altının kilogram fiyatı önceki kapanışa göre yüzde 0,13 azalarak 6 milyon 12 bin liraya geriledi. KMKTP'de toplam işlem hacmi 8 milyar 200 milyon 862 bin 623,42 lira olarak gerçekleşti.",
+"facts": [
+"Standart altının kilogram fiyatı (Önceki Kapanış): 6.020.000,00 TL",
+"Standart altının kilogram fiyatı (En Düşük): 6.005.000,00 TL",
+"Standart altının kilogram fiyatı (En Yüksek): 6.060.000,00 TL",
+"Standart altının kilogram fiyatı (Kapanış): 6.012.000,00 TL",
+"Standart altının kilogram fiyatı (Ağırlıklı Ortalama): 6.041.936,24 TL",
+"KMKTP Toplam İşlem Hacmi (TL): 8.200.862.623,42 TL",
+"KMKTP Toplam İşlem Miktarı (Kg): 1362,16 kg"
+],
+"impact": "Altın fiyatlarındaki hafif gerileme ve işlem hacmi verileri piyasada işlem yapan kurumların hareketliliğini yansıttı.",
+"from": "TRT Haber"
+},
+"https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html": {
+"title_tr": "Salı günü hisse senedi piyasasında takip edilecek en önemli 10 şey",
+"text": "Wall Street yılın son işlem günlerine yaklaşırken, Salı günü stock futures yatay bir seyir izliyor. Piyasalar seans öncesi sakin bir görünüm sergiliyor.",
+"facts": [],
+"impact": "Stock futures piyasada yatay bir seyir izliyor.",
+"from": null
+},
+"https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
+"title_tr": "2026, prediction markets için kritik bir yıldı. 2027'de onları ne bekliyor?",
+"text": "Prediction markets 2026 yılında FIFA World Cup gibi spor etkinlikleri ve ara seçim tahminleriyle erişimini genişletirken, insider trading suçlamaları ve düzenleyici kurum çatışmalarıyla karşılaştı. 2027 yılında yeni Kongre incelemeleri ve CFTC düzenlemeleri sektörün odak noktasında olacak.",
+"facts": [
+"Kalshi toplam hacminin %53'ünden fazlası combos sözleşmelerinden geldi",
+"Combo markets işlem hacmi Ocak-Kasım döneminde 70 kattan fazla büyüdü",
+"Polymarket U.S. sports notional volume Ocak-Kasım döneminde 15 kat büyüdü",
+"Kalshi sports notional volume Ocak-Kasım döneminde 2,62 kat büyüdü",
+"Bernstein Nisan raporu tahmini: 2030 yılına kadar spor prediction market platformlarında hacmin %30'unu oluşturacak"
+],
+"impact": "Düzenleyici kurum kararları ve olası yasal gelişmeler prediction markets platformları üzerinde baskı yaratabilir.",
+"from": "CNBC"
+},
+"https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1": {
+"title_tr": "Wall Street bankaları fee bonanza ile IPO işlem zayıflığını unutturdu",
+"text": "Yatırım bankalarının halka arz gelirleri önceki yıla göre yüzde 55 oranında artış kaydetti. Bu artış IPO işlemlerindeki zayıflığın etkisini telafi etti.",
+"facts": [
+"Yatırım bankalarının halka arz gelir artışı: Yüzde 55",
+"Yatırım bankalarının halka arz gelirleri: 3,7 milyar dolar"
+],
+"impact": "Artan halka arz gelirleri bankaların finansal performansını destekledi.",
+"from": null
+},
+"https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830": {
+"title_tr": "Bakan Bolat: Temel önceliğimiz AB ile inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır",
+"text": "Ticaret Bakanı Ömer Bolat, iş dünyası çatı kuruluşlarının başkanları ve üst düzey yöneticileriyle bir araya gelerek AB'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası'nı değerlendirdi. Görüşmede Gümrük Birliği tabanlı tedarik zincirlerinin korunması ve yeni nesil yatırımların kazandırılması hedefleri ele alındı. Bu kapsamda AB nezdinde diplomatik çalışmaların sürdürüleceği belirtildi.",
+"facts": [
+"Etkilenen kurum ve kuruluşlar: TOBB, DEİK, TİM, MÜSİAD, TÜSİAD, YASED, ASKON, TÜMSİAD, İKV",
+"Temel öncelik: Gümrük Birliği temelinde AB ile inşa edilen rekabetçi üretim ve tedarik zincirlerinin korunması ve yeni nesil teknolojilere yönelik yatırımların kazandırılması"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.cumhuriyet.com.tr/siyaset/kuba-eylemleri-uzerine-abd-den-turkiye-deki-vatandaslarina-uyarilar-dikkat-cekmemeye-calisin-2569035": {
+"title_tr": "'Küba' eylemleri üzerine ABD'den Türkiye'deki vatandaşlarına uyarılar: 'Dikkat çekmemeye çalışın'",
+"text": "ABD'nin Türkiye'deki Diplomatik Temsilciliği, Türkiye'de düzenlenebilecek kalabalık gösteriler ve toplantılar nedeniyle vatandaşları için güvenlik uyarısında bulundu. Açıklamada, barışçıl amaçlı görünen toplantıların bile şiddete dönüşebileceği belirtilerek vatandaşların kalabalıklardan uzak durması ve dikkat çekmemeye özen göstermesi istendi.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/anne-karnindan-itibaren-kimyasal-tehdidi-yeni-partili-bulent-sik-tan-5-maddelik-cozum-onerisi-2569032": {
+"title_tr": "Anne karnından itibaren 'kimyasal' tehdidi: YENİ Partili Bülent Şık’tan 5 maddelik çözüm önerisi",
+"text": "YENİ Parti Parti Meclisi Üyesi Bülent Şık, UNEP ve WHO'nun yayımladığı rapora dayanarak çocukların anne karnından itibaren hormonal sistem bozucu kimyasallara maruz kaldığını belirtti. Türkiye'de bu konuda yasal mevzuat ve ulusal veri eksikliğine dikkat çeken Şık, kimyasalların kontrolü ve çocuk sağlığının korunması için 5 maddelik çözüm önerisi açıkladı.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": {
+"title_tr": "Bakan Bolat, AB'nin 'Made in EU' politikası için iş dünyasıyla bir araya geldi",
+"text": "Ticaret Bakanı Ömer Bolat, TOBB, DEİK, TİM, MÜSİAD, TÜSİAD ve diğer iş dünyası temsilcileriyle bir araya gelerek AB'nin Sanayi Hızlandırma Yasası sürecini görüştü. Toplantıda Gümrük Birliği çerçevesindeki tedarik zincirlerinin ve mevcut yatırımların korunmasının önemi vurgulandı. Kamu ve özel sektörün ortak hareket ederek Türkiye'nin haklarını korumak için diplomasiyi sürdüreceği belirtildi.",
+"facts": [],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758": {
+"title_tr": "Türk Yatırım Fonu'ndan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
+"text": "Türk Yatırım Fonu, Özbekistan'daki bir bankaya sağlanan 50 milyon dolarlık sendikasyon finansmanına 10 milyon dolar ile katıldı. Bu kaynak, üye devletler arasında ticaret ve yatırımlara öncülük eden KOBİ'lerin orta vadeli sermaye ihtiyaçlarını karşılamayı amaçlıyor.",
+"facts": [
+"TYF finansman tutarı: 10 milyon dolar",
+"Toplam sendikasyon paketi: 50 milyon dolar",
+"OPEC Fonu katkısı: 40 milyon dolar"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790": {
+"title_tr": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
+"text": "İran, ABD ablukası nedeniyle düşen petrol ihracatına alternatif olarak Ulusal Kalkınma Fonu bünyesinde döviz bazlı yatırım fonları kurmaya hazırlanıyor. Vatandaşlar 100 dolardan başlayan tutarlarla bu fonlara yatırım yaparak enerji projelerinin finansmanına katılabilecek.",
+"facts": [
+"Minimum yatırım tutarı: 100 dolar",
+"Fon yapısı: Döviz bazlı yatırım fonları"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html": {
+"title_tr": "Bakan Güler: Ülkemizin füze teknolojilerinde ulaştığı yetkinliğin güzide örneklerinden biridir",
+"text": "ROKETSAN tarafından geliştirilen TAYFUN Blok-3 balistik füzesi Türk Silahlı Kuvvetleri envanterine alındı. Gerçekleştirilen teslimat töreninde yetkililer, yerli savunma sanayisinin stratejik önemine ve teknolojik bağımsızlığa dikkat çekti.",
+"facts": [
+"Sistem: TAYFUN Blok-3 balistik füzesi",
+"Geliştirme başlangıç yılı: 2022",
+"Envantere giriş yılı: 2025"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.cumhuriyet.com.tr/siyaset/eski-kktc-basbakani-ustel-in-sikayeti-uzerine-yargic-karsisina-cikti-rauf-denktas-in-danismani-sabahattin-ismail-turkiye-de-tutuklandi-2569019": {
+"title_tr": "Rauf Denktaş'ın danışmanı Sabahattin İsmail Türkiye'de tutuklandı",
+"text": "Eski KKTC Başbakanı Ünal Üstel'in şikayeti üzerine Türkiye'de gözaltına alınan gazeteci Sabahattin İsmail, halkı yanıltıcı bilgiyi alenen yayma suçlamasıyla tutuklanarak Sincan Cezaevi'ne gönderildi. İsmail, söz konusu yazılarını KKTC'de kaleme aldığını ve suçlamaları kabul etmediğini belirtti.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745": {
+"title_tr": "İletişim Başkanı Duran: Türkiye, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye devam edecek",
+"text": "İletişim Başkanı Burhanettin Duran, SETA'nın düzenlediği konferansta Türkiye'nin Suriye'nin toprak bütünlüğünü ve egemenliğini desteklemeyi sürdüreceğini vurguladı. Küresel belirsizlikler ve artan çatışma risklerine dikkat çeken Duran, Türkiye'nin bölgesel istikrar ve güvenlik inisiyatifleri aldığını belirtti. Açıklama, bölgesel güvenlik ve Suriye'nin yeniden inşası açısından önem taşıyor.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/sirketler/rieter-uretim-merkezini-cine-kaydiriyor-almanyada-istihdam-daralacak-haberi-940535": {
+"title_tr": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak",
+"text": "İsviçreli tekstil makineleri üreticisi Rieter, uluslararası üretim ağında değişikliğe giderek standart makine üretimini Çin'e taşıma kararı aldı. Şirketin Almanya'nın Heinsberg kentindeki tesisinde yaklaşık 100 kişinin işten çıkarılması planlanıyor. Dönüşümün 2028'in ilk yarısına kadar tamamlanması hedefleniyor.",
+"facts": [
+"Etkilenen şirket: Rieter",
+"Etkilenen ülke: Almanya, Çin",
+"İstihdam kaybı: Almanya'nın Heinsberg kentindeki fabrikada yaklaşık 100 çalışan",
+"Tamamlanma hedefi: 2028'in ilk yarısı"
+],
 "impact": "",
 "from": null
 }
