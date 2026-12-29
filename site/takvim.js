@@ -150,7 +150,7 @@ function eventTable(rows) {
 function expectation(m, b, country, next) {
   const e = (m.beklenti || {})[b.id], rate = country && country.rate, last = b.days.filter(([d, t]) => passed(d, t)).pop();
   if (!e || !rate) return null;
-  if (e.d) return e.d === next[0] ? { bp: e.bp, small: "%" + e.p + " olasılık" } : null;
+  if (e.d) return e.d === next[0] ? { bp: e.bp, small: e.about ? "yaklaşık" : "%" + e.p + " olasılık" } : null;
   const level = e.path.find(([d]) => d === next[0]);
   if (!level || (last && decision(b.id, rate, ...last).now === null)) return null;
   return { bp: Math.round((level[1] - rate.last) * 100), small: (e.on ? longDay(e.on) : when(e.month, { month: "long" }).toLocaleLowerCase("tr")) + " anketi" };
@@ -179,7 +179,7 @@ function nextDecisions(m) {
     tr.append(name, when, cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"), hope);
     body.append(tr);
   });
-  box.append(el("h2", "", "Sıradaki faiz kararları"), t, el("p", "about", "Beklenti, kararda beklenen değişimdir (100 bp = 1 puan). Olasılık yazanlar vadeli işlem fiyatlarından hesaplanır, ötekiler merkez bankalarının anketleridir. Ücretsiz kaynağı olmayanlar boştur."));
+  box.append(el("h2", "", "Sıradaki faiz kararları"), t, el("p", "about", "Beklenti, kararda beklenen değişimdir (100 bp = 1 puan). Olasılık yazanlar vadeli işlem fiyatlarından hesaplanır. Yaklaşık yazanda birden çok toplantı aynı vadeliye düştüğü için o dönemin ortalaması gösterilir. Ötekiler merkez bankalarının anketleridir. Ücretsiz kaynağı olmayanlar boştur."));
   return box;
 }
 

@@ -89,6 +89,14 @@ class Takvim(unittest.TestCase):
         with mock.patch.object(t, "fetch", return_value="<p>January 2027 15-January-2027 Last Update: August 18, 2026"):
             self.assertEqual(t.fed(TODAY)[0], [{"d": "2027-01-15", "t": "17:15", "k": "us_ip", "p": "2026-12-01"}])
 
+    def test_japonya_takvimi(self, _):
+        row = lambda *c: "<tr>" + "".join(f"<td>{x}</td>" for x in c) + "</tr>"
+        cpi = "<table>" + row("Survey month", "Date of release", "Survey month", "Date of release") + row("November", "December 18, 2026", "November", "November 27") + row("December", "January 22, 2027", "January, 2027", "January 29, 2027") + row("January, 2027", "February 19", "February", "February 26") + "</table>"
+        gdp = "Oct.-Dec. 2026 (The First Preliminary) Monday, February 15, 2027 8:50AM (JST) Oct.-Dec. 2026 (The Second Preliminary) Tuesday, March 9, 2027 8:50AM (JST) Jan.-Mar. 2027 (The First Preliminary) No later than"
+        with mock.patch.object(t, "fetch", side_effect=lambda u: cpi if "stat.go.jp" in u else gdp):
+            self.assertEqual([(e["d"], e["t"], e["k"], e["p"]) for e in t.japan(TODAY)[0]], [("2026-12-18", "02:30", "jp_cpi", "2026-11-01"), ("2027-01-22", "02:30", "jp_cpi", "2026-12-01"),
+                             ("2027-02-19", "02:30", "jp_cpi", "2027-01-01"), ("2027-02-15", "02:50", "jp_gdp", "2026-10-01")])
+
     def test_haftalik_basvurular_tatilde_one_alinir(self, _):
         got = {e["d"] for e in t.claims(TODAY)}
         self.assertTrue({"2026-12-31", "2027-01-07", "2027-11-10", "2027-11-24"} <= got)

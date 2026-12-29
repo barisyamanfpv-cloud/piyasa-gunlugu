@@ -10,6 +10,7 @@ import json
 import re
 import urllib.error
 import urllib.parse
+import zipfile
 from calendar import monthrange
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -22,6 +23,7 @@ CACHE = Path(__file__).parent / "cache" / "beklenti.json"
 HOURS = 6  # iki okuma arası
 MEETINGS = {b[0]: days(b[4]) for b in BANKS}
 SHORT = [m[:3] for m in ENGLISH]
+JP_HOLIDAYS = {date(YEAR, 4, 29), date(YEAR, 9, 23)}  # karardan sonraki güne gelen Japon tatilleri
 
 
 def ahead(bank, today):
@@ -94,6 +96,60 @@ def australia(today, old):
     return {"on": r["Crnt_Stlmnt_Dt"], "d": r["Nxt_RBA_Mtng_Dt"], "bp": step if p >= 50 else 0, "p": p if p >= 50 else 100 - p}
 
 
+def quarterly(y, m):
+    """Üç aylık vadelinin dönemi: vade ayının üçüncü çarşambasından üç ay sonrakine."""
+    third = lambda y, m: date(y, m, 15) + timedelta(days=(2 - date(y, m, 15).weekday()) % 7)
+    return third(y, m), third(y + (m + 3 > 12), (m + 2) % 12 + 1)
+
+
+def effective(d):
+    """Japonya'da karar sonraki iş günü yürürlüğe girer."""
+    d += timedelta(days=1)
+    while d.weekday() > 4 or d in JP_HOLIDAYS:
+        d += timedelta(days=1)
+    return d
+
+
+def overnight(day):
+    """Japonya Merkez Bankası'nın o gün için açıkladığı ortalama gecelik faiz; iş günü değilse ya da henüz yoksa None."""
+    try:
+        book = zipfile.ZipFile(io.BytesIO(k.get(f"https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/{day:%Y}/md{day:%Y%m%d}.xlsx", timeout=25, tries=1)))
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    sheet = book.read(min(n for n in book.namelist() if "worksheets/sheet" in n)).decode()
+    sheet = re.sub(r"<(/?)\w+:", r"<\1", sheet)  # dosyada öğe adları "x:" önekli olabiliyor
+    return next(float(v) for kind, v in re.findall(r"<c ([^>]*[^>/])>(?:<f[^>]*>[^<]*</f>)?<v>([^<]*)</v>", sheet) if 't="s"' not in kind)  # sırasıyla ortalama, en yüksek, en düşük
+
+
+def japan(today, old):
+    """Üç aylık TONA vadelileri. Döneme tek toplantı düşüyorsa olasılık, birden çok düşüyorsa kalan dönemin ortalama farkı ("about")."""
+    base = "https://www.jpx.co.jp"
+    link, day = re.search(r'href="([^"]*/rb_e(\d{8})\.csv)"', fetch(base + "/english/markets/derivatives/settlement-price/index.html")).groups()
+    price = {(int(m[:4]), int(m[4:])): float(p) for m, p in re.findall(r"FUT_TOA3M_\d+,,(\d{6}),,([\d.]+)", fetch(base + link))}
+    meeting, last = ahead("JP", today)
+    change = effective(meeting)
+    (first, end), rate = next((quarterly(*m), 100 - p) for m, p in sorted(price.items()) if (quarterly(*m)[1] - change).days >= 7)
+    known, d = {x: v for x, v in old.get("tona", {}).items() if x >= (first - timedelta(days=7)).isoformat()}, min(first, today - timedelta(days=7))
+    while d < today:  # dönemin geçen günlerinde gerçekleşen faiz geçerlidir
+        if d.weekday() < 5 and d.isoformat() not in known and (v := overnight(d)):
+            known[d.isoformat()] = v
+        d += timedelta(days=1)
+    latest = max(known)
+    if last and latest < effective(last).isoformat():
+        raise ValueError("gecelik faiz son karardan eski")
+    n, before, now, paid = (end - first).days, max(change, first), known[latest], 0
+    for i in range((before - first).days):
+        past = [x for x in known if x <= (first + timedelta(days=i)).isoformat()]
+        paid += known[max(past)] if past else now
+    total = ((1 + rate / 100 * n / 365) ** (1 / n) - 1) * 36500 * n  # bileşik faizden günlük toplama
+    bp = 100 * ((total - paid) / (end - before).days - now)
+    shared = end.year > YEAR or any(change < effective(x) and (end - effective(x)).days >= 7 for x in MEETINGS["JP"])
+    out = {"on": f"{day[:4]}-{day[4:6]}-{day[6:]}", "d": meeting.isoformat(), "tona": known}
+    return {**out, "bp": round(bp), "about": 1} if shared else {**out, **likely(bp)}
+
+
 # --- Merkez bankası anketleri ---
 
 def turkey(today, old):
@@ -159,6 +215,7 @@ SOURCES = {  # kod, kaynağın adı, değerin en çok kaç gün eski olabileceğ
     "TR": (turkey, "TCMB Piyasa Katılımcıları Anketi", 75), "US": (fed, "Fed fonları vadeli işlemleri", 7), "XM": (ecb, "ECB parasal analistler anketi", 110),
     "GB": (england, "İngiltere Merkez Bankası piyasa katılımcıları anketi", 110), "CA": (canada, "Montreal Borsası CORRA vadeli işlemleri", 7),
     "AU": (australia, "ASX gecelik faiz vadeli işlemleri", 10), "BR": (brazil, "Brezilya Merkez Bankası Focus anketi", 21),
+    "JP": (japan, "Japonya Borsası TONA vadeli işlemleri", 10),
 }
 
 
@@ -187,4 +244,4 @@ def collect(now=None):
         got = list(pool.map(load, SOURCES))
     CACHE.parent.mkdir(exist_ok=True)
     CACHE.write_text(json.dumps({code: have for code, have, _ in got if have}, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
-    return {code: {x: v for x, v in have.items() if x not in ("read", "before")} for code, have, good in got if good}
+    return {code: {x: v for x, v in have.items() if x not in ("read", "before", "tona")} for code, have, good in got if good}

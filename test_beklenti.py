@@ -1,8 +1,10 @@
 """Çalıştırma: python -m unittest"""
+import io
 import json
 import tempfile
 import unittest
 import urllib.error
+import zipfile
 from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest import mock
@@ -62,6 +64,36 @@ class Beklenti(unittest.TestCase):
             with pages({"asx": page(p)}):
                 r = b.australia(TODAY, {})
             self.assertEqual((r["d"], r["on"], r["bp"], r["p"]), ("2027-02-09", "2026-12-24", *want))
+
+    def test_japonya(self, _):
+        self.assertEqual(b.quarterly(2026, 12), (date(2026, 12, 16), date(2027, 3, 17)))
+        self.assertEqual([b.effective(d) for d in b.MEETINGS["JP"][:3]], [date(2027, 1, 25), date(2027, 3, 19), date(2027, 4, 30)])  # 29 Nisan tatil
+        row = lambda month, price: f"1,FUT_TOA3M_270316,,{month},,{price},,\r\n"
+        table = {"index.html": '<a href="/x/rb_e20261229.csv">', "rb_e": row(202612, 98.5225) + row(202703, 98.315) + row(202706, 98.145) + row(202712, 98.03)}
+        with pages(table), mock.patch.object(b, "overnight", side_effect=lambda d: 1.228 if d < date(2026, 12, 21) else 1.477) as tona:
+            r = b.japan(TODAY, {})
+            self.assertEqual((r["on"], r["d"], r["bp"], r["p"], min(r["tona"]), max(r["tona"])), ("2026-12-29", "2027-01-22", 0, 92, "2026-12-16", "2026-12-28"))
+            tona.reset_mock()
+            b.japan(date(2026, 12, 30), r)
+            self.assertEqual([c[0][0] for c in tona.call_args_list], [TODAY])  # okunan günler yeniden sorulmaz
+            self.assertRaises(ValueError, b.japan, date(2027, 1, 25), r)  # yeni faiz henüz gecelik orana yansımadı
+            r = b.japan(date(2027, 1, 26), r)  # mart vadelisine nisan toplantısı da düşer: olasılık verilmez
+            self.assertEqual((r["d"], r["bp"], r["about"], "p" in r), ("2027-03-18", 21, 1, False))
+            r = b.japan(date(2027, 3, 23), r)
+            self.assertEqual((r["d"], r["bp"], "about" in r), ("2027-04-28", 50, False))
+            self.assertIn("about", b.japan(date(2027, 11, 2), {}))  # aralık vadelisine takvimi bilinmeyen 2028 toplantısı düşer
+
+    def test_japonya_gecelik_faiz_dosyasi(self, _):
+        for x in ("", "x:"):
+            file = io.BytesIO()
+            with zipfile.ZipFile(file, "w") as z:
+                z.writestr("xl/worksheets/sheet1.xml", '<c r="A1" s="1" t="s"><v>5</v></c><c r="B1" s="0" /><c r="C5" s="2"><v>1.477</v></c><c r="C6" s="2"><v>1.479</v></c>'.replace("<c", "<" + x + "c").replace("</c", "</" + x + "c").replace("<v", "<" + x + "v").replace("</v", "</" + x + "v"))
+            with mock.patch.object(b.k, "get", return_value=file.getvalue()) as get:
+                self.assertEqual(b.overnight(date(2026, 12, 28)), 1.477)
+            self.assertIn("/2026/md20261228.xlsx", get.call_args[0][0])
+        for code, check in ((404, lambda: self.assertIsNone(b.overnight(TODAY))), (503, lambda: self.assertRaises(urllib.error.HTTPError, b.overnight, TODAY))):
+            with mock.patch.object(b.k, "get", side_effect=urllib.error.HTTPError("", code, "", {}, None)):
+                check()
 
     def test_tcmb_anketinde_ilk_toplanti(self, _):
         def survey(day):

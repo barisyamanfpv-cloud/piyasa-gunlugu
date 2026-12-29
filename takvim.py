@@ -67,6 +67,8 @@ KINDS = {
     "ea_gdp": {"area": "Euro Bölgesi", "name": "Euro Bölgesi büyüme (öncü)", "ids": ["ea_gdp_q"], "year": True},
     "ea_jobless": {"area": "Euro Bölgesi", "name": "Euro Bölgesi işsizlik", "ids": ["ea_jobless"]},
     "ea_ip": {"area": "Euro Bölgesi", "name": "Euro Bölgesi sanayi üretimi", "ids": ["ea_ip"]},
+    "jp_cpi": {"area": "Japonya", "name": "Japonya TÜFE", "ids": ["jp_cpi"], "year": True},
+    "jp_gdp": {"area": "Japonya", "name": "Japonya büyüme (öncü)", "ids": ["jp_gdp"], "year": True},
 }
 
 
@@ -84,7 +86,7 @@ def sunday(year, month, n):
 def offset(zone, d):
     """O günkü UTC farkı (saat). Yaz saati geçişleri pazar sabahıdır; açıklamalar hafta içi olduğu için gün yeterlidir."""
     europe = sunday(d.year, 3, -1) <= d < sunday(d.year, 10, -1)
-    return {"TR": 3, "MX": -6, "UK": int(europe), "CET": 1 + europe,
+    return {"TR": 3, "MX": -6, "JP": 9, "UK": int(europe), "CET": 1 + europe,
             "ET": -4 if sunday(d.year, 3, 2) <= d < sunday(d.year, 11, 1) else -5,
             "SYD": 10 if sunday(d.year, 4, 1) <= d < sunday(d.year, 10, 1) else 11}[zone]
 
@@ -207,7 +209,22 @@ def fed(today):
     return out, {}
 
 
-SOURCES = {"Resmî İstatistik Programı": turkey, "Eurostat": eurostat, "BEA": bea, "Census": census, "Fed": fed}
+def japan(today):
+    out, year = [], None
+    for row in re.findall(r"(?s)<tr\b.*?</tr>", fetch("https://www.stat.go.jp/english/data/cpi/1582.htm")):  # ilk iki sütun ülke geneli, sonrakiler Tokyo
+        cells = [plain(c).strip() for c in re.findall(r"(?s)<t[hd]\b.*?</t[hd]>", row)]
+        m = re.match(r"(\w+) (\d{1,2})(?:, ?(\d{4}))?$", cells[1]) if len(cells) > 1 else None
+        if m and m[1] in ENGLISH:
+            year = int(m[3] or year)  # yıl yalnızca değiştiği satırda yazar
+            d = date(year, ENGLISH.index(m[1]) + 1, int(m[2]))
+            out.append(event(*local(d, "8:30", "JP"), "jp_cpi", month(d, 1)))
+    for name, d, y in re.findall(r"\(The First Preliminary\) \w+, (\w+) (\d{1,2}), (\d{4})", plain(fetch("https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html"))):
+        d = date(int(y), ENGLISH.index(name) + 1, int(d))
+        out.append(event(*local(d, "8:50", "JP"), "jp_gdp", quarter(d)))
+    return out, {}
+
+
+SOURCES = {"Resmî İstatistik Programı": turkey, "Eurostat": eurostat, "BEA": bea, "Census": census, "Fed": fed, "Japonya": japan}
 
 
 def claims(today):

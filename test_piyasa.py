@@ -120,7 +120,7 @@ class Akis(unittest.TestCase):
         self.assertIn("TCMB EVDS", data["failed"])
         self.assertEqual(data["macro"], [])
         self.assertIn("updated", data)
-        self.assertEqual((len(data["takvim"]["failed"]), len(data["takvim"]["banks"])), (5, 14))  # elle yazılan tarihler kalır
+        self.assertEqual((len(data["takvim"]["failed"]), len(data["takvim"]["banks"])), (6, 14))  # elle yazılan tarihler kalır
         self.assertFalse(data.get("beklenti"))
         self.assertIn("us_cpi", {e["k"] for e in data["takvim"]["events"]})
 
