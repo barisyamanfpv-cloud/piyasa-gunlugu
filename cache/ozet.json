@@ -4492,7 +4492,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560": {
 "title_tr": "SPK'dan altı yatırım fonu için tasfiye kararı",
@@ -4504,7 +4505,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559": {
 "title_tr": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
@@ -4517,7 +4519,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558": {
 "title_tr": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
@@ -4529,7 +4532,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595": {
 "title_tr": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
@@ -4543,6 +4547,7 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 }
 }
