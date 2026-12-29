@@ -4462,5 +4462,87 @@
 "importance": 2,
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories": {
+"title_tr": "Dow ve S&P 500, Nisan 2025'ten bu yana ilk 'death cross' sinyaline hazırlanıyor",
+"text": "Dow ve S&P 500 endeksleri Nisan 2025'ten bu yana ilk 'death cross' formasyonuna doğru ilerliyor. Analistler, 'death cross'un genellikle gecikmeli bir gösterge olduğunu ancak yine de takip edilmeye değer olduğunu belirtiyor.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": null
+},
+"https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1": {
+"title_tr": "Kering yöneticisinden lüks tüketim müşterileri için dikkat çeken sözler",
+"text": "Kering yöneticisi Luca de Meo, Gucci etkinliğinde lüks tüketim müşterilerinin bir tür hastalığa sahip olması gerektiğini söyledi. Bu açıklamalar, şirketin zengin alışverişçileri geri kazanmaya çalıştığı bir dönemde şirket üzerindeki baskıyı artırabilir.",
+"facts": [],
+"impact": "Şirketin zengin alışverişçileri geri kazanma çabaları üzerinde baskı oluşturabilir.",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/spk-kararlari-aciklandi-5-bankaya-borclanma-3-sirkete-birlesme-onayi-haberi-940561": {
+"title_tr": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı",
+"text": "Sermaye Piyasası Kurulu, Egeyapı Avrupa GYO'nun yüzde 400 bedelsiz sermaye artırımı başvurusunu onayladı. Ayrıca beş bankanın borçlanma aracı ihraçları ile üç gayrimenkul yatırım ortaklığının birleşme işlemlerine ilişkin başvurularına onay verildi.",
+"facts": [
+"Egeyapı Avrupa GYO bedelsiz sermaye artırımı: %400",
+"Onaylanan borçlanma aracı ihraç eden banka sayısı: 5",
+"Onaylanan birleşme işlemi yapan GYO sayısı: 3"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560": {
+"title_tr": "SPK'dan altı yatırım fonu için tasfiye kararı",
+"text": "Sermaye Piyasası Kurulu, dört farklı portföy yönetim şirketi bünyesinde faaliyet gösteren altı yatırım fonunun tasfiye edilmesine yönelik başvuruları onayladı.",
+"facts": [
+"Tasfiye edilen yatırım fonu sayısı: 6",
+"İlgili portföy yönetim şirketi sayısı: 4"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559": {
+"title_tr": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
+"text": "Sermaye Piyasası Kurulu, Borsa İstanbul'da kredili işlemler için uygulanan asgari yüzde 20 özkaynak oranı tedbirinin süresini uzattı. Bu karar, piyasadaki kredili işlem koşullarının mevcut esneklikle devam etmesini sağlıyor.",
+"facts": [
+"Özkaynak oranı: %20",
+"Asgari normal özkaynak oranı: %35",
+"Bitiş tarihi: 29 Ocak 2027 seans sonu"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558": {
+"title_tr": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
+"text": "Sermaye Piyasası Kurulu, serbest fonların portföylerindeki hisse senetleri için uygulanan yoğunlaşma sınırlamalarında değişikliğe gitti. Daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi paylarını da kapsayacak şekilde genişletildi.",
+"facts": [
+"Muafiyet kapsamı genişletilen endeks: BIST 100 Endeksi",
+"Önceki kapsam: BIST 30 hisseleri"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595": {
+"title_tr": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
+"text": "Sermaye Piyasası Kurulu, bir gayrimenkul yatırım ortaklığının bedelsiz sermaye artırımına izin verirken, çeşitli bankaların borçlanma aracı ihraç başvurularını onayladı. Ayrıca Kurul, altı fonun tasfiyesini ve üç gayrimenkul şirketinin birleşmesini onayladı.",
+"facts": [
+"Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı AŞ bedelsiz sermaye artırımı: 800 milyon lira",
+"Borçlanma aracı ihraç başvurusu onaylanan kurumlar: Türkiye İş Bankası, Misyon Yatırım Bankası, Aktif Yatırım Bankası, Akbank ve Ziraat Bankası",
+"Tasfiye edilen fon sayısı: 6",
+"Birleşmesine onay verilen gayrimenkul şirketi sayısı: 3"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
 }
 }
