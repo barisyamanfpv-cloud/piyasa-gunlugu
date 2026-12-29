@@ -2453,20 +2453,13 @@
 "tries": 3
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
-"title_tr": "Borsa Gündemi: Yatırımcıların Küba Saldırılarını Önemsememesiyle Treasury Yields Yükseldi",
-"text": "Yatırımcıların yedi yıllık tahvil ihalesi ve Federal Reserve tutanaklarını beklediği süreçte Treasury yields artış gösterdi. Son dönemde açıklanan yüksek enflasyon verileri ve merkez bankasının ek faiz artışı sinyalleri piyasaların odağında kalmaya devam ediyor.",
-"facts": [
-"10-year Treasury yield: %5,096, 6 basis point yükseldi",
-"30-year Treasury bond yield: %5,5, 6 basis point yükseldi",
-"2-year Treasury note yield: %4,893, 3 basis point yükseldi",
-"7-year notes ihale büyüklüğü: $44 billion",
-"Pazartesi 2-year ihale büyüklüğü: $69 billion",
-"Pazartesi 5-year ihale büyüklüğü: $70 billion",
-"November PCE inflation: %3,8, beklenti %3,7",
-"Core PCE: %3,4, önceki %3,3"
-],
-"impact": "Treasury yields yükseldi ve tahvil ihalelerinde düşük talep sinyalleri görüldü.",
-"from": "CNBC"
+"title_tr": "Borsa Bugün: Treasury Yields Yükseldi, Hisseler Düştü",
+"text": "Yüksek borçlanma maliyetleri ve yapay zeka ticaretinin geleceğine dair belirsizlikler yatırımcılar üzerinde baskı yaratmaya devam ediyor. Bu gelişmelerle birlikte Treasury yields artış kaydederken hisse senetlerinde düşüş görüldü.",
+"facts": [],
+"impact": "Yüksek borçlanma maliyetleri ve yapay zeka belirsizliği hisse senetlerinde düşüşe yol açarken Treasury yields yukarı yönlü seyrediyor.",
+"importance": 6,
+"scale": 2,
+"from": null
 },
 "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": {
 "title_tr": "SETA'dan Suriye'nin Geleceği başlıklı konferans",
@@ -4620,7 +4613,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
 "title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
@@ -4645,7 +4638,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
 "title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
@@ -4655,7 +4648,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
 "title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
@@ -4690,7 +4683,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/2027-vizeli-dunya/940576": {
 "title_tr": "2027: Vizeli dünya",
@@ -4699,7 +4693,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
 "title_tr": "Üreten unsurlarımız kan ağlıyor",
@@ -4708,7 +4703,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
 "title_tr": "Yorumsuz ama yoruma açık",
@@ -4717,7 +4713,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
 "title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
@@ -4730,7 +4727,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
 "title_tr": "ABD'nin politik agorafobisi",
@@ -4739,7 +4737,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
 "title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
@@ -4755,7 +4754,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
 "title_tr": "Kim bu yapay zekâ?",
@@ -4764,7 +4764,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
 "title_tr": "Verimsiz 2026'dan Alınan Dersler, Verimli 2027'ye Vesile Olur Mu?",
@@ -4773,7 +4774,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
 "title_tr": "2026'da Dünya ve Türkiye Ekonomisine Damga Vuran 10 Gelişme, 2027'ye Devreden Sorunlar",
@@ -4782,7 +4784,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
 "title_tr": "Hedeflerle Gerçekler Arasında 2026: Sabır Testinden Geçen Ekonomi",
@@ -4791,7 +4794,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan Gri Bursa'ya: Bu Şehir Nereye Gidiyor?",
@@ -4800,7 +4804,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
 "title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
@@ -4809,7 +4814,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
 "title_tr": "Avrupa'nın 2027 bekleyişi",
@@ -4818,7 +4824,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -4827,7 +4834,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
 "title_tr": "2027'ye devreden kalkınma",
@@ -4836,7 +4844,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
 "title_tr": "Sirketlerin 2027 sinavi",
@@ -4847,7 +4856,8 @@
 "impact": "Kuresel borc artisinin devam etmesi piyasalarda risk istahini baskilayabilir.",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -4865,5 +4875,169 @@
 "importance": 4,
 "scale": 2,
 "from": null
+},
+"https://www.ekonomim.com/kose-yazisi/pop-youtuber-sabahattin-hoca-bu-manasiz-karga-fikrasini-kime-anlatti/940584": {
+"title_tr": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
+"text": "Yazara göre, sosyal medyada canlı yayınlar yapan Sabahattin Ayyıldız Hoca'nın paylaştığı karga fıkrası anlamsızdır ve yazıda bu durum eleştirilmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main": {
+"title_tr": "ABD Hisseleri Yüksek Treasury Yields ve Düşük İşlem Hacmi Ortasında Düştü",
+"text": "Yılın son haftasında düşük işlem hacmi ve yükselen Treasury yield ortamında ABD hisseleri geriledi. Gelişme piyasalardaki dönemsel hareketleri yansıtıyor.",
+"facts": [
+"Treasury yields: Yükseldi",
+"U.S. stocks: Düştü"
+],
+"impact": "U.S. stocks declined as Treasury yields rose and trading remained light.",
+"importance": 6,
+"scale": 2,
+"from": null
+},
+"https://www.ntv.com.tr/turkiye/saglik-bakanligina-29-bin-personel-alinacak-1757865": {
+"title_tr": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+"text": "Resmi Gazete'de yayımlanan ilana göre Sağlık Bakanlığı merkez ve taşra teşkilatına 29 bin 61 sözleşmeli personel alınacak. Adaylar KPSS puanıyla yapılacak merkezi yerleştirme için tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM üzerinden yapabilecek.",
+"facts": [
+"Alınacak personel sayısı: 29 bin 61 sözleşmeli personel",
+"Tercih son tarih: 7 Ocak 2027",
+"Yerleştirme yöntemi: KPSS sonucu ile ÖSYM üzerinden merkezi yerleştirme"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.ekonomim.com/kose-yazisi/abdde-kurduklari-falai-16-milyar-dolari-buldu-selcuk-yasar-odulu-aldi/940582": {
+"title_tr": "ABD'de kurdukları Fal.ai 16 milyar doları buldu, Selçuk Yaşar Ödülü aldı",
+"text": "Yazara göre, ABD'de kurulan Fal.ai şirketinin değerlemesi 16 milyar dolara ulaştı ve girişim Selçuk Yaşar Ödülü'ne layık görüldü. Yazı, gençlerin girişimcilik başarılarına ve ödül sürecine dikkat çekiyor.",
+"facts": [
+"Fal.ai değerlemesi: 16 milyar dolar"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
+"title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
+"text": "Yazara göre, vergiye gönüllü uyumu teşvik etmek için düzenlenen Gelir Vergisi Kanunu mükerrer 121. madde kapsamındaki yüzde 5 vergi indirimi uygulaması, özel usulsüzlük cezası alan mükellefler açısından önem taşımaktadır. Yazar bu yazısında söz konusu cezanın indirimden yararlanmaya engel olup olmadığını ele almaktadır.",
+"facts": [
+"Gelir Vergisi Kanunu mükerrer 121. madde: Yıllık beyannameler üzerinden hesaplanan verginin %5'i oranında indirim"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
+"title_tr": "Türkiye nire, Küba nire?",
+"text": "Yazara göre, ABD Başkanının Küba'ya saldırması küresel sistemin kodlarını okuyanlar için sürpriz olmamıştır. Yazar, yılın Venezuela'ya saldırıyla başlayıp Küba'ya saldırıyla bitmesini değerlendirmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
+"title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
+"text": "Yazara göre, yıl sonunda yatırımcılar en çok kazandıran fonlara odaklanmaktadır. Yazar, 2026 listesinde yüzde 106 getiriyle petrol fonunun ilk sırada yer aldığını, siber güvenlik ve teknoloji temalarının öne çıktığını belirterek yeni yıl kararları öncesinde geçmiş yılın performansının incelenmesi gerektiğini savunmaktadır.",
+"facts": [
+"Petrol fonu getiri: %106"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132": {
+"title_tr": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
+"text": "Arizona eyaletinde Tucson Uluslararası Havalimanı'nda iki adet F-16 savaş uçağı pist üzerinde çarpıştı. Maddi hasarın meydana geldiği kazada pilotlar sağlık kontrolünden geçirildi.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Küba'da ABD saldırılarının ardından endişe ve korku hakim",
+"text": "ABD'nin Havana Limanı yakınlarındaki bir depoya hava saldırısı düzenlemesinin ardından Küba'da endişe ve güvenlik önlemleri arttı. Küba yönetimi ABD ile diplomatik ilişkileri keserken, Birleşmiş Milletler Güvenlik Konseyi'nde Rusya ve Çin saldırıyı kınadı.",
+"facts": [
+"ABD Büyükelçisi: Mike Waltz",
+"Çin BM Büyükelçisi: Fu Cong",
+"Küba Devlet Başkanı: Miguel Díaz-Canel",
+"Hedef: Port of Havana yakınlarındaki bir depo",
+"Mesafe: Florida kıyısına 90 mil (145km)"
+],
+"impact": "ABD ile Küba arasındaki diplomatik ilişkilerin kesilmesi ve olası çatışma senaryoları jeopolitik risk algısını artırıyor.",
+"importance": 7,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.dunya.com/ekonomi/saglik-bakanligi-29-bin-61-personel-alacak-tercih-sureci-basladi-haberi-852599": {
+"title_tr": "Sağlık Bakanlığı 29 bin 61 personel alacak: Tercih süreci başladı",
+"text": "Sağlık Bakanlığı, merkez ve taşra teşkilatında istihdam edilmek üzere KPSS puanına göre 29 bin 61 sözleşmeli personel alacak. Adaylar tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM üzerinden yapabilecek.",
+"facts": [
+"Personel statüsü: Sözleşmeli",
+"Yerleştirme yöntemi: ÖSYM merkezi yerleştirme (KPSS)",
+"Tercih son tarihi: 7 Ocak 2027"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/spkdan-12-yatirim-fonu-icin-yeni-karar-tasfiyede-son-asamaya-gelindi-haberi-940585": {
+"title_tr": "SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi",
+"text": "Sermaye Piyasası Kurulu, eylül ayında tasfiyesine karar verilen 131 yatırım fonundan 97'sinin işlemlerinin tamamlandığını bildirdi. Kalan 12 fonda ise 31 Aralık itibarıyla tasfiye sürecinde nihai aşamaya geçileceği açıklandı.",
+"facts": [
+"Tasfiyesine karar verilen toplam fon sayısı: 131",
+"Tamamlanan fon sayısı: 97",
+"Son aşamaya geçilen fon sayısı: 12",
+"Tarih: 31 Aralık"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589": {
+"title_tr": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı taşınmaz piyasa değerlerinin takibi için yeni bir düzenleme hayata geçirdi. Gayrimenkul değerleme raporu verileri elektronik ortamda toplanarak iki ve üç boyutlu değer haritaları oluşturulacak.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
+"title_tr": "Trump'ın Küba Saldırısı Çin'in Tayvan Planları İçin Ne Anlama Gelebilir?",
+"text": "Başkan Donald Trump'ın Küba'daki bir tersaneye düzenlediği hassas saldırı, Çin'in Tayvan üzerindeki uzun vadeli planlarını cesaretlendirebilir ve Pekin'e uluslararası tepkileri ölçme fırsatı sunabilir. Uzmanlar, bu hamlenin Tayvan'daki endişeleri artırabileceğini ve ABD'nin savunma taahhütlerine duyulan güveni sarsabileceğini belirtiyor.",
+"facts": [
+"Çip ihracat kısıtlamalarını genişleten tasarı: Cuma günü otomatik olarak yasalaşması bekleniyor (Trump veto etmeyeceğini açıkladı)",
+"ABD'nin Tayvan'a silah transferleri: 2015'ten bu yana Kongre'ye bildirilen tutar 39 milyar doları aştı"
+],
+"impact": "ABD'nin Küba'ya askeri müdahalesi ve çip ihracatı üzerindeki tartışmalar, küresel piyasalarda jeopolitik risk algısını artırırken Tayvan ve yarı iletken sektörü üzerinde belirsizlik yaratıyor.",
+"importance": 7,
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192": {
+"title_tr": "SPK: 131 Fonun 97'sinde Tasfiye Tamamlandı",
+"text": "Sermaye Piyasası Kurulu, yedi portföy yönetim şirketi tarafından kurulan 131 fondan 97'sinde tasfiye sürecinin tamamlandığını açıkladı. İşleme kapatılan 69 yatırım fonundan 29'unun yeniden alım satıma açılmasına karar verilirken, BIST 100 dışındaki hisseler için son uyum tarihi 31 Ocak olarak belirlendi.",
+"facts": [
+"Tasfiyesine karar verilen fon sayısı: 131",
+"Tasfiyesi tamamlanan fon sayısı: 97",
+"Yeniden alım satıma açılan fon sayısı: 29 (69 fondan)",
+"Yatırımcılara ödeme yapılmaya başlanan fon sayısı: 6",
+"BIST 100 dışındaki hisseler için uyum son tarihi: 31 Ocak 2027",
+"Takasbank merkezi karşı taraf takas süreci başlangıcı: 1 Ocak 2027"
+],
+"impact": "SPK düzenlemeleri ve fon tasfiyeleri, ilgili yatırım fonları ve aracı kurumlar nezdinde likidite ve portföy dengelerini doğrudan etkiliyor.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }
