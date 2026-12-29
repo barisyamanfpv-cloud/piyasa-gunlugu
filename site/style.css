@@ -275,7 +275,9 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   .gapbar, td .arrow { display: none; } /* yön eksi işareti ve renkten anlaşılır */
   .history { grid-template-columns: minmax(0, 1fr); }
   #board .events thead th:nth-child(1) { width: 78px; }
-  #board .events thead th:nth-child(2) { width: 58px; }
+  #board .events thead th:nth-child(2) { width: 52px; }
+  #board .events td.n { white-space: normal; }
+  #board .events thead th.n { font-size: 13px; }
   .mark { display: none; }
   tr.detail > td { padding: 2px 8px 14px !important; }
 }

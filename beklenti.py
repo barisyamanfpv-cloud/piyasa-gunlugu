@@ -17,7 +17,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import kaynaklar as k
-from takvim import BANKS, ENGLISH, YEAR, days, fetch, plain
+from takvim import BANKS, ENGLISH, YEAR, days, fetch, month, plain
 
 CACHE = Path(__file__).parent / "cache" / "beklenti.json"
 HOURS = 6  # iki okuma arası
@@ -219,6 +219,85 @@ SOURCES = {  # kod, kaynağın adı, değerin en çok kaç gün eski olabileceğ
 }
 
 
+# --- Takvimdeki verilerin beklentisi: {veri: {dönem: değer}} ---
+
+def prices(today):
+    """TCMB anketi: anket ayının ve sonraki iki ayın aylık TÜFE'si. Yıllığı endeksten hesaplanır; aralıkta anketin yıl sonu beklentisidir."""
+    codes, index = [f"TP.PKAUO.S01.{x}.U" for x in "ABCD"], "TP.TUKFIY2025.GENEL"
+    got = {c: dict(s) for c, s in k.evds(codes + [index], today - timedelta(days=500), "ay").items()}
+    on, level, out = max(got[codes[0]]), got[index], {"tr_cpi_m": {}, "tr_cpi": {}}
+    for i, c in enumerate(codes[:3]):
+        m, v = month(on, -i), got[c].get(on)
+        if v is None:
+            break
+        out["tr_cpi_m"][m] = {"v": v, "survey": on.isoformat()}
+        if m.month == 12 and on in got[codes[3]]:
+            out["tr_cpi"][m] = {"v": got[codes[3]][on], "survey": on.isoformat()}
+        if month(m, 1) in level and month(m, 12) in level:
+            expected = level[month(m, 1)] * (1 + v / 100)
+            out["tr_cpi"].setdefault(m, {"v": 100 * (expected / level[month(m, 12)] - 1), "survey": on.isoformat(), "calc": 1})
+            level.setdefault(m, expected)
+    return out
+
+
+def nowcast(today):
+    """Cleveland Fed'in günlük enflasyon modeli. Açıklanan verinin hücresi boşalır."""
+    page, out = fetch("https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"), {}
+    for caption, columns in (("month-over-month", {2: "us_core_m"}), ("year-over-year", {1: "us_cpi", 2: "us_core", 4: "us_pce"})):
+        table = re.search(rf"(?s)<caption>[^<]*{caption}.*?</table>", page)[0]
+        if "Month CPI Core CPI PCE Core PCE Updated" not in " ".join(plain(table).split()):
+            raise ValueError("tablo değişmiş")
+        for row in re.findall(r"(?s)<tr>\s*(<td>.*?)</tr>", table):
+            cells = [plain(c).strip() for c in re.findall(r"(?s)<td>(.*?)</td>", row)]
+            name, year = cells[0].split()
+            for i, item in columns.items():
+                if cells[i]:
+                    out.setdefault(item, {})[date(int(year), ENGLISH.index(name) + 1, 1)] = {"v": float(cells[i])}
+    return out
+
+
+def growth(today):
+    day, v = k.fred(["GDPNOW"], today - timedelta(days=200))["GDPNOW"][-1]
+    return {"us_gdp": {day: {"v": v}}}
+
+
+DATA = {"TCMB Piyasa Katılımcıları Anketi": prices, "Cleveland Fed enflasyon modeli": nowcast, "Atlanta Fed GDPNow modeli": growth}
+
+
+def figures(cache, now, today):
+    """Veri açıklanınca kaynak o dönemi bırakır, son beklenti kalır. "on", değerin kaynakta son görüldüğü gündür."""
+    def load(name):
+        have = cache.get(name, {})
+        if have and now - datetime.fromisoformat(have["read"]) < timedelta(hours=HOURS, minutes=-10):
+            return name, have
+        try:
+            new = DATA[name](today)
+            if not any(new.values()):
+                raise ValueError("beklenti yok")
+        except Exception as e:
+            print(f"::warning title=Beklenti::{name}: {type(e).__name__} {str(e)[:200]}")
+            return name, have
+        items = {i: dict(v) for i, v in have.get("items", {}).items()}
+        for i, values in new.items():
+            items.setdefault(i, {}).update({p.isoformat(): {**x, "v": round(x["v"], 3), "on": today.isoformat()} for p, x in values.items()})
+        return name, {"read": now.isoformat(timespec="seconds"), "items": items}
+
+    with ThreadPoolExecutor(len(DATA)) as pool:
+        got = {name: have for name, have in pool.map(load, DATA) if have}
+    return got, {i: {p: {**x, "source": name} for p, x in v.items()} for name, have in got.items() for i, v in have["items"].items()}
+
+
+def remember(have, code, today):
+    """Karardan sonra da görünsün diye sıradaki toplantının beklentisini saklar; karar günü yazılmaz, fiyatlar kararı içerir."""
+    meeting = next((d for d in MEETINGS[code] if d >= today), None)
+    if meeting and today < meeting:
+        day, level = meeting.isoformat(), dict(have.get("path", []))
+        if have.get("d") == day:
+            have["past"][day] = {x: have[x] for x in ("d", "bp", "p", "about") if x in have}
+        elif day in level:
+            have["past"][day] = {"path": [[day, level[day]]], **{x: have[x] for x in ("on", "month") if x in have}}
+
+
 def collect(now=None):
     now = now or datetime.now(timezone.utc)
     today = now.astimezone(timezone(timedelta(hours=3))).date()
@@ -235,13 +314,24 @@ def collect(now=None):
                 new = make(today, have)
                 if not (new.get("d") or new.get("path")):
                     raise ValueError("ileri toplantı yok")
-                have = {**new, "source": name, "read": now.isoformat(timespec="seconds")}
+                have = {**new, "past": have.get("past", {}), "source": name, "read": now.isoformat(timespec="seconds")}
             except Exception as e:  # bir kaynağın bozulması ötekileri durdurmasın
                 print(f"::warning title=Beklenti::{name}: {type(e).__name__} {str(e)[:200]}")
-        return code, have, bool(have) and (today - date.fromisoformat(have.get("on") or have["month"])).days <= most
+        good = bool(have) and (today - date.fromisoformat(have.get("on") or have["month"])).days <= most
+        if good:
+            have.setdefault("past", {})
+            remember(have, code, today)
+        return code, have, good
 
     with ThreadPoolExecutor(len(SOURCES)) as pool:
         got = list(pool.map(load, SOURCES))
+    data, shown = figures(cache.get("data", {}), now, today)
     CACHE.parent.mkdir(exist_ok=True)
-    CACHE.write_text(json.dumps({code: have for code, have, _ in got if have}, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
-    return {code: {x: v for x, v in have.items() if x not in ("read", "before", "tona")} for code, have, good in got if good}
+    CACHE.write_text(json.dumps({**{code: have for code, have, _ in got if have}, "data": data}, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    out = {"data": shown} if shown else {}
+    for code, have, good in got:
+        past = {d: x for d, x in have.get("past", {}).items() if d <= today.isoformat()}
+        row = {**({x: v for x, v in have.items() if x not in ("read", "before", "tona", "past")} if good else {}), **({"past": past} if past else {})}
+        if row:
+            out[code] = row
+    return out

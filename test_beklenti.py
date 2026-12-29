@@ -125,7 +125,7 @@ class Beklenti(unittest.TestCase):
 
     def test_toplama(self, _):
         good, now = mock.Mock(return_value={"on": "2026-12-29", "d": "2027-01-27", "bp": 0, "p": 91, "before": 2.7}), lambda *a: datetime(*a, tzinfo=timezone.utc)
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(b, "CACHE", Path(d) / "b.json"), mock.patch.object(b, "SOURCES", {"CA": (good, "Kaynak", 7)}):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(b, "CACHE", Path(d) / "b.json"), mock.patch.object(b, "SOURCES", {"CA": (good, "Kaynak", 7)}), mock.patch.object(b, "DATA", {"Yok": mock.Mock(side_effect=OSError)}):
             self.assertEqual(b.collect(now(2026, 12, 29, 12)), {"CA": {"on": "2026-12-29", "d": "2027-01-27", "bp": 0, "p": 91, "source": "Kaynak"}})
             b.collect(now(2026, 12, 29, 14))
             self.assertEqual(good.call_count, 1)  # birkaç saatte bir okunur
@@ -133,6 +133,61 @@ class Beklenti(unittest.TestCase):
             self.assertIn("CA", b.collect(now(2026, 12, 30, 12)))   # açılmayan kaynağın eski değeri kalır
             self.assertEqual(good.call_count, 2)
             self.assertEqual(b.collect(now(2027, 1, 10, 12)), {})   # ama eskiyince gösterilmez
+
+    def test_karardan_sonra_beklenti_kalir(self, _):
+        now = lambda *a: datetime(*a, tzinfo=timezone.utc)
+        fed = mock.Mock(return_value={"on": "2027-01-26", "d": "2027-01-27", "bp": 25, "p": 84, "before": 4.1})
+        survey = mock.Mock(return_value={"on": "2027-01-15", "path": [["2027-01-27", 13.75], ["2027-03-17", 13.5]]})
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(b, "CACHE", Path(d) / "b.json"), mock.patch.object(b, "SOURCES", {"US": (fed, "F", 7), "BR": (survey, "B", 21)}), \
+                mock.patch.object(b, "DATA", {"Yok": mock.Mock(side_effect=OSError)}):
+            self.assertNotIn("past", b.collect(now(2027, 1, 26, 12))["US"])
+            fed.return_value = {"on": "2027-01-27", "d": "2027-01-27", "bp": 25, "p": 100}  # karar günü okunan fiyat kararı içerir
+            self.assertEqual(b.collect(now(2027, 1, 27, 20))["US"]["past"], {"2027-01-27": {"d": "2027-01-27", "bp": 25, "p": 84}})
+            fed.return_value, survey.return_value = {"on": "2027-01-28", "d": "2027-03-17", "bp": 0, "p": 70}, {"on": "2027-01-28", "path": [["2027-03-17", 13.5]]}
+            got = b.collect(now(2027, 1, 28, 12))
+        self.assertEqual((got["US"]["d"], list(got["US"]["past"])), ("2027-03-17", ["2027-01-27"]))
+        self.assertEqual(got["BR"]["past"], {"2027-01-27": {"path": [["2027-01-27", 13.75]], "on": "2027-01-15"}})
+
+    def test_tufe_beklentisi(self, _):
+        months = [b.month(date(2026, 12, 1), i) for i in range(1, 15)]  # Kasım 2026 ve öncesi
+        index = {m: 130.0 if m == date(2026, 11, 1) else 100.0 for m in months}
+        def evds(more, on, values):
+            return mock.patch.object(b.k, "evds", side_effect=lambda codes, *_: {**{c: [(on, v)] for c, v in zip(codes, values)}, codes[-1]: sorted({**index, **more}.items())})
+        with evds({}, date(2026, 12, 1), (0.79, 3.85, 2.5, 29.93)):
+            r = b.prices(TODAY)
+        self.assertEqual([x["v"] for x in r["tr_cpi_m"].values()], [0.79, 3.85, 2.5])
+        self.assertEqual(r["tr_cpi"][date(2026, 12, 1)], {"v": 29.93, "survey": "2026-12-01"})  # aralıkta anketin yıl sonu beklentisi
+        self.assertAlmostEqual(r["tr_cpi"][date(2027, 1, 1)]["v"], (1.3 * 1.0079 * 1.0385 - 1) * 100)
+        with evds({date(2026, 12, 1): 132, date(2027, 1, 1): 140}, date(2027, 1, 1), (4, 2, 2, 24)):  # açıklanan ayın beklentisi, açıklanan değerle değişmez
+            r = b.prices(date(2027, 2, 5))
+        self.assertAlmostEqual(r["tr_cpi"][date(2027, 1, 1)]["v"], (1.32 * 1.04 - 1) * 100)
+        self.assertAlmostEqual(r["tr_cpi"][date(2027, 2, 1)]["v"], (1.40 * 1.02 - 1) * 100)
+
+    def test_abd_modelleri(self, _):
+        table = lambda caption, *rows: (f"<table><caption>Inflation, {caption} percent change</caption><tr>" + "".join(f'<th scope="col">{x}</th>' for x in ("Month", "CPI", "Core CPI", "PCE", "Core PCE", "Updated")) + "</tr>"
+                                        + "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows) + '<tr> <td colspan="6">Note</td></tr></table>')
+        page = table("month-over-month", ("January 2027", "0.2", "0.25", "0.1", "0.2", "1/14"), ("December 2026", "", "", "0.15", "0.28", "1/14")) + table("year-over-year", ("January 2027", "3.1", "2.8", "3.2", "3.3", "1/14"), ("December 2026", "", "", "3.57", "3.38", "1/14"))
+        with pages({"clevelandfed": page}):
+            r = b.nowcast(TODAY)
+        dec, jan = date(2026, 12, 1), date(2027, 1, 1)
+        self.assertEqual(r, {"us_core_m": {jan: {"v": 0.25}}, "us_cpi": {jan: {"v": 3.1}}, "us_core": {jan: {"v": 2.8}}, "us_pce": {jan: {"v": 3.3}, dec: {"v": 3.38}}})
+        with pages({"clevelandfed": page.replace("Core PCE", "Services")}):
+            self.assertRaises(ValueError, b.nowcast, TODAY)  # sütunlar değişirse yanlış değer yazılmaz
+        with mock.patch.object(b.k, "fred", return_value={"GDPNOW": [(date(2026, 7, 1), 3.3), (date(2026, 10, 1), 0.7758)]}):
+            self.assertEqual(b.growth(TODAY), {"us_gdp": {date(2026, 10, 1): {"v": 0.7758}}})
+
+    def test_aciklanan_verinin_beklentisi_kalir(self, _):
+        dec, jan, source = date(2026, 12, 1), date(2027, 1, 1), mock.Mock(return_value={"us_cpi": {date(2026, 12, 1): {"v": 3.4041}}})
+        now = lambda *a: datetime(*a, tzinfo=timezone.utc)
+        with mock.patch.object(b, "DATA", {"Model": source}):
+            cache, _shown = b.figures({}, now(2027, 1, 12, 6), date(2027, 1, 12))
+            b.figures(cache, now(2027, 1, 12, 9), date(2027, 1, 12))
+            self.assertEqual(source.call_count, 1)
+            source.return_value = {"us_cpi": {jan: {"v": 3.1}}}
+            cache, shown = b.figures(cache, now(2027, 1, 14, 6), date(2027, 1, 14))
+            self.assertEqual(shown, {"us_cpi": {dec.isoformat(): {"v": 3.404, "on": "2027-01-12", "source": "Model"}, jan.isoformat(): {"v": 3.1, "on": "2027-01-14", "source": "Model"}}})
+            source.side_effect = OSError
+            self.assertEqual(b.figures(cache, now(2027, 1, 15, 6), date(2027, 1, 15))[1], shown)  # okunamazsa eskisi, son görüldüğü günle kalır
 
 
 if __name__ == "__main__":
