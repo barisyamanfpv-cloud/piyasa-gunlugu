@@ -148,9 +148,10 @@ function hopeCell(x) {
   return td;
 }
 
-function eventTable(rows) {
+// İleri dönemlerde ilk değer sütunu, o açıklamadan bir önceki değil elimizdeki en son değerdir.
+function eventTable(rows, ahead) {
   const t = el("table", "events"), body = el("tbody"), today = trNow().slice(0, 10);
-  t.append(el("caption", "hidden-text", "Takvim"), headRow([["Tarih"], ["Saat"], ["Veri"], ["Önceki", "n wide-only"], ["Beklenti", "n"], ["Açıklanan", "n"]]), body);
+  t.append(el("caption", "hidden-text", "Takvim"), headRow([["Tarih"], ["Saat"], ["Veri"], [ahead ? "En son" : "Önceki", "n wide-only"], ["Beklenti", "n"], ["Açıklanan", "n"]]), body);
   rows.forEach((r, i) => {
     const tr = el("tr", r.bank ? "bank" : ""), date = el("td", "date"), what = el("th", "what"), name = label(r.name, r.small);
     if (!i || rows[i - 1].d !== r.d) date.append(el("strong", "", longDay(r.d)), el("small", r.d === today ? "now" : "", r.d === today ? "Bugün" : weekday(r.d)));
@@ -281,7 +282,7 @@ function calendarBoard(m) {
       const key = el("span", "mark", "Merkez bankası kararı");
       key.prepend(el("i"));
       if (rows.some(r => r.bank)) bar.append(key);
-      if (rows.length) left.append(eventTable(rows));
+      if (rows.length) left.append(eventTable(rows, first > today));
       else {
         const next = calendarRows(m, last, c.to).find(r => r.d > last);
         left.append(el("p", "empty", (cal.mode === "gun" ? "Bu gün" : "Bu dönemde") + " için önemli veri ya da karar yok." + (next ? " Sıradaki: " + longDay(next.d) + ", " + next.name + "." : "")));
