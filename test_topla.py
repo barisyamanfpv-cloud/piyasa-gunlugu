@@ -43,6 +43,19 @@ class Siralama(unittest.TestCase):
         same = [item("Yields rise", 1, 7, topic="treas"), item("Bonds fall", 1, 7, topic="treas"), item("Oil slips", 1, 6), item("Gold up", 1, 6)]
         self.assertEqual(sum(t in ("Yields rise", "Bonds fall") for t in order(*same, category="dunya")[:3]), 1)
 
+    def test_daha_az_onemliler_dugmenin_arkasina_kalir(self):
+        items = [item(f"Önemsiz{i}", i, 1) for i in range(20)] + [item(f"Önemli{i}", 20 + i / 10, 6) for i in range(23)]
+        got = topla.arrange(items, "ekonomi", NOW)
+        self.assertTrue(all(n["title"].startswith("Önemli") for n in got[:23]))
+        for part in (got[3:23], got[23:]):
+            self.assertEqual(part, sorted(part, key=lambda n: n["date"], reverse=True))
+        self.assertEqual(len(got), 43)
+
+    def test_yalniz_ekonomide_fazla_haber_var(self):
+        words = [f"{a}{b}{a}" for a in "abcdefgh" for b in "klmnprst"]
+        pool = [{"title": f"{w} {w[::-1]}x", "link": w, "source": "AA", "date": NOW, "desc": "", "img": ""} for w in words]
+        self.assertEqual([len(topla.rank(pool, c, NOW)) for c in ("dunya", "ekonomi", "siyaset")], [23, 43, 23])
+
     def test_derleme_ve_gorus_one_cikmaz(self):
         reviews = ["Record-high gas prices, AI and inflation: the 2026 US economy in six charts", "8 charts that defined the year in global markets",
                    "Europe needs courage to tackle China’s economic threat | George Monbiot", "Opinion | Should Credit-Card Interest Rates Be Capped?",

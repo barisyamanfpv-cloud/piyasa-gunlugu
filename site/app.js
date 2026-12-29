@@ -1,6 +1,6 @@
 "use strict";
 const LEADS = 3, OTHERS = 20;  // "Öne çıkanlar" ve "Diğer haberler" sayısı; topla.py ile aynı olmalı
-const FIRST = { yazarlar: 10 };  // başta gösterilen yazı sayısı; haberlerin hepsi görünür
+const FIRST = { yazarlar: 10 };  // köşe yazılarında başta gösterilen sayı
 const $ = id => document.getElementById(id);
 const wide = matchMedia("(min-width: 1000px)");
 const tabs = document.querySelectorAll("nav button");
@@ -284,7 +284,8 @@ function renderList() {
     days.forEach((part, d) => group(d[0].toUpperCase() + d.slice(1), part));
   } else {
     group("Öne çıkanlar", lis.slice(0, LEADS));
-    group("Diğer haberler", lis.slice(LEADS));
+    group("Diğer haberler", lis.slice(LEADS, first));
+    group("Daha fazla haber", lis.slice(first));
   }
   if (!items.length) out.push(el("p", "empty", columns ? "Son günlerde köşe yazısı yok." : "Son 36 saatte haber yok."));
   if (items.length > shown.length) {

@@ -31,6 +31,7 @@ STANDALONE = ROOT / "piyasa-gunlugu.html"
 MAX_AGE_HOURS = 36
 LEADS, OTHERS = 3, 20  # "Öne çıkanlar" ve "Diğer haberler" sayısı; site/app.js ile aynı olmalı
 PER_CATEGORY = LEADS + OTHERS
+EXTRA = {"ekonomi": 20}  # "daha göster" düğmesinin arkasındaki haber sayısı
 # MyMemory anonim kullanımda günde yaklaşık 5.000 karaktere izin veriyor.
 DAILY_CHAR_BUDGET = 4500
 
@@ -281,7 +282,7 @@ def rank(items, category, now):
         })
     # Aynı konunun her yeni haberinde sıcaklık puanı yarılanır, liste tek konuya boğulmaz.
     picked, used = [], {}
-    while result and len(picked) < PER_CATEGORY:
+    while result and len(picked) < PER_CATEGORY + EXTRA.get(category, 0):
         best = max(result, key=lambda x: x["score"] + x["heat"] * 0.5 ** used.get(x["topic"], 0))
         result.remove(best)
         best["score"] = round(best["score"] + best.pop("heat") * 0.5 ** used.get(best["topic"], 0), 2)
@@ -292,7 +293,7 @@ def rank(items, category, now):
 
 
 def arrange(items, category, now):
-    """En önemli LEADS haberi başa alır, kalanları yeniden eskiye dizer.
+    """En önemli LEADS haberi başa alır, sonraki OTHERS haberi yeniden eskiye dizer; artanlar yine yeniden eskiye en sona kalır.
 
     Önemi (0-10) özetle birlikte yapay zekâ verir. Vermediği haberde puan formülü kullanılır; formül önemi
     bilmediği için en çok 7 sayılır. Türkiye ekonomide manşetteki haber 2 puan öne geçer.
@@ -313,7 +314,9 @@ def arrange(items, category, now):
         best = max(rest, key=lambda n: (weight(n) - 2 * sum(1 for l in leads if alike(n, l)), n["score"]))
         rest.remove(best)
         leads.append(best)
-    return leads + sorted(rest, key=lambda n: n["date"], reverse=True)
+    rest.sort(key=lambda n: (weight(n), n["score"]), reverse=True)
+    newest = lambda part: sorted(part, key=lambda n: n["date"], reverse=True)
+    return leads + newest(rest[:OTHERS]) + newest(rest[OTHERS:])
 
 
 def translate(items):
