@@ -2930,7 +2930,7 @@
 "facts": [],
 "impact": "Asgari ücretlinin alım gücünün düşmesi ve artan yaşam maliyetleri tüketici harcamalarını baskılayabilir.",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
 "title_tr": "Rekor gaz fiyatları, AI ve enflasyon: Altı grafikte 2026 ABD ekonomisi",
@@ -3207,7 +3207,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3428,7 +3428,8 @@
 "text": "Wall Street yılın son işlem günlerine yaklaşırken, Salı günü stock futures yatay bir seyir izliyor. Piyasalar seans öncesi sakin bir görünüm sergiliyor.",
 "facts": [],
 "impact": "Stock futures piyasada yatay bir seyir izliyor.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
 "title_tr": "2026, prediction markets için kritik bir yıldı. 2027'de onları ne bekliyor?",
@@ -3538,6 +3539,96 @@
 "Etkilenen ülke: Almanya, Çin",
 "İstihdam kaybı: Almanya'nın Heinsberg kentindeki fabrikada yaklaşık 100 çalışan",
 "Tamamlanma hedefi: 2028'in ilk yarısı"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
+"title_tr": "Borsa günü yükselişle kapattı",
+"text": "BIST 100 endeksi önceki kapanışa göre artış kaydederken, işlem hacmi da önemli bir seviyeye ulaştı. ABD-Küba geriliminin kontrol edilebilir kalabileceği beklentisi jeopolitik risk algısını hafifletti.",
+"facts": [
+"BIST 100 artış: 432,58 puan",
+"İşlem hacmi: 138,3 milyar lira",
+"Bankacılık endeksi değişim: %2,84",
+"Holding endeksi değişim: %2,87",
+"Turizm endeksi değişim: %5,66",
+"Menkul kıymet yatırım ortaklığı endeksi değişim: %-0,13",
+"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
+"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi-43431095": {
+"title_tr": "Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüşerek güvenlik ve organize suçlarla mücadele konularını değerlendirdi. Görüşme sonrasında çeşitli iş birliği belgeleri imzalandı.",
+"facts": [],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1": {
+"title_tr": "Milyarder trader Chris Rokos bu yıl 132 milyon sterlin kazandı",
+"text": "Hedge fund yöneticisi Chris Rokos'un bu yılki ödemesi, firmasının genel kâr havuzunun daralması nedeniyle geçen yıla göre azaldı.",
+"facts": [
+"Chris Rokos ödeme: £132mn",
+"Ödeme değişim: %-72"
+],
+"impact": "",
+"from": null
+},
+"https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171": {
+"title_tr": "Piyasa özeti: 29 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
+"text": "BIST 100 endeksi günü yükselişle tamamlarken, serbest piyasada döviz kurları sınırlı artış kaydetti. Altın fiyatlarında ise düşüş görüldü.",
+"facts": [
+"BIST 100 kapanış: 11.475,92 puan",
+"BIST 100 değişim: %3,92",
+"BIST 100 en yüksek: 11.475,92 puan",
+"BIST 100 en düşük: 11.070,16 puan",
+"ASELS işlem hacmi: 21.449.120.006 TL",
+"ZRGYO işlem hacmi: 15.112.568.823 TL",
+"ISCTR işlem hacmi: 14.705.913.949 TL",
+"Dolar/TL saat 18:30: 51.68 TL"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": {
+"title_tr": "Çin, ilk yapay zeka yasa taslağını yasama gündemine aldı",
+"text": "Çin Ulusal Halk Kongresi Daimi Komitesi, ilk yapay zeka yasa taslağını 4 günlük yasama oturumunda gündemine aldı. Taslak, teknolojik ilerlemeyi güvenlik önlemleriyle dengelemeyi ve sektörün gelişimine rehberlik etmeyi hedefliyor. Bu gelişme, ülkenin yapay zeka alanındaki düzenleyici çerçevesini resmi bir hukuki zemine oturtması açısından önem taşıyor.",
+"facts": [
+"Yasa taslağı kapsamı: 6 bölüm ve 81 maddecik"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883": {
+"title_tr": "Dünya Spor Zirvesi sona erdi",
+"text": "Dubai Spor Konseyi tarafından düzenlenen Dünya Spor Zirvesi, farklı branşlardan katılımcıların yer aldığı oturumlarla sona erdi. Zirvede sporun geleceği, teknolojisi, ekonomisi ve yayıncılığı ele alındı. Bu organizasyon, küresel spor endüstrisindeki paydaşların bir araya gelerek sektörün gelişim imkanlarını değerlendirmesi açısından önem taşıdı.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/bakanliktan-bebegin-agzina-emzik-bantlandigi-iddiasina-sorusturma-43431088": {
+"title_tr": "Bakanlıktan bebeğin ağzına emzik bantlandığı iddiasına soruşturma",
+"text": "Sağlık Bakanlığı, Hatay'daki bir hastanenin yoğun bakım servisinde görevli bir hemşirenin 4 aylık bebeğin ağzına emziği bantla yapıştırdığı iddiaları üzerine soruşturma başlatıldığını duyurdu. Bu adım, iddiaların resmi merciler tarafından incelenmesi ve kamuoyunun bilgilendirilmesi açısından önem taşıyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": {
+"title_tr": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
+"text": "ABD Başkanı Trump, sosyal medya hesabından yaptığı paylaşımda İran'ın ABD ile anlaşmaya muhtaç olduğunu ancak ABD içindeki siyasi bölünmeler nedeniyle beklediğini belirtti. İran'ın ekonomik ve askeri olarak tükendiğini savunan Trump, taraflar arasında birlik sağlanması halinde durumun değişeceğini ifade etti. Bu açıklamalar, iki ülke arasındaki jeopolitik risklerin ve piyasa beklentilerinin seyri açısından önem taşıyor.",
+"facts": [
+"İran enflasyon tahmini / seviyesi: %301"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/emekli-zamminda-beklenen-rakamlar-degisebilir-ali-tezel-hem-tutar-hem-tarih-verdi-dag-fare-doguracak-haberi-940540": {
+"title_tr": "Emekli zammında beklenen rakamlar değişebilir! Ali Tezel hem tutar hem tarih verdi: Dağ fare doğuracak!",
+"text": "Sosyal Güvenlik Uzmanı Ali Tezel, 2027 yılı bütçesini inceleyerek emekli zammına ilişkin yeni bir hesaplama paylaştı. Yazara veya uzmana göre beklenen rakamlar değişebilir ve ilave zam konusunda hayal kırıklığı yaşanabilir.",
+"facts": [
+"Tahmin edilen yıl bütçesi: 2027"
 ],
 "impact": "",
 "from": null
