@@ -74,17 +74,18 @@ function calendarRows(m, first, last) {
   const country = new Map((m.world ? m.world.countries : []).map(x => [x.id, x]));
   c.events.filter(e => e.d >= first && e.d <= last).forEach(e => {
     const kind = c.kinds[e.k], known = kind.ids.map(id => items.get(id)).filter(Boolean);
-    if (!known.length) out.push({ d: e.d, t: e.t, name: kind.ids.length ? kind.name : kind.name.replace(/^TCMB /, ""), small: kind.ids.length ? "" : "TCMB", report: true });
+    if (!known.length) out.push({ d: e.d, t: e.t, name: kind.ids.length ? kind.name : kind.name.replace(/^TCMB /, ""), small: kind.ids.length ? "" : "TCMB", id: "TR", report: true });
+    const id = AREA_IDS[kind.area];
     known.forEach(i => {
       const v = eventValues(i, e), hope = dataHope(m, i, e);
       out.push({ d: e.d, t: e.t, name: i.name.trim(), small: [kind.area, eventPeriod(i, e), unitNote(i), e.e && !passed(e.d, e.t) ? "beklenen gün" : ""].filter(Boolean).join(" · "),
-        prev: valued(v.prev, i.unit, i.dec), now: valued(v.now, i.unit, i.dec), revised: v.revised, hope, key: i.id + e.d, detail: () => dataDetail(i, hope) });
+        prev: valued(v.prev, i.unit, i.dec), now: valued(v.now, i.unit, i.dec), revised: v.revised, hope, id, key: i.id + e.d, detail: () => dataDetail(i, hope) });
     });
   });
   c.banks.forEach(b => b.days.filter(([d]) => d >= first && d <= last).forEach(([d, t]) => {
     const x = country.get(b.id), v = x && x.rate ? decision(b.id, x.rate, d, t) : { prev: null, now: null };
     const hope = passed(d, t) || d === b.days.find(y => !passed(...y))[0] ? expectation(m, b, x, [d, t]) : null;
-    out.push({ d, t, bank: true, name: bankName(b), small: x ? x.name + " · politika faizi" : "", prev: valued(v.prev, "%", 2), now: valued(v.now, "%", 2), hope: hope && { text: change(hope.bp), small: hope.small }, key: b.id + d, detail: () => bankDetail(b, x) });
+    out.push({ d, t, bank: true, id: b.id, name: bankName(b), small: x ? x.name + " · politika faizi" : "", prev: valued(v.prev, "%", 2), now: valued(v.now, "%", 2), hope: hope && { text: change(hope.bp), small: hope.small }, key: b.id + d, detail: () => bankDetail(b, x) });
   }));
   const order = t => ({ sabah: "05:00", "gün içi": "15:59", gece: "24:00" }[t] || t);
   return out.sort((a, b) => a.d + order(a.t) < b.d + order(b.t) ? -1 : a.d + order(a.t) > b.d + order(b.t) ? 1 : 0);
@@ -155,7 +156,7 @@ function eventTable(rows, ahead) {
   const t = el("table", "events"), body = el("tbody"), today = trNow().slice(0, 10);
   t.append(el("caption", "hidden-text", "Takvim"), headRow([["Tarih"], ["Saat"], ["Veri"], [ahead ? "En son" : "Önceki", "n wide-only"], ["Beklenti", "n"], ["Açıklanan", "n"]]), body);
   rows.forEach((r, i) => {
-    const tr = el("tr", r.bank ? "bank" : ""), date = el("td", "date"), what = el("th", "what"), name = label(r.name, r.small);
+    const tr = el("tr", r.bank ? "bank" : ""), date = el("td", "date"), what = el("th", "what"), name = label(r.name, r.small, r.id);
     if (!i || rows[i - 1].d !== r.d) date.append(el("strong", "", longDay(r.d)), el("small", r.d === today ? "now" : "", r.d === today ? "Bugün" : weekday(r.d)));
     else date.classList.add("same");
     if (rows[i + 1] && rows[i + 1].d === r.d) tr.classList.add("more");
@@ -200,8 +201,9 @@ function nextDecisions(m) {
   const box = el("div", "decisions"), t = el("table"), body = el("tbody");
   t.append(headRow([["Merkez bankası"], ["Tarih", "n"], ["Faiz", "n"], ["Beklenti", "n"]]), body);
   list.forEach(({ b, next }) => {
-    const tr = el("tr"), name = el("th", "", b.name), days = Math.round((Date.parse(next[0]) - today) / DAY), when = cell(longDay(next[0])), c = country.get(b.id);
+    const tr = el("tr"), name = el("th"), days = Math.round((Date.parse(next[0]) - today) / DAY), when = cell(longDay(next[0])), c = country.get(b.id);
     name.scope = "row";
+    name.append(flagged(label(b.name), b.id));
     when.append(el("small", "", days < 1 ? "bugün" : days === 1 ? "yarın" : days + " gün sonra"));
     const x = expectation(m, b, c, next), hope = hopeCell(x && { text: change(x.bp), small: x.small });
     const rate = cell(valued(c && c.rate ? c.rate.last : null, "%", 2), "strong"), last = b.days.filter(([d, t]) => passed(d, t)).pop();
@@ -219,7 +221,7 @@ function yearTable(title, year, rows) {
   rows.forEach(r => {
     const tr = el("tr", r.bank ? "bank" : ""), th = el("th"), btn = el("button", "name"), next = r.days.find(([d, t]) => !passed(d, t));
     th.scope = "row";
-    btn.append(label(r.name, r.small));
+    btn.append(flagged(label(r.name, r.small), r.id));
     th.append(btn);
     tr.append(th, ...names.map((_, i) => {
       const td = el("td"), here = r.days.filter(([d]) => d.startsWith(year + "-" + String(i + 1).padStart(2, "0")));
@@ -237,10 +239,10 @@ function yearTable(title, year, rows) {
 
 function yearView(m, year) {
   const c = m.takvim, items = new Map(m.macro.flatMap(g => g.items.map(i => [i.id, i]))), country = new Map((m.world ? m.world.countries : []).map(x => [x.id, x]));
-  const banks = c.banks.map(b => { const x = country.get(b.id); return { bank: true, key: b.id, name: b.name, small: x && x.rate ? valued(x.rate.last, "%", 2) : "", days: b.days, detail: () => bankDetail(b, x) }; });
+  const banks = c.banks.map(b => { const x = country.get(b.id); return { bank: true, id: b.id, key: b.id, name: b.name, small: x && x.rate ? valued(x.rate.last, "%", 2) : "", days: b.days, detail: () => bankDetail(b, x) }; });
   const kinds = Object.entries(c.kinds).filter(([, k]) => k.year).map(([id, k]) => {
     const days = c.events.filter(e => e.k === id && e.d.startsWith(year)).map(e => [e.d, e.t]), i = items.get(k.ids[0]);
-    return { key: id, name: k.name, small: c.waiting && k.area === "Türkiye" && k.ids.length ? c.year + " listesi bekleniyor" : "", days,
+    return { key: id, id: AREA_IDS[k.area], name: k.name, small: c.waiting && k.area === "Türkiye" && k.ids.length ? c.year + " listesi bekleniyor" : "", days,
       detail: () => { const box = el("div"); box.append(el("h4", "", "Açıklanma tarihleri, " + year), dateList(days)); if (i) box.append(macroDetail(i)); return box; } };
   }).filter(k => k.days.length || k.small);
   return [yearTable("Faiz kararları", year, banks), yearTable("Önemli veriler", year, kinds)];

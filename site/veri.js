@@ -158,7 +158,7 @@ function chart(lines, { unit = "", dec = 2, freq = "gün", label }) {
 function table(caption, cols, rows, detail) {
   const t = el("table"), head = el("tr"), body = el("tbody");
   t.append(el("caption", "hidden-text", caption));
-  cols.forEach(c => { const th = el("th", c.cls || "", c.head); if (c.note) th.append(el("small", "", c.note)); th.scope = "col"; head.append(th); });
+  cols.forEach(c => { const th = el("th", c.cls || "", c.head); if (c.note) th.append(el("small", "", c.note)); if (c.flag) th.prepend(flag(c.flag)); th.scope = "col"; head.append(th); });
   const thead = el("thead");
   thead.append(head);
   rows.forEach(r => {
@@ -194,10 +194,28 @@ function table(caption, cols, rows, detail) {
 }
 
 const cell = (text, cls) => el("td", "n " + (cls || ""), text);
-function label(name, small) {
+// id verilirse bayrak, küçük satırdaki ülke adının yanına konur.
+function label(name, small, id) {
   const s = el("span", "", name.trim());
   if (small) s.append(el("small", "", small));
+  if (small && id) s.lastChild.prepend(flag(id));
   return s;
+}
+
+// Bayraklar (site/bayrak) ülke adının yanında durduğu için ekran okuyucuya okunmaz. XM, Euro Bölgesi'dir.
+const AREA_IDS = { "Türkiye": "TR", "ABD": "US", "Euro Bölgesi": "XM", "İngiltere": "GB", "Japonya": "JP", "Çin": "CN", "Hindistan": "IN", "Güney Kore": "KR" };
+function flag(id) {
+  const img = el("img", "flag");
+  img.alt = "";
+  img.addEventListener("error", () => img.remove());
+  img.src = "bayrak/" + (id === "XM" ? "eu" : id.toLowerCase()) + ".svg";
+  return img;
+}
+
+function flagged(name, id) {
+  name.className = "flagged";
+  name.prepend(flag(id));
+  return name;
 }
 
 function section(title, note, ...parts) {
@@ -452,7 +470,7 @@ function macroDetail(i) {
 const unitNote = i => i.unit === "%" ? "" : i.unit;
 function macroTable(name, items) {
   return table(name + (/^us_/.test(items[0].id) ? ", ABD" : ""), [
-    { head: name, cell: i => label(i.name, unitNote(i)) },
+    { head: name, flag: AREA_IDS[name], cell: i => label(i.name, unitNote(i)) },
     { head: "Son", cls: "n strong", cell: i => cell(valued(i.last, i.unit, i.dec)) },
     { head: "Önceki", cls: "n", cell: i => cell(valued(i.prev, i.unit, i.dec)) },
     { head: "Geçen yıl", cls: "n wide-only", cell: i => cell(valued(i.ago, i.unit, i.dec)) },
@@ -480,7 +498,7 @@ function dataBoard(m) {
   const parts = [];
   if (fresh.length) {
     const t = table("Son 7 günde açıklananlar", [
-      { head: "Gösterge", cell: i => label(i.name, [i.place, periodName(i.freq, i.date), unitNote(i)].filter(Boolean).join(" · ")) },
+      { head: "Gösterge", cell: i => label(i.name, [i.place, periodName(i.freq, i.date), unitNote(i)].filter(Boolean).join(" · "), AREA_IDS[i.place]) },
       { head: "Son", cls: "n strong", cell: i => cell(valued(i.last, i.unit, i.dec)) },
       { head: "Önceki", cls: "n", cell: i => cell(valued(i.prev, i.unit, i.dec)) },
       { head: "Açıklandı", cls: "n", cell: i => cell(shortDay(i.released)) }], fresh, macroDetail);
@@ -488,7 +506,11 @@ function dataBoard(m) {
   }
   const areas = new Map();
   m.macro.forEach(g => areas.set(g.area, (areas.get(g.area) || []).concat(g)));
-  areas.forEach((groups, area) => parts.push([area, section(area, "", pairs(groups.flatMap(byTopic).map(t => macroTable(t.name, t.items))))]));
+  areas.forEach((groups, area) => {
+    const s = section(area, "", pairs(groups.flatMap(byTopic).map(t => macroTable(t.name, t.items))));
+    if (AREA_IDS[area]) s.firstChild.prepend(flag(AREA_IDS[area]));
+    parts.push([area, s]);
+  });
   return [jump(parts), ...parts.map(p => p[1])];
 }
 
@@ -521,7 +543,7 @@ function countriesBoard(m) {
   const year = String(new Date(m.updated).getUTCFullYear()), list = m.world ? m.world.countries : [];
   const growth = c => c.gdp ? cell(valued(c.gdp.last, "%", 1)) : c.growth && c.growth[year] !== undefined ? cell(valued(c.growth[year], "%", 1) + "*") : cell("–");
   const signed = v => { const td = cell(v === null || v === undefined ? "–" : valued(v, "%", 1)); if (v) td.className += v < 0 ? " down" : " up"; return td; };
-  const cols = title => [{ head: title, cell: c => label(c.name) },
+  const cols = title => [{ head: title, cell: c => flagged(label(c.name), c.id) },
     { head: "Büyüme", cls: "n", cell: growth }, { head: "Enflasyon", cls: "n", cell: c => cell(c.cpi ? valued(c.cpi.last, "%", 1) : "–") },
     { head: "Politika faizi", cls: "n strong", cell: c => cell(c.rate ? valued(c.rate.last, "%", 2) : "–") }, { head: "Reel faiz", cls: "n", cell: c => signed(c.real) },
     { head: "Cari denge", cls: "n wide-only", cell: c => signed(c.ca[year]) }, { head: "Bütçe", cls: "n wide-only", cell: c => signed(c.budget[year]) }, { head: "Kamu borcu", cls: "n wide-only", cell: c => cell(c.debt[year] === undefined ? "–" : valued(c.debt[year], "%", 0)) }];

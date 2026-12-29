@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 import urllib.error
@@ -11,6 +12,7 @@ from unittest import mock
 import bulten
 import kaynaklar as k
 import piyasa as p
+import takvim
 
 
 def daily(start, values):
@@ -287,6 +289,17 @@ class Cds(unittest.TestCase):
         def refuse(url, **kw):
             raise urllib.error.HTTPError("u", 403, "x", {}, None)
         self.assertRaises(urllib.error.HTTPError, self.run_cds, {}, refuse)
+
+
+class Bayrak(unittest.TestCase):
+    def test_her_ulkenin_bayragi_var(self):
+        site = Path(__file__).parent / "site"
+        for c in p.COUNTRIES:
+            self.assertTrue((site / "bayrak" / ("eu" if c == "XM" else c.lower())).with_suffix(".svg").is_file(), c)
+        # Takvim ve Veriler bayrağı ülke adından bulur
+        ids = json.loads(re.search(r"const AREA_IDS = (\{.*?\});", (site / "veri.js").read_text(encoding="utf-8"))[1])
+        self.assertLessEqual({k["area"] for k in takvim.KINDS.values()} | {e[1] for e in p.ELSEWHERE.values()}, set(ids))
+        self.assertLessEqual(set(ids.values()), set(p.COUNTRIES))
 
 
 if __name__ == "__main__":
