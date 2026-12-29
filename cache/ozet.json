@@ -3060,17 +3060,19 @@
 "from": "AA"
 },
 "https://www.dunya.com/ekonomi/bankacilik-sektorunun-net-kari-1-trilyon-tlye-yaklasti-haberi-852543": {
-"title_tr": "Bankacılık Sektörünün Net Kârı 1 Trilyon TL'ye Yaklaştı",
-"text": "BDDK verilerine göre, Türkiye'de bankacılık sektörünün toplam net kârı ocak-kasım döneminde yıllık bazda artış gösterdi. Sektörün toplam kredi hacmi büyüme kaydederken, takipteki alacak oranı ve sermaye yeterlilik oranları açıklandı.",
+"title_tr": "Bankacılık sektörünün net kârı 1 trilyon TL'ye yaklaştı",
+"text": "BDDK verilerine göre Türkiye'de bankacılık sektörünün ocak-kasım dönemindeki toplam net kârı yıllık bazda yüzde 14,3 artışla 963 milyar TL oldu. Aynı dönemde sektörün kredi hacmi ve sermaye yeterlilik oranlarına ilişkin finansal veriler açıklandı.",
 "facts": [
 "Ocak-kasım dönemi toplam net kâr: 963 milyar TL",
-"Yıllık net kâr artış oranı: %14,3",
+"Net kâr yıllık değişim: %14,3 artış",
 "Toplam kredi hacmi: 29,7 trilyon TL",
 "Takipteki alacak (NPL) oranı: %3,35",
 "Ortalama çekirdek sermaye yeterlilik oranı: %12",
 "Ortalama standart sermaye yeterlilik oranı: %16,7"
 ],
 "impact": "",
+"importance": 5,
+"scale": 2,
 "from": "Bloomberg HT"
 },
 "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html": {
@@ -3719,7 +3721,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
 "title_tr": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi",
@@ -3972,7 +3974,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
 "title_tr": "Bu Yıl Yine Santa Claus Rally Yaşanmazsa Ne Olur? Yatırımcılar 2027 İçin Neden Panik Yapmamalı?",
@@ -4278,5 +4280,14 @@
 "importance": 7,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
+"title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
+"text": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında Hazine ve Maliye Bakanı Mehmet Şimşek'in verdiği soruşturma iznine yapılan itirazları oybirliğiyle reddetti. Bu kararla birlikte söz konusu soruşturma izni kesinleşmiş oldu.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": null
 }
 }
