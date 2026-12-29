@@ -1,6 +1,6 @@
 "use strict";
-const LEADS = 3;   // "Öne çıkanlar"; topla.py ile aynı olmalı
-const FIRST = 10;  // başta gösterilen haber sayısı
+const LEADS = 3, OTHERS = 20;  // "Öne çıkanlar" ve "Diğer haberler" sayısı; topla.py ile aynı olmalı
+const FIRST = { yazarlar: 10 };  // başta gösterilen yazı sayısı; haberlerin hepsi görünür
 const $ = id => document.getElementById(id);
 const wide = matchMedia("(min-width: 1000px)");
 const tabs = document.querySelectorAll("nav button");
@@ -266,7 +266,8 @@ function item(n, i) {
 
 function renderList() {
   const items = window.NEWS.news[state.tab] || [];
-  const shown = state.all[state.tab] ? items : items.slice(0, FIRST);
+  const first = FIRST[state.tab] || LEADS + OTHERS;
+  const shown = state.all[state.tab] ? items : items.slice(0, first);
   rows = new Map();
   const lis = shown.map(item);
   const out = [];
@@ -293,7 +294,7 @@ function renderList() {
     more.addEventListener("click", () => {
       state.all[state.tab] = true;
       renderList();
-      rows.get(items[FIRST].link).btn.focus({ preventScroll: true });
+      rows.get(items[first].link).btn.focus({ preventScroll: true });
     });
     out.push(more);
   }

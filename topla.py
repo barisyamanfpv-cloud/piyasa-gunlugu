@@ -17,6 +17,7 @@ from pathlib import Path
 
 import bildirim
 import ozet
+import manset
 import resim
 import yazarlar
 
@@ -26,8 +27,8 @@ CACHE = ROOT / "cache" / "ceviri.json"
 STANDALONE = ROOT / "piyasa-gunlugu.html"
 
 MAX_AGE_HOURS = 36
-PER_CATEGORY = 25
-LEADS = 3  # "Öne çıkanlar" sayısı; site/app.js ile aynı olmalı
+LEADS, OTHERS = 3, 20  # "Öne çıkanlar" ve "Diğer haberler" sayısı; site/app.js ile aynı olmalı
+PER_CATEGORY = LEADS + OTHERS
 # MyMemory anonim kullanımda günde yaklaşık 5.000 karaktere izin veriyor.
 DAILY_CHAR_BUDGET = 4500
 
@@ -72,6 +73,12 @@ KEYWORDS = {
 NOISE_RE = re.compile(
     r"\bmy\b|\bi'm\b|should i\b|affordable|golf|retire|cramer|op-ed|roundup|life savings|celebrit|"
     r"ne kadar oldu|kaç tl|canlı|kampanya|taziye|işte .*fiyat|avantajlı", re.I)
+# Yeni gelişme olmayan yazılar: derleme, grafik dosyası, yıl özeti, görüş ("Başlık | Yazar Adı"). Yapay zekâ bunlara konusu
+# önemli diye yüksek puan verebiliyor; öne çıkmazlar, saat sırasında kalırlar.
+REVIEW_RE = re.compile(
+    r"\bcharts\b|year in review|(?:defined|shaped|moments of|best of|worst of) (?:the|this) year|look(?:ing)? back|^opinion\b|\s\|\s|"
+    r"\d+ grafik|grafiklerle|yıla damga|yılın özeti|\d{4}'?(?:n[iı]n|e|ye) (?:özeti|damga)", re.I)
+REVIEW_CAP = 3
 # Dünya gündeminde konu sayılmayacak kadar genel kelime kökleri (ilk 5 harf).
 GENERIC = set("trump marke stock share price inves rates rate year years more first world bank banks finan economy econo "
               "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk "
@@ -174,6 +181,15 @@ def load_feed(feed, now):
     return feed, out, None
 
 
+def headline_item(source, link, info, now):
+    """Akışta olmayan manşet haberini diğer haberlerin biçimine getirir; eski ya da eksikse boş döner."""
+    date = parse_date(info.get("date"))
+    if not info.get("title") or not date or now - date > timedelta(hours=MAX_AGE_HOURS):
+        return None
+    return {"title": info["title"], "link": link, "source": source, "date": min(date, now),
+            "desc": short_desc(info.get("desc", ""), info["title"]), "img": info.get("img", "")}
+
+
 def tokens(title, category):
     words = re.findall(r"\w+", fold(title, category))
     # İlk 5 harf, Türkçe ekleri kabaca eler.
@@ -215,6 +231,9 @@ def rank(items, category, now):
         score = 3 * (len(by_source) - 1) + min(hits, 3) - age / 8
         if NOISE_RE.search(fold(lead["title"], category)):
             score -= 4
+        front = len({i["source"] for i in g["items"] if i.get("manset")})  # kaç sitenin manşetinde
+        if front:
+            score += 3 + front
         topic = max(sorted(g["tokens"] & seen.keys()), key=lambda t: len(seen[t]), default=None)
         heat = 1.5 * (len(seen[topic]) - 1) if topic else 0
         result.append({
@@ -231,6 +250,7 @@ def rank(items, category, now):
             "recent": len({i["source"] for i in g["items"] if now - i["date"] <= timedelta(hours=3)}),
             "recent_topic": len(seen_now.get(topic, ())),
             "topic": topic,
+            "manset": front,
             "heat": heat,
         })
     # Aynı konunun her yeni haberinde sıcaklık puanı yarılanır, liste tek konuya boğulmaz.
@@ -249,14 +269,15 @@ def arrange(items, category, now):
     """En önemli LEADS haberi başa alır, kalanları yeniden eskiye dizer.
 
     Önemi (0-10) özetle birlikte yapay zekâ verir. Vermediği haberde puan formülü kullanılır; formül önemi
-    bilmediği için en çok 7 sayılır.
+    bilmediği için en çok 7 sayılır. Türkiye ekonomide manşetteki haber 2 puan öne geçer.
     """
     def weight(n):
-        given = (n.get("summary") or {}).get("importance")
+        given, cap = (n.get("summary") or {}).get("importance"), REVIEW_CAP if REVIEW_RE.search(n["title"]) else 10
         if given is None:
-            return min(max(n["score"], 0), 7)
+            return min(max(n["score"], 0), 7, cap)
         age = (now - datetime.fromisoformat(n["date"])).total_seconds() / 3600
-        return given + 0.5 * min(len(n["others"]), 3) - age / 12
+        front = n.get("manset", 0)
+        return min(given, cap) + 0.5 * min(len(n["others"]), 3) + (1.5 + 0.5 * front if front else 0) - age / 12
 
     def alike(a, b):
         return (a.get("topic") and a["topic"] == b.get("topic")) or len(tokens(a["title"], category) & tokens(b["title"], category)) >= 2
@@ -347,6 +368,7 @@ def main():
             pools[category].extend(items)
     if not any(pools.values()):
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
+    failed += manset.add(pools["ekonomi"], fetch, lambda source, link, info: headline_item(source, link, info, now))
     news = {k: rank(v, k, now) for k, v in pools.items()}
     resim.fill([n for lst in news.values() for n in lst])
     news["yazarlar"], failed_columns = yazarlar.collect(fetch, parse_feed, now)
@@ -374,7 +396,7 @@ def main():
         print("BİLDİRİM:", note["title"], "|", note["body"].replace("\n", " "))
     for lst in news.values():
         for n in lst:
-            for k in ("recent", "recent_topic", "topic"):
+            for k in ("recent", "recent_topic", "topic", "manset"):
                 n.pop(k, None)
     data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn,
             "summary_warning": summary_warn, "news": news}

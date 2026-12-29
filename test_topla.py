@@ -40,13 +40,24 @@ class Siralama(unittest.TestCase):
         same = [item("Yields rise", 1, 7, topic="treas"), item("Bonds fall", 1, 7, topic="treas"), item("Oil slips", 1, 6), item("Gold up", 1, 6)]
         self.assertEqual(sum(t in ("Yields rise", "Bonds fall") for t in order(*same, category="dunya")[:3]), 1)
 
+    def test_derleme_ve_gorus_one_cikmaz(self):
+        reviews = ["Record-high gas prices, AI and inflation: the 2026 US economy in six charts", "8 charts that defined the year in global markets",
+                   "Europe needs courage to tackle China’s economic threat | George Monbiot", "Opinion | Should Credit-Card Interest Rates Be Capped?",
+                   "Küresel piyasalarda yıla damga vuran 8 grafik"]
+        for title in reviews:
+            self.assertTrue(topla.REVIEW_RE.search(title), title)
+            self.assertEqual(order(item(title, 0, 9), item("Dolar yükseldi", 6, 5))[0], "Dolar yükseldi")
+        for title in ("Treasury and European Bond Yields Climb Due to Geopolitical Concerns", "Fed raises rates for the first time this year",
+                      "Borsa günü yükselişle kapattı", "Enflasyon yılın en yüksek seviyesinde", "Merkez Bankası 2027'ye ilişkin politika metnini yayımladı"):
+            self.assertFalse(topla.REVIEW_RE.search(title), title)
+
     def test_az_haber_ve_bos_liste(self):
         self.assertEqual(order(), [])
         self.assertEqual(len(order(item("Tek", 1, 5))), 1)
 
     def test_one_cikan_sayisi_sayfayla_ayni(self):
         js = (Path(topla.__file__).parent / "site" / "app.js").read_text("utf-8")
-        self.assertEqual(int(re.search(r"const LEADS = (\d+)", js).group(1)), topla.LEADS)
+        self.assertEqual(tuple(map(int, re.search(r"const LEADS = (\d+), OTHERS = (\d+)", js).groups())), (topla.LEADS, topla.OTHERS))
 
 
 if __name__ == "__main__":
