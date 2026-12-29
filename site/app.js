@@ -1,5 +1,5 @@
 "use strict";
-const LEADS = 3;   // "Öne çıkanlar"
+const LEADS = 3;   // "Öne çıkanlar"; topla.py ile aynı olmalı
 const FIRST = 10;  // başta gösterilen haber sayısı
 const $ = id => document.getElementById(id);
 const wide = matchMedia("(min-width: 1000px)");

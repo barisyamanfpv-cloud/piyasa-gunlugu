@@ -54,10 +54,10 @@ class Ozetleme(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
 
-    def reply(self, req, timeout):
+    def reply(self, req, timeout, rate=5):
         ids = json.loads(json.loads(req.data)["contents"][0]["parts"][0]["text"].split("HABERLER:\n")[1])
         self.assertNotIn("deneme", req.full_url)
-        out = [{"id": x["id"], "baslik_tr": "Çeviri", "ozet": "Özet " + x["kaynak_baslik"], "kritik": [], "etki": ""} for x in ids]
+        out = [{"id": x["id"], "baslik_tr": "Çeviri", "ozet": "Özet " + x["kaynak_baslik"], "kritik": [], "etki": "", "onem": rate} for x in ids]
         return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
 
     def test_ozetler_ve_onbellek(self):
@@ -69,6 +69,27 @@ class Ozetleme(unittest.TestCase):
             self.assertNotIn("_text", news["dunya"][0])
             ozet.summarize({"dunya": [item(i) for i in range(6)]})
             self.assertEqual(u.call_count, 2)
+
+    def test_onem_ozetle_birlikte_gelir(self):
+        news = {"dunya": [item(1)], "yazarlar": [{**item(2), "author": "Yazar"}]}
+        old = {"title_tr": "Eski", "text": "Eski özet", "facts": [], "impact": "", "from": "AA"}
+        ozet.CACHE.write_text(json.dumps({i["link"]: old for l in news.values() for i in l}), "utf-8")
+        with mock.patch("urllib.request.urlopen", side_effect=lambda r, timeout: self.reply(r, timeout, 8)) as u:
+            ozet.summarize(news)  # önemi hiç sorulmamış haber bir kez yeniden sorulur, köşe yazısı sorulmaz
+            self.assertEqual((u.call_count, news["dunya"][0]["summary"]["importance"]), (1, 8))
+            self.assertEqual(news["yazarlar"][0]["summary"]["text"], "Eski özet")
+            ozet.summarize({"dunya": [item(1)]})
+            self.assertEqual(u.call_count, 1)
+
+    def test_gecersiz_onem_bos_kalir_ve_yeniden_sorulmaz(self):
+        self.assertEqual([ozet.importance(v) for v in (0, 7, 10, 11, -1, None, "9", True)], [0, 7, 10, None, None, None, None, None])
+        with mock.patch("urllib.request.urlopen", side_effect=lambda r, timeout: self.reply(r, timeout, 50)) as u, \
+                mock.patch.object(ozet, "article_text", lambda it, robots: ("Metin", "AA")):
+            for _ in range(3):
+                news = {"dunya": [item(1)]}
+                ozet.summarize(news)
+            self.assertIsNone(news["dunya"][0]["summary"]["importance"])
+            self.assertEqual(u.call_count, 1)
 
     def test_kota_dolunca_haberler_kalir(self):
         err = urllib.error.HTTPError("u", 429, "", {}, None)

@@ -47,6 +47,17 @@ Her haber veya köşe yazısı ("tur" alanı) için:
   tutarlar, bilanço ve hedef fiyatlar, tahminler ve kimin tahmini olduğu, karar ve yürürlük tarihleri,
   vergi, tarife ve yaptırımlar, etkilenen şirket, sektör ve ülkeler, belirtilen riskler. Yoksa boş liste.
 - etki: Haberin metninde açıkça belirtilen piyasa etkisi, tek cümle. Metinde yoksa boş metin.
+- onem: Haberin Türkiye'deki bir yatırım danışmanı için önemi, 0-10 arası tam sayı. Her haberi tek başına bu ölçeğe göre
+  değerlendir, listedeki diğer haberlere göre değil:
+  9-10: Piyasaların genelini sarsan gelişme. Fed, ECB veya TCMB faiz kararı, beklentiden belirgin sapan enflasyon ya da istihdam
+        verisi, savaşın başlaması veya büyümesi, Türkiye'nin kredi notu değişikliği, erken seçim kararı, sermaye kontrolü.
+  7-8:  Faizin, kurun, petrolün veya endekslerin yönünü etkileyen gelişme. Önemli ekonomik veri, merkez bankası tutanağı ve
+        yönlendirmesi, tahvil faizinde veya kurda sert hareket, büyük tarife ve yaptırım, ekonomi yönetiminde değişiklik.
+  5-6:  Günlük piyasa seyri, bir sektörü veya çok büyük bir şirketi etkileyen haber, ekonomiye etkisi olan yasa ve vergi düzenlemesi,
+        siyasi dengeyi değiştirebilecek gelişme.
+  3-4:  Tek şirketi ilgilendiren haber, analist görüşü, etkisi sınırlı veya dolaylı gelişme, olağan siyasi açıklama.
+  0-2:  Piyasa etkisi olmayan haber. Ziyaret, kabul, kutlama, taziye, kişisel finans, hizmet, magazin ve yerel olaylar.
+  Emin değilsen düşük olanı ver. Başlığın çarpıcı olması önemi artırmaz. Köşe yazısında 0 yaz.
 
 Köşe yazısında ozet, yazarın ana tezini, gerekçesini ve öngörüsünü anlatır. Görüşü kesin bilgi gibi yazma; "Yazara göre" gibi
 ifadelerle yazara ait olduğunu belli et. kritik alanına yazarın tezini taşıyan en önemli rakamları ve tahminleri (Türkiye ile
@@ -74,8 +85,9 @@ SCHEMA = {
             "ozet": {"type": "STRING"},
             "kritik": {"type": "ARRAY", "items": {"type": "STRING"}},
             "etki": {"type": "STRING"},
+            "onem": {"type": "INTEGER"},
         },
-        "required": ["id", "baslik_tr", "ozet", "kritik", "etki"],
+        "required": ["id", "baslik_tr", "ozet", "kritik", "etki", "onem"],
     },
 }
 
@@ -209,6 +221,11 @@ def supported(sentence, allowed):
 FILLER_RE = re.compile(r"(?:etki|metin|metn).*(?:belirtilme|yer alma|bulunma|bahsedilme|değinilme)(?:mekte|makta|miş|mış|di|dı|z\b)", re.I)
 
 
+def importance(v):
+    """0-10 arası önem; ölçek dışındaysa boş kalır ve sıralamada puan formülü kullanılır."""
+    return int(v) if isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 10 else None
+
+
 def check(result, source_text):
     """Kaynakta bulunmayan rakam içeren cümle ve maddeleri atar."""
     allowed = numbers(source_text)
@@ -229,6 +246,7 @@ def check(result, source_text):
         "text": ozet,
         "facts": keep([clean(k) for k in result["kritik"]][:8]),
         "impact": "" if FILLER_RE.search(result["etki"]) else " ".join(keep([clean(result["etki"])])),
+        "importance": importance(result.get("onem")),
     }, dropped
 
 
@@ -336,9 +354,14 @@ def summarize(news):
     def cached(it):
         return next((cache[l] for l in [it["link"]] + [o["link"] for o in it["others"]] if l in cache), None)
 
+    def unrated(it):
+        return bool(cached(it)) and "importance" not in cached(it) and not it.get("author")
+
     def retry(it):
-        """Kısa tanıtımdan özetlenmiş ama metni açık olması gereken yazı."""
+        """Önemi hiç sorulmamış haber ya da kısa tanıtımdan özetlenmiş ama metni açık olması gereken yazı."""
         s = cached(it)
+        if unrated(it):
+            return True
         return s and not s.get("from") and s.get("tries", 0) < TRIES and any(
             src not in PAYWALLED for src in [it["source"]] + [o["source"] for o in it["others"]])
 
@@ -360,7 +383,7 @@ def summarize(news):
         CACHE.parent.mkdir(exist_ok=True)
         CACHE.with_name("okuma.json").write_text(json.dumps(READS, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
         # Metin yine okunamadıysa eldeki özet kalır, boşuna istek gönderilmez.
-        todo = [it for it in todo if it["_src"] or not cached(it)]
+        todo = [it for it in todo if it["_src"] or not cached(it) or unrated(it)]
         for n in range(0, len(todo), BATCH):
             batch = todo[n:n + BATCH]
             if n:

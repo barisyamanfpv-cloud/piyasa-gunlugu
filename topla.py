@@ -27,6 +27,7 @@ STANDALONE = ROOT / "piyasa-gunlugu.html"
 
 MAX_AGE_HOURS = 36
 PER_CATEGORY = 25
+LEADS = 3  # "Öne çıkanlar" sayısı; site/app.js ile aynı olmalı
 # MyMemory anonim kullanımda günde yaklaşık 5.000 karaktere izin veriyor.
 DAILY_CHAR_BUDGET = 4500
 
@@ -244,6 +245,30 @@ def rank(items, category, now):
     return picked
 
 
+def arrange(items, category, now):
+    """En önemli LEADS haberi başa alır, kalanları yeniden eskiye dizer.
+
+    Önemi (0-10) özetle birlikte yapay zekâ verir. Vermediği haberde puan formülü kullanılır; formül önemi
+    bilmediği için en çok 7 sayılır.
+    """
+    def weight(n):
+        given = (n.get("summary") or {}).get("importance")
+        if given is None:
+            return min(max(n["score"], 0), 7)
+        age = (now - datetime.fromisoformat(n["date"])).total_seconds() / 3600
+        return given + 0.5 * min(len(n["others"]), 3) - age / 12
+
+    def alike(a, b):
+        return (a.get("topic") and a["topic"] == b.get("topic")) or len(tokens(a["title"], category) & tokens(b["title"], category)) >= 2
+
+    leads, rest = [], list(items)
+    while rest and len(leads) < LEADS:  # üç sıra da aynı konuya gitmesin
+        best = max(rest, key=lambda n: (weight(n) - 2 * sum(1 for l in leads if alike(n, l)), n["score"]))
+        rest.remove(best)
+        leads.append(best)
+    return leads + sorted(rest, key=lambda n: n["date"], reverse=True)
+
+
 def translate(items):
     """İngilizce başlıkları Türkçeye çevirir. Kota biterse başlık özgün kalır."""
     try:
@@ -342,6 +367,8 @@ def main():
             s = n["summary"]
             n["summary"] = {**s, "text": ozet.fix_strike(s["text"], original), "impact": ozet.fix_strike(s["impact"], original),
                             "facts": [ozet.fix_strike(f, original) for f in s["facts"]]}
+    for category in pools:
+        news[category] = arrange(news[category], category, now)
     note = bildirim.decide(news, now)
     if note:
         print("BİLDİRİM:", note["title"], "|", note["body"].replace("\n", " "))
