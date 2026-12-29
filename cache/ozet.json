@@ -4613,7 +4613,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
 "title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
@@ -4638,7 +4638,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
 "title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
@@ -4648,7 +4648,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
 "title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
@@ -4661,7 +4661,7 @@
 "importance": 6,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/norvec-teslimatlari-ile-ihracat-rekor-kiriyor-ama-gemi-ve-yat-sektorunde-karamsarlik-hakim-haberi-940567": {
 "title_tr": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim",
@@ -4684,7 +4684,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/kose-yazisi/2027-vizeli-dunya/940576": {
 "title_tr": "2027: Vizeli dünya",
@@ -4694,7 +4694,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
 "title_tr": "Üreten unsurlarımız kan ağlıyor",
@@ -4704,7 +4704,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
 "title_tr": "Yorumsuz ama yoruma açık",
@@ -4714,7 +4714,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
 "title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
@@ -4728,7 +4728,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
 "title_tr": "ABD'nin politik agorafobisi",
@@ -4738,7 +4738,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
 "title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
@@ -4755,7 +4755,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
 "title_tr": "Kim bu yapay zekâ?",
@@ -4765,7 +4765,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
 "title_tr": "Verimsiz 2026'dan Alınan Dersler, Verimli 2027'ye Vesile Olur Mu?",
@@ -4775,7 +4775,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
 "title_tr": "2026'da Dünya ve Türkiye Ekonomisine Damga Vuran 10 Gelişme, 2027'ye Devreden Sorunlar",
@@ -4785,7 +4785,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
 "title_tr": "Hedeflerle Gerçekler Arasında 2026: Sabır Testinden Geçen Ekonomi",
@@ -4795,7 +4795,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan Gri Bursa'ya: Bu Şehir Nereye Gidiyor?",
@@ -4805,7 +4805,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
 "title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
@@ -4815,7 +4815,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
 "title_tr": "Avrupa'nın 2027 bekleyişi",
@@ -4825,7 +4825,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -4835,7 +4835,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
 "title_tr": "2027'ye devreden kalkınma",
@@ -4845,7 +4845,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
 "title_tr": "Sirketlerin 2027 sinavi",
@@ -4857,7 +4857,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -4883,7 +4883,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main": {
 "title_tr": "ABD Hisseleri Yüksek Treasury Yields ve Düşük İşlem Hacmi Ortasında Düştü",
@@ -4919,7 +4920,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
 "title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
@@ -4930,7 +4932,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
 "title_tr": "Türkiye nire, Küba nire?",
@@ -4939,7 +4942,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
 "title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
@@ -4950,7 +4954,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132": {
 "title_tr": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
@@ -5001,7 +5006,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589": {
 "title_tr": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
@@ -5010,7 +5016,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
 "title_tr": "Trump'ın Küba Saldırısı Çin'in Tayvan Planları İçin Ne Anlama Gelebilir?",
