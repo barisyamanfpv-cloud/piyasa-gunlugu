@@ -4586,6 +4586,25 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
+},
+"https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191": {
+"title_tr": "Nvidia, 2026'da Yapay Zeka Şirketlerine Yatırımlarını Arttırdı",
+"text": "Nvidia, yapay zeka ekosistemini genişletmek amacıyla 2024, 2025 ve 2026 yıllarında OpenAI, Anthropic, xAI ve Mistral AI gibi dev girişimlere milyarlarca dolarlık yatırımlar ve satın almalar gerçekleştirdi. Şirketin hisseleri, CEO Jensen Huang hakkındaki iddialar nedeniyle Ekim ayındaki zirvesinden 2026 sonuna kadar yaklaşık yüzde 40 değer kaybetti.",
+"facts": [
+"Nvidia hisseleri: Ekim ayındaki zirvesinden 2026 sonuna kadar yaklaşık yüzde 40 değer kaybetti",
+"PitchBook verileri: Nvidia 2024'te 54, 2025'te 67, 2026'da 139 yatırım anlaşmasına katıldı",
+"OpenAI yatırımı: Nvidia zaman içinde OpenAI'a 100 milyar dolara varan yatırım duyurdu, 122 milyar dolarlık yatırım turuna 30 milyar dolar yatırdı",
+"Anthropic yatırımı: Nvidia halka arz döneminde 10 milyar dolar yatırım yaptı",
+"Hugging Face satın alımı: Eylül 2026'da 12,93 milyar dolara gerçekleştirildi",
+"Groq anlaşması: Eylül 2025'te 20 milyar dolar değerinde teknoloji lisans anlaşması yapıldı",
+"xAI yatırımları: Aralık 2024'te 6 milyar dolarlık ve Ocak 2026'da 20 milyar dolarlık turlara katıldı",
+"Mistral AI yatırımı: Eylül 2026'da 3 milyar euro tutarında D Serisi yatırım turuna katıldı"
+],
+"impact": "Nvidia hisselerinde yaşanan yaklaşık yüzde 40'lık değer kaybı, şirketin yapay zeka alanındaki yoğun yatırım faaliyetleri ve yönetimle ilgili belirsizliklerin piyasadaki etkisini gösteriyor.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }
