@@ -13,8 +13,10 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("tema") === "dunya") document.documentElement.dataset.tema = "dunya"; } catch (e) { /* saklama kapalı: Sade */ }</script>
 </head>
 <body>
+<canvas id="dunya" aria-hidden="true"></canvas>
 <header>
   <h1>Piyasa Günlüğü</h1>
   <p id="date"></p>
@@ -22,7 +24,12 @@
   <div id="tools">
     <button id="bell" type="button" aria-expanded="false" aria-controls="push" hidden>Bildirimler</button>
     <button id="reload" type="button">Yenile</button>
+    <button id="tema" type="button">Tema</button>
+    <button id="kure" type="button"><svg class="ac" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4" ry="9.2"/><path d="M2.8 12h18.4M4.6 6.9h14.8M4.6 17.1h14.8"/></svg><svg class="kapat" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg></button>
   </div>
+  <p id="gun"></p>
+  <p id="nasa">Görüntüler: NASA</p>
+  <div id="borsalar" aria-hidden="true"></div>
 </header>
 <section id="push" aria-label="Bildirimler" hidden></section>
 <nav aria-label="Bölümler">
@@ -48,5 +55,8 @@
 <script src="veri.js"></script>
 <script src="takvim.js"></script>
 <script src="app.js"></script>
+<script src="dunya.js"></script>
+<script src="tema.js"></script>
+<script src="borsa.js"></script>
 </body>
 </html>

@@ -302,5 +302,37 @@ class Bayrak(unittest.TestCase):
         self.assertLessEqual(set(ids.values()), set(p.COUNTRIES))
 
 
+class Dunya(unittest.TestCase):
+    """Dünya teması: küredeki borsalar ve sayfanın yayın ayarı."""
+    site = Path(__file__).parent / "site"
+
+    def test_kuredeki_her_borsanin_verisi_ve_bayragi_var(self):
+        block = re.search(r"const CITIES = \[(.*?)\];", (self.site / "borsa.js").read_text(encoding="utf-8"), re.S)[1]
+        cities = re.findall(r'\["([A-Z]{2})", (-?[\d.]+), (-?[\d.]+), ([^\]]+)\]', block)
+        self.assertEqual(len(cities), 19)
+        known = {i for items in p.INDICES.values() for i, _ in items}
+        for area, lat, lon, ids in cities:
+            self.assertTrue((self.site / "bayrak" / f"{area.lower()}.svg").is_file(), area)
+            self.assertTrue(abs(float(lat)) < 66 and abs(float(lon)) <= 180, area)
+            self.assertLessEqual(set(re.findall(r'"([^"]+)"', ids)), known, area)
+
+    def test_kurenin_goruntuleri_sitede(self):
+        for name in re.findall(r'"(doku/[^"]+)"', (self.site / "dunya.js").read_text(encoding="utf-8")):
+            self.assertTrue((self.site / name).is_file(), name)
+
+    def test_her_dosyaya_surum_numarasi_eklenir(self):
+        page = (self.site / "index.html").read_text(encoding="utf-8")
+        files = re.findall(r'"((?:style\.css|[a-z]+\.js))"', page)
+        for name in files:
+            self.assertTrue((self.site / name).is_file(), name)
+        flow = (self.site.parent / ".github" / "workflows" / "guncelle.yml").read_text(encoding="utf-8")
+        self.assertIn(f'site/index.html)" = {len(files)}\n', flow)
+
+    def test_acilista_sade_tema(self):
+        page = (self.site / "index.html").read_text(encoding="utf-8")
+        self.assertIn('localStorage.getItem("tema") === "dunya"', page)
+        self.assertNotIn("<html lang=\"tr\" data-tema", page)
+
+
 if __name__ == "__main__":
     unittest.main()

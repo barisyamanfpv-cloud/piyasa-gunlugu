@@ -572,6 +572,6 @@ function showBoard(tab) {
 function loadMarkets(done) {
   const s = document.createElement("script");
   s.src = "data/piyasa.js?t=" + Date.now();
-  s.onload = s.onerror = () => { s.remove(); asked = true; done(); };
+  s.onload = s.onerror = () => { s.remove(); asked = true; done(); dispatchEvent(new Event("piyasa")); };
   document.head.append(s);
 }

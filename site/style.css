@@ -289,3 +289,56 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   .mark { display: none; }
   tr.detail > td { padding: 2px 8px 14px !important; }
 }
+
+/* Dünya teması: hep koyu; tablolar ve haberler kürenin önünde koyu, hafif saydam bir panelde durur. */
+#dunya, #gun { display: none; }
+:root[data-tema="dunya"] {
+  color-scheme: dark;
+  --bg: #0c141b; --text: #f1f5f8; --muted: #bccad4; --line: #30404c; --rule: #8798a4;
+  --accent: #8fc6f0; --on-accent: #0a1a26; --tint: #1a2c3a;
+  --up: #7ad99a; --down: #ffa49b;
+  --bar: #080d12; --bar-line: rgb(255 255 255 / .34);
+  --hero: 282px;
+}
+[data-tema="dunya"] body { background: #03060a; }
+[data-tema="dunya"] #dunya { display: block; position: fixed; inset: 0; z-index: -1; width: 100%; height: 100vh; height: 100lvh; opacity: 0; transition: opacity 1.2s; }
+[data-tema="dunya"] #dunya.ready { opacity: 1; }
+[data-tema="dunya"] header { position: relative; align-content: flex-start; min-height: var(--hero); background: linear-gradient(rgb(3 6 10 / .72), rgb(3 6 10 / 0) 96px); }
+[data-tema="dunya"] #tools button { background: rgb(8 13 18 / .5); }
+[data-tema="dunya"] #gun { display: block; position: absolute; left: var(--side); bottom: 14px; margin: 0; padding: 5px 11px; border-radius: 5px; background: rgb(5 9 13 / .66); color: var(--on-bar); font-size: 15px; line-height: 1.4; }
+[data-tema="dunya"] nav { background: #0a1117; border-top: 1px solid var(--line); }
+[data-tema="dunya"] #push { position: relative; background: #13212c; }
+[data-tema="dunya"] main { margin: 14px 14px 28px; padding: 20px calc(var(--side) - 14px) 32px; border-radius: 8px; background: rgb(9 15 21 / .87); }
+[data-tema="dunya"] #sections { margin: -8px calc(14px - var(--side)) 2px; padding: 8px calc(var(--side) - 14px) 10px; background: rgb(9 15 21 / .8); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+[data-tema="dunya"] #board .events .date { background: none; }
+[data-tema="dunya"] .chart { --s1: #4797d8; --s2: #d9822b; }
+[data-tema="dunya"] li > .story ul li { border-bottom-color: var(--line); }
+@media (min-width: 1000px) { [data-tema="dunya"] main:not(.full) { padding-top: 20px; } }
+@media (max-width: 999px) { :root[data-tema="dunya"] { --hero: 330px; } }
+@media (max-width: 760px) { :root[data-tema="dunya"] { --hero: 300px; } [data-tema="dunya"] main { margin: 8px 6px 20px; padding-left: calc(var(--side) - 6px); padding-right: calc(var(--side) - 6px); } [data-tema="dunya"] #sections { margin-left: calc(6px - var(--side)); margin-right: calc(6px - var(--side)); padding-left: calc(var(--side) - 6px); padding-right: calc(var(--side) - 6px); } }
+@media (prefers-reduced-motion: reduce) { [data-tema="dunya"] #dunya { transition: none; } }
+
+/* Küredeki borsalar */
+#borsalar { display: none; }
+[data-tema="dunya"] #borsalar { display: block; position: absolute; inset: 0 0 auto; height: var(--hero); z-index: 0; overflow: hidden; pointer-events: none; }
+#borsalar svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#borsalar line { stroke: #dfe8ef; stroke-width: 1; transition: opacity .35s; }
+#borsalar i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border: 2px solid #fff; border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 1px rgb(0 0 0 / .5); transition: opacity .35s; }
+#borsalar i.up { background: #2fae62; } #borsalar i.down { background: #e2574c; }
+#borsalar .tag { position: absolute; left: 0; top: 0; display: grid; grid-template-columns: auto auto auto; gap: 0 9px; padding: 2px 8px; border-radius: 4px; background: rgb(4 8 12 / .78); color: #fff; font-size: 14px; line-height: 21px; white-space: nowrap; font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .45s; will-change: transform; }
+#borsalar .tag > :nth-child(3n) { text-align: right; font-weight: 600; } #borsalar .tag > b { text-align: right; }
+#borsalar .tag .more { padding-left: 1.76em; }
+#borsalar .up { color: var(--up); } #borsalar .down { color: var(--down); }
+[data-tema="dunya"] header > :not(#borsalar) { z-index: 1; }
+[data-tema="dunya"] header { touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; } [data-tema="dunya"] header.tutuyor { cursor: grabbing; }
+
+/* Dünya simgesi: yalnızca küre ve borsalar */
+#tools #kure { display: grid; place-items: center; width: 40px; padding: 0; }
+#kure svg { grid-area: 1 / 1; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; } #kure .kapat { visibility: hidden; }
+[data-kure] #kure .kapat { visibility: visible; } [data-kure] #kure .ac { visibility: hidden; }
+[data-tema="dunya"][data-kure] { --hero: 100vh; --hero: 100dvh; overflow: hidden; }
+[data-kure] :is(nav, main, #push, #tools button:not(#kure)) { display: none !important; }
+[data-kure] header { touch-action: none; }
+#nasa { display: none; } [data-kure] #nasa { display: block; position: absolute; right: var(--side); bottom: 18px; margin: 0; color: rgb(255 255 255 / .62); font-size: 13px; }
+/* Dik iPad'de dört düğme başlıkla aynı satıra sığsın */
+@media (max-width: 999px) { header { column-gap: 16px; } #tools { gap: 7px; } #tools button { padding: 0 10px; } }

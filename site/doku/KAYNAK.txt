@@ -1,0 +1,8 @@
+Kürenin görüntüleri NASA Earth Observatory'den alınmış, küçültülerek kaydedilmiştir.
+https://science.nasa.gov/earth/earth-observatory/
+
+day.jpg    Blue Marble Next Generation, topografya ve deniz tabanı, aralık 2004 (world.topo.bathy.200412)
+night.jpg  Black Marble 2016, gece ışıkları (BlackMarble_2016_3km)
+cloud.jpg  Blue Marble bulutları (cloud_combined_2048)
+
+NASA görüntüleri kaynak gösterilerek kullanılabilir; NASA bu sayfayı desteklemiş veya onaylamış değildir.
