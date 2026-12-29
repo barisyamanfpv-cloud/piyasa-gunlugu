@@ -1695,11 +1695,20 @@
 "tries": 2
 },
 "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main": {
-"title_tr": "Yatırımcılar ABD'nin Küba'ya Yönelik Saldırısını Değerlendirirken Asya Para Birimleri Konsolide Oluyor",
-"text": "Asya para birimleri, yatırımcıların ABD'nin Küba'ya düzenlediği askeri saldırıyı değerlendirmesiyle dolar karşısında konsolide oldu. Bu gelişme, bölgedeki piyasalarda temkinli bir seyrin izlenmesine neden oldu.",
-"facts": [],
-"impact": "Asya para birimleri dolar karşısında konsolide oldu.",
-"from": null
+"title_tr": "Fed Tutanakları Yeni Rate Hike Sinyali Verirse Dollar ve Treasury Yields Yükselebilir",
+"text": "Yatırımcılar 7 yıllık note ihalesini ve Federal Reserve'ün Aralık ayı toplantı tutanaklarını beklerken Treasury yields yükseldi. Zayıf talep sinyalleri ve enflasyon verileri piyasalarda rate hike beklentilerini canlı tutuyor. Piyasalar, 2027 yılında faizlerin ne kadar artabileceğini değerlendirmek için Fed tutanaklarını takip ediyor.",
+"facts": [
+"10-year Treasury yield: %5,096, 6 basis point yükseldi",
+"30-year Treasury bond yield: %5,5, 6 basis point yükseldi",
+"2-year Treasury note yield: %4,893, 3 basis point yükseldi",
+"7-year notes ihale tutarı: $44 milyar",
+"2-year ihale tutarı: $69 milyar",
+"5-year ihale tutarı: $70 milyar",
+"November PCE inflation: %3,8, beklenti %3,7",
+"Core PCE: %3,4, önceki %3,3"
+],
+"impact": "Fed tutanaklarının yeni rate hike beklentilerini desteklemesi durumunda Dollar ve Treasury yields yükselebilir.",
+"from": "CNBC"
 },
 "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1": {
 "title_tr": "Çin Hisse Senedi Piyasaları 2026 Yılında Oldukça Sert Teknoloji Sell-Off'una Uğradı",
@@ -2137,7 +2146,8 @@
 "text": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal Bin Ferhan ile telefon görüşmesi gerçekleştirdi. Görüşmede bölgedeki son gelişmeler ele alındı.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/video-galeri/ekonomi/abd-kubaya-saldirdi-piyasalarda-simdi-ne-olacak-ekonomi-masasi-29-aralik-video-940401": {
 "title_tr": "ABD'nin Küba'ya Yönelik Saldırısı ve Çip Kısıtlamaları Piyasaları Sarstı",
@@ -2405,6 +2415,369 @@
 "title_tr": "Şartlar zorluyor ancak Konya Sanayisi üretmeye devam ediyor",
 "text": "Konya Sanayi Odası Başkanı Mustafa Büyükeğen, Aralık Ayı Meclis Toplantısı'nda 2026 yılına ilişkin değerlendirmelerde bulundu ve sanayicilerin yeni yıla dair beklentilerini paylaştı. Mevcut şartların üretimi zorladığını belirten Büyükeğen, tüm zorluklara rağmen Konya'nın üretim ve ihracat kararlılığını koruduğunu vurguladı.",
 "facts": [],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html": {
+"title_tr": "Sanayi yatırımlarının yeni belirleyicisi temiz ve ucuz elektrik olacak",
+"text": "Sürdürülebilir Ekonomi ve Finans Araştırmaları Derneği (SEFiA) Direktörü Bengisu Özenç, sanayide elektrifikasyonun enerji güvenliği, rekabetçilik ve sanayi politikası açısından hayati önem taşıdığını belirtti. Küresel ve ulusal karbon düzenlemeleri nedeniyle temiz ve rekabetçi maliyetli elektriğe erişim, gelecekteki sanayi yatırımlarının coğrafi dağılımını belirleyen temel eksenlerden biri haline gelecek.",
+"facts": [
+"COP31 elektrik tüketim payı hedefi (2035): yüzde 35",
+"Türkiye elektrik tüketim payı hedefi (2040): yüzde 36",
+"Sanayinin faturalı elektrik tüketimindeki payı: yüzde 40",
+"Sanayide toplam enerji tüketiminde yüksek sıcaklıklı üretim süreçlerinin payı: yüzde 44",
+"Sanayide elektrifikasyon hedefi (2040): yüzde 33",
+"Türkiye'nin ihracatında gömülü emisyonun yurt içinde üretilen oranı: yüzde 70",
+"Gömülü emisyonların kömür ve doğal gaz kaynaklı elektrik üretiminden kaynaklanan oranı: yüzde 18",
+"Çeliğin toplam üretim zincirindeki karbon ayak izinin tesis dışında oluşan oranı: yaklaşık yüzde 78"
+],
+"impact": "Karbonsuzlaşmada geride kalmanın ihracat kaybı, sermaye maliyeti artışı ve atıl varlık riski taşıdığı vurgulandı.",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/kose-yazisi/sekerin-tadi-kacsa-da-yatirima-devam-etti-14-magazayi-17-milyon-liraya-susledi/940437": {
+"title_tr": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!",
+"text": "Ancak vatandaşın tatlıya daha az bütçe ayırması nedeniyle firmanın cirosunda yüzde 15 gerileme yaşandı.",
+"facts": [
+"Yatırım tutarı (2026): 165 milyon lira",
+"Mağaza sayısı: 14",
+"Mağaza yatırım harcaması: 17 milyon lira",
+"Ciro değişimi: yüzde 15 gerileme"
+],
+"impact": "Vatandaşın şekere ve tatlıya daha az bütçe ayırması firmanın cirosunu olumsuz etkiledi.",
+"from": null
+},
+"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
+"title_tr": "Bugün Hisse Senedi Piyasası: Yatırımcılar Küba Saldırılarını Önemsemezken Diğer Endişeler Devam Ediyor",
+"text": "Yatırımcılar Küba saldırılarını göz ardı ederken, yüksek borçlanma maliyetleri ve yapay zeka ticaretinin geleceğine dair belirsizlikler hisse senedi piyasaları üzerinde baskı yaratmaya devam ediyor.",
+"facts": [],
+"impact": "Yüksek borçlanma maliyetleri ve yapay zeka ticaretine ilişkin belirsizlikler hisse senetleri üzerinde baskı oluşturuyor.",
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": {
+"title_tr": "SETA'dan Suriye'nin Geleceği başlıklı konferans",
+"text": "SETA'da düzenlenen konferansta 8 Aralık 2024'te Esed yönetiminin devrilmesiyle Suriye'de başlayan yeni dönemin fırsatları ve sınamaları ele alındı. Konuşmacılar, devlet inşası ve geçiş sürecinin bölgesel güvenlik, ekonomik toparlanma ve uluslararası entegrasyon açısından riskler barındırdığına dikkat çekti.",
+"facts": [
+"Esed yönetiminin devrilme tarihi: 8 Aralık 2024"
+],
+"impact": "Bölgesel gerilimler yeniden inşa yatırımlarını geciktirebiliyor ve ekonomik toparlanmayı olumsuz etkiliyor.",
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi/4174368": {
+"title_tr": "SRC-Kurye Belgesi için süre 1 Temmuz 2027'ye uzatıldı",
+"text": "Karayolu Taşıma Yönetmeliği kapsamında kuryelere getirilen mesleki yeterlilik belgesi zorunluluğu için tanınan süre 1 Temmuz 2027'ye uzatıldı. Bakan Uraloğlu, hizmetlerin aksamaması ve hazırlıkların tamamlanması amacıyla bu ek sürenin tanındığını belirtirken, dijital takip sistemlerinin etkin kullanımına yönelik yönetmelik hazırlıklarının sürdüğünü ifade etti.",
+"facts": [
+"Son tarih: 1 Temmuz 2027"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": {
+"title_tr": "Adalet ve Kültür bakanlıkları arasında hükümlüler için iş birliği",
+"text": "Adalet Bakanlığı ile Kültür ve Turizm Bakanlığı arasında imzalanan protokolle, açık ceza infaz kurumlarındaki iyi halli hükümlülerin müze, ören yeri, kazı başkanlıkları ve laboratuvarlarda çalışabilmesine imkan tanındı. Bu iş birliğiyle hükümlülerin mesleki becerilerini geliştirmeleri ve kültürel mirasın korunmasına destek olmaları hedeflenirken, ilk pilot uygulama Denizli'de başlatılacak.",
+"facts": [
+"Toplam kamu kurumu iş birliği sayısı: 148",
+"Kütüphanelerdeki toplam yayın sayısı: 24 milyon",
+"Geleceğe Miras Projesi 2024 kapsamı: 58 ilde 227 kazı alanı",
+"Geleceğe Miras Projesi 2026 kapsamı: 67 ilde 261 kazı alanı",
+"Geleceğe Miras Projesi toplam istihdam: 10.000+"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-vergi-artisina-mudahale-hazirligi-otv-karari-gundemde-haberi-940464": {
+"title_tr": "Bakanlık düğmeye bastı: Akaryakıtta otomatik vergi artışının yapılmaması planlanıyor",
+"text": "Hazine ve Maliye Bakanlığı, akaryakıt fiyatlarından kaynaklanabilecek ilave enflasyonist baskının önüne geçmek amacıyla otomatik ÖTV artışının yapılmamasını planlıyor. Normal şartlarda son altı aylık Yİ-ÜFE değişimi oranında yapılması gereken artışın uygulanmaması durumunda, benzin ve motorin fiyatlarındaki olası artışların önüne geçilmiş olacak.",
+"facts": [
+"TÜİK tüketici fiyat endeksi sepetinde ulaştırmanın ağırlığı: %17",
+"TÜİK aralık ayı enflasyon açıklaması tarihi: 4 Ocak Pazartesi",
+"Benzin litre fiyatı (29 Aralık İstanbul Avrupa): 77,41 TL",
+"Motorin litre fiyatı (29 Aralık İstanbul Avrupa): 89,29 TL",
+"95 oktan benzin ÖTV tutarı: 16,2777 TL",
+"98 oktan benzin ÖTV tutarı: 16,9937 TL",
+"Motorin ÖTV tutarı: 16,0166 TL"
+],
+"impact": "Otomatik ÖTV artışının uygulanması halinde KDV etkisiyle benzin ve motorinin litre fiyatında yaklaşık 2 TL artış öngörülüyordu.",
+"from": "Bloomberg HT"
+},
+"https://www.dunya.com/ekonomi/enpara-bank-genel-muduru-turkmen-faiz-indirimlerine-yeniden-baslanmasini-bekliyoruz-haberi-852524": {
+"title_tr": "Enpara Bank Genel Müdürü Türkmen: Faiz indirimlerine yeniden başlanmasını bekliyoruz",
+"text": "Enpara Bank Genel Müdürü Cumhur Türkmen, 2026 yılının jeopolitik gerilimler ve artan enerji fiyatları nedeniyle küresel ölçekte zorlu geçtiğini belirtti. Yazara göre/Türkmen'e göre, 2027 yılında enflasyonun gerilemesiyle birlikte merkez bankasının faiz indirimlerine yeniden başlaması ve ekonomik görünümün daha destekleyici olması bekleniyor.",
+"facts": [
+"2027 sonu enflasyon tahmini: %25",
+"2027 sonu politika faizi beklentisi: %31",
+"2026 büyüme beklentisi: %2,5",
+"2027 büyüme beklentisi: %3,5"
+],
+"impact": "Önümüzdeki yıl büyümedeki toparlanma ve faizlerdeki gerileme, bankacılık sektörünün aktif kalitesini ve karlılık görünümünü destekleyecektir.",
+"from": "AA"
+},
+"https://www.cumhuriyet.com.tr/siyaset/asal-arastirma-dan-2026-nin-son-anketi-siyasi-partilerin-bir-yillik-oy-degisimi-ortaya-cikti-akp-ve-mhp-de-dikkat-ceken-gerileme-2568940": {
+"title_tr": "ASAL Araştırma'dan 2026'nın son anketi: Siyasi partilerin bir yıllık oy değişimi ortaya çıktı",
+"text": "ASAL Araştırma'nın Aralık 2026 dönemi milletvekili genel seçimi anketi, siyasi partilerin bir yıllık oy değişimlerini ve son oy oranlarını ortaya koydu. Araştırmada AKP ve MHP'nin oy oranlarında gerileme yaşanırken, bazı partilerde artış ve dalgalanmalar görüldü.",
+"facts": [
+"AKP oy oranı (Aralık 2025): %31,3",
+"AKP oy oranı (Aralık 2026): %30,5",
+"AKP 2026 en yüksek oy oranı (Mart): %34,6",
+"AKP 2026 en düşük oy oranı (Kasım): %29,7",
+"AKP 14 Mayıs 2023 seçimi oy oranı: %35,3",
+"YENİ Parti oy oranı (Ağustos 2026): %21,2",
+"YENİ Parti oy oranı (Kasım 2026): %25,4",
+"YENİ Parti oy oranı (Aralık 2026): %24,3"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521": {
+"title_tr": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
+"text": "ASO Başkanı Ardıç, 2026 yılının küresel rekabet ve korumacılık politikalarıyla şekillendiğini belirterek, 2027'de sanayicilerin üretim kapasitesi, istihdam ve ihracatta kayıp yaşamaması için acil adımlar atılması gerektiğini vurguladı. Ardıç, enflasyonla mücadelenin sürdürülmesi ve uygun finansman koşullarının sağlanmasının önemine dikkat çekti.",
+"facts": [
+"Hedeflenen projeler: ASO Teknoloji Üssü, ASO Serbest Bölge, Sıfır Atık OSB, ASO 4 Mamak OSB"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-tbmm-gundeminde-hakan-fidan-a-kritik-sorular-saray-iktidari-herhangi-bir-rol-ustlendi-mi-2568924": {
+"title_tr": "ABD'nin Küba'ya saldırısı TBMM gündeminde... Hakan Fidan'a kritik sorular: 'Saray iktidarı herhangi bir rol üstlendi mi?'",
+"text": "Emep milletvekilleri İskender Bayhan ve Sevda Karaca, ABD'nin Küba'ya yönelik silahlı saldırılarını ve ablukasını TBMM gündemine taşıyarak Dışişleri Bakanı Hakan Fidan'ın yanıtlaması istemiyle soru önergesi verdi. Önergede, Türkiye'nin ABD'ye olan bağımlılığı ve doğal kaynaklar konusundaki olası taahhütleri sorgulandı.",
+"facts": [
+"Hedeflenen stratejik kaynaklar: Küba'nın kobalt ve nikel kaynakları",
+"Türkiye'deki stratejik kaynaklar: Eskişehir-Beylikova'daki nadir toprak elementleri"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-43430624": {
+"title_tr": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti",
+"text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığına seçilen Muhterem İnce'yi ziyaret ederek yeni görevinde başarılar diledi. Görüşmede kültürel mirasın korunması ve kurumlar arası dayanışmanın önemi vurgulandı.",
+"facts": [],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-icin-20-bin-puan-hedefi-dr-nuri-sevgenden-2027-borsa-faiz-ve-kur-tahmini-haberi-940452": {
+"title_tr": "Borsa İstanbul için 20 bin puan hedefi! Dr. Nuri Sevgen'den 2027 borsa, faiz ve kur tahmini",
+"text": "Anadolu Yatırım Genel Müdürü Dr. Nuri Sevgen, 2026 yılının finansal piyasalar açısından zor geçtiğini belirterek 2027 yılına yönelik beklentilerini paylaştı. Sevgen, rasyonel göstergelerin Borsa İstanbul için 20 bin puan seviyesine işaret ettiğini vurguladı.",
+"facts": [
+"Borsa İstanbul hedefi: 20 bin puan"
+],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yili-86-milyon-yolcuyla-tamamlayacak-968247.html": {
+"title_tr": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
+"text": "İstanbul Havalimanı, 2026 yılında bölgesel ve jeopolitik zorluklara rağmen 86 milyon yolcu ve 2 milyon tonun üzerinde kargo hacmiyle yılı tamamlıyor. İGA CEO'su Selahattin Bilgen, savaş durumunun etkilerinin 2027'nin ilk çeyreğinde de sürebileceğini ancak iyimser senaryoda 90 milyon yolcu hedeflendiğini belirtti.",
+"facts": [
+"Yolcu sayısı (2026): 86 milyon",
+"Kargo hacmi (2026): 2 milyon tonun üzerinde",
+"Hizmet veren hava yolu şirketi (tarifeli): 121",
+"Toplam hava yolu şirketi (kargo ve charter dahil): 200'den fazla",
+"Planlanan yolcu sayısı (2027 planlaması): 87,3 milyon",
+"İyimser yolcu hedefi (2027): 90 milyon",
+"Orta Doğu'daki savaş kaynaklı yolcu kaybı: 5 milyon"
+],
+"impact": "Orta Doğu'daki savaş ve jeopolitik gerilimler nedeniyle yaşanan uçuş iptalleri ve hava sahası kapanmaları 5 milyon yolcu kaybına yol açarken, kış tarifesinde planlanan uçuş sayılarında düşüşler görülmüştür.",
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/kktcde-yeni-kabine-ctp-genel-baskani-incirli-tarafindan-cumhurbaskani-erhurmana-sunuldu-/4174396": {
+"title_tr": "KKTC'de yeni kabine CTP Genel Başkanı İncirli tarafından Cumhurbaşkanı Erhürman'a sunuldu",
+"text": "KKTC'de CTP ile TDP arasında kurulan koalisyon hükümetinin kabinesi CTP Genel Başkanı Sıla Usar İncirli tarafından Cumhurbaşkanı Tufan Erhürman'a sunuldu. Yeni hükümet programının 4 Ocak Pazartesi günü Meclis'te okunması ve 9 Ocak Cumartesi günü güven oylamasına gidilmesi bekleniyor.",
+"facts": [
+"Hükümet programı okunma tarihi: 4 Ocak Pazartesi",
+"Hükümet programı görüşme tarihi: 7 Ocak Perşembe",
+"Güven oylaması tarihi: 9 Ocak Cumartesi",
+"Meclis Başkanlığı seçim tarihi: 11 Ocak",
+"Başbakan: Sıla Usar İncirli",
+"Başbakan Yardımcısı, Çalışma ve Sosyal Güvenlik Bakanı: Zeki Çeler",
+"Maliye ve Ekonomi Bakanı: Teberrüken Uluçay",
+"Dışişleri Bakanı: Erkut Şahali"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.bloomberght.com/sarj-istasyonlarinda-elektrik-tuketimi-yuzde-80-artti-3799130": {
+"title_tr": "Şarj istasyonlarında elektrik tüketimi sıçradı",
+"text": "Türkiye'de elektrikli araç kullanımının yaygınlaşmasıyla birlikte şarj istasyonlarındaki elektrik tüketimi kasım ayında belirgin bir artış gösterdi. EPDK Başkanı Mustafa Yılmaz, 2027 yılının ilk haftasında toplam elektrikli araç sayısının 540 bini, şarj noktası sayısının ise 52 bini aşmasının beklendiğini bildirdi.",
+"facts": [
+"Şarj istasyonları elektrik tüketimi artışı (Kasım, yıllık): %79,6",
+"Şarj istasyonları elektrik tüketimi (Kasım): 90 bin 318 megavatsaat",
+"Elektrikli araç sayısı artışı (Kasım, yıllık): %48",
+"Toplam elektrikli araç sayısı (Kasım): 520 bin 918",
+"Toplam şarj noktası (soket) sayısı artışı (Kasım, yıllık): %35",
+"Toplam şarj noktası (soket) sayısı (Kasım): 50 bin 694",
+"AC soket sayısı (Kasım): 28 bin 506",
+"DC soket sayısı (Kasım): 22 bin 188"
+],
+"impact": "Elektrikli araç kullanımındaki ve şarj altyapısındaki hızlı büyüme, şarj istasyonlarında tüketilen elektriğin artmasını sağlarken yenilenebilir enerji entegrasyonunu da hızlandırmıştır.",
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/sehirler/mpiosb-baskani-salih-esen-sanayici-2027de-uretimini-korumaya-odaklanacak-haberi-940460": {
+"title_tr": "MPİOSB Başkanı Salih Esen: Sanayici 2027’de üretimini korumaya odaklanacak",
+"text": "MPİOSB Başkanı Salih Esen, yüksek finansman maliyetleri ve küresel rekabet baskısı nedeniyle 2027 yılında sanayicinin önceliğinin üretim ve istihdamı korumak olacağını belirtti. Plastik sektöründe hammadde bağımlılığının yüzde 90'ı aştığını vurgulayan Esen, yerli petrokimya yatırımlarının artırılması çağrısında bulundu.",
+"facts": [
+"Plastik sektöründe hammadde bağımlılığı: yüzde 90'ı aştı"
+],
+"impact": "",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/devlet-bahceli-den-kibris-mesaji-cozum-iki-devletli-yapida-2568918": {
+"title_tr": "Devlet Bahçeli'den Kıbrıs mesajı: Çözüm iki devletli yapıda",
+"text": "MHP Genel Başkanı Devlet Bahçeli, Kıbrıs meselesinde iki devletli yapının en gerçekçi çözüm olduğunu vurguladı. Açıklamalarında ayrıca bölgesel güvenlik, Suriye'deki gelişmeler ve Doğu Akdeniz'deki jeopolitik risklere dikkat çekti.",
+"facts": [
+"BM Bağımsız Uluslararası Soruşturma Komisyonu rapor tarihi: 16 Eylül 2025",
+"Ateşkes yürürlük tarihi: 10 Ekim 2025",
+"İsrail başbakanlığında değişiklik tarihi: 10 Aralık 2026",
+"Suriye Ateşkes ve Tam Entegrasyon Anlaşması tarihi: 18 Ocak 2026"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main": {
+"title_tr": "Nasdaq Futures, Asya ve Avrupa'yı Takip Ederek Yükseldi",
+"text": "Nasdaq futures, önceki seansı ABD'nin Küba'ya düzenlediği saldırının ardından düşüşle kapatmasının ardından, Asya ve Avrupa piyasalarını takip ederek yükseliş kaydetti.",
+"facts": [],
+"impact": "Nasdaq futures Asya ve Avrupa piyasalarını takip ederek yükseldi.",
+"from": null
+},
+"https://www.dunya.com/ekonomi/milli-piyangonun-1-milyar-tllik-buyuk-ikramiyesiyle-neler-satin-alinabilir-200-konut-5-ada-165-kilogram-altin-haberi-852530": {
+"title_tr": "Milli Piyango'nun 1 milyar TL'lik büyük ikramiyesiyle neler satın alınabilir? 200 konut, 5 ada, 165 kilogram altın...",
+"text": "Milli Piyango yılbaşı çekilişinin 1 milyar TL'lik büyük ikramiyesi konut, otomobil ve gayrimenkul gibi alanlarda geniş bir satın alma gücü sunuyor. Yapılan hesaplamalara göre bu tutarla farklı alternatifler tercih edilebiliyor.",
+"facts": [
+"Büyük ikramiye tutarı: 1 milyar TL",
+"Konut karşılığı: 200 daire",
+"İstanbul Boğazı yalı dairesi karşılığı: 8 yalı dairesi",
+"Karayipler özel ada karşılığı: 5 özel ada"
+],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
+"title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Sıfır Atık Projesi ve Depozito Yönetim Sistemi gibi çevre ve geri dönüşüm çalışmalarının 2026 yılındaki sonuçlarını paylaştı. Bu projeler ülke ekonomisine milyarlarca liralık katkı sağlarken, tek kullanımlık plastiklere yönelik yeni kısıtlama takvimi de netleşti.",
+"facts": [
+"Toplam geri kazanılan atık: 90 milyon ton",
+"Ekonomiye katkı (Sıfır Atık): 365 milyar lira",
+"Geri kazanım oranı: 2017'de yüzde 13, 2023'te yüzde 34,92, 2024'te yüzde 36,08, 2025'te yüzde 37,53",
+"Hedeflenen geri kazanım oranı: 2035'te yüzde 60, 2053'te yüzde 70",
+"Depozito Yönetim Sistemi teşvik bedeli: Ambalaj başına 1 lira",
+"Depozito Yönetim Sistemi hedefi: Yılda 25 milyar ambalaj, ekonomiye 30 milyar lira katkı",
+"Tek Kullanımlık Plastiklere İlişkin Yönetmelik yayım tarihi: 5 Aralık",
+"Atık yönetim maliyeti tasarrufu: 88,1 milyon avro"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Nijerya'daki Havalimanı Yakınlarında Düşen Uçakta Ukraynalı Pilot Yaşamını Yitirdi",
+"text": "Nijerya'nın güneydoğusunda XEJet havayolu şirketine ait bir ticari uçak inişe geçtiği sırada düştü. Kazada aralarında Ukraynalı pilotun da bulunduğu 4 kişi hayatını kaybederken, co-pilot kazadan sağ kurtuldu.",
+"facts": [
+"İşletmeci havayolu: XEJet",
+"Uçak tipi: Embraer ERJ-145",
+"Güzergah: Abuja - Owerri",
+"Ölü sayısı: 4",
+"Yaralı/Kurtulan sayısı: 1 (co-pilot)"
+],
+"impact": "",
+"from": "BBC"
+},
+"https://www.ekonomim.com/sehirler/eib-2027de-20-milyar-dolar-ihracati-hedefliyor-haberi-940457": {
+"title_tr": "EİB 2027'de 20 Milyar Dolar İhracatı Hedefliyor",
+"text": "Ege İhracatçı Birlikleri 2026 yılını artışla kapatırken, yeni dönemde yüksek maliyetler ve kur baskısına rağmen büyüme hedefliyor. Birlik başkanı, 2027 yılı için 20 milyar dolar ihracat sınırının aşılmasının planlandığını açıkladı.",
+"facts": [
+"2026 yılı ihracat artışı: Yüzde 6",
+"2026 yılı toplam ihracatı: 19,5 milyar doların üzerinde",
+"2027 yılı ihracat hedefi: 20 milyar dolar"
+],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/bakan-kurum-cop31de-dunyaya-ilham-veren-sifir-atik-ile-yeni-bir-asamaya-gectik-968259.html": {
+"title_tr": "Bakan Kurum: COP31'de Dünyaya İlham Veren Sıfır Atık ile Yeni Bir Aşamaya Geçtik",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Sıfır Atık Projesi'nin uluslararası alanda gördüğü ilgiyi ve 2026 yılındaki çevresel ve ekonomik kazanımlarını açıkladı. Yürütülen projelerle geri kazanım oranları artarken, plastik kirliliğiyle mücadelede yeni yasal kısıtlamalar devreye sokuldu.",
+"facts": [
+"Sıfır Atık Projesi başlangıç yılı: 2017",
+"Toplam geri kazanılan atık: 90 milyon ton",
+"Ekonomiye sağlanan katkı: 365 milyar lira",
+"Geri kazanım oranı: 2017'de yüzde 13, 2023'te yüzde 34,92, 2024'te yüzde 36,08, 2025'te yüzde 37,53",
+"Geri kazanım oranı hedefi: 2035'te yüzde 60, 2053'te yüzde 70",
+"Depozito Yönetim Sistemi toplanan ambalaj: 1,1 milyar",
+"Depozito Yönetim Sistemi teşvik bedeli: Ambalaj başına 1 lira",
+"Depozito Yönetim Sistemi yıllık hedef: 25 milyar ambalaj, 30 milyar lira katkı"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": {
+"title_tr": "e-Ruhsat Uygulaması Konut Üretiminde Hızı Artıracak ve Bürokratik Yükü Azaltacak",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hayata geçirilecek e-Ruhsat uygulamasıyla yapı ve iskan belgelerinin imza ve onay süreçlerinin bir güne düşürülmesi hedefleniyor. Sektör temsilcileri bu dijitalleşme adımının bürokrasiyi azaltarak konut arzını destekleyeceğini ve finansman yükünü hafifleteceğini belirtiyor.",
+"facts": [
+"Uygulama tarihi: 1 Temmuz 2027",
+"İmza ve onay süresi hedefi: 1 güne kadar düşüş",
+"Mevcut imza tamamlama süresi: 7-10 gün"
+],
+"impact": "İnşaat sektöründe bürokratik süreçleri hızlandırarak maliyetleri azaltması ve konut arzını desteklemesi bekleniyor.",
+"from": "AA"
+},
+"https://www.cumhuriyet.com.tr/siyaset/disisleri-nin-kuba-aciklamasi-zayif-bulundu-buyuk-agabeye-seslerini-yukseltemiyorlar-2568907": {
+"title_tr": "Dışişleri Bakanlığı'nın Küba Açıklaması Muhalefet Tarafından Zayıf Bulundu",
+"text": "Dışişleri Bakanlığı'nın ABD'nin Küba'ya yönelik saldırısına ilişkin gecikmeli ve kınama içermeyen açıklaması muhalefet partilerinden tepki topladı. Siyasiler, açıklamada ABD'nin adının anılmamasını ve uluslararası hukukun ihlaline sessiz kalınmasını eleştirdi.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/casusluk-davasinda-tahliye-edilen-merdan-yanardag-dan-dikkat-ceken-aciklama-imamoglu-na-gore-19-mart-operasyonlarinda-kilicdaroglu-nun-onayi-var-2568902": {
+"title_tr": "Tahliye Edilen Merdan Yanardağ'dan Çarpıcı Açıklamalar",
+"text": "Casusluk davasından tahliye edilen gazeteci Merdan Yanardağ, İBB Başkanı Ekrem İmamoğlu ile cezaevinde yaptığı görüşmenin detaylarını paylaştı. Yanardağ, İmamoğlu'nun 19 Mart operasyonlarında Kemal Kılıçdaroğlu'nun onayı olduğuna inandığını ve bu konuyu 'Nezarethane Notları' adıyla kaleme alacağını belirtti.",
+"facts": [
+"Tutukluluk süresi: 422 gün"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.ekonomim.com/sehirler/denibden-ihracatcilara-dijital-urun-pasaportu-egitimi-haberi-940465": {
+"title_tr": "DENİB'den İhracatçılara Dijital Ürün Pasaportu Eğitimi",
+"text": "Denizli İhracatçılar Birliği (DENİB), ihracatçı firmaları Avrupa Birliği'nin yeşil dönüşüm ve dijitalleşme düzenlemeleri hakkında bilgilendirmek amacıyla eğitim programı düzenledi.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/suriyenin-kuzeybatisindaki-kamplarda-kis-evlerine-donemeyen-ailelerin-yasam-mucadelesini-agirlastiriyor/4174313": {
+"title_tr": "Suriye'nin kuzeybatısındaki kamplarda kış, evlerine dönemeyen ailelerin yaşam mücadelesini ağırlaştırıyor",
+"text": "Suriye'deki rejim değişikliğinin ardından köyleri tamamen yıkılan ve evlerine dönemeyen aileler kamplarda zorlu kış şartlarıyla mücadele ediyor. Ağır ekonomik koşullar ve yetersiz altyapı, yerinden edilen kişilerin günlük hayatını sürdürmesini güçleştiriyor.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142": {
+"title_tr": "TUSAŞ'tan Bangladeş'e ATAK ihracatı",
+"text": "TUSAŞ, Bangladeş ile altı adet T129 ATAK Taktik Keşif ve Taarruz Helikopteri'nin satışını içeren nihai sözleşmeyi imzaladı. Bu anlaşmayla birlikte ATAK helikopterlerinin ihraç edildiği ülke sayısı üçe yükseldi.",
+"facts": [
+"Şirket: TUSAŞ",
+"Ürün: T129 ATAK Taktik Keşif ve Taarruz Helikopteri",
+"Alıcı Ülke: Bangladeş",
+"Miktar: 6 adet"
+],
+"impact": "Anlaşma, Türkiye'nin savunma sanayindeki küresel konumuna ve yüksek katma değerli ihracatına katkı sağlıyor.",
+"from": "Bloomberg HT"
+},
+"https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-isci-alimi-sonuclari-2026-8-bin-939-isci-alimi-sonuclari-ne-zaman-aciklanacak-1757785": {
+"title_tr": "Sağlık Bakanlığı işçi alımı sonuçları 2026. 8 bin 939 işçi alımı sonuçları ne zaman açıklanacak?",
+"text": "Sağlık Bakanlığı'nın taşra teşkilatı için başvuru süreci 28 Aralık'ta sona eren 8 bin 939 sürekli işçi alımına ilişkin kura çekimi bekleniyor. Noter huzurunda yapılacak kura çekiminin şubat ayında gerçekleştirilmesi öngörülüyor.",
+"facts": [
+"Kurum: Sağlık Bakanlığı",
+"Klinik Destek Elemanı (Hastane): 856",
+"Silahsız Güvenlik Görevlisi: 874",
+"Başvuru Bitiş Tarihi: 28 Aralık",
+"Kura Çekimi Öngörülen Tarih: Şubat ayı"
+],
+"impact": "",
+"from": "NTV"
+},
+"https://www.ekonomim.com/sehirler/btsoda-sektorlerin-sozu-projeye-kararlari-butceye-donusecek-haberi-940449": {
+"title_tr": "BTSO'da sektörlerin sözü projeye, kararları bütçeye dönüşecek",
+"text": "Bursa Ticaret ve Sanayi Odası (BTSO), 70 meslek komitesinin çalışmalarını bütçeyle destekleyerek sektör taleplerini projeye dönüştürecek yeni bir çalışma modeli oluşturuyor. Başkan Özer Matlı, ticaret, üretim ve ihracatı hızlandıracak sonuçlar elde etmeyi amaçladıklarını belirtti.",
+"facts": [
+"Kurum: BTSO",
+"Meslek Komitesi Sayısı: 70"
+],
 "impact": "",
 "from": null
 }
