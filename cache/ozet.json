@@ -2513,15 +2513,17 @@
 "from": "Bloomberg HT"
 },
 "https://www.dunya.com/ekonomi/enpara-bank-genel-muduru-turkmen-faiz-indirimlerine-yeniden-baslanmasini-bekliyoruz-haberi-852524": {
-"title_tr": "Enpara Bank Genel Müdürü Türkmen: Faiz indirimlerine yeniden başlanmasını bekliyoruz",
-"text": "Enpara Bank Genel Müdürü Cumhur Türkmen, 2026 yılının jeopolitik gerilimler ve artan enerji fiyatları nedeniyle küresel ölçekte zorlu geçtiğini belirtti. Yazara göre/Türkmen'e göre, 2027 yılında enflasyonun gerilemesiyle birlikte merkez bankasının faiz indirimlerine yeniden başlaması ve ekonomik görünümün daha destekleyici olması bekleniyor.",
+"title_tr": "Enpara Bank Genel Müdürü Türkmen: Faiz indirimlerine yeniden baslanmasini beklentiyiz",
+"text": "Enpara Bank Genel Müdürü Cumhur Türkmen, 2026 yilinin küresel açidan zorlu geçtigini ve 2027'de enflasyonun gerilemesiyle faiz indirimlerine yeniden baslanabilecegini belirtti. Banka, 2027 sonu için politika faizi beklentisini yüzde 31, büyüme beklentisini yüzde 3,5 ve enflasyon beklentisini yüzde 25 olarak açikladi.",
 "facts": [
-"2027 sonu enflasyon tahmini: %25",
-"2027 sonu politika faizi beklentisi: %31",
-"2026 büyüme beklentisi: %2,5",
-"2027 büyüme beklentisi: %3,5"
+"Enflasyon beklentisi (2027): %25",
+"Politika faizi beklentisi (2027 sonu): %31",
+"Büyüme beklentisi (2026): %2,5",
+"Büyüme beklentisi (2027): %3,5"
 ],
-"impact": "Önümüzdeki yıl büyümedeki toparlanma ve faizlerdeki gerileme, bankacılık sektörünün aktif kalitesini ve karlılık görünümünü destekleyecektir.",
+"impact": "Enflasyonun gerilemesi ve sermaye akimlarinda toparlanma görülmesi halinde para politikasinda kademeli ayarlama ve faiz indirimlerine yeniden baslanmasi bekleniyor.",
+"importance": 5,
+"scale": 2,
 "from": "AA"
 },
 "https://www.cumhuriyet.com.tr/siyaset/asal-arastirma-dan-2026-nin-son-anketi-siyasi-partilerin-bir-yillik-oy-degisimi-ortaya-cikti-akp-ve-mhp-de-dikkat-ceken-gerileme-2568940": {
@@ -2543,12 +2545,12 @@
 "from": "Cumhuriyet"
 },
 "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521": {
-"title_tr": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
-"text": "ASO Başkanı Ardıç, 2026 yılının küresel rekabet ve korumacılık politikalarıyla şekillendiğini belirterek, 2027'de sanayicilerin üretim kapasitesi, istihdam ve ihracatta kayıp yaşamaması için acil adımlar atılması gerektiğini vurguladı. Ardıç, enflasyonla mücadelenin sürdürülmesi ve uygun finansman koşullarının sağlanmasının önemine dikkat çekti.",
-"facts": [
-"Hedeflenen projeler: ASO Teknoloji Üssü, ASO Serbest Bölge, Sıfır Atık OSB, ASO 4 Mamak OSB"
-],
+"title_tr": "ASO Baskani Ardic: 2027 sanayicilerimiz için çok kritik bir yil olacak",
+"text": "Ankara Sanayi Odasi Baskani Seyit Ardic, 2026 yilindaki küresel rekabet ve maliyet baskilarinin ardindan 2027'nin sanayiciler için çok kritik oldugunu vurguladi. Ardic, enflasyonun düsürülmesi ve uygun vadeli finansmana erisim saglanmasi gerektigini belirtti.",
+"facts": [],
 "impact": "",
+"importance": 4,
+"scale": 2,
 "from": "Bloomberg HT"
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-tbmm-gundeminde-hakan-fidan-a-kritik-sorular-saray-iktidari-herhangi-bir-rol-ustlendi-mi-2568924": {
@@ -2667,7 +2669,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2837,7 +2839,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -3202,7 +3204,7 @@
 "importance": 9,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
@@ -3222,7 +3224,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
 "title_tr": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış",
@@ -3237,7 +3239,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3628,20 +3630,21 @@
 "from": null
 },
 "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171": {
-"title_tr": "Piyasa Özeti: 29 Aralik 2026 Borsa, Döviz, Altın ve Kripto Piyasalarındaki Son Durum",
-"text": "BIST 100 endeksi günü yükselişle tamamlarken, döviz kurlarinda sınırlı artis görüldü. Altin ve brent petrol fiyatlarinda gerileme yaşanırken kripto para piyasalarinda dusus izlendi.",
+"title_tr": "Piyasa özeti: 29 Aralik 2026 Borsa, Döviz, Altin ve Kripto piyasalarindaki son durum",
+"text": "BIST 100 endeksi günü yüzde 3,92 yükselisle tamamlarken, döviz kurlarinda sinirli artislar görüldü. Ons altinda düsüş kaydedilirken Brent petrol ve kripto para fiyatlari açiklandi.",
 "facts": [
-"BIST 100: 11.475,92 puandan kapandi (%3,92 artis)",
+"BIST 100 kapanis: 11.475,92 puan",
+"BIST 100 günlük degisim: %3,92",
 "BIST 100 en yüksek: 11.475,92",
-"BIST 100 en düşük: 11.070,16",
-"Dolar/TL: 51.68 TL (%0,05 artis)",
-"Euro/TL: 55.21 TL (%0,08 artis)",
-"Ons altin: 3,561 dolar (%-0,91 degisim)",
-"Gram altin: 5.940,94 TL (%-0,45 dusus)",
-"Çeyrek altin alis: 9.504,34 TL"
+"BIST 100 en düsük: 11.070,16",
+"Dolar/TL: 51,68 (%0,05 artis)",
+"Euro/TL: 55,21 (%0,08 artis)",
+"Ons altin: 3.561 dolar (%-0,91)",
+"Gram altin: 5.940,94 TL (%-0,45)"
 ],
-"impact": "Borsa İstanbul'da teknoloji, turizm ve insaat sektorleri yükselirken ulastirma, spor ve sigorta sektorleri dusus yasadi.",
-"importance": 5,
+"impact": "Borsa günü yükselisle tamamlarken teknoloji, turizm ve insaat sektörleri yükseldi, ulastirma, spor ve sigorta hisseleri düstü.",
+"importance": 6,
+"scale": 2,
 "from": "Bloomberg HT"
 },
 "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": {
@@ -3831,7 +3834,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
 "title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
@@ -3915,7 +3918,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
 "title_tr": "Görüş: Kredi Kartı Faizlerine Üst Sınır Getirilmeli mi?",
@@ -4028,7 +4031,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
 "title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
@@ -4302,7 +4305,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.hurriyet.com.tr/gundem/bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-3uncu-kurucusu-olmustur-43431205": {
 "title_tr": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının 3’üncü kurucusu olmuştur",
@@ -4343,7 +4346,7 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554": {
 "title_tr": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu",
@@ -4353,6 +4356,17 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
+},
+"https://www.bloomberght.com/amb-nin-bulten-saglayicisi-cleverreach-e-siber-saldiri-3799185": {
+"title_tr": "AMB'nin bülten saglayicisi CleverReach'e siber saldiri",
+"text": "Almanya merkezli e-posta pazarlama platformu CleverReach, sifre özetleri ve iletisim bilgileri gibi bazi verilerin etkilendigi bir siber salgiya ugradi. Saldirinin Avrupa Merkez Bankasi bülten dagitimini da etkiledigi belirtilirken, abonelerin kisisel verilerinin ele geçirildigine dair dogrulanmis bir kanit bulunmuyor.",
+"facts": [
+"Tarih: 22 Aralik 2026 Sali gecesi"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }
