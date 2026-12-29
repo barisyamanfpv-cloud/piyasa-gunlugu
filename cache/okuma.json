@@ -1,11 +1,7 @@
 {
-"www.aa.com.tr": {
+"www.bloomberght.com": {
 "hata": null,
 "ok": 1
-},
-"www.bbc.co.uk": {
-"hata": null,
-"ok": 2
 },
 "www.cnbc.com": {
 "hata": null,
@@ -15,7 +11,7 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.ntv.com.tr": {
+"www.hurriyet.com.tr": {
 "hata": null,
 "ok": 1
 }

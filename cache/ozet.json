@@ -1637,7 +1637,7 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main": {
 "title_tr": "Trump, Kamu Hizmeti İflası Sürerken Porto Riko Yönetim Kurulu Üyelerini Atayacak",
@@ -1658,7 +1658,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": {
 "title_tr": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
@@ -1692,7 +1692,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main": {
 "title_tr": "Yatırımcılar ABD'nin Küba'ya Yönelik Saldırısını Değerlendirirken Asya Para Birimleri Konsolide Oluyor",
@@ -1771,7 +1771,8 @@
 "Ürün: PET cips"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Hasina'nın engellenen eve dönüşü Hindistan'ın Bangladeş kumarını test ediyor",
@@ -1786,5 +1787,51 @@
 ],
 "impact": "Olay, Hindistan ile Bangladeş arasındaki ilişkileri ve güvenlik dinamiklerini risk altında bırakıyor.",
 "from": "BBC"
+},
+"https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html": {
+"title_tr": "ABD'nin Sert Çip Kısıtlamaları Washington ile Pekin Arasındaki Ticaret Ateşkesini Test Ediyor",
+"text": "ABD'nin Çin'e yönelik çip ihracat kısıtlamalarını genişleten yasa tasarısının Ocak ayında yürürlüğe girecek olması iki ülke arasındaki gerilimi artırıyor. Yasanın tam olarak nasıl uygulanacağı belirsizliğini korurken, Çin misilleme yapma tehdidinde bulunuyor ve bu durum küresel teknoloji sektörü ile tedarik zincirleri açısından riskler barındırıyor.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak",
+"Etkilenen şirket: Nvidia (Blackwell çiplerinin satışı yasaklandı), ChangXin Memory Technologies (CXMT - Pentagon'un listesinden çıkarıldı)",
+"İlgili kurumlar ve kişiler: ABD Ticaret ve Dışişleri Bakanlıkları, Andrew Nien-dzu Yang, Wendy Cutler, Homin Lee, Ed Mills (Raymond James analisti)",
+"Belirtilen riskler: Nadir toprak elementleri ve kritik minerallere erişimin kısıtlanması, optik ekipman tedarik sorunları, tarım ürünleri ve ABD şirketlerinin regülasyon onaylarında gecikmeler"
+],
+"impact": "ABD ile Çin arasındaki ticaret gerilimlerinin tırmanması ve olası misillemeler teknoloji sektörü ile küresel piyasalarda belirsizlik yaratmaktadır.",
+"from": "CNBC"
+},
+"https://www.ekonomim.com/finans/haberler/altin/altin-gune-nasil-basladi-iste-29-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940347": {
+"title_tr": "Altın Güne Nasıl Başladı? İşte 29 Aralık 2026 Çeyrek, Gram ve Yarım Altın Satış Fiyatları",
+"text": "Altın fiyatlarında yaşanan hareketlilik sürerken ons altın ve gram altın günlük bazda düşüş kaydetti. Yıl başından bu yana olan performansta ons altın gerilerken gram altın sınırlı bir artış gösterdi.",
+"facts": [
+"Ons altın fiyatı: 3.605,00 dolar (saat 10:00 itibarıyla), günlük değişim %-0.95",
+"Gram altın alış: 5.993,06 TL, satış: 5.993,83 TL, günlük değişim %-0.70",
+"Çeyrek altın alış: 9.588,90 TL, satış: 9.799,91 TL",
+"Cumhuriyet altını fiyatı: 39.079,76 TL",
+"Gram altın aylık performans: 78,05 TL artış, %1,32 değer kazancı",
+"Gram altın yılbaşı başlangıç değeri: 5.985,85 TL, artış 8,0 lira, %0,13 değer kazancı",
+"Gram altın son bir yıllık performans: 6.249,60 TL'den 5.993,83 TL'ye düşüş, %-4,09 değer kaybı",
+"Ons altın aylık performans: -2,59 Dolar, %-0,07 değer kaybı"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.hurriyet.com.tr/gundem/ozel-milletin-oylari-her-seyi-duzene-koyar-43430140": {
+"title_tr": "Özel: Milletin Oyları Her Şeyi Düzene Koyar",
+"text": "YENİ Parti Genel Başkanı Özgür Özel, iktidarın demokratik süreçlere ve sandığa müdahale ettiğini belirterek halkın ilk seçimlerde duruma müdahale edeceğini ifade etti. Ayrıca fon soruşturmasındaki tahliyelere ve ABD'nin Küba'ya yönelik politikalarına tepki gösterdi.",
+"facts": [],
+"impact": "",
+"from": "Hürriyet"
+},
+"https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main": {
+"title_tr": "Gelişmekte Olan Piyasa Hisse Senetleri, Kazanç Büyümesi ve Cazip Değerlemeler Sayesinde Yükselişe Hazır",
+"text": "William Blair'e göre, gelişmekte olan piyasa hisse senetleri, ABD hisselerine kıyasla cazip değerlemeler, kazanç büyümesi ve küresel sermayenin sürdürülebilir yeniden tahsis potansiyeli sayesinde 2027 yılına girerken fayda sağlayabilir.",
+"facts": [
+"Hedef dönem: 2027",
+"İlgili kurum: William Blair",
+"Destekleyici faktörler: Cazip değerlemeler, kazanç büyümesi, küresel sermayenin sürdürülebilir yeniden tahsisi"
+],
+"impact": "Gelişmekte olan piyasa hisse senetlerinin kazanç büyümesi ve cazip değerlemelerle desteklenmesi beklenmektedir.",
+"from": null
 }
 }
