@@ -4493,7 +4493,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560": {
 "title_tr": "SPK'dan altı yatırım fonu için tasfiye kararı",
@@ -4506,7 +4506,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559": {
 "title_tr": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
@@ -4520,7 +4520,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558": {
 "title_tr": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
@@ -4533,7 +4533,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595": {
 "title_tr": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
@@ -4548,6 +4548,20 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
+},
+"https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190": {
+"title_tr": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
+"text": "Sermaye Piyasası Kurulu, doğrudan ve dolaylı pay sahipliği bilgilerinin açıklanmasında esas alınan yüzde 10'luk eşiği yüzde 3'e düşürdü. Ayrıca serbest fonların portföy yoğunlaşma sınırlamalarındaki muafiyet BIST 100 hisselerini kapsayacak şekilde genişletildi.",
+"facts": [
+"Eski eşik: %10",
+"Yeni eşik: %3",
+"Yürürlük tarihi: 25 Ocak 2027",
+"Muafiyet kapsamı: BIST 100 hisseleri"
+],
+"impact": "Borsada işlem gören şirketlerin pay sahipliği şeffaflığı artacak ve serbest fonlar için BIST 100 hisselerinde portföy esnekliği sağlanacak.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }
