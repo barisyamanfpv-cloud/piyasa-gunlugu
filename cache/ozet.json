@@ -2444,14 +2444,24 @@
 "Ciro değişimi: yüzde 15 gerileme"
 ],
 "impact": "Vatandaşın şekere ve tatlıya daha az bütçe ayırması firmanın cirosunu olumsuz etkiledi.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
-"title_tr": "Bugün Hisse Senedi Piyasası: Yatırımcılar Küba Saldırılarını Önemsemezken Diğer Endişeler Devam Ediyor",
-"text": "Yatırımcılar Küba saldırılarını göz ardı ederken, yüksek borçlanma maliyetleri ve yapay zeka ticaretinin geleceğine dair belirsizlikler hisse senedi piyasaları üzerinde baskı yaratmaya devam ediyor.",
-"facts": [],
-"impact": "Yüksek borçlanma maliyetleri ve yapay zeka ticaretine ilişkin belirsizlikler hisse senetleri üzerinde baskı oluşturuyor.",
-"from": null
+"title_tr": "Borsa Gündemi: Yatırımcıların Küba Saldırılarını Önemsememesiyle Treasury Yields Yükseldi",
+"text": "Yatırımcıların yedi yıllık tahvil ihalesi ve Federal Reserve tutanaklarını beklediği süreçte Treasury yields artış gösterdi. Son dönemde açıklanan yüksek enflasyon verileri ve merkez bankasının ek faiz artışı sinyalleri piyasaların odağında kalmaya devam ediyor.",
+"facts": [
+"10-year Treasury yield: %5,096, 6 basis point yükseldi",
+"30-year Treasury bond yield: %5,5, 6 basis point yükseldi",
+"2-year Treasury note yield: %4,893, 3 basis point yükseldi",
+"7-year notes ihale büyüklüğü: $44 billion",
+"Pazartesi 2-year ihale büyüklüğü: $69 billion",
+"Pazartesi 5-year ihale büyüklüğü: $70 billion",
+"November PCE inflation: %3,8, beklenti %3,7",
+"Core PCE: %3,4, önceki %3,3"
+],
+"impact": "Treasury yields yükseldi ve tahvil ihalelerinde düşük talep sinyalleri görüldü.",
+"from": "CNBC"
 },
 "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": {
 "title_tr": "SETA'dan Suriye'nin Geleceği başlıklı konferans",
@@ -2616,7 +2626,8 @@
 "Plastik sektöründe hammadde bağımlılığı: yüzde 90'ı aştı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cumhuriyet.com.tr/siyaset/devlet-bahceli-den-kibris-mesaji-cozum-iki-devletli-yapida-2568918": {
 "title_tr": "Devlet Bahçeli'den Kıbrıs mesajı: Çözüm iki devletli yapıda",
@@ -2647,7 +2658,8 @@
 "Karayipler özel ada karşılığı: 5 özel ada"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2687,7 +2699,8 @@
 "2027 yılı ihracat hedefi: 20 milyar dolar"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/gundem/bakan-kurum-cop31de-dunyaya-ilham-veren-sifir-atik-ile-yeni-bir-asamaya-gectik-968259.html": {
 "title_tr": "Bakan Kurum: COP31'de Dünyaya İlham Veren Sıfır Atık ile Yeni Bir Aşamaya Geçtik",
@@ -2777,6 +2790,98 @@
 "facts": [
 "Kurum: BTSO",
 "Meslek Komitesi Sayısı: 70"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458": {
+"title_tr": "Ege Bölgesi Sanayi Odası Başkanı Mustafa Karabağlı’dan sabit vergi çağrısı",
+"text": "EBSO Yönetim Kurulu Başkanı Mustafa Karabağlı, 2027 yılı için açıklanan asgari ücret artışının yetersiz olduğunu belirterek çalışanlar üzerindeki vergi oranının yüzde 20 gibi sabit bir orana çekilmesini talep etti. Bu çağrı, artan vergi dilimleri nedeniyle çalışanların maaşlarının yıl içinde erimesine karşı yapıldı.",
+"facts": [
+"2027 asgari ücret artışı: %30",
+"Talep edilen sabit vergi oranı: %20"
+],
+"impact": "",
+"from": null
+},
+"https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed": {
+"title_tr": "Reed: İngiltere'de iş ilanları yapay zeka tarafından yutuluyor",
+"text": "İşe alım şirketi Reed'in başkanı James Reed, yapay zekanın iş gücü piyasasını sarstığını ve graduate iş ilanlarının son dört yılda yüzde 80'e yakın düştüğünü belirtti. Yapay zekanın yayılması ve yüksek vergiler, 2026 iş piyasasını şekillendiren iki büyük güç olarak öne çıkıyor.",
+"facts": [
+"Graduate iş ilanlarındaki düşüş: Yaklaşık %80",
+"İlan sayısı değişimi: 180.000'den 40.000'e",
+"PwC 2027 bilgisayar programlama büyüme katkısı tahmini: Yaklaşık beşte bir",
+"En çok etkilenen sektörler: Bilgisayar programlama ve veri girişinin yanı sıra 10 AI-exposed sektör"
+],
+"impact": "Yapay zeka kaynaklı işten çıkarmaların hızlanabileceği ve büyümenin teknoloji odaklı sektörlerde yoğunlaşacağı belirtiliyor.",
+"from": "Guardian"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/1-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852525": {
+"title_tr": "1 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
+"text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları yüzde 45 seviyesine ulaşırken, 1 milyon TL'nin 32 günlük net getirisi yatırımcılar tarafından merak ediliyor. Bankaların sunduğu oranlar net kazançta farklılık yaratırken en düşük ve en yüksek getiri arasındaki makas dikkat çekti.",
+"facts": [
+"Mevduat faiz oranları (Aralık 2026): %45'e ulaştı",
+"Yatırım tutarı: 1.000.000 TL",
+"Vade: 32 gün",
+"Tarih: 29 Aralık 2026"
+],
+"impact": "",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
+"title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
+"text": "Halkın Kurtuluş Partisi (HKP), ABD'nin Küba'ya yönelik gerçekleştirdiği saldırı ve 67 yıldır uygulanan abluka nedeniyle ABD Başkanı Donald Trump ve üst düzey bakanlar hakkında Uluslararası Ceza Mahkemesi Savcılığına suç duyurusunda bulundu. Başvuruda, Küba'ya karşı 32 güdümlü bomba atıldığı ifade edilerek savaş suçluları için dava açılması çağrısı yapıldı.",
+"facts": [
+"Küba'ya atılan güdümlü bomba sayısı: 32",
+"Uygulanan abluka süresi: 67 yıl",
+"Başvuru yapılan kurum: Uluslararası Ceza Mahkemesi (UCM) Savcılığı",
+"Suç duyurusunda bulunulan kişiler: Donald John Trump, JD Vance, Pete Hegseth, Marco Rubio, John Ratcliffe, General Dan Caine"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/dunya/abdde-2026da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti/4174352": {
+"title_tr": "ABD'de 2026'da Müslümanlar Dahil Bazı Gruplara Yönelik Nefret Suçları En Yüksek Seviyeye Çıktı",
+"text": "FBI'ın 2026 yılı ön verilerine göre ABD genelinde Müslümanlara ve Sihlere yönelik nefret suçlarında belirgin artışlar yaşandı. Buna karşın Yahudi ve bazı Hristiyan mezheplerine yönelik suçlarda düşüş kaydedildi.",
+"facts": [
+"Müslümanlara yönelik nefret suçları: yüzde 22,5 artışla 234",
+"Sih karşıtı vakalar: yüzde 27,2 artışla 206",
+"İsa Mesih'in Son Zaman Azizler Kilisesi'ni hedef alan nefret suçları: 11'den 34'e çıktı",
+"Yahudi karşıtı nefret suçları: yüzde 18 azaldı",
+"Katolik karşıtı nefret suçları: yüzde 28 azaldı",
+"Protestan karşıtı nefret suçları: yüzde 21 azaldı"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
+"title_tr": "UK Küba'ya Yönelik ABD Saldırılarını Destekleyemez, Diyor Miliband",
+"text": "İngiltere Dışişleri Bakanı Miliband, ülkesinin bu askeri harekâtı uluslararası hukukta haklı çıkaracak kanıtlar görmediğini belirterek ABD'nin Küba'ya yönelik saldırılarına destek veremeyeceklerini açıkladı.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/sirketler/balsunun-findik-kabugundan-aktif-karbon-uretecek-hendex-tesisinde-seri-uretim-mart-2027de-baslayacak-haberi-940469": {
+"title_tr": "Balsu'nun Fındık Kabuğundan Aktif Karbon Üretecek HENDEX Tesisinde Seri Üretim Mart 2027'de Başlayacak",
+"text": "Cüneyd Zapsu'nun şirketi Balsu'nun HENDEX tesisinde yaşanan tasarım revizyonları ve lojistik aksaklıklar 11 haftalık gecikmeye yol açtı. Şirket seri üretim tarihini Mart 2027'ye ertelerken 25 milyon dolarlık gelir hedefinde bir değişiklik yapmadı.",
+"facts": [
+"Gecikme süresi: 11 hafta",
+"Seri üretim tarihi: Mart 2027",
+"Gelir hedefi: 25 milyon dolar",
+"Etkilenen şirket: Balsu",
+"Etkilenen tesis: HENDEX"
+],
+"impact": "",
+"from": null
+},
+"https://www.dunya.com/foto-galeri/ekonomi/altin-ve-gumuste-2027-senaryosu-isvicreli-dev-rakamlari-acikladi-galeri-852536": {
+"title_tr": "Altın ve Gümüşte 2027 Senaryosu! İsviçreli Dev Rakamları Açıkladı",
+"text": "İsviçreli değerli metaller şirketi MKS PAMP, altın ve gümüşte 2027 yılının ilk yarısında baskının sürmesini beklerken yükseliş için ikinci yarıyı işaret etti. Şirket, altının 3 bin dolara gerileme ve 5 bin 600 dolarlık tarihi zirvesini tekrar test etme ihtimallerini hesapladı.",
+"facts": [
+"Şirket: MKS PAMP",
+"Beklenen dönem: 2027 yılının ilk yarısında baskı, ikinci yarısında yükseliş",
+"Altın tahminleri: 3 bin dolara gerileme ve 5 bin 600 dolarlık tarihi zirveyi yeniden test etme ihtimali",
+"Etkilenen metaller: Altın ve gümüş"
 ],
 "impact": "",
 "from": null
