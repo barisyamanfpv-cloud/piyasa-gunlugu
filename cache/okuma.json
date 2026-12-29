@@ -1,23 +1,15 @@
 {
 "www.aa.com.tr": {
 "hata": null,
-"ok": 1
-},
-"www.bbc.co.uk": {
-"hata": null,
 "ok": 5
 },
 "www.bloomberght.com": {
 "hata": null,
-"ok": 4
-},
-"www.cnbc.com": {
-"hata": null,
-"ok": 1
+"ok": 3
 },
 "www.cumhuriyet.com.tr": {
 "hata": null,
-"ok": 1
+"ok": 2
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -27,12 +19,16 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.sozcu.com.tr": {
+"www.hurriyet.com.tr": {
+"hata": "metin bulunamadı",
+"ok": 0
+},
+"www.ntv.com.tr": {
 "hata": null,
 "ok": 1
 },
 "www.trthaber.com": {
-"hata": null,
-"ok": 3
+"hata": "metin bulunamadı",
+"ok": 4
 }
 }

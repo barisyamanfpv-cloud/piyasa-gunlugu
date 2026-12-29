@@ -1940,7 +1940,8 @@
 "Brent petrol: 91,3 dolar"
 ],
 "impact": "Artan jeopolitik riskler ve ticaret gerilimleri küresel piyasalarda risk iştahını azaltırken altın ve petrol fiyatlarını yukarı taşıdı.",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-kuba-saldirilari-nedeniyle-baskan-trumpin-azledilmesini-istedi/4174155": {
 "title_tr": "ABD'li Kongre üyesi, Küba saldırıları nedeniyle Başkan Trump'ın azledilmesini istedi",
@@ -2130,5 +2131,281 @@
 ],
 "impact": "",
 "from": "BBC"
+},
+"https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidan-suudi-arabistanli-mevkidasi-al-suud-ile-gorustu-43430058": {
+"title_tr": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı Bin Ferhan ile görüştü",
+"text": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal Bin Ferhan ile telefon görüşmesi gerçekleştirdi. Görüşmede bölgedeki son gelişmeler ele alındı.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/video-galeri/ekonomi/abd-kubaya-saldirdi-piyasalarda-simdi-ne-olacak-ekonomi-masasi-29-aralik-video-940401": {
+"title_tr": "ABD'nin Küba'ya Yönelik Saldırısı ve Çip Kısıtlamaları Piyasaları Sarstı",
+"text": "ABD'nin Küba'ya hava saldırısı düzenlemesi ve Çin'in yapay zeka çipi erişimine yönelik kısıtlamaları sıkılaştırma hamlesi küresel piyasalarda risk iştahını zayıflattı. Bu gelişmelere bağlı olarak hisse senetleri, gelişmekte olan ülke varlıkları ve kripto paralar gerilerken, güvenli liman talebiyle dolar ve altın fiyatları destek buldu. Asya piyasalarında daha sonra teknoloji hisseleri öncülüğünde kısmi bir toparlanma görüldü.",
+"facts": [
+"Bitcoin: 50 bin doların altı",
+"MSCI Asya Pasifik Endeksi: %0,9 yükseliş",
+"Yarı iletken hisseleri endeksi: %2,1 değer kazancı",
+"Nasdaq 100 vadeli kontratları: %0,2 yükseliş",
+"Avrupa borsaları açılış beklentisi: %0,2 artı",
+"10 yıllık Treasury yield: dört baz puan artışla %5,06",
+"Altın (ons): %0,6'ya varan yükselişle 3.600 doların üzerinde",
+"Bloomberg Dolar Spot Endeksi: %0,1 gerileme"
+],
+"impact": "ABD'nin Küba'ya yönelik saldırısı ve Çin'e çip kısıtlamaları haberleri risk iştahını zayıflatarak hisse senetleri, gelişmekte olan ülke varlıkları ve kripto paraları geriletirken güvenli liman talebiyle dolar ve ons altın fiyatlarını destekledi.",
+"from": "Bloomberg HT"
+},
+"https://www.trthaber.com/haber/ekonomi/borsa-gune-1107016-puandan-basladi-968221.html": {
+"title_tr": "Borsa güne 11.070,16 puandan başladı",
+"text": "BIST 100 endeksi önceki günü düşüşle tamamlamasının ardından yeni güne artışla başladı. Küresel piyasalarda artan jeopolitik ve ticari gerilimler nedeniyle karışık bir seyir izleniyor.",
+"facts": [
+"BIST 100 endeksi kapanış: 11.043,34 puan (%0,27 değer kaybı)",
+"BIST 100 endeksi açılış: 11.070,16 puan (26,82 puan ve %0,24 artış)",
+"Bankacılık endeksi: %0,32 değer kazancı",
+"Holding endeksi: %0,24 değer kazancı",
+"En çok kazandıran sektör: Orman kağıt basım (%1,37)",
+"En çok kaybettiren sektör: Finansal kiralama faktoring (%1,15)",
+"BIST 100 direnç seviyeleri: 11.100 ve 11.200 puan",
+"BIST 100 destek seviyeleri: 10.900 ve 10.800 puan"
+],
+"impact": "Artan jeopolitik ve ticari gerilimler küresel piyasalarda risk algısının artmasına neden olmaktadır.",
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/ekonomi/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-968229.html": {
+"title_tr": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı",
+"text": "TÜİK tarafından açıklanan 2025 yılı Turizm Uydu Hesabı istatistiklerine göre, turizm amaçlı toplam tüketim değeri ve doğrudan turizm gayrisafi katma değeri önemli büyüklüklere ulaştı. Sektördeki doğrudan istihdam edilen kişi sayısı ise bir önceki yıla kıyasla azalış gösterdi.",
+"facts": [
+"Turizm amaçlı toplam tüketim değeri (2025): 5 trilyon 165 milyar 545 milyon 796 bin lira",
+"Toplam tüketim değerinin toplam yurt içi arzdaki payı: %3,7",
+"Doğrudan turizm amaçlı gayrisafi katma değer (2025): 2 trilyon 824 milyar 900 milyon 106 bin lira",
+"Doğrudan turizm katma değerinin toplam katma değer içindeki payı: %5",
+"Konaklama hizmetleri turizm amaçlı payı: %98,3",
+"Yolcu taşımacılığı hizmetleri turizm amaçlı payı: %76,6",
+"Kültürel hizmetler turizm amaçlı payı: %47,1",
+"Doğrudan turizm amaçlı istihdam edilen kişi sayısı (2025): 1 milyon 185 bin kişi (önceki yıla göre %1,7 azalış)"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/ekonomi/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak-968225.html": {
+"title_tr": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak",
+"text": "Hazine ve Maliye Bakanlığı, merkez teşkilatında istihdam edilmek üzere 74 uzman yardımcısı alacak. Adaylar başvurularını 11-22 Ocak 2027 tarihleri arasında Kariyer Kapısı İşe Alım Platformu üzerinden gerçekleştirebilecek.",
+"facts": [
+"Uzman yardımcısı sayısı: 74",
+"Başvuru tarihleri: 11-22 Ocak 2027",
+"Sınav aşamaları: Yazılı ve sözlü"
+],
+"impact": "",
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/ekonomi/hak-kararlariyla-3-bine-yakin-uretim-tesisinin-helal-belgesi-guvence-altina-alindi/4174272": {
+"title_tr": "HAK Kararlarıyla 3 Bine Yakın Üretim Tesisinin Helal Belgesi Güvence Altına Alındı",
+"text": "Helal Akreditasyon Kurumu Başkanı Zafer Soylu, 2026 yılı faaliyetlerini değerlendirerek 3 bine yakın üretim tesisinin helal belgesinin güvence altına alındığını belirtti. Soylu, uluslararası işbirlikleri ve karşılıklı tanıma mekanizmalarıyla ihracatçılara sağlanan kolaylıkların artırılacağını vurguladı.",
+"facts": [
+"Akreditasyon başvurusu: Yerli ve yabancı 148 kuruluştan 270'in üzerinde",
+"Olumsuz sonuçlandırılan başvuru: 90'ı aşkın",
+"Belgelendirilen üretim tesisi: 3 bine yakın",
+"IFHAB üye sayısı: 26 üye ve 3 gözlemci",
+"Eğitim programı katılımcı sayısı: 35 ülkeden 1700'ün üzerinde"
+],
+"impact": "Farklı ülke pazarlarına ihracat gerçekleştiren firmaların mükerrer helal belgelendirmeye tabi tutulmasının önüne geçilmesi ve helal belgeli ürünlerin uluslararası dolaşımının kolaylaştırılması öngörülüyor.",
+"from": "AA"
+},
+"https://www.ekonomim.com/video-galeri/ekonomi/borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi-paranin-izinde-mehmet-ascioglu-video-940403": {
+"title_tr": "Borsa Şirketlerinin Yüzde 75'i Yatırımcısına Kaybettirdi",
+"text": "Yazara göre borsa şirketlerinin büyük bir kısmının yatırımcısına kaybettirmesi, piyasalardaki genel seyrin ve şirket performanslarının yakından izlenmesini gerektiriyor. Programda ekonomi ve küresel gelişmeler sade bir dille ele alınıyor.",
+"facts": [
+"Yatırımcısına kaybettiren borsa şirketlerinin oranı: Yüzde 75"
+],
+"impact": "",
+"from": null
+},
+"https://www.ntv.com.tr/turkiye/devlet-bahceli-kalici-baris-herkes-icin-guvenlik-temelinde-mumkundur-1757765": {
+"title_tr": "Devlet Bahçeli: Kalıcı Barış Herkes İçin Güvenlik Temelindedir",
+"text": "MHP Genel Başkanı Devlet Bahçeli kalıcı barışın herkes için güvenlik, adalet ve egemenlik temelinde mümkün olduğunu belirtti. Yazara göre sivillere yönelik saldırıların önlenmesi, bağımsız Filistin Devleti'nin tesisi ve bölgesel entegrasyon projeleri güvenlik ve refah için önem taşıyor.",
+"facts": [
+"PKK terör örgütünün fesih ve silahlı mücadeleyi sonlandırma karar tarihi: Mayıs 2025"
+],
+"impact": "",
+"from": "NTV"
+},
+"https://www.aa.com.tr/tr/dunya/abdnin-kuzeydogusundaki-siddetli-yagislar-nedeniyle-700-binden-fazla-abone-elektriksiz-kaldi/4174212": {
+"title_tr": "ABD'nin Kuzeydoğusundaki Şiddetli Yağışlar Nedeniyle 700 Binden Fazla Abone Elektriksiz Kaldı",
+"text": "ABD'nin kuzeydoğusunda etkili olan şiddetli fırtına, sağanak ve rüzgar nedeniyle hayat durma noktasına geldi.",
+"facts": [
+"Elektriksiz kalan abone sayısı: 700 binden fazla",
+"İptal edilen veya ertelenen uçak seferi sayısı: 8 bin 500'den fazla",
+"New York eyaletindeki kar kalınlığı: yaklaşık 15 santimetre"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.cumhuriyet.com.tr/siyaset/akp-ye-gecen-meclis-uyesini-oyumu-geri-istiyorum-diyerek-protesto-etmisti-uzaklastirma-karari-cikti-2568871": {
+"title_tr": "AKP'ye Geçen Meclis Üyesini Protesto Eden Kişi Hakkında Uzaklaştırma Kararı Çıktı",
+"text": "Bodrum'da CHP'den istifa ederek AKP'ye geçen meclis üyesini protesto eden Ayhan Karahan hakkında, mahkeme kararıyla belediye binası ve meclis toplantı merkezine 3 ay girmeme cezası verildi. Karahan karara itiraz ederek belediye meclis üyeliğinin meslek olmadığını ve buraların iş yeri sayılamayacağını belirtti.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/dunya/abdde-demokratlardan-kubaya-saldirilari-hakli-cikaracak-yakin-bir-tehdit-bulunmuyor-aciklamasi/4174177": {
+"title_tr": "ABD'li Demokratlardan \"Küba'ya Saldırıları Haklı Çıkaracak Yakın Bir Tehdit Bulunmuyor\" Açıklaması",
+"text": "ABD'li Demokrat milletvekilleri, Küba'ya yönelik askeri saldırıları haklı kılacak yakın bir tehdit bulunmadığını ve bu hamlenin bölgede gerilimi tırmandırabileceğini belirtti. Küba yönetimi saldırıyı kınayarak Washington ile diplomatik ilişkilerin kesildiğini duyururken, ABD Başkanı Trump ülkeye askeri saldırı düzenlendiğini açıklamıştı.",
+"facts": [],
+"impact": "",
+"from": "AA"
+},
+"https://www.ekonomim.com/sirketler/ggyd-baskani-allioglu-turkiyenin-uretim-gucune-inaniyoruz-haberi-940423": {
+"title_tr": "GGYD Başkanı Allıoğlu: Türkiye’nin Üretim Gücüne İnanıyoruz",
+"text": "Genç Genç İş İnsanları Derneği (GGYD) Başkanı Nezih Allıoğlu, 2027 yılına yönelik beklentilerini açıklayarak Türkiye'nin üretim gücüne inandıklarını ifade etti. Derneğin yılbaşı balosunda kız öğrencilerin eğitimi için yürütülen burs programı kapsamında bağış toplandı.",
+"facts": [
+"Nilüferler Eğitim Bursu kapsamındaki bursiyer sayısı: 360",
+"Hedeflenen yıl: 2027"
+],
+"impact": "",
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-rubioyu-kuba-ve-iran-konusunda-kongrede-ifade-vermeye-cagirdi/4174175": {
+"title_tr": "ABD'li Demokrat senatör, Rubio'yu Küba ve İran konusunda Kongre'de ifade vermeye çağırdı",
+"text": "Senatör Coons, Trump yönetiminin askeri operasyonları hakkında Kongre'de açıklama yapılması için Rubio'yu oturuma çağırdı. Ocak sonunda yapılması planlanan oturumda Küba'ya yönelik saldırılar ve yaklaşık 50 milyar dolara mal olan İran savaşı ele alınacak. Bu hamle, Demokratların ara seçimler sonrasındaki denetim yetkisiyle dış politikayı sorgulama hedefini gösteriyor.",
+"facts": [
+"Maliyet: İran savaşı ABD'ye yaklaşık 50 milyar dolara mal oldu",
+"Zamanlama: Ocak ayının sonları"
+],
+"impact": "Küba Dışişleri Bakanı Bruno Rodriguez, hava saldırısının ardından Washington ile diplomatik ilişkilerin kesildiğini bildirdi.",
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligina-74-uzman-yardimcisi-alinacak/4174172": {
+"title_tr": "Hazine ve Maliye Bakanlığına 74 uzman yardımcısı alınacak",
+"text": "Hazine ve Maliye Bakanlığı merkez teşkilatında görevlendirilmek üzere 74 uzman yardımcısı alımı için sınav düzenleyecek. Başvurular 11-22 Ocak 2027 tarihleri arasında Kariyer Kapısı İşe Alım Platformu üzerinden yapılacak ve sınav yazılı ile sözlü olmak üzere iki aşamalı gerçekleştirilecek.",
+"facts": [
+"Kontenjan: 74 uzman yardımcısı",
+"Başvuru tarihleri: 11-22 Ocak 2027"
+],
+"impact": "",
+"from": "AA"
+},
+"https://www.dunya.com/ekonomi/tuik-acikladi-turkiye-ekonomisinde-turizmin-payi-ne-kadar-haberi-852512": {
+"title_tr": "TÜİK açıkladı: Türkiye ekonomisinde turizmin payı ne kadar?",
+"text": "TÜİK'in 2025 Turizm Uydu Hesabı verilerine göre Türkiye'de turizm amaçlı toplam tüketim değeri 5 trilyon 166 milyar liraya yaklaştı. Turizmin doğrudan sağladığı katma değer 2,8 trilyon lirayı aşarken, sektördeki doğrudan istihdam sınırlı bir düşüş kaydetti.",
+"facts": [
+"Toplam tüketim değeri: 5 trilyon 166 milyar lira",
+"Doğrudan katma değer: 2,8 trilyon lirayı aştı",
+"Doğrudan istihdam değişimi: Yüzde 1,7 azaldı"
+],
+"impact": "",
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/bahceli-uluslararasi-sistem-orgorulemez-bir-evreye-girdi-968227.html": {
+"title_tr": "Barış 2027: Tam Not Ülke, Bölge ve Küresel Anlamda Barış Vizyon Belgesi",
+"text": "Yazara göre uluslararası sistem öngörülemez bir evreye girmiş olup, küresel çatışmalar jeoekonomik rekabet ve vekâlet savaşları gibi dinamiklerle beslenmektedir. Doğu Akdeniz ve Kıbrıs meselesinin Türkiye'nin güvenliği açısından kritik olduğunu belirten yazar, kalıcı barışın ancak egemen eşitlik ve adalet temelinde mümkün olacağını öngörmektedir.",
+"facts": [
+"Tarih: 10 Aralık 2026",
+"Gadi Eisenkot'un başbakanlığa gelmesi"
+],
+"impact": "Yazar, İsrail'in işgal ve yayılmacılık politikalarının bölgesel çatışmaları kronikleştirdiğini ve kalıcı barış için uluslararası yargı mekanizmalarının etkinleştirilmesi gerektiğini belirtmektedir.",
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/brent-petrolde-2027-hesabi-arz-fazlasina-takildi-haberi-940421": {
+"title_tr": "Brent petrolde 2027 hesabı arz fazlasına takıldı",
+"text": "Uluslararası finans kuruluşlarının 2027 yılı Brent petrol projeksiyonları, arz-talep dengesinin fiyatlar üzerinde belirleyici olacağını gösteriyor. Goldman Sachs ve Barclays yıllık ortalamayı 88 dolar seviyesinde tutarken, JPMorgan ve Commerzbank yıl sonuna doğru daha düşük seviyelerin görülebileceğini değerlendiriyor.",
+"facts": [
+"Goldman Sachs 2027 yılı Brent petrol yıllık ortalama tahmini: 88 dolar",
+"Barclays 2027 yılı Brent petrol yıllık ortalama tahmini: 88 dolar",
+"JPMorgan beklentisi: Yıl sonuna doğru daha düşük seviyeler",
+"Commerzbank beklentisi: Yıl sonuna doğru daha düşük seviyeler"
+],
+"impact": "",
+"from": null
+},
+"https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1": {
+"title_tr": "Cebelitarık'ın yeni lideri İspanya ile egemenlik müzakerelerini reddediyor",
+"text": "Cebelitarık'ın yeni lideri, İspanya ile egemenlik müzakereleri yapmayı reddetti. Bölgenin İngiliz statüsü, İspanyol sağındaki pek çok kesim için hassas bir konu olmaya devam ediyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.bloomberght.com/altinda-dikkatler-jeopolitik-gelismelerde-3799125": {
+"title_tr": "Altında dikkatler jeopolitik gelişmelerde",
+"text": "Doların değer kaybetmesi ve jeopolitik belirsizlikler altının ons fiyatını yukarı taşırken, değerli metal bu yıl yüzde 16 değer kaybıyla 2013'ten bu yana en kötü yıllık performansına ilerliyor. ABD'nin Küba'daki bir tersaneye düzenlediği hava saldırısı güvenli limanlara yönelimi artırırken, piyasa algısı kırılganlığını koruyor.",
+"facts": [
+"Önceki seans ons altın düşüşü: yüzde 1,3",
+"Güncel ons altın artışı: yüzde 0,7",
+"Ons altın fiyatı: 3 bin 600 doların üzerine çıktı, spot altın 3 bin 618 dolar",
+"ABD doları değişimi: yüzde 0,1 düştü",
+"Yıl başından bu yana altın değişimi: yüzde 16 değer kaybı",
+"Gümüş artışı: yüzde 1,8",
+"Gümüş fiyatı: ons başına 42,65 dolar"
+],
+"impact": "Küba'daki jeopolitik gelişmeler piyasada belirsizlik yaratsa da, gerilim tırmanmadığı veya başka yerlere sıçramadığı sürece piyasalar üzerindeki genel etkilerin sınırlı kalması muhtemel.",
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/piyasanin-yil-sonu-enflasyon-beklentisi-yuzde-29-81-3799124": {
+"title_tr": "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81",
+"text": "Bloomberg HT'nin Aralık ayı enflasyon anketine göre 20 kurumun medyan beklentisi Aralık'ta aylık enflasyonun yüzde 0,70, 2026 yılı enflasyonunun ise yüzde 29,81 olacağı yönünde. Katılımcılar 2027 yılı sonu enflasyon beklentisini yüzde 24,1 olarak paylaştı.",
+"facts": [
+"Aralık ayı aylık TÜFE medyan beklentisi: yüzde 0,70",
+"Aralık ayı aylık TÜFE en düşük beklenti: yüzde 0,46",
+"Aralık ayı aylık TÜFE en yüksek beklenti: yüzde 0,94",
+"2026 yılı enflasyon medyan tahmini: yüzde 29,81",
+"Aralık ayı yıllık enflasyon en yüksek tahmini: yüzde 30,91",
+"Aralık ayı yıllık enflasyon en düşük tahmini: yüzde 29,50'ye geriledi (önceki 29,70)",
+"2027 Ocak ayı aylık TÜFE beklentisi: yüzde 3,95",
+"2027 Ocak ayı en yüksek aylık enflasyon tahmini: yüzde 4,27"
+],
+"impact": "",
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/dunya/nyt-mercek-altina-aldi-trumpin-gerekce-gosterdigi-kuba-dronlari-gercekten-tehdit-unsuru-mu-haberi-940414": {
+"title_tr": "NYT mercek altına aldı: Trump'ın gerekçe gösterdiği Küba dronları gerçekten tehdit unsuru mu?",
+"text": "The New York Times'ın uzman analizlerine dayanan incelemesi, Trump yönetiminin Küba saldırılarına gerekçe gösterdiği dronların ABD anakarasına ulaşamayacağını ortaya koydu. Uzmanlar, araçların çoğunun kısa ve orta menzilli keşif sistemleri olduğunu belirterek Washington'un güvenlik tehdidi iddiasını sorguluyor.",
+"facts": [],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-940416": {
+"title_tr": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
+"text": "ASO Başkanı Seyit Ardıç, 2027 yılında mevcut ekonomik koşulların sürmesi halinde sanayicilerin ayakta kalma mücadelesinin zorlaşacağını belirtti. Üretim kapasitesi, istihdam ve ihracat pazarlarında kalıcı kayıpları önlemek için ivedilikle adımlar atılması gerektiğini vurguladı.",
+"facts": [
+"Hedef yıl: 2027"
+],
+"impact": "",
+"from": null
+},
+"https://www.ekonomim.com/sektorler/ambalaj-sanayisi-2027de-avrupadaki-yerini-guclendirmeyi-hedefliyor-haberi-940412": {
+"title_tr": "Ambalaj sanayisi 2027'de Avrupa'daki yerini güçlendirmeyi hedefliyor",
+"text": "Türkiye ambalaj sektörü temsilcileri, ASD ev sahipliğinde bir araya gelerek 2027 yılı önceliklerini masaya yatırdı. On ayda ulaşılan ihracat rakamı ve AB'nin yeni kuralları ile karbon düzenlemeleri sektörün gündemini belirliyor.",
+"facts": [
+"İhracat: On ayda yaklaşık 7 milyar dolar",
+"Hedef yıl: 2027"
+],
+"impact": "",
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/selahattin-demirtas-in-2027-mesajinda-ocak-ayi-uyarisi-anlamsiz-oyalamalar-guvensizligi-derinlestiriyor-2568891": {
+"title_tr": "Selahattin Demirtaş'ın 2027 mesajında 'ocak ayı' uyarısı: 'Anlamsız oyalamalar güvensizliği derinleştiriyor'",
+"text": "Eski HDP Eş Genel Başkanı Selahattin Demirtaş, 2027 yılı mesajında barış arayışında önemli bir aşamaya gelindiğini belirterek ocak ayının somut adımların atılacağı bir dönem olması gerektiğine dikkat çekti. Silahsızlanma sürecinin tamamlanmasının ardından demokratikleşme mücadelesinin başlayacağını ifade eden Demirtaş, anlamsız oyalamaların güvensizliği derinleştirdiğini vurguladı.",
+"facts": [
+"Hedef yıl: 2027",
+"Kritik dönem: Ocak ayı"
+],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.dunya.com/finans/emtia/petrolde-yuzde-48i-asan-yukselis-analistlerden-yeni-fiyat-sicramasi-uyarisi-haberi-852510": {
+"title_tr": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı",
+"text": "Hürmüz Boğazı'ndaki tanker saldırıları ve ABD-İran müzakerelerindeki çıkmaz nedeniyle Brent petrol fiyatları 91 doları aştı. Yılbaşından bu yana yüzde 48,58 değer kazanan petrol, 2021'den bu yana en güçlü yıllık performansına ilerliyor. Analistler, bölgedeki gerilimin tırmanması durumunda fiyatlarda ani ve sert sıçramalar yaşanabileceği konusunda uyarıyor.",
+"facts": [
+"Brent petrol: 91 doları aştı",
+"Yılbaşından bu yana değişim: %48,58 değer kazancı"
+],
+"impact": "Bölgedeki gerilimin tırmanması halinde petrol fiyatlarında ani ve sert yükselişler bekleniyor.",
+"from": null
+},
+"https://www.ekonomim.com/sehirler/sartlar-zorluyor-ancak-konya-sanayisi-uretmeye-devam-ediyor-haberi-940410": {
+"title_tr": "Şartlar zorluyor ancak Konya Sanayisi üretmeye devam ediyor",
+"text": "Konya Sanayi Odası Başkanı Mustafa Büyükeğen, Aralık Ayı Meclis Toplantısı'nda 2026 yılına ilişkin değerlendirmelerde bulundu ve sanayicilerin yeni yıla dair beklentilerini paylaştı. Mevcut şartların üretimi zorladığını belirten Büyükeğen, tüm zorluklara rağmen Konya'nın üretim ve ihracat kararlılığını koruduğunu vurguladı.",
+"facts": [],
+"impact": "",
+"from": null
 }
 }
