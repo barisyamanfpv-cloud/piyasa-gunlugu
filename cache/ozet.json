@@ -2959,7 +2959,8 @@
 "facts": [],
 "impact": "",
 "importance": 3,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html": {
 "title_tr": "Akaryakıtta ÖTV artışı uygulanmayacak",
@@ -4875,7 +4876,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/kose-yazisi/pop-youtuber-sabahattin-hoca-bu-manasiz-karga-fikrasini-kime-anlatti/940584": {
 "title_tr": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
@@ -4885,7 +4886,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main": {
 "title_tr": "ABD Hisseleri Yüksek Treasury Yields ve Düşük İşlem Hacmi Ortasında Düştü",
@@ -4922,7 +4923,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
 "title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
@@ -4934,7 +4935,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
 "title_tr": "Türkiye nire, Küba nire?",
@@ -4944,7 +4945,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
 "title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
@@ -4956,7 +4957,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132": {
 "title_tr": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
@@ -5008,7 +5009,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589": {
 "title_tr": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
@@ -5018,7 +5019,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
 "title_tr": "Trump'ın Küba Saldırısı Çin'in Tayvan Planları İçin Ne Anlama Gelebilir?",

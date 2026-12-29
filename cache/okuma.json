@@ -1,11 +1,11 @@
 {
 "www.aa.com.tr": {
 "hata": null,
-"ok": 2
+"ok": 1
 },
 "www.bloomberght.com": {
 "hata": null,
-"ok": 3
+"ok": 2
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -14,6 +14,10 @@
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
+},
+"www.hurriyet.com.tr": {
+"hata": null,
+"ok": 2
 },
 "www.trthaber.com": {
 "hata": "metin bulunamadı",
