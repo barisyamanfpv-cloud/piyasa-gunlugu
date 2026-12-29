@@ -521,7 +521,7 @@ function countriesBoard(m) {
 
 // --- Ekran ---
 
-const BOARDS = { piyasa: marketsBoard, veri: dataBoard, ulke: countriesBoard };
+const BOARDS = { piyasa: marketsBoard, veri: dataBoard, takvim: m => calendarBoard(m), ulke: countriesBoard }; // calendarBoard: takvim.js
 let boardTab = "";
 function showBoard(tab) {
   const m = window.MARKETS, board = $("board");
@@ -531,7 +531,7 @@ function showBoard(tab) {
   drawn = m.updated;
   const t = new Date(m.updated), info = el("p", "about stamp", "Veriler " + t.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) + " itibarıyla."
     + (m.failed.length ? " Bu saatte alınamayan kaynak: " + m.failed.join(", ") + "; o satırlarda son iyi veri kendi tarihiyle duruyor." : ""));
-  board.replaceChildren(info, ...BOARDS[tab](m));
+  board.replaceChildren(...(tab === "takvim" ? [] : [info]), ...BOARDS[tab](m));
 }
 
 function loadMarkets(done) {

@@ -178,6 +178,51 @@ dt { color: var(--muted); font-size: 15px; }
 dd { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
 @media (prefers-color-scheme: dark) { .chart { --s1: #4797d8; --s2: #d9822b; } }
 
+/* Takvim */
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 14px; }
+.controls .spans { padding: 0; }
+.controls .span { min-width: 62px; min-height: 36px; }
+.step { display: flex; align-items: center; gap: 12px; }
+.step .title { font-size: 18px; }
+.arrow-button { position: relative; width: 38px; height: 36px; padding: 0 0 3px; border: 1px solid var(--line); border-radius: 5px; background: none; color: var(--accent); font-size: 22px; line-height: 1; }
+.arrow-button:disabled { color: var(--line); cursor: default; }
+.arrow-button::after, .controls .span::after { content: ""; position: absolute; inset: -5px 0; }
+.controls .span { position: relative; }
+.mark { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: var(--muted); font-size: 15px; }
+.mark i { width: 4px; height: 18px; background: var(--accent); }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px 36px; align-items: start; }
+.calendar small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+.calendar > .about { margin-top: 16px; max-width: none; }
+#board .events th.what { padding: 0; font-weight: 500; }
+#board .events th.what > span { display: block; padding: 8px 6px; }
+#board .events thead th:nth-child(1) { width: 112px; }
+#board .events thead th:nth-child(2) { width: 74px; }
+#board .events .date { padding: 9px 6px; vertical-align: top; background: var(--bg); }
+#board .events .date .now { color: var(--accent); font-weight: 700; }
+#board .events .time { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#board .events tr.more > .date { border-bottom-color: transparent; }
+#board .events tr.bank > :not(.date) { background: var(--tint); }
+#board .events tr.bank .time { box-shadow: inset 4px 0 0 var(--accent); padding-left: 13px; color: var(--text); }
+#board .events tr.bank th.what { font-weight: 700; }
+.calendar tr.detail h4, .calendar tr.detail .dates { margin: 10px 0 6px; }
+.calendar tr.detail h4 { font-size: 16px; }
+.dates { display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 0; list-style: none; font-size: 16px; font-variant-numeric: tabular-nums; }
+.dates .past { color: var(--muted); }
+.dates .next { color: var(--accent); font-weight: 700; }
+#board .decisions h2 { padding-bottom: 2px; font-size: 18px; }
+#board .decisions tbody th, #board .decisions td { padding: 8px 6px; }
+.scroll { overflow-x: auto; }
+.scroll + .scroll { margin-top: 26px; }
+#board .year { min-width: 660px; table-layout: fixed; }
+#board .year thead th, #board .year td { padding-left: 2px; padding-right: 2px; text-align: center; font-variant-numeric: tabular-nums; }
+#board .year thead th:first-child { width: 24%; padding-left: 6px; text-align: left; }
+#board .year tr.detail > td { text-align: left; }
+#board .year tbody th { font-weight: 600; }
+#board .year .bank td { font-weight: 700; }
+.year td > span { display: inline-block; min-width: 30px; padding: 3px 4px; border-radius: 5px; }
+#board .year td > .past, .year .none { color: var(--muted); font-weight: 400; }
+.year td > .next { background: var(--accent); color: var(--on-accent); }
+
 /* Dar ekran: özet, dokunulan haberin hemen altında açılır. */
 #reader { display: none; }
 /* Kaynak satırı açık haberde özetin altına iner. */
@@ -196,10 +241,11 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   .pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #board .pairs td.n { font-size: 15px; }
   .pairs.stacked { grid-template-columns: minmax(0, 1fr); }
+  .columns { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); }
   #board .stacked td.n { font-size: 16px; }
 }
 @media (max-width: 999px) {
-  nav { gap: 22px; }
+  nav { gap: 17px; }
   nav button { font-size: 16px; }
   #status { order: 1; flex-basis: 100%; margin: 0; }
   #tools { margin-left: auto; }
@@ -228,5 +274,8 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
   button.name { padding-left: 2px; }
   .gapbar, td .arrow { display: none; } /* yön eksi işareti ve renkten anlaşılır */
   .history { grid-template-columns: minmax(0, 1fr); }
+  #board .events thead th:nth-child(1) { width: 78px; }
+  #board .events thead th:nth-child(2) { width: 58px; }
+  .mark { display: none; }
   tr.detail > td { padding: 2px 8px 14px !important; }
 }

@@ -19,6 +19,7 @@ from pathlib import Path
 
 import bulten
 import kaynaklar as k
+import takvim
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "site" / "data" / "piyasa.js"
@@ -557,7 +558,7 @@ def world(pool):
         if r and (date.today() - r[-1][0]).days < 120:
             s = steps(r)
             c["rate"] = {"last": s[-1][1], "date": s[-1][0].isoformat(), "prev": s[-2][1] if len(s) > 1 else None,
-                         **days_of(s), "v": [v for _, v in s]}
+                         "checked": r[-1][0].isoformat(), **days_of(s), "v": [v for _, v in s]}
         if gdp.get(iso) and (date.today() - gdp[iso][-1][0]).days < 300:
             c["gdp"] = {"last": round(gdp[iso][-1][1], 1), "date": gdp[iso][-1][0].isoformat()}
         for n, data in outlook.items():
@@ -586,7 +587,7 @@ def freshen(countries, items):
         for n, id in zip(("cpi", "rate", "gdp"), LINKED.get(c["id"], ())):
             i = items.get(id)
             if i and (n == "rate" or not c.get(n) or i["date"] >= c[n]["date"]):
-                c[n] = {"last": i["last"], "date": i["date"], "prev": i["prev"], **({"t": i["t"], "v": i["v"]} if n != "gdp" else {})}
+                c[n] = {"last": i["last"], "date": i["date"], "prev": i["prev"], **({"checked": i["checked"]} if n == "rate" else {}), **({"t": i["t"], "v": i["v"]} if n != "gdp" else {})}
         c["real"] = round(c["rate"]["last"] - c["cpi"]["last"], 1) if c.get("rate") and c.get("cpi") else None
 
 
@@ -672,6 +673,7 @@ def main():
             "america": (0, "FRED", america),
             "europe": (2, "Eurostat", europe),
             "world": (6, "BIS, OECD ve IMF", lambda: world(other)),
+            "takvim": (0, "Takvim", lambda: takvim.collect(now)),
         }
         got = {n: outer.submit(part, n, *j) for n, j in jobs.items()}
         got = {n: f.result() for n, f in got.items()}

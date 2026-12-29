@@ -56,8 +56,8 @@ jobs:
       # Cihazda önbellekte kalan eski dosyalar yeni sayfayla karışmasın.
       - name: Sürüm numarası ekle
         run: |
-          sed -i -e "s/\"app\.js\"/\"app.js?v=$GITHUB_SHA\"/" -e "s/\"veri\.js\"/\"veri.js?v=$GITHUB_SHA\"/" -e "s/\"style\.css\"/\"style.css?v=$GITHUB_SHA\"/" site/index.html
-          test "$(grep -c "?v=$GITHUB_SHA" site/index.html)" = 3
+          sed -i -e "s/\"app\.js\"/\"app.js?v=$GITHUB_SHA\"/" -e "s/\"veri\.js\"/\"veri.js?v=$GITHUB_SHA\"/" -e "s/\"takvim\.js\"/\"takvim.js?v=$GITHUB_SHA\"/" -e "s/\"style\.css\"/\"style.css?v=$GITHUB_SHA\"/" site/index.html
+          test "$(grep -c "?v=$GITHUB_SHA" site/index.html)" = 4
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
