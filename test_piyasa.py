@@ -112,13 +112,15 @@ class Akis(unittest.TestCase):
 
     def test_butun_kaynaklar_kapaliyken_sayfa_bozulmaz(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(p, "OUT", Path(d) / "a/piyasa.js"), mock.patch.object(p, "STATE", Path(d) / "b/piyasa.json"), \
-                mock.patch.object(k, "get", side_effect=OSError("ağ yok")), mock.patch.object(p, "load_old", return_value={"indices": [{"name": "ABD", "rows": []}], "times": {}}), \
+                mock.patch.object(p.takvim, "CACHE", Path(d) / "c/takvim.json"), mock.patch.object(k, "get", side_effect=OSError("ağ yok")), mock.patch.object(p, "load_old", return_value={"indices": [{"name": "ABD", "rows": []}], "times": {}}), \
                 mock.patch.dict("os.environ", {"EVDS_API_KEY": "x"}), mock.patch("builtins.print"):
             p.main()
             data = json.loads(p.OUT.read_text("utf-8")[len(p.PREFIX):].rstrip().rstrip(";"))
         self.assertIn("TCMB EVDS", data["failed"])
         self.assertEqual(data["macro"], [])
         self.assertIn("updated", data)
+        self.assertEqual((len(data["takvim"]["failed"]), len(data["takvim"]["banks"])), (5, 14))  # elle yazılan tarihler kalır
+        self.assertIn("us_cpi", {e["k"] for e in data["takvim"]["events"]})
 
 
 class Kaynak(unittest.TestCase):
