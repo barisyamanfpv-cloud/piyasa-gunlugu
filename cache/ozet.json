@@ -2669,7 +2669,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -2839,7 +2839,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -3204,7 +3204,7 @@
 "importance": 9,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
@@ -3224,7 +3224,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
 "title_tr": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış",
@@ -3473,16 +3473,19 @@
 "tries": 2
 },
 "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
-"title_tr": "2026, prediction markets için kritik bir yıldı. 2027'de onları ne bekliyor?",
-"text": "Prediction markets 2026 yılında FIFA World Cup gibi spor etkinlikleri ve ara seçim tahminleriyle erişimini genişletirken, insider trading suçlamaları ve düzenleyici kurum çatışmalarıyla karşılaştı. 2027 yılında yeni Kongre incelemeleri ve CFTC düzenlemeleri sektörün odak noktasında olacak.",
+"title_tr": "Tahmin Piyasaları İçin 2026 Dönüm Noktası Oldu: 2027'de Ne Bekleniyor?",
+"text": "Tahmin piyasaları 2026 yılında spor ve seçimlerle büyürken içeriden öğrenenlerin ticareti iddiaları ve düzenleyici kurum çatışmalarıyla karşılaştı. 2027 yılında ABD Kongresi'nin denetimini artırması, CFTC kurallarının sıkılaşması ve Yüksek Mahkeme'nin yetki kararını vermesi bekleniyor.",
 "facts": [
-"Kalshi toplam hacminin %53'ünden fazlası combos sözleşmelerinden geldi",
-"Combo markets işlem hacmi Ocak-Kasım döneminde 70 kattan fazla büyüdü",
-"Polymarket U.S. sports notional volume Ocak-Kasım döneminde 15 kat büyüdü",
-"Kalshi sports notional volume Ocak-Kasım döneminde 2,62 kat büyüdü",
-"Bernstein Nisan raporu tahmini: 2030 yılına kadar spor prediction market platformlarında hacmin %30'unu oluşturacak"
+"Kalshi toplam hacim payı (kombinasyon sözleşmeleri): Yüzde 53'ten fazla",
+"Kombinasyon piyasaları işlem hacmi büyümesi: 70 kattan fazla",
+"Polymarket U.S. spor notional volume büyümesi: 15 kat",
+"Kalshi U.S. spor notional volume büyümesi: 2.62 kat",
+"Bernstein tahmini (2030 spor hacim payı): Yüzde 30",
+"CFTC komisyon üye sayısı: 5 üyeli kurul"
 ],
-"impact": "Düzenleyici kurum kararları ve olası yasal gelişmeler prediction markets platformları üzerinde baskı yaratabilir.",
+"impact": "Piyasalar üzerinde düzenleyici kurum baskısının artması ve federal ile eyalet düzeyindeki yetki savaşlarının regülasyon belirsizliği yaratması bekleniyor.",
+"importance": 5,
+"scale": 2,
 "from": "CNBC"
 },
 "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1": {
@@ -4129,20 +4132,21 @@
 "from": "AA"
 },
 "https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html": {
-"title_tr": "Kamu Konutlarinin 2027 Aylik Kira Bedelleri Belirlendi",
-"text": "Resmi Gazete'de yayımlanan Milli Emlak Genel Tebliği ile 2027 yılı kamu konutlarının aylık kira, yakıt ve ek hizmet bedelleri metrekare bazında yeniden tespit edildi. Bu düzenleme, kamu konutlarında oturanlar için barınma ve yan gider maliyetlerinin önümüzdeki dönemde uygulanacak tarifelerini belirliyor.",
+"title_tr": "Kamu Konutlarının 2027 Aylık Kira Bedelleri Belirlendi",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hazırlanan tebliğ ile yurt içindeki kamu konutlarının 2027 yılı aylık kira, yakıt ve ek hizmet bedellerinin tespitine ilişkin usul ve esaslar Resmi Gazete'de yayımlanarak belirlendi. Düzenleme, kamu konutlarında oturanların metrekare başına ödeyeceği taban kira, yakıt, elektrik, su ve ortak gider tutarlarını detaylı olarak yeniden düzenlemektedir.",
 "facts": [
-"Kerpiç, ahşap, bağdadi konutlar kira bedeli: metrekaresi 13,08 lira",
-"Kalorifersiz konutlar kira bedeli: metrekaresi 20,44 lira",
-"Kaloriferli konutlar kira bedeli: metrekaresi 26,81 lira",
-"Kaloriferci ve kapıcı hizmeti ilave kira bedeli: metrekaresi 3,14 lira",
-"Elektrik sayacı ayrılamayan konutlar ilave bedel: metrekaresi 5,96 lira",
-"Su sayacın ayrılamayan konutlar ilave bedel: metrekaresi 5,16 lira",
-"Elektrik ve su sayacın her ikisi de ayrılamayan konutlar ilave bedel: metrekaresi 11,10 lira",
-"Yakıtı kurumca tedarik edilen cihaz montajsız kaloriferli konutlar yakıt bedeli: metrekaresi 10,71 lira"
+"Kerpiç, ahşap, bağdadi ve benzeri konutlar aylık metrekare kira bedeli: 13,08 lira",
+"Kalorifersiz konutlar aylık metrekare kira bedeli: 20,44 lira",
+"Kaloriferli konutlar aylık metrekare kira bedeli: 26,81 lira",
+"Kaloriferci ve/veya kapıcı hizmeti ilave aylık metrekare kira bedeli: 3,14 lira",
+"Elektrik sayacı ayrılamayan konutlar ilave aylık metrekare bedeli: 5,96 lira",
+"Su sayacı ayrılamayan konutlar ilave aylık metrekare bedeli: 5,16 lira",
+"Elektrik ve su sayacı her ikisi de ayrılamayan konutlar ilave aylık metrekare bedeli: 11,10 lira",
+"Şehir şebekesi dışında kaynak kullanan konutlar ilave aylık metrekare su bedeli: 2,77 lira"
 ],
 "impact": "",
 "importance": 2,
+"scale": 2,
 "from": "TRT Haber"
 },
 "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
@@ -4346,7 +4350,7 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554": {
 "title_tr": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu",
@@ -4356,7 +4360,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.bloomberght.com/amb-nin-bulten-saglayicisi-cleverreach-e-siber-saldiri-3799185": {
 "title_tr": "AMB'nin bülten saglayicisi CleverReach'e siber saldiri",
@@ -4368,5 +4372,95 @@
 "importance": 3,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "ABD'den Küba'ya Askeri Saldırı",
+"text": "ABD başkanı Donald Trump, Küba'nın başkenti Havana'daki askeri tesis ve deniz tersanesine hassas bir askeri saldırı düzenlendiğini açıkladı. Küba yönetimi saldırıyı kınayarak diplomatik ilişkileri kestiklerini duyururken, uluslararası alanda gelişmeler endişeyle takip ediliyor.",
+"facts": [
+"Saldırı tarihi: Pazartesi günü saat 02:00 EST",
+"Hedef: Havana Limanı'ndaki askeri tesis ve deniz tersanesi",
+"Kullanılan güç: F-35 savaş uçakları tarafından atılan 32 bomba",
+"Yaralı sayısı: Küba Devlet Başkanı Miguel Díaz-Canel'e göre 1 kişi",
+"Küba'nın kararı: ABD ile diplomatik ilişkilerin kesilmesi"
+],
+"impact": "ABD'nin Küba'ya düzenlediği askeri saldırı ve sonrasında yaşanan diplomatik kriz, jeopolitik riskleri artırarak piyasalarda endişeye yol açtı.",
+"importance": 9,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186": {
+"title_tr": "İtalya, AB Destekli Yapay Zeka Veri Merkezi Yarışından Çekiliyor",
+"text": "İtalyan hükümeti, Telecom Italia ve Leonardo'nun yer aldığı konsorsiyumun, büyük bir yapay zeka veri merkezi kurmak için AB fonuna başvurmaktan vazgeçtiği bildirildi. Kararda yatırımı karşılayacak yeterli talebin bulunup bulunmadığına ilişkin kaygılar etkili oldu.",
+"facts": [
+"Destek fonu: 10 milyar euro kamu kaynağı",
+"Başvuru süresi sonu: 30 Aralık",
+"İhale kapsamı: Her birinde en az 100 bin çip bulunan üç büyük tesis planı ve 1 milyar euroya kadar AB desteği"
+],
+"impact": "İtalya'nın projeden çekilmesi, Avrupa'nın yapay zeka altyapı hamleleri ve ilgili şirketler üzerinde baskı yarattı.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
+"title_tr": "Anthropic, Casus Yazılım Suçlamalarının Ardından Gizli Claude Dolandırıcılık Testini Devre Dışı Bıraktı",
+"text": "Anthropic, sahte hesap açarak Çin gibi yasaklı bölgelere yeniden satan kullanıcıları tespit etmeyi amaçlayan Aralık ayındaki deneme testini durdurdu. Adım, casus yazılım suçlamalarının ardından geldi.",
+"facts": [
+"Hedef kitle: Sahte hesapları toplu olarak oluşturup yasaklı bölgelere satan kullanıcılar",
+"Yasaklı bölge örnekleri: Çin"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/engin-altay-dan-ozgur-ozel-e-tepki-siz-de-o-tohumun-mahsulusunuz-2569122": {
+"title_tr": "Engin Altay'dan Özgür Özel'e Tepki",
+"text": "Engin Altay sosyal medya hesabından yaptığı açıklamada CHP'nin tarihsel bir emanet olduğunu vurgulayarak Özgür Özel'in sözlerine tepki gösterdi. Altay, parti değerlerine ve tarihine saygı duyulması gerektiğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": {
+"title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu: KAAN gururumuz olarak semalarda yerini aldı",
+"text": "Kürşad Zorlu, Gölbaşı'ndaki toplantıda Türk dünyasının ekonomik ve stratejik önemine değinerek Zengezur ve Kalkınma Yolu projelerinin ülkeye katkı sağlayacağını belirtti. Milli Muharip Uçak KAAN'ın uçuşunun gururunu yaşadıklarını ifade eden Zorlu, 2027 yılının üreten ve ihracat yapan kesimlerin destekleneceği bir dönem olacağını kaydetti.",
+"facts": [
+"Türk dünyası yüz ölçümü: 5 milyon kilometrekare",
+"Türk dünyası nüfusu: 200 milyon",
+"Türk dünyası ekonomik büyüklük: 2,5 trilyon dolar",
+"Zengezur Koridoru demir yolu ve kara yolu uzunluğu: 145 kilometre (Azerbaycan tarafı)",
+"Kars'tan uzanan demir yolu inşa edilen kısım: 224 kilometre",
+"Karşılıklı ticaret hacmi hedefi: 800 milyar dolar",
+"Türkiye ekonomisine katkı öngörüsü: 144 milyar dolar",
+"Kalkınma Yolu Projesi istihdam hedefi: 214 bin kişi"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-kacir-turkiye-milli-teknoloji-hamlesi-ile-yukselisini-surduruyor-43431215": {
+"title_tr": "Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı açıklamada Türkiye'nin akademik birikiminin özgün teknolojilere zemin hazırladığını belirtti. Son 24 yılda Türkiye adresli bilimsel yayınların yaklaşık 7 misline çıktığını vurguladı.",
+"facts": [
+"Bilimsel yayın artışı: Yaklaşık 7 misli (24 yılda)"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.trthaber.com/haber/gundem/bakan-tekin-mamak-anadolu-imam-hatip-lisesinin-50-yil-donumu-programinda-konustu-968341.html": {
+"title_tr": "Bakan Tekin Mamak Anadolu İmam Hatip Lisesinin 50. yıl dönümü programında konuştu",
+"text": "Milli Eğitim Bakanı Yusuf Tekin, Mamak Anadolu İmam Hatip Lisesinin 50. yıl dönümü programında imam hatip okullarının tarihsel süreçteki gelişimine ve karşılaştığı zorluklara değindi. 28 Şubat sürecinde bu okullara yönelik kısıtlamaların Cumhurbaşkanı Erdoğan'ın liderliğinde sona erdiğini ifade etti.",
+"facts": [
+"Geçmiş dönem öğrenci oranı: Yüzde 10 (1990'lı yıllar)",
+"Düşüş sonrası öğrenci oranı: Yüzde 2'nin altı"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "TRT Haber"
 }
 }
