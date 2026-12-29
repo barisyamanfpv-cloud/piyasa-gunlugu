@@ -3207,7 +3207,7 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -3429,7 +3429,7 @@
 "facts": [],
 "impact": "Stock futures piyasada yatay bir seyir izliyor.",
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
 "title_tr": "2026, prediction markets için kritik bir yıldı. 2027'de onları ne bekliyor?",
@@ -3613,7 +3613,8 @@
 "text": "Sağlık Bakanlığı, Hatay'daki bir hastanenin yoğun bakım servisinde görevli bir hemşirenin 4 aylık bebeğin ağzına emziği bantla yapıştırdığı iddiaları üzerine soruşturma başlatıldığını duyurdu. Bu adım, iddiaların resmi merciler tarafından incelenmesi ve kamuoyunun bilgilendirilmesi açısından önem taşıyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": {
 "title_tr": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
@@ -3631,6 +3632,27 @@
 "Tahmin edilen yıl bütçesi: 2027"
 ],
 "impact": "",
-"from": null
+"from": null,
+"tries": 1
+},
+"https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-o-goruntuler-ortaya-cikti-2569059": {
+"title_tr": "ABD, Küba'ya saldırdı: O görüntüler ortaya çıktı",
+"text": "ABD ordusunun Havana'ya düzenlediği saldırının güvenlik kamerası görüntüleri ortaya çıktı. Saldırıda EMI Granma tersanesine yakın bir bölge ve 4 depo binası hedef alındı.",
+"facts": [],
+"impact": "",
+"from": "Cumhuriyet"
+},
+"https://www.hurriyet.com.tr/gundem/istanbul-altin-rafinerisi-asye-yonelik-davada-yargilama-basladi-43431066": {
+"title_tr": "12,5 milyon dolarlık kamu zararı iddiası | İstanbul Altın Rafinerisi AŞ'ye yönelik davada yargılama başladı",
+"text": "İstanbul Altın Rafinerisi AŞ ve yöneticilerinin aralarında bulunduğu sanıkların yargılanmasına başlandı. İddianamede, paravan şirketler aracılığıyla yapılan sahte ihracatlar üzerinden TCMB döviz dönüşüm desteği alınarak devletin zarara uğratıldığı belirtiliyor.",
+"facts": [
+"Devlet desteği: yüzde 3",
+"Toplam ihracat tutarı: 543 milyon 634 bin 253 dolar",
+"Kamu zararı: 12 milyon 537 bin 560 dolar",
+"Özcan Halaç, Zeynep Başak Halaç ve Ayşen Esen için talep edilen hapis cezası: 143 yıldan 652 yıla kadar",
+"Diğer 41 şüpheli için talep edilen hapis cezası: 11 yıldan 36 yıla kadar"
+],
+"impact": "",
+"from": "Hürriyet"
 }
 }
