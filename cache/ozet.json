@@ -4575,5 +4575,17 @@
 "importance": 7,
 "scale": 2,
 "from": "BBC"
+},
+"https://www.dunya.com/ekonomi/borsada-ortaklik-yapisinda-yeni-donem-dolayli-sahiplikte-esik-yuzde-3e-indi-haberi-852596": {
+"title_tr": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi",
+"text": "Sermaye Piyasası Kurulu borsada işlem gören şirketlerin ortaklık yapılarının takibine ilişkin yeni esaslar belirledi. Düzenleme ile doğrudan ve dolaylı pay sahipliği için uygulanan oran yüzde 10'dan yüzde 3'e düşürüldü. Yeni uygulama 25 Ocak 2027 tarihinde yürürlüğe girecek.",
+"facts": [
+"Doğrudan ve dolaylı pay sahipliği oranı eşiği: %10'dan %3'e düşürüldü",
+"Yürürlük tarihi: 25 Ocak 2027"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
 }
 }
