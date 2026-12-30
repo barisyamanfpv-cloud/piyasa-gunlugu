@@ -1,92 +1,4 @@
 {
-"https://www.ekonomim.com/kose-yazisi/kimdir-bu-at-rahmon83-hesabinin-sahibi-ve-ne-yapmak-istemektedir/940344": {
-"title_tr": "Kimdir bu @Rahmon83 hesabının sahibi ve ne yapmak istemektedir?",
-"text": "Yazar, @Rahmon83 hesabının sahibinin kim olduğunu ve niyetini sorgularken, okuyucuya konuya ister komplo teorisi ister bu teorilerden uzak bir bakış açısıyla yaklaşma seçeneği sunuyor.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3,
-"head": "Kimdir bu @Rahmon83 hesabının sahibi ve ne yapmak istemektedir?"
-},
-"https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main": {
-"title_tr": "Trump, Kamu Hizmeti İflası Sürerken Porto Riko Yönetim Kurulu Üyelerini Atayacak",
-"text": "Başkan'ın, Demokratlar Kongre'nin kontrolünü ele geçirmeden önce ABD'nin bölgeye yönelik finansal gözetim kuruluna atamalar yapması bekleniyor.",
-"facts": [
-"Etkilenen bölge: Porto Riko",
-"İlgili kurum: U.S. territory’s financial oversight board"
-],
-"impact": "",
-"from": null
-},
-"https://www.ekonomim.com/saglik/acil-saglik-hizmetlerinde-yeni-donem-belirlenen-tarifenin-iki-kati-asilamayacak-haberi-940342": {
-"title_tr": "Acil sağlık hizmetlerinde yeni dönem: Belirlenen tarifenin iki katı aşılamayacak",
-"text": "Sağlık Bakanlığı uluslararası sağlık turizmi yönetmeliğini değiştirerek ani hastalıklar ve acil durumlarda alınacak ücretlere üst sınır getirdi ve aracı kuruluşların koşullarını yeniden düzenledi.",
-"facts": [
-"İlgili kurum: Sağlık Bakanlığı",
-"Üst sınır kuralı: Belirlenen tarifenin iki katı aşılamayacak"
-],
-"impact": "",
-"from": null,
-"tries": 3,
-"head": "Acil sağlık hizmetlerinde yeni dönem: Belirlenen tarifenin iki katı aşılamayacak"
-},
-"https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": {
-"title_tr": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
-"text": "Küba Devlet Başkanı Diaz-Canel, ABD'nin Küba ile diyaloğa başvurduğu yönündeki açıklamalarının tamamen asılsız olduğunu belirtti. Baskı ve zorlama koşulları altında diyalog kurmadıklarını vurgulayan Diaz-Canel, emperyal saldırganlığa karşı kararlılıklarının süreceğini ifade etti. Bu gelişme, ABD Başkanı Donald Trump'ın Küba'nın insansız hava aracı ve füze programını hedef alan askeri saldırı duyurusunun ardından yaşandı.",
-"facts": [
-"ABD Başkanı Donald Trump, Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla ülkeye askeri saldırı düzenlediklerini duyurdu.",
-"Küba Dışişleri Bakanı Bruno Rodriguez, ABD ordusunun hava saldırısının ardından Washington ile diplomatik ilişkilerin kesildiğini bildirdi."
-],
-"impact": "ABD'nin Küba'ya askeri saldırı düzenlemesi ve Küba'nın diplomatik ilişkileri kesmesi üzerine taraflar arasında gerilim tırmandı.",
-"from": "AA",
-"head": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız"
-},
-"https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": {
-"title_tr": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
-"text": "Gazze Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail'in saldırılarında hayatını kaybedenlerin sayısının 75 bine ulaştığını duyurdu. Ekim 2023'ten bu yana süren saldırılarda günlük ortalama 64 Filistinlinin yaşamını yitirdiğini belirtti. Bu trajedi Gazze'deki altyapının yaklaşık yüzde 90'ının tahrip olmasına yol açtı.",
-"facts": [
-"Can kaybı: 75 bin",
-"Yaralı sayısı: 176 binden fazla",
-"Günlük ortalama can kaybı: 64",
-"Altyapı tahribatı: Yüzde 90"
-],
-"impact": "",
-"from": "AA",
-"head": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık"
-},
-"https://www.ekonomim.com/sirketler/nivak-entegre-is-modeliyle-buyumesini-surduruyor-haberi-940259": {
-"title_tr": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor",
-"text": "NİVAK, perakende fit-out alanındaki uzmanlığını yapı-taahhüt ve gayrimenkul geliştirme alanlarına taşıyarak büyümesini sürdürüyor. 15 yılı aşkın deneyime sahip olan firma, 80'den fazla ülkede projeler gerçekleştirdi. Şirket, uygulama hacmini 2 milyon metrekarenin üzerine çıkardı.",
-"facts": [
-"Deneyim: 15 yılı aşkın",
-"Faaliyet gösterilen ülke sayısı: 80'den fazla",
-"Uygulama hacmi: 2 milyon metrekareyi aşan"
-],
-"impact": "",
-"from": null,
-"tries": 2,
-"head": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor"
-},
-"https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main": {
-"title_tr": "Tatil Sebebiyle Düşük Hacimli İşlemler Dolar Hareketlerini Abartabilir",
-"text": "DXY dolar endeksi 106.408 seviyesinde yatay seyretmektedir. XS.com'a göre düşük işlem hacmi nedeniyle döviz kuru jeopolitik başlıklara ve yıl sonu pozisyon ayarlamalarına karşı aşırı hareketlere açık durumdadır.",
-"facts": [
-"DXY dolar endeksi: 106.408"
-],
-"impact": "Düşük işlem hacmi, döviz kurunun jeopolitik başlıklara ve yıl sonu pozisyon ayarlamalarına karşı aşırı hareketlere açık olmasına neden olmaktadır.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1": {
-"title_tr": "Çin Hisse Senedi Piyasaları 2026 Yılında Oldukça Sert Teknoloji Sell-Off'una Uğradı",
-"text": "Çin hisse senedi piyasaları, 2026 yılında teknoloji sektöründe yaşanan oldukça sert sell-off dalgasından olumsuz etkilendi. CSI 300 endeksi, pandemiden bu yana en büyük yıllık düşüşünü kaydetme yolunda ilerliyor.",
-"facts": [
-"CSI 300 endeksi: Pandemiden bu yana en büyük yıllık düşüş yolunda"
-],
-"impact": "CSI 300 endeksi pandemiden bu yana en büyük yıllık düşüşüne doğru ilerliyor.",
-"from": null
-},
 "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main": {
 "title_tr": "Gold Futures Move Lower as Yields, Dollar Edge Up",
 "text": "Gold futures, yükselen yield'lar ve güçlü U.S. dollar baskısı altında gerileme kaydetti.",
@@ -7959,8 +7871,8 @@
 "scale": 2,
 "from": null,
 "head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -7974,8 +7886,8 @@
 "scale": 2,
 "from": null,
 "head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -7991,8 +7903,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 iklim bilançosu",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565": {
 "title_tr": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
@@ -8023,8 +7935,8 @@
 "scale": 2,
 "from": null,
 "head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
 "title_tr": "Quo Vadis S-400?",
@@ -8038,8 +7950,8 @@
 "scale": 2,
 "from": null,
 "head": "Quo Vadis S-400?",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -8057,8 +7969,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
@@ -8072,8 +7984,8 @@
 "scale": 2,
 "from": null,
 "head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -8089,8 +8001,8 @@
 "scale": 2,
 "from": null,
 "head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -8106,8 +8018,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -8121,8 +8033,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de Türkiye ekonomisi (2)",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.bloomberght.com/ispanya-futbol-federasyonu-na-siber-saldiri-3799286": {
 "title_tr": "İspanya Futbol Federasyonu'na siber saldırı",
@@ -8157,8 +8069,8 @@
 "scale": 2,
 "from": null,
 "head": "Asgari ücret ve dezenflasyon programı",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -8172,8 +8084,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -8187,8 +8099,8 @@
 "scale": 2,
 "from": null,
 "head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -8223,8 +8135,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -8238,8 +8150,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": {
 "title_tr": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
@@ -8266,8 +8178,8 @@
 "scale": 2,
 "from": null,
 "head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main": {
 "title_tr": "ABD Borsaları Year-End Rally Beklentilerinin Zayıflamasıyla Kayıplarını Uzattı",
@@ -8299,8 +8211,8 @@
 "scale": 2,
 "from": null,
 "head": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.dunya.com/sirketler/2027-kuresel-olcekte-derinlesme-yili-olacak-haberi-852698": {
 "title_tr": "2027 küresel ölçekte derinleşme yılı olacak",
@@ -8317,8 +8229,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 küresel ölçekte derinleşme yılı olacak",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.ekonomim.com/ekonomi/issizlik-cift-haneye-goz-kirpti-yuzde-93-haberi-940780": {
 "title_tr": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
@@ -8335,8 +8247,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
 "title_tr": "Gümrük Birliği var, “Made in EU” hakkı yok!",
@@ -8352,8 +8264,8 @@
 "scale": 2,
 "from": null,
 "head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -8367,8 +8279,8 @@
 "scale": 2,
 "from": null,
 "head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"tries": 1,
-"tried": 1798671245
+"tries": 2,
+"tried": 1798674649
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": {
 "title_tr": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu",
@@ -8446,7 +8358,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi"
+"head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
+"tries": 1,
+"tried": 1798674649
 },
 "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
 "title_tr": "WSJ Dollar Index Rises 0.08% to 100.87",
@@ -8478,6 +8392,152 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "New York borsası düşüşle kapandı"
+"head": "New York borsası düşüşle kapandı",
+"tries": 1,
+"tried": 1798674649
+},
+"https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053": {
+"title_tr": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+"text": "Adalet Bakanlığı, yargı teşkilatının insan kaynağını güçlendirmek amacıyla 1000 hakim ve savcı yardımcısı alacak. Sınav ÖSYM tarafından 20-21 Şubat 2027 tarihlerinde gerçekleştirilecek. Alımlar adli ve idari yargı alanlarında farklı kontenjanlara dağıtılacak.",
+"facts": [
+"Toplam Alım: 1000 hakim ve savcı yardımcısı",
+"Adli Yargı Hakim ve Savcı Yardımcısı: 800 kişi",
+"Avukatlık Mesleğinden Adli Yargı Hakim ve Savcı Yardımcısı: 100 kişi",
+"İdari Yargı Hakim Yardımcısı: 100 kişi",
+"Sınav Tarihi: 20-21 Şubat 2027",
+"Sınav Kurumu: ÖSYM"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak"
+},
+"https://www.ekonomim.com/ekonomi/kurumlar-vergisi-ve-stopajda-yeni-duzenleme-istisna-orani-ve-uygulama-suresi-degisti-haberi-940808": {
+"title_tr": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti",
+"text": "Resmî Gazete'de yayımlanan Cumhurbaşkanı Kararı ile şirketlerin iştirak hisseleri ve belirli yatırım araçlarının satış kazançlarına uygulanan yüzde 50 kurumlar vergisi istisnası kaldırıldı. Söz konusu satış kazançlarının tamamı kurumlar vergisine tabi olacak. Düzenleme 31 Aralık 2026 itibarıyla yürürlüğe girdi.",
+"facts": [
+"Kurumlar Vergisi İstisnası: Yüzde 50'den yüzde sıfıra indirildi",
+"Kapsam: İştirak hisseleri, kurucu senetleri, intifa senetleri, rüçhan hakları ve yatırım fonu katılma payları",
+"Yürürlük Tarihi: 31 Aralık 2026",
+"Karar Sayısı: 12188"
+],
+"impact": "Şirketlerin iştirak ve belirli varlık satışlarındaki vergi yükünü artırarak finansal sonuçlarını olumsuz etkileyebilir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti"
+},
+"https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583": {
+"title_tr": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
+"text": "ABD'nin Ankara Büyükelçisi Barrack, Türkiye'nin S-400 sistemlerini ülkeden çıkardığını ve bunun memnuniyet verici olduğunu açıkladı. ABD Dışişleri Bakanlığı da bu adımı ulusal güvenlik önceliğinde önemli bir ilerleme olarak nitelendirdi. Süreç sonrasında CAATSA yaptırımlarından muafiyet ve F-35 programına katılım konuları Kongre'nin dahil olduğu ayrı süreçlerle ele alınacak.",
+"facts": [
+"Gelişme: Türkiye S-400 sistemlerini ülkeden çıkardı",
+"İlişkili Programlar: CAATSA yaptırımlarından muafiyet ve F-35 programına katılım süreci"
+],
+"impact": "ABD ile Türkiye arasındaki savunma ve dış ilişkilerde işbirliğinin artmasına ve F-35 programına dönüş ihtimaline kapı aralayabilir.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı"
+},
+"https://www.sozcu.com.tr/anayasa-mahkemesi-uyeligine-sukran-dogan-secildi-p395052": {
+"title_tr": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Danıştay Genel Kurulunca gösterilen üç aday arasından Şükran Doğan'ı Anayasa Mahkemesi üyeliğine seçti. Karar Resmi Gazete'de yayımlandı. Şükran Doğan daha önce Danıştay üyeliği ve çeşitli kamu kurumlarında hukuk müşavirliği görevlerinde bulunmuştu.",
+"facts": [
+"Seçilen Üye: Şükran Doğan",
+"Kurum: Anayasa Mahkemesi",
+"Aday Gösteren Kurum: Danıştay Genel Kurulu",
+"Danıştay Seçim Oy Dağılımı: Abdullah Aygün 51 oy, Şükran Doğan 24 oy, Gülay Ölmez 12 oy",
+"Yürürlük Tarihi: 31 Aralık 2026"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi"
+},
+"https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html": {
+"title_tr": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+"text": "Adalet Bakanı Gürlek, yargı teşkilatının insan kaynağını güçlendirmek amacıyla toplam 1000 hakim ve savcı yardımcısı alınacağını duyurdu. Alımlar kapsamında 800 adli yargı, 100 avukatlık mesleğinden adli yargı ve 100 idari yargı yardımcısı kadrosu açılacak. Sınavın 20-21 Şubat 2027 tarihlerinde ÖSYM tarafından gerçekleştirileceği belirtildi.",
+"facts": [
+"Toplam kontenjan: 1000 hakim ve savcı yardımcısı",
+"Adli yargı: 800",
+"Avukatlık mesleğinden adli yargı: 100",
+"İdari yargı: 100",
+"Sınav tarihi: 20-21 Şubat 2027"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
+},
+"https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "2026'da iz bırakan 'sessiz' Hint filmleri",
+"text": "2026 yılında Hint sinemasında büyük yapımların yanı sıra mütevazı bütçeli küçük filmler gişede sürpriz başarılar elde etti. Hanuman Ansh ve Bethlehem Kudumba Unit gibi yapımlar, geleneksel kalıpları yıkan hikayeleri ve izleyici ilgisiyle öne çıktı. Bu başarılar, sinemacılara dini temalar ve daha hassas erkek profilleri işleyen projelere yönelme cesareti verdi.",
+"facts": [
+"Hanuman Ansh bütçesi: 20m rupi (213.600 dolar; 167.840 sterlin)",
+"Hanuman Ansh gişesi: 3 milyar rupiden fazla"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "The 'quiet' Indian films that made a mark in 2026"
+},
+"https://www.foreks.com/haber/detay/6b3592368e9c85447698380c/PICNEWS/tr/otomotiv-sektorunde-yeni-denetim-duzenlemesi-geri-cagirma-surecleri-guncellendi-31-12-26/": {
+"title_tr": "Otomotiv sektöründe yeni denetim düzenlemesi: Geri çağırma süreçleri güncellendi",
+"text": "Sanayi ve Teknoloji Bakanlığı, motorlu taşıtlar ve ilgili parçaların piyasa gözetimi ile gönüllü geri çağırma süreçlerine ilişkin usul ve esasları yeniledi. Resmî Gazete'de yayımlanan yönetmeliğe göre üreticiler, geri çağırma başvurularında süre belirterek gerekli bilgi ve belgeleri Sanayi ve Teknoloji İl Müdürlüğüne sunacak. Yeni düzenleme 31 Aralık 2026 itibarıyla yürürlüğe girdi.",
+"facts": [
+"Yürürlük tarihi: 31 Aralık 2026",
+"İlgili kurum: Sanayi ve Teknoloji Bakanlığı"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Otomotiv sektöründe yeni denetim düzenlemesi: Geri çağırma süreçleri güncellendi"
+},
+"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation": {
+"title_tr": "Fed yetkilileri ABD enflasyon endişesiyle yeni faiz artışları öngörüyor, tutanaklar gösteriyor",
+"text": "ABD Merkez Bankası Fed'in Aralık ayı toplantı tutanakları, yetkililerin yüksek kalan enflasyon ve güçlü ekonomik büyüme nedeniyle daha fazla faiz artışına ihtiyaç duyduğunu ortaya koydu. Fed son toplantısında politika faizini yüzde 4-4.25 aralığına yükseltirken, tutanaklar neredeyse tüm yetkililerin önümüzdeki dönemde ek faiz artışlarını uygun gördüğünü gösterdi. Açıklamanın ardından hisse senetleri kayıplarını korurken, S&P 500 endeksi yüzde bir oranında geriledi.",
+"facts": [
+"Federal funds rate: 4-4.25%",
+"10-year Treasury yield: 5.06%",
+"Core PCE (Kasım): Yıllık %3,4",
+"İşsizlik oranı: %4 civarı",
+"Kasım ayı istihdam değişimi: -6.000 iş kaybı",
+"S&P 500: Yaklaşık %1 aşağıda"
+],
+"impact": "Stocks held losses after the minutes were released, with the benchmark S&P 500 down almost a percentage point.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "Fed officials see further rate hikes amid US inflation concern, minutes show"
 }
 }
