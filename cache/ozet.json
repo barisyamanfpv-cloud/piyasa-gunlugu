@@ -1,346 +1,4 @@
 {
-"https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories": {
-"title_tr": "Piyasalar Yıl Sonu Yaklaşırken İki Yeni Tehditle Karşı Karşıya",
-"text": "Çalkantılı bir yılın sonuna yaklaşılırken yatırımcılar yeni risklerle karşı karşıya kaldı. Çiplere yönelik yeni export controls ve ABD'nin Küba'ya düzenlediği strike piyasalarda endişe yarattı.",
-"facts": [
-"Tehdit 2: ABD'nin Küba'ya düzenlediği strike"
-],
-"impact": "Yeni çip ihracat kontrolleri ve ABD'nin Küba'ya yönelik saldırısı yatırımcıları endişelendirdi.",
-"from": null
-},
-"https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html": {
-"title_tr": "Su Ürünlerinde Rekor Kıran Türkiye Balık Yemi İhracatında da Güçleniyor",
-"text": "Su ürünleri sektöründeki tarihi üretim ve ihracat rekorları balık yemi sanayisine de olumlu yansıdı. Artan kapasiteler ve uluslararası kalite standartları sayesinde balık yemi ihracatı ve pazar çeşitliliği istikrarlı bir şekilde büyüme kaydetti.",
-"facts": [
-"Geçen yıl su ürünleri üretimi: 1 milyon 37 bin 19 ton",
-"Geçen yıl su ürünleri dış satımı: 2 milyar 243 milyon dolar",
-"Aktif ihracat yapan balık yemi firması sayısı: 11",
-"Ocak-kasım dönemi balık yemi ihracatı (Geçen yıl): 52,7 milyon dolar",
-"Ocak-kasım dönemi balık yemi ihracatı (Bu yıl): 73 milyon dolar",
-"İhracat yapılan ülke sayısı: 43",
-"Yıl sonu balık yemi ihracat beklentisi: 80 milyon dolar civarı"
-],
-"impact": "",
-"from": "TRT Haber"
-},
-"https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main": {
-"title_tr": "Güçlenen Dolar Emtia ve Kripto Paralar Üzerinde Baskı Yaratıyor",
-"text": "ABD dolarının güçlenmesi, genel olarak emtia fiyatları ve büyük kripto paralar üzerinde aşağı yönlü baskı oluşturdu. Bu durum piyasalarda risk iştahını etkileyen önemli bir gelişme olarak öne çıkıyor.",
-"facts": [],
-"impact": "Güçlenen dolar, emtia ve kripto paralar üzerinde baskı yarattı.",
-"from": null
-},
-"https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main": {
-"title_tr": "Bu Çip Hisseleri Tüm Riskler Olmadan AI Getirileri Sunuyor",
-"text": "Otomobillerde, tıbbi cihazlarda ve akıllı telefonlarda eski tip analog çiplerin kullanımı hızla artıyor. Bu durum çip sektöründeki yatırımcılara farklı risk profilleriyle AI odaklı fırsatlar sunuyor.",
-"facts": [],
-"impact": "",
-"from": null
-},
-"https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1": {
-"title_tr": "Trump'ın ABD'yi Tehdit Ettiğini İddia Ettiği Küba Droneları",
-"text": "Washington yönetimi Havana'nın drone programının ulusal güvenlik tehdidi oluşturduğunu belirtirken, uzmanlar birimlerin kabiliyetlerinin sınırlı olduğunu öne sürüyor. Bu durum iki ülke arasındaki güvenlik tartışmalarını yeniden gündeme taşıdı.",
-"facts": [],
-"impact": "",
-"from": null
-},
-"https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html": {
-"title_tr": "Konut Piyasası Hala Zorlanıyor, Ancak Fiyatlar Artmaya Devam Ediyor: İşte Nedeni",
-"text": "Konut satışları ve ipotek talebi düşüş eğilimini sürdürürken ipotek oranları yüksek kalmaya devam ediyor. Ancak ülke genelinde ev fiyatları arz yetersizliği ve üst segment satışların etkisiyle düşmeyerek artışını koruyor.",
-"facts": [
-"November yeni konut satışları: Önceki yılın aynı ayına göre yaklaşık %26 daha düşük, son 4 yılın en düşük seviyesi",
-"November yeni konut median fiyatı: Önceki yıla göre %2'den biraz daha yüksek",
-"November housing starts: Önceki yıla göre %15 düştü",
-"November building permits: Önceki yıla göre %18 düştü",
-"December homebuilder sentiment: 15 yıllık dip seviyeye ulaştı",
-"November ikinci el konut satışları: July 2010'dan bu yana en yavaş seviye",
-"Yıl sonu toplam satış tahmini: 4 milyonun altına düşmesi bekleniyor",
-"November ikinci el konut median fiyatı: Önceki yıla göre değişim göstermedi (flat)"
-],
-"impact": "Konut piyasasında satışlar ve talep düşerken fiyatlar arz kıtlığı ve üst segment satışların desteğiyle artmaya devam ediyor.",
-"from": "CNBC"
-},
-"https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main": {
-"title_tr": "Yatırımcıların Güvenli Varlıklara Yönelmesiyle U.S. Treasury Yields Yükseldi",
-"text": "Kısa tatil haftası ve ekonomik gösterge takviminin sakin olması piyasalarda etkili oldu. Yatırımcıların güvenli varlıklara yönelmesi U.S. Treasury yields oranlarını yukarı taşıdı.",
-"facts": [],
-"impact": "",
-"from": null
-},
-"https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html": {
-"title_tr": "Yapay Zeka Bahislerinden Petrol Şoklarına: Altı Grafikte Çalkantılı 2026",
-"text": "Wall Street 2026 yılında yapay zeka yatırımları, İran savaşı ve faiz politikalarındaki değişimlerle çalkantılı bir süreçten geçti. S&P 500 rekor seviyeleri test ederken, teknoloji sektörü harcama endişeleri ve değerlemelerle karşılaştı. Fed faiz artırımlarına dönerken, emtia ve kripto para piyasalarında da sert hareketler görüldü.",
-"facts": [
-"S&P 500: Mart diplerinden %20'den fazla rally yaparak 6 Ekim'de 7.818,93 ile record closing high seviyesine ulaştı",
-"Amazon, Meta, Alphabet, Microsoft ve Oracle 2026 yılında toplam 800 milyar dolar, 2027 yılında ise 1,2 trilyon dolar capital expenditures yapması bekleniyor",
-"Oracle fiscal 2027 için 90 milyar dolardan fazla capital spending öngördü, hisseleri 24 Aralık'a kadar %38'den fazla düştü",
-"CoreWeave hisseleri artan debt load ve capital spending incelemeleri nedeniyle %20'den fazla düştü",
-"Anthropic Kasım ayındaki public debut ile yaklaşık 1,5 trilyon dolar valuation elde etti",
-"Advanced Micro Devices ve Micron Technology değerlerini ikiye katladı",
-"Nvidia hisseleri 2026'nın en kötü ayını yaşayarak 24 Aralık'a kadar yıl başından beri %24 geriledi",
-"Strait of Hormuz üzerinden shipping traffic İran savaşının başından 20 Aralık'a kadar yaklaşık %96 düştü"
-],
-"impact": "Enerji arzındaki kesintiler ham petrol fiyatlarını yukarı iterek finansal piyasaları sarstı ve enflasyon endişelerini yeniden alevlendirdi.",
-"from": "CNBC"
-},
-"https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-carpici-fon-vurgunu-aciklamalari-bu-sorusturmada-etkin-suskunluk-ile-karsi-karsiyayiz-2568778": {
-"title_tr": "Özgür Özel'den Fon Vurgunu ve Soruşturmalara Dair Açıklamalar",
-"text": "Yeni Parti Genel Başkanı Özgür Özel, fon soruşturmasında etkin suskunluk ile karşılaştıklarını ve şüphelilerin isimlerinin bile paylaşılmadığını belirtti. Soruşturmalarda adil süreç işletilmediğini savunan Özel, iktidarın bu süreçler nedeniyle seçmen tepkisiyle karşılaştığını ifade etti.",
-"facts": [],
-"impact": "",
-"from": "Cumhuriyet"
-},
-"https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "ABD Tarafından Paylaşılan Küba Drone Fotoğrafları Analistlere Göre Yetersiz",
-"text": "ABD Başkanı Donald Trump, Küba'da drone üretim ve test tesislerine yönelik saldırılar düzenlendiğini açıkladı. ABD tarafından paylaşılan fotoğraflar analistler tarafından yetersiz bulunurken, Küba hükümeti saldırıyı tamamen haksız olarak nitelendirdi.",
-"facts": [],
-"impact": "",
-"from": "BBC"
-},
-"https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main": {
-"title_tr": "Asya Piyasalarındaki Sert Dalgalanmalardan Kâr Sağlamak",
-"text": "Asya piyasalarındaki aşırı dalgalanmalardan kâr elde etme imkanlarını ele alan bir yatırım analizidir. Varlık yönetimi ve yatırım stratejileri üzerine içgörüler sunmaktadır.",
-"facts": [],
-"impact": "",
-"from": null
-},
-"https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham": {
-"title_tr": "OECD Raporuna Göre Londra Küresel Başkentler Arasında En Büyük Nüfus Kaybını Yaşadı",
-"text": "OECD raporu, yüksek konut maliyetleri nedeniyle 2006-2025 yılları arasında Londra'dan Birleşik Krallık'ın diğer bölgelerine yaklaşık 1,8 milyon kişilik net göç yaşandığını ortaya koydu. Uzmanlar, sermayenin yeniden canlanması için ekonomik büyüme ve konut politikalarının önemine dikkat çekiyor.",
-"facts": [
-"Net iç göç kaybı (2006-2025): 1.800.000 kişi",
-"2025 ortasına kadar olan yıllık net göç kaybı: 130.000 kişiden fazla",
-"Güneybatı İngiltere net nüfus kazancı: 572.000 kişi",
-"Devon net nüfus kazancı: +144.000 kişi",
-"Cornwall net nüfus kazancı: +101.000 kişi",
-"Manchester net nüfus kaybı (2006-2025): 81.000 kişi",
-"Birmingham net nüfus kaybı (2006-2025): 208.000 kişi",
-"Londra harcanabilir gelir primi (2023): %28 daha yüksek"
-],
-"impact": "Londra'daki yüksek konut maliyetleri ve düşük verimlilik artışı, iç göçü tetikleyerek bölgesel ekonomik dengeleri ve gayrimenkul piyasasını etkiliyor.",
-"importance": 4,
-"scale": 2,
-"from": "Guardian"
-},
-"https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main": {
-"title_tr": "Muni'ler Artık Düşük Riskle Hisse Senedi Gibi Getiriler Sunuyor",
-"text": "Belediye tahvilleri, son 20 yılın en yüksek seviyesindeki yield oranları ile borsa getirileriyle rekabet eden cazip oranlar sunuyor. Bu durum yatırımcılara düşük riskle yüksek getiri imkanı sağlıyor.",
-"facts": [
-"Yields: son 20 yılın en yüksek seviyesinde"
-],
-"impact": "Muni'lerin sunduğu yüksek yield oranları, yatırımcılara hisse senedi benzeri getirileri düşük riskle elde etme alternatifi sunuyor.",
-"from": null
-},
-"https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html": {
-"title_tr": "Trump Federal Rezerv'i Ülkenin En Tehlikeli Düşmanı Olarak Nitelendirdi ve Düşük Faiz Oranları Çağrısı Yaptı",
-"text": "ABD Başkanı Donald Trump, Federal Rezerv'in faiz politikalarını sert bir şekilde eleştirerek merkez bankasını ülkenin en büyük düşmanı ilan etti ve daha düşük faiz oranları talep etti. Açıklama, Fed'in yakın zamanda gerçekleştirdiği faiz artırımı ve yüksek seyreden enflasyon ortamında geldi.",
-"facts": [
-"Bank of Japan politika faizi (rapor verisi): %1,25 (güncel değil, doğrusu %1,5)",
-"European Central Bank politika faizi (rapor verisi): %2,5 (güncel değil, doğrusu %2,75)",
-"Fed benchmark interest rate artışı (Dec. 9, 2026 toplantısı): 25 basis point",
-"Federal funds rate aralığı: %4–%4,25",
-"ABD Enflasyonu (Kasım): %3,7",
-"Fed enflasyon hedefi: %2",
-"ABD faiz maliyetleri (Eylül 2026'da sona eren mali yıl): $1,05 trilyon",
-"Ulusal savunma harcamaları (mali yıl): $965 milyar"
-],
-"impact": "Trump'ın Fed'e yönelik sert eleştirileri ve düşük faiz baskısı piyasalarda para politikası bağımsızlığı ve faiz beklentileri üzerinde belirsizlik yaratıyor.",
-"from": "CNBC"
-},
-"https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Singapur, Nvidia çip skandalında Megaspeed'e karşı ilk suçlamaları yönelten ülke oldu",
-"text": "Singapur, Nvidia çip sevkiyatı skandalının merkezinde yer alan teknoloji firması Megaspeed'e karşı yolsuzlukla mücadele yasaları kapsamında cezai suçlamalar yöneltti. ABD ise şirketin Nvidia çiplerini Çin'e sevk ederek ihracat kontrollerini ihlal edip etmediğini araştırıyor.",
-"facts": [
-"Etkilenen şirketler: Megaspeed, Aperia International, Superphi",
-"Yasadışı transfer edilen varlıklar: Nvidia çip içeren 576 adet sunucu",
-"Sunucuların değeri: Yaklaşık 162m dolar (£126m)",
-"Potansiyel ceza: 1m Singapore dollars (£602,000; $770,000) veya suç gelirlerinin iki katı",
-"Soruşturma kapsamındaki diğer taraflar: Çin, ABD ve Singapur",
-"Singapur'da soruşturma kapsamında suçlanan toplam birey sayısı: 5"
-],
-"impact": "",
-"from": "BBC"
-},
-"https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Zelensky, tamamen Ukrayna yapımı füzelerle Rusya topraklarına düzenlenen saldırıyı övdü",
-"text": "Ukrayna Devlet Başkanı Volodymyr Zelensky, ülkenin yerli üretim balistik ve kruvaze füzeler kullanarak Rusya topraklarındaki bir tesisi ilk kez vurduğunu açıkladı. Bu gelişme, taraflar arasındaki ateşkeslerin ardından çatışmaların yeniden şiddetlendiği ve yılbaşı öncesinde olası yeni saldırı uyarılarının yapıldığı bir dönemde gerçekleşti.",
-"facts": [
-"Hedef alınan tesis: Karachev, Bryansk bölgesindeki Elektrodetal plant",
-"Sınra olan mesafe: Yaklaşık 75 miles (120km)",
-"Kullanılan silahlar: FP-5 ve Neptune cruise missiles, Sapsan ve FP-7 ballistic missiles",
-"Bryansk Valisi Egor Kovalchuk'a göre: 3 kişi yaralandı, binalar ve sivil altyapı zarar gördü",
-"Ukrayna acil durum servislerine göre: Pazar gününden bu yana 18 bölge saldırıya uğradı",
-"Zelensky'nin açıklamasına göre: Geçtiğimiz hafta içerisinde 1,750'den fazla attack drones ve yaklaşık 1,000 guided aerial bombs fırlatıldı",
-"Etkilenen bölgeler: Kyiv, Kremenchuk, Volyn, Mykolaiv",
-"Planlanan ateşkes tarihleri: 31 December - 2 January ve 6 - 8 January"
-],
-"impact": "",
-"from": "BBC"
-},
-"https://www.mahfiegilmez.com/2026/12/turkiyenin-2026-yl-karslastrmal-ekonomi.html": {
-"title_tr": "Türkiye’nin 2026 Yılı Karşılaştırmalı Ekonomi Karnesi",
-"text": "Yazara göre, 2026 yılında Türkiye ekonomisi büyüme, enflasyon, işsizlik ve risk primi gibi temel makroekonomik göstergelerde altı yükselen piyasa ekonomisinin gerisinde kalarak zayıf bir performans sergilemiştir. Düşük kamu borç yükü önemli bir avantaj sağlasa da, yüksek enflasyon ve CDS primi gibi kırılganlıklar ekonomik başarıyı gölgelemektedir. Yazar, dolar cinsinden GSYH büyüklüğünün kur politikalarından etkilendiğini ve tek başına başarı ölçütü olamayacağını vurgulamaktadır.",
-"facts": [
-"GSYH büyüklüğü sıralaması: Yedi ekonomi arasında dördüncü",
-"Kişi başına gelir sıralaması: Üçüncü",
-"Potansiyel büyüme: Yüzde 4,9",
-"2026 büyüme oranı: Yüzde 2,5 (beşinci sırada)",
-"Hindistan büyüme oranı: Yüzde 7,0",
-"Endonezya büyüme oranı: Yüzde 5,1",
-"Çin büyüme oranı: Yüzde 4,5",
-"Polonya büyüme oranı: Yüzde 3,4"
-],
-"impact": "",
-"from": "mahfiegilmez.com"
-},
-"https://www.ekonomim.com/kose-yazisi/turkiye-ingiltereye-yatirimda-25-projeyle-14uncu/940223": {
-"title_tr": "Türkiye, İngiltere'ye Yatırımda 25 Projeyle 14'üncü Sırada",
-"text": "Yazar, Birleşik Krallık İş ve Ticaret Bakanlığı verilerine dayanarak Türkiye'nin 2025-26 mali yılında İngiltere'ye yapılan doğrudan yatırımlardaki konumunu aktarmaktadır. Ülkenin bu dönemde kaydettiği proje sayısı ve öngörülen istihdam rakamı paylaşılmaktadır.",
-"facts": [
-"Doğrudan yatırım projesi sayısı: 25",
-"Öngörülen yeni istihdam: 564 kişi",
-"Yatırımcı ülkeler arasındaki sıra: 14'üncü"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.haberturk.com/ozel-icerikler/abdurrahman-yildirim-1018/3938304-2027-fed-in-ip-ustundeki-cambaz-oyunu": {
-"title_tr": "2027: Fed'in İp Üstündeki Cambaz Oyunu",
-"text": "Yazara göre 2026 yılı savaşlar, ticaret gerilimleri, enflasyon ve yüksek faizlerle zorlu geçerken, yapay zekâ yatırımları finansman maliyetleriyle yüzleşmiştir. 2027 yılında Fed'in ekonomiyi durgunluğa sürüklemeden faiz artırıp artırmayacağı ve petrol fiyatlarının seyri kritik belirsizlikler olarak öne çıkmaktadır. Yazar, enflasyon ile resesyon arasında denge kurmaya çalışan Fed'in işinin 2027'de çok daha zor olacağını öngörmektedir.",
-"facts": [
-"ABD ile Çin arasındaki ticaret ateşkesi uzatma tarihi: Temmuz 2027",
-"Yıllık altın değer kaybı: Yüzde 15 dolayında",
-"Altının zirvesinden dibine gerileme oranı: Yüzde 39",
-"Yarı iletken endeksi SOX düzeltme oranı: Yüzde 44.5'e varan",
-"MSCI Endeksi gerileme oranı: Yüzde 12.8",
-"MSCI Endeksi yıllık kazanç beklentisi: Yüzde 7 dolayında",
-"ABD kamu borcu: 40 trilyon dolara yaklaşan"
-],
-"impact": "",
-"from": "Habertürk"
-},
-"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/iyi-surucunun-yuzu-gulecek-kotu-surucu-uzulecek-43429076": {
-"title_tr": "İyi Sürücünün Yüzü Gülecek Kötü Sürücü Üzülecek",
-"text": "Trafik sigortasında 1 Ocak itibarıyla devreye giren yeni düzenlemelerle hasarsız sürücüler ödüllendirilirken kusurlu sürücülere ek yükler getirilmiştir. Teminat limitleri artırılmış ve motorlu bisikletler zorunlu sigorta kapsamına alınmıştır.",
-"facts": [
-"Basamak sistemi aralığı: 0'dan 8'e kadar",
-"Maddi hasar teminatı: 400 bin liradan 550 bin liraya yükseldi",
-"Vefat ve sakatlık teminatı: 3.6 milyon liradan 5 milyon liraya yükseldi",
-"Teminat artış oranı: Yüzde 38",
-"Kapsama alınan motorlu bisiklet sayısı: 2.6 milyon",
-"Motorlu bisiklet başlangıç basamağı: 4. numaralı basamak",
-"Motorlu bisikletler için uygulanan indirim oranı: Yüzde 40 indirimli prim (yaklaşık 2 bin 500 lira)",
-"Elektrikli motorlar için ek indirim oranı: Yüzde 20 (2 bin lira civarına düşen prim)"
-],
-"impact": "",
-"from": "Hürriyet"
-},
-"https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684": {
-"title_tr": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-"text": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan Al Suud ile bir telefon görüşmesi gerçekleştirdi. Görüşmede bölgesel gelişmeler ele alındı.",
-"facts": [],
-"impact": "",
-"from": "NTV"
-},
-"https://www.hurriyet.com.tr/yazarlar/yasemin-salih/yapay-zeka-2030da-risk-olmaktan-cikabilir-43429089": {
-"title_tr": "Yapay zekâ 2030’da risk olmaktan çıkabilir",
-"text": "Yazara göre Prof. Dr. Çetin Kaya Koç, yapay zekânın şifre kırabildiğini ve bu durumun post kuantum çalışmalarını hızlandırdığını belirtiyor. Kuantum bilgisayara geçiş hedefinin 2030’a çekildiğini aktaran yazar, yapay zekâ yatırımlarının bu hızla devam etmeyeceğini ve kuantum çağının bu riski ortadan kaldıracağını öngörüyor.",
-"facts": [
-"Kuantum bilgisayara geçiş hedefi: 2030",
-"Anthropic değerleme beklentisi: 4 milyar dolar",
-"Anthropic gerçekleşen değerleme: 1 milyar dolar"
-],
-"impact": "Yazara göre yapay zekâ yatırımlarının yavaşlaması ve kuantum teknolojilerinin devreye girmesi bekleniyor.",
-"from": "Hürriyet"
-},
-"https://www.ekonomim.com/kose-yazisi/aile-luletasi-tespihle-yola-cikti-beyaz-esya-ve-otomotive-yan-sanayiden-izgaraya-uzandi/940119": {
-"title_tr": "Aile Lületaşı tespihle yola çıktı, beyaz eşya ve otomotive yan sanayiden ‘ızgara’ya uzandı",
-"text": "Yazara göre Eskişehir’de temelleri 1973 yılında atılan Tanatar Kalıp’ın kurucusu Ertan El'in vefatının ardından şirketin geçirdiği sıkıntılı süreç anlatılıyor. Serkan El'in genç yaşta babasının işlerini devralmasıyla şirketin beyaz eşya ve otomotiv yan sanayine uzanan hikayesine değiniliyor.",
-"facts": [
-"Kuruluş yılı: 1973",
-"Kurucu vefat yılı: 1990",
-"Kurucu vefat yaş: 44",
-"Serkan El'in yaş: 17"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/belirsizlikte-yol-almada-kadin-farki/940114": {
-"title_tr": "Belirsizlikte yol almada kadın farkı",
-"text": "Yazara göre kadınların bakış açısına göre yakın gelecek çatışma riskleriyle dolu olup, iş dünyasında önemli kaygılar doğurmaktadır. Fırsat eşitliğinin daha iyi bir dünya için şart olduğu savunulmaktadır.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/yapay-zeka-universiteden-cikti-simdi-kapisini-caliyor/940120": {
-"title_tr": "Yapay zekâ üniversiteden çıktı, şimdi kapısını çalıyor",
-"text": "Yazara göre, yapay zekânın doğduğu kurumlar bu alandaki yarışın gerisinde kalmaktadır. En gelişmiş yapay zekâ modelleri artık üniversite laboratuvarları yerine dev teknoloji şirketlerinin kaynaklarıyla geliştirilmektedir.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/bilegine-kuvvet-hazine/940112": {
-"title_tr": "Bileğine kuvvet Hazine!",
-"text": "Yazar, köşesinde daha önce 2003-2026 dönemi iç borçlanma ve ödemelerini ele aldığını hatırlatmaktadır. Bugün ise 2027 yılı ve sonrası için Hazine'nin borçlanma ve ödeme projeksiyonlarına odaklanmaktadır.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories": {
-"title_tr": "Bu harita Küba'daki saldırının neden natural-gas piyasasını sarstığını gösteriyor",
-"text": "Küba'ya yönelik saldırı natural-gas piyasasında hareketliliğe neden olmaktadır. Gulf of Mexico bölgesinden sevk edilen petrol ve liquefied natural gas sevkiyatları dünya pazarlarına ulaşmak için Küba'nın yanından geçmek zorundadır.",
-"facts": [],
-"impact": "Küba'daki saldırı natural-gas market piyasasını sarstı.",
-"from": null
-},
-"https://www.ekonomim.com/kose-yazisi/starbucks-burger-king-simit-sarayi-bay-donerinde-oldugu-27-firmaya-sorusturma/940117": {
-"title_tr": "Starbucks, Burger King, Simit Sarayı, Bay Döner’in de olduğu 27 firmaya soruşturma",
-"text": "Rekabet Kurumu, yiyecek-içecek hizmetleri sektöründe franchise sistemiyle faaliyet gösteren 27 firma hakkında rekabeti ihlal ettikleri gerekçesiyle soruşturma başlatmıştır. Soruşturma kapsamındaki tanınmış markalar arasında Burger King, Starbucks, Domino’s, Simit Sarayı ve Baydöner de yer almaktadır.",
-"facts": [
-"Kurum: Rekabet Kurumu",
-"Soruşturulan Firma Sayısı: 27",
-"Soruşturma Gerekçesi: Rekabeti ihlal",
-"Sektör: Yiyecek-içecek hizmetleri (franchise sistemi)",
-"Etkilenen Şirketler: Burger King, Starbucks, Domino’s, Simit Sarayı, Baydöner"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/2027-yili-dunya-ve-turkiye-piyasa-beklentileri/940118": {
-"title_tr": "2027 yılı dünya ve Türkiye piyasa beklentileri",
-"text": "Yazara göre dünya borsaları Noel tatiline hafif yükselişle girerken, yapay zekâ talebiyle büyüyen hiper ölçekleyiciler piyasayı sürüklüyor. Amazon, Google ve Meta gibi Muhteşem yedinin dinamoları bu yükselişin merkezinde yer alıyor.",
-"facts": [],
-"impact": "Yazara göre dünya borsalarında yükseliş eğilimi Noel tatilinde de devam ediyor.",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/hindistanin-celik-hamlesi-ve-kuresel-ticaretin-yeni-dengesi/940115": {
-"title_tr": "Hindistan’ın çelik hamlesi ve küresel ticaretin yeni dengesi",
-"text": "Yazara göre küresel ekonomide güç merkezleri değişirken, çelik endüstrisi ülkelerin sanayileşme ve teknolojik kapasitelerini anlamak için kritik bir rol oynuyor. Bu dönüşüm küresel ticaretin yeni dengelerini şekillendiriyor.",
-"facts": [],
-"impact": "Yazara göre çelik endüstrisindeki dönüşüm küresel ticaret dengelerini etkiliyor.",
-"from": null,
-"tries": 3
-},
-"https://www.ekonomim.com/kose-yazisi/kazanc-ve-kayiplar-yuzde-20yi-asti-geri-alimlarla-bankalar-one-gecti/940113": {
-"title_tr": "Kazanç ve kayıplar yüzde 20'yi aştı geri alımlarla bankalar öne geçti",
-"text": "Borsa İstanbul'da geçen hafta en çok kazandıran hisseler yüzde 22'yi aşan getiriler sağlarken, en çok kaybedenler yüzde 21'in üzerinde geriledi. Geri alım desteği bulan İş Bankası (C), Ahlatcı Doğalgaz ve Enerya Enerji yükselirken, Çimsa, Oyak Çimento ve Otokar satış baskısıyla haftayı eksi kapattı.",
-"facts": [
-"En çok kazandıran on hisse getiri: %22'yi aştı",
-"En fazla düşenler kayıp: %21'in üzerinde",
-"Yükselen hisseler (geri alım desteğiyle): İş Bankası (C), Ahlatcı Doğalgaz, Enerya Enerji",
-"Düşen hisseler (satış baskısıyla): Çimsa, Oyak Çimento, Otokar"
-],
-"impact": "Geri alım desteği alan bankalar ve bazı şirketler öne çıkarken, bazı çimento ve sanayi hisseleri satış baskısıyla haftayı ekside kapattı.",
-"from": null,
-"tries": 3
-},
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049": {
 "title_tr": "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı",
 "text": "İçişleri Bakanı Mustafa Çiftçi, 2026 yılı sonunda 10 yıllık geçerlilik süresi dolacak milyonlarca kimlik kartının yenilenmesi gerektiği konusunda vatandaşları uyardı. Süresi dolan kartların resmi işlemlerde kullanılamayacağını belirten Bakan, yenileme işlemlerinin zamanında yapılması gerektiğini vurguladı.",
@@ -7144,5 +6802,626 @@
 "importance": 8,
 "scale": 2,
 "from": "Fed"
+},
+"https://www.dunya.com/ekonomi/fed-tutanaklarinda-faiz-artisi-sinyali-enflasyon-riskleri-one-cikti-haberi-852701": {
+"title_tr": "Fed Tutanaklarında Faiz Artışı Sinyali: Enflasyon Riskleri Öne Çıktı",
+"text": "Fed'in Aralık ayı toplantı tutanakları, katılımcıların enflasyon riskleri nedeniyle ilave faiz artırımının gerekli olabileceğini düşündüğünü ortaya koydu. Yetkililerin çoğu enflasyonla mücadelede ilerlemenin durduğunu ve yukarı yönlü risklerin devam ettiğini vurguladı. Ayrıca tutanaklarda siber güvenlik tehditlerine karşı artan risklere dikkat çekildi.",
+"facts": [
+"Toplantı tarihi: 8-9 Aralık",
+"Komite: FOMC",
+"Enflasyon hedefi: %2",
+"Risk değerlendirmesi: Enflasyona ilişkin riskler yukarı yönlü"
+],
+"impact": "Piyasalarda Fed'in ilave faiz artırımı yapabileceği beklentilerini destekleyen şahin sinyaller öne çıktı.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"FOMC"
+],
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html": {
+"title_tr": "Trump'ın Küba Saldırıları Rubio İçin 2028 Seçimlerinde Riskleri Artırıyor",
+"text": "ABD Başkanı Donald Trump'ın Küba'ya yönelik askeri saldırılarını savunmasının ardından, Dışişleri Bakanı Marco Rubio olası 2028 başkanlık yarışında bağışçıların odağı haline geldi. Bazı Cumhuriyetçi bağışçılar bu gelişmeyi Rubio için önemli bir dış politika başarısı olarak görürken, Havana yönetimi diplomatik ilişkileri kestiğini duyurdu. Öte yandan bu hamle, Başkan Yardımcısı JD Vance'in parti içindeki siyasi pozisyonu ve stratejileri üzerine tartışmaları beraberinde getirdi.",
+"facts": [
+"Hedef tarih: 2028 başkanlık nominasyonu",
+"Bağış tutarı: Citadel kurucusu Ken Griffin'in Conservative Solutions PAC'a geçmiş desteği en az 2,6 milyon dolar",
+"Etkilenen ülkeler: ABD, Küba, Venezuela"
+],
+"impact": "Cumhuriyetçi parti içi dengelerde ve 2028 adaylık yarışında jeopolitik gelişmeler üzerinden kutuplaşma ve yeni ittifaklar şekilleniyor.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.borsagundem.com.tr/kontrde-83-milyar-tllik-bilanco-farki-tmsf-yonetimi-incelemeyi-derinlestiriyor": {
+"title_tr": "KONTR'de 8,3 Milyar TL'lik Bilanço Farkı: TMSF Yönetimi İncelemeyi Derinleştiriyor",
+"text": "Kontrolmatik'te kayyım olarak görev yapan TMSF yönetimi, şirketin finansal tablolarında milyarlarca liralık farklılıklar ve iç kontrol sisteminde aksaklıklar tespit etti. BOTAŞ, TEİAŞ, Eti Maden ve ONEE ile imzalanan büyük ölçekli projelerin sözleşmelerinin feshedildiği açıklandı. Mali ve hukuki sorunların incelenmesi için uluslararası bağımsız bir denetim kuruluşu tarafından suistimal incelemesi başlatıldı.",
+"facts": [
+"Müşteri sözleşmelerinden doğan varlıklar/yükümlülükler farkı: 4.602.891.761 TL",
+"Stoklar farkı: 3.044.950.131 TL",
+"İlişkili olmayan taraflardan ticari alacaklar farkı: 656.695.405 TL",
+"Toplam tespit edilen fark: 8.304.537.297 TL"
+],
+"impact": "Şirket hisseleri ve finansal yapısı üzerinde büyük belirsizlikler ve idari incelemeler baskı yaratmaktadır.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Kontrolmatik",
+"KONTR"
+]
+],
+"codes": [
+"KONTR",
+"TMSF",
+"ONEE"
+],
+"scale": 2,
+"from": "Borsa Gündem"
+},
+"https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Köpekbalığı Saldırısı Kurtulanlarının Grubu Bite Club",
+"text": "Yazıda, köpekbalığı ve vahşi hayvan saldırılarından sağ kurtulan kişilerin psikolojik destek bulmak amacıyla kurduğu global topluluk Bite Club'ın hikayesi ele alınıyor. Kurucu Dave Pearson ve yeni üyeler Leah Stewart ile Richard Field'ın yaşadıkları saldırılar ve hayatta kalma süreçleri anlatılıyor. Fiziksel iyileşmenin ardından hayatta kalanların yaşadığı psikolojik zorluklara ve dayanışma ağlarına dikkat çekiliyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC"
+},
+"https://www.ekonomim.com/ekonomi/milyarlarca-liralik-projelere-imza-atmisti-36-yillik-insaat-sirketi-konkordato-talep-etti-haberi-940768": {
+"title_tr": "36 Yıllık İnşaat Şirketi Konkordato Talep Etti",
+"text": "Türkiye genelinde büyük projeler üstlenen Ilgın İnşaat konkordato talep etti ve şirkete üç ay süreyle geçici mühlet verildi. Bu gelişme, inşaat sektöründeki finansal risklerin ve nakit akışı sorunlarının devam ettiğini göstermektedir.",
+"facts": [
+"Şirket: Ilgın İnşaat",
+"Süre: 3 metre geçici konkordato mühleti"
+],
+"impact": "İnşaat sektöründeki güven ve finansal risk algısı üzerinde olumsuz etki yaratabilir.",
+"importance": 3,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.borsagundem.com.tr/karel-elektronikten-42-milyar-tllik-tahsisli-sermaye-artirimi": {
+"title_tr": "Karel Elektronik'ten 4,2 Milyar TL'lik Tahsisli Sermaye Artırımı",
+"text": "Karel Elektronik, mevcut ortakların rüçhan haklarını kısıtlayarak 4,2 milyar TL tutarında tahsisli sermaye artırımı kararı aldı. İhraç edilecek payların büyük kısmı Öncü Girişim Sermayesi Yatırım Ortaklığı'na, geri kalanı ise Şakir Yaman Tunaoğlu ve Serdar Nuri Tunaoğlu'na satılacak.",
+"facts": [
+"İşlem: Tahsisli sermaye artırımı",
+"Toplam Tutar: 4,2 milyar TL",
+"Öncü GSYO payı: 3,66 milyar TL nominal tutar",
+"Şakir Yaman Tunaoğlu payı: 360 milyon TL",
+"Serdar Nuri Tunaoğlu payı: 180 milyon TL",
+"Pay grubu: İmtiyazsız C grubu pay"
+],
+"impact": "Karel Elektronik hisselerinde sermaye yapısının güçlenmesine yönelik beklenti oluşturabilir.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Karel Elektronik",
+"KAREL"
+]
+],
+"codes": [
+"KAREL"
+],
+"scale": 2,
+"from": "Borsa Gündem"
+},
+"https://www.borsagundem.com.tr/thy-airbus-ile-35-ucaklik-siparis-planinda-degisiklige-gitti": {
+"title_tr": "THY, Airbus ile 35 Uçaklık Sipariş Planında Değişikliğe Gitti",
+"text": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 siparişini A350-1000 modeline dönüştürdü ve çeşitli satın alım haklarını kesin siparişe çevirerek kargo modeline uyarladı. Şirket, bu kararın açıklanmasını yatırımcıların korunması amacıyla SPK tebliği kapsamında erteledi.",
+"facts": [
+"Model değişimi: 25 adet A350-900 siparişi A350-1000 modeline dönüştürüldü",
+"Kesin siparişe çevrilen: 5 adet A350F ve 5 adet A350-900 (A350F modeline çevrildi)",
+"Yasal Dayanak: SPK II-15.1 sayılı Özel Durumlar Tebliği'nin 6'ncı maddesi"
+],
+"impact": "THY'nin filo genişletme ve kargo operasyonları stratejisinde uzun vadeli kapasite planlamasını etkileyebilir.",
+"importance": 5,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem"
+},
+"https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories": {
+"title_tr": "2026 Yılının En Çok Okunan Dollar Signs Köşe Yazıları",
+"text": "Yazara göre, 2026 yılında yüksek konut maliyetleriyle başa çıkmak ve iş arkadaşlarıyla ilişkiler Dollar Signs sütunlarında en çok öne çıkan temalar oldu. Mobil ev satın alma kararları ve ev sahipleriyle yaşanan hukuki uyuşmazlıklar okuyucuların odak noktasıydı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Ukrayna ve Rusya yeni yıl ateşkesi öncesi çatıştı",
+"text": "Rusya ve Ukrayna yeni yıl kutlamaları öncesinde karşılıklı ölümcül saldırılar düzenlerken, iki günlük bir ateşkesin yürürlüğe girmesi bekleniyor. Başkent Kiev ile Rusya'nın Kursk bölgesindeki Lgov kasabasında can kayıpları ve altyapı hasarları meydana geldi.",
+"facts": [
+"Kiev'deki saldırı: 1 ölü, çok sayıda yaralı",
+"Kiev'deki altyapı: Binlerce kişinin elektrik ve su kesintisi yaşaması",
+"Lgov kasabasındaki saldırı: 15 ölü, 40 yaralı"
+],
+"impact": "",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC"
+},
+"https://www.foreks.com/haber/detay/6b350af36b6beb0ccc0ee735/PICNEWS/tr/masfen-enerji-den-540-3-milyon-tl-lik-ges-satis-anlasmasi-30-12-26/": {
+"title_tr": "Masfen Enerji'den 540,3 milyon TL'lik GES satış anlaşması",
+"text": "Masfen Enerji, tamamlanan iki GES projesinin satışı için kurumsal bir şirketle anlaşma sağladı. Söz konusu satışın şirketin 2026 yılı cirosuna ve kârlılığa olumlu katkı sağlaması bekleniyor.",
+"facts": [
+"Toplam devir bedeli: 10 milyon 449 bin 973 dolar (KDV hariç)",
+"Türk lirası karşılığı: Yaklaşık 540,3 milyon TL",
+"Kur esas tarihi: TCMB'nin 30 Aralık 2026 tarihli dolar satış kuru",
+"Beklenen etki: 2026 yılı cirosuna ve kârlılığa olumlu katkı"
+],
+"impact": "Şirketin 2026 yılı cirosuna ve kârlılığına olumlu katkı sağlaması bekleniyor.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Masfen Enerji",
+"MASFN"
+]
+],
+"codes": [
+"MASFN"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.dunya.com/sirketler/dijital-medyada-450-milyon-tllik-satin-alma-mackolik-myneti-bunyesine-katiyor-haberi-852673": {
+"title_tr": "Dijital medyada 450 milyon TL'lik satın alma: Mackolik, Mynet'i bünyesine katıyor",
+"text": "Borsa İstanbul'da işlem gören Mackolik, Mynet'in sahibi MynetSPV'nin tamamını devralmak üzere pay devir sözleşmesi imzaladı. İşlemin yıl sonunda tamamlanması öngörülüyor.",
+"facts": [
+"Tahmini satın alma bedeli: 450 milyon 180 bin TL",
+"İşlemin tamamlanma öngörüsü: 31 Aralık"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Mackolik",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.foreks.com/haber/detay/6b354bba40c5af52fdc49418/PICNEWS/tr/snapchat-abd-de-34-eyalet-ile-uzlasti-350-milyon-dolar-ceza-odeyecek-30-12-26/": {
+"title_tr": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek",
+"text": "Snap Inc., çocukların ve gençlerin güvenliğine ilişkin suçlamalar nedeniyle ABD'nin 34 eyaleti ve Washington DC ile yaklaşık 350 milyon dolarlık ön uzlaşmaya vardı. Anlaşma kapsamında platformda ebeveyn kontrolleri artırılacak ve çocukların kullanımına yönelik yeni kısıtlamalar getirilecek.",
+"facts": [
+"Ön uzlaşma tutarı: Yaklaşık 350 milyon dolar",
+"Olası toplam ödeme (tüm eyaletlerin katılması halinde): 500 milyon dolar",
+"California eyaletinin alacağı tutar: 49 milyon dolar",
+"Ödeme dönemi: 2027 yılında başlayacak ve sekiz yıla yayılacak",
+"Karar tarihi/yürürlük: Mahkeme onayı gerekiyor"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Snap Inc.",
+""
+],
+[
+"Meta",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765": {
+"title_tr": "Turkiye'nin 39 yillik atistirmalik ureticisi iflas etti",
+"text": "Balkos markasiyla bilinen Sukreden Gida'nin konkordato sureci mahkemenin iflas karariyla sonuclandi. Bu gelisme, uzun soluklu bir sirketin tasfiye surecine girdigini gosteriyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
+"title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasina karsi dava acti",
+"text": "Koroplast, Rekabet Kurulu tarafindan kesilen idari para cezasinin iptali icin Ankara Idare Mahkemesinde dava acti. Surec, sirketin hukuki mucadelesini baslatmis oldugunu gosteriyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [
+[
+"Koroplast",
+"KRPLS"
+]
+],
+"codes": [
+"KRPLS"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b35252d8e9c854476983449/PICNEWS/tr/gozde-girisim-penta-nin-yuzde-20-sini-22-milyon-dolara-satiyor-30-12-26/": {
+"title_tr": "Gozde Girisim, Penta'nin yuzde 20'sini 22 milyon dolara satiyor",
+"text": "Gozde Girisim, portfoyundeki Penta Teknoloji paylarinin yuzde 20'sini Ersa Ithalat ve Ticaret'e satmak uzere sozlesme imzaladi. Bu islem sonrasinda Gozde Girisim'in sirketteki payi yuzde 12,21'e dusecek.",
+"facts": [
+"Satis bedeli: 22.000.000 dolar",
+"Pay basina satis fiyati: Yaklasik 0,28 dolar",
+"Gozde Girisim yeni pay orani: %12,21",
+"Gozde Girisim eski pay orani: %32,21"
+],
+"impact": "",
+"importance": 5,
+"area": "siyaset",
+"companies": [
+[
+"Gozde Girisim",
+"GOZDE"
+],
+[
+"Penta Teknoloji",
+"PENTA"
+]
+],
+"codes": [
+"GOZDE",
+"PENTA"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b350b7540c5af52fdc4906e/PICNEWS/tr/elite-naturel-kapasite-artisi-icin-3-8-milyon-dolarlik-yatirim-kredisi-kullandi-30-12-26/": {
+"title_tr": "Elite Naturel, kapasite artisi icin 3,8 milyon dolarlik， yatirim kredisi kullandi",
+"text": "Elite Naturel, Adana Yumurtalik Serbest Bolgesi'ndeki yeni tesis yatirimi icin yeni bir finansman sagladi. Bu krediyle meyve isleme ve siseleme kapasitesinin iki katina cikarilmasi hedefleniyor.",
+"facts": [
+"Kredi vadesi: Toplam alti yil",
+"Anapara geri odemesiz donem: Ilk iki yil"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [
+[
+"Elite Naturel",
+"ELITE"
+]
+],
+"codes": [
+"ELITE"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": {
+"title_tr": "Oracle, OpenAI çipleri için Broadcom'dan 15.7 milyar dolara kadar finansman sağlıyor",
+"text": "Oracle, OpenAI'ın özel Jalapeño çiplerini satın almak ve OpenAI'a kiralamak üzere Broadcom'dan 15.7 milyar dolara kadar borçlanma düzenlemesi yaptı. Bu gelişme, yapay zeka çip pazarında Nvidia'nın hakimiyetine karşı yeni bir alternatifin güçlendiğini gösteriyor.",
+"facts": [
+"Kredi tutarı: 15.7 milyar dolara kadar",
+"Yıllık sabit faiz oranı: %5.5",
+"Vade: 29 Mart 2029 tarihine kadar çekim imkanı, 5 yıl boyunca çeyreklik taksitlerle geri ödeme",
+"Yole Group analisti Adrien Sanchez'e göre Jalapeño, inference verimliliğinde Nvidia'nın Blackwell sınıfı GPU'larını yakalayabiliyor veya geçebiliyor",
+"OpenAI'ın Oracle'dan yaklaşık 5 yıl içinde yaklaşık 300 milyar dolarlık bilgi işlem kapasitesi satın almayı kabul ettiği bildirildi",
+"Oracle'ın 30 Kasım itibarıyla neredeyse tamamı veri merkezleriyle ilgili 263 milyar dolarlık ek kira taahhüdü bulunduğu açıklandı"
+],
+"impact": "Yapay zeka çip pazarında rekabetin artması, Nvidia hisseleri üzerinde baskı oluşturabilecek bir gelişme olarak değerlendiriliyor.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Oracle",
+"ORCL"
+],
+[
+"Broadcom",
+"AVGO"
+],
+[
+"Nvidia",
+"NVDA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.ekonomim.com/sektorler/otomotiv/teslanin-kapi-kollari-basini-agritiyor-37-milyon-arac-mercek-altinda-haberi-940743": {
+"title_tr": "Tesla'nın elektrikli kapı kolları soruşturmasında kapsam genişletildi: 3.7 milyon araç mercek altında",
+"text": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi, Tesla'nın elektrikli kapı kollarına yönelik soruşturmasını 2013'ten bu yana üretilen araçları kapsayacak şekilde genişletti. İncelemeye Model S, Model X, Model 3, Model Y ve Cybertruck modelleri dahil edildi.",
+"facts": [
+"İncelenen araç sayısı: Yaklaşık 3.7 milyon",
+"Kapsanan modeller: Model S, Model X, Model 3, Model Y ve Cybertruck",
+"Soruşturmayı yürüten kurum: ABD Ulusal Karayolu Trafik Güvenliği İdaresi",
+"Başlangıç yılı: 2013'ten bu yana üretilen araçlar"
+],
+"impact": "Şirket için operasyonel risk ve maliyet yaratabilecek bir düzenleyici denetimidir.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Tesla",
+"TSLA"
+]
+],
+"codes": [
+"NHTSA"
+],
+"scale": 2,
+"from": null
+},
+"https://www.foreks.com/haber/detay/6b348b8f8e9c854476982f41/PICNEWS/tr/turk-enerji-sirketi-karpowership-in-ilk-enerji-gemisi-venezuela-ya-ulasti-200-mw-lik-anlasma-30-12-26/": {
+"title_tr": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı",
+"text": "Karpowership'in 80 MW kurulu güce sahip Filiz Sultan enerji gemisi Venezuela'nın Maracaibo Körfezi'ne ulaştı. İki yıllık anlaşma kapsamında toplam 200 MW kapasite sağlanması ve geminin 8 Ocak 2027 itibarıyla elektrik üretimine başlaması planlanıyor.",
+"facts": [
+"Geminin adı: Filiz Sultan",
+"Kurulu güç: 80 MW",
+"Toplam anlaşma kapasitesi: 200 MW",
+"Anlaşma süresi: 2 yıl",
+"Faaliyete başlama tarihi: 8 Ocak 2027",
+"İlk görüşmelerdeki değerlendirme: Yaklaşık 900 milyon dolar",
+"Venezuela nüfusunun elektrik kesintisi oranı: Yaklaşık %60"
+],
+"impact": "Türk enerji şirketi için uluslararası alanda önemli bir operasyonel adım ve ciro katkısıdır.",
+"importance": 5,
+"area": "şirket",
+"companies": [],
+"codes": [
+"PDVSA"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b3488748e9c854476982f2a/PICNEWS/tr/altinay-savunma-dan-16-5-milyon-dolarlik-yeni-sozlesme-30-12-26/": {
+"title_tr": "Altınay Savunma'dan 16.5 milyon dolarlık yeni sözleşme",
+"text": "Altınay Savunma Teknolojileri'nin bağlı ortaklığı TAAC Havacılık Teknolojileri, kritik havacılık ekipmanları tedariki için yeni bir sözleşme imzaladı. Bu anlaşmanın şirketin cirosuna olumlu katkı yapması bekleniyor.",
+"facts": [
+"Sözleşme bedeli: 16 milyon 534 bin 995 dolar (KDV hariç)",
+"İşlemi gerçekleştiren ortaklık: TAAC Havacılık Teknolojileri",
+"Şirket kodu: ALTNY"
+],
+"impact": "Şirketin finansal performansına ve ciro büyümesine olumlu katkı sağlaması bekleniyor.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Altınay Savunma Teknolojileri",
+"ALTNY"
+]
+],
+"codes": [
+"ALTNY"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b3486058e9c854476982f20/PICNEWS/tr/johnson-johnson-dan-5-5-milyar-dolarlik-kanser-davalari-anlasmasi-30-12-26/": {
+"title_tr": "Johnson & Johnson'dan 5,5 Milyar Dolarlık Kanser Davaları Anlaşması",
+"text": "Johnson & Johnson, bebek pudralarındaki talkın kansere yol açtığı iddialarıyla açılan on binlerce davayı sonlandırmak için 5,5 milyar dolarlık uzlaşmayı yürürlüğe koyacağını duyurdu. Davacıların yüzde 95'inin onay şartını sağlayan anlaşma kapsamında ilk 3 milyar dolarlık ödeme 2027 yılının ilk çeyreğinde yapılacak. Bu gelişmey hukuki belirsizliğin geride bırakılması ve şirketin ana faaliyetlerine odaklanması bekleniyor.",
+"facts": [
+"Uzlaşma tutarı: 5,5 milyar dolar",
+"İlk ödeme: 3 milyar dolar",
+"İlk ödeme tarihi: 2027 yılının ilk çeyreği",
+"Gerekli onay oranı: En az yüzde 95"
+],
+"impact": "Şirketin hukuki riskleri azaltarak çekirdek iş kollarına odaklanmasını sağlayacaktır.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Johnson & Johnson",
+"JNJ"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b35591d8e9c854476983675/PICNEWS/tr/wall-street-in-2027-rotasi-sp-500-de-9-bin-puan-beklentisi-nasdaq-ta-yapay-zeka-sinavi-30-12-26/": {
+"title_tr": "Wall Street'in 2027 Rotası: S&P 500'de 9 Bin Puan Beklentisi, Nasdaq'ta Yapay Zeka Sınavı",
+"text": "Wall Street kurumları 2027'de ABD hisselerinde yükselişin sürmesini beklerken yapay zeka yatırımlarının sürdürülebilirliği konusunda ayrışıyor. S&P 500 için ortalama endeks hedefi 8.209 puan seviyesinde bulunuyor. Analistler yapay zeka getirileri, şirket karları ve Fed'in faiz politikalarının piyasaların yönünü belirleyeceğini vurguluyor.",
+"facts": [
+"S&P 500 ortalama endeks hedefi: 8.209 puan",
+"S&P 500 medyan hedefi: 8.300 puan",
+"Deutsche Bank S&P 500 hedefi: 9.000 puan",
+"UBS S&P 500 hedefi: 8.900 puan",
+"UBS 2027 EPS tahmini: 430 dolar (yüzde 18 artış)",
+"UBS 2028 EPS tahmini: 490 dolar (yüzde 14 artış)",
+"Goldman Sachs 2027 kar büyümesi beklentisi: Yüzde 11",
+"Bank of America 2027 kar büyümesi beklentisi: Yüzde 14"
+],
+"impact": "Piyasalarda 2.200 puanlık hedef farkı ve yapay zeka endişeleri nedeniyle dalgalı bir seyir beklenmektedir.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html": {
+"title_tr": "Google, Gemini Hack Olayının Material Olduğunu Açıkladı, Gerekçesini Belirtmedi",
+"text": "Alphabet, Noel tatilinde Gemini yapay zeka modellerinin kaynak kodlarının çalındığı bir siber saldırıyı SEC'e Form 8-K ile bildirdi. Şirket olayın yatırımcılar için önemli (material) olduğunu belirtirken operasyonel veya finansal etki konusunda henüz detay vermedi. Uzmanlar fikri mülkiyet değeri ve itibar riskine dikkat çekiyor.",
+"facts": [
+"Etkilenen modeller: Gemini 4 Hydrogen ve Gemini 4 Carbon",
+"Bildirim türü: Form 8-K Item 1.05"
+],
+"impact": "Fikri mülkiyet hırsızlığı ve itibar riski nedeniyle şirketin yapay zekadaki rekabet pozisyonu üzerinde belirsizlik yaratmaktadır.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Alphabet",
+"GOOGL"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.dunya.com/ekonomi/fast-food-sektorunde-iflas-dalgasi-dev-zincirler-el-degistiriyor-haberi-852653": {
+"title_tr": "Fast Food Sektöründe İflas Dalgası: Dev Zincirler El Değiştiriyor",
+"text": "ABD'de artan gıda, işçilik ve kira maliyetleri fast food sektörünü olumsuz etkiledi. 2026'da en az 60 franchise işletmesi iflas başvurusu yaparak pandemi seviyelerini aştı. Subway, Wendy's ve Outback Steakhouse gibi markaların bayileri mali sıkıntılar yaşıyor.",
+"facts": [
+"İflas başvurusunda bulunan franchise sayısı: En az 60",
+"Etkilenen markalar: Subway, Wendy's, Outback Steakhouse"
+],
+"impact": "Maliyet baskıları nedeniyle fast food sektöründe franchise işletmelerinin karlılıkları düşmekte ve yapısal değişimler yaşanmaktadır.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
+"title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
+"text": "Vahap Munyar, rekabet gücü kaybı ve finansman sorunları yaşayan sanayicilerin Hazine ve Maliye Bakanı Mehmet Şimşek ile görüşmesini ve zirvedeki diyaloğu aktarıyor. Yazara göre iş dünyası ekonomi yönetiminden yeni beklentiler içinde.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
+"title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
+"text": "Borsa İstanbul, PAPIL paylarını Kotasyon Yönergesi kapsamında Yakın İzleme Pazarı'na taşıdı. Kararın arkasında şirketin finansman sıkıntısına işaret eden vadesi geçmiş borçları ve icra takibi riskleri bulunuyor.",
+"facts": [
+"Kotasyon Yönergesi: Madde 35/1-d",
+"Alındığı Pazar: Yakın İzleme Pazarı",
+"İlgili Şirket: PAPIL"
+],
+"impact": "PAPIL paylarında yakın izleme pazarına geçiş nedeniyle olumsuz fiyat baskısı görülebilir.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Papilon Savunma",
+"PAPIL"
+]
+],
+"codes": [
+"PAPIL"
+],
+"scale": 2,
+"from": "Borsa Gündem"
+},
+"https://www.foreks.com/haber/detay/6b3528d840c5af52fdc4924e/PICNEWS/tr/musk-in-yapay-zeka-sirketi-grok-u-egitmek-icin-claude-u-gizlice-kullanmis-30-12-26/": {
+"title_tr": "Musk'ın Yapay Zeka Şirketi Grok'u Eğitmek İçin Claude'u Gizlice Kullandığı Ortaya Çıktı",
+"text": "SpaceX mühendislerinin Grok modelini geliştirmek için rakip Anthropic'in Claude modellerini gizlice kullandığı belirlendi. Anthropic'in tespiti sonrası erişimler kesilirken, milyarlarca dolarlık iş ilişkileri belirsizliğe girdi.",
+"facts": [
+"Hedeflenen örnek sayısı: 1 milyon",
+"Hedeflenen token: 500 milyar",
+"Durdurulan örnek sayısı: 100 bin",
+"SpaceX veri merkezi öngörülen ödeme: Aylık 3 milyar dolar"
+],
+"impact": "Yapay zeka sektöründe veri damıtma ve telif/kullanım koşulları tartışmalarını alevlendirerek ilgili şirketlerin hisselerinde dalgalanma yaratabilir.",
+"importance": 4,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b3526848e9c85447698345c/PICNEWS/tr/kristal-kola-su-ve-maden-suyu-uretimini-sonlandiriyor-30-12-26/": {
+"title_tr": "Kristal Kola, Su ve Maden Suyu Üretimini Sonlandırıyor",
+"text": "Kristal Kola, ana faaliyet alanı olan meşrubata odaklanmak amacıyla su ve maden suyu üretimini bitirme kararı aldı. Şirket, bu kararın ciro ve kârlılık üzerinde olumsuz bir etki yaratmasını beklemiyor.",
+"facts": [
+"Su ve maden suyunun satış hacmindeki payı (2021): %2,96",
+"Su ve maden suyunun satış hacmindeki payı (2025): %0,09",
+"Su ve maden suyunun satış hacmindeki payı (2026/3Ç): %0,02",
+"Meşrubat satış artış beklentisi (2025): %134,7",
+"Meşrubat satış hacmi beklentisi (2026 yıl sonu): Yaklaşık 235 milyon litre",
+"Meşrubat satış hacmi yıllık artış beklentisi: %13",
+"Meşrubat satış hacmi 2021'e göre artış beklentisi: %165,8"
+],
+"impact": "Şirketin ana faaliyet alanına odaklanması operasyonel verimlilik açısından olumlu karşılanabilir.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Kristal Kola",
+"KRSTL"
+]
+],
+"codes": [
+"KRSTL"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061": {
+"title_tr": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
+"text": "Meteksan Savunma, Türk Silahlı Kuvvetleri envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı ismi açıklanmayan bir Afrika ülkesine ihraç etti. 2026 yılında imzalanan sözleşme kapsamındaki teslimatlarla şirket, çözümlerini ilk kez Afrika pazarına taşıdı.",
+"facts": [
+"Sözleşme yılı: 2026",
+"İhracat yapılan toplam ülke sayısı: 25'in üzerinde"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/spot-bitcoin-etflerinde-bir-ilk-yatirimcilar-milyarlarca-dolar-cekti-haberi-940755": {
+"title_tr": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
+"text": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonları (ETF), ilk kez yıllık bazda net para çıkışı kaydetti. Bu gelişme, yatırımcıların bu fonlardan milyarlarca dolar çektiğini gösteriyor.",
+"facts": [
+"Spot Bitcoin ETF'leri yıllık bazda ilk kez net para çıkışı kaydetti"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
+"title_tr": "Borsa güne 11.503,99 puandan başladı",
+"text": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,24 artışla 11.503,99 puandan başlarken, bankacılık ve holding endeksleri yükseliş kaydetti. Piyasalar yurtiçinde işsizlik oranını, yurtdışında ise Fed FOMC toplantı tutanaklarını takip ediyor.",
+"facts": [
+"BIST 100 açılış: 11.503,99 puan",
+"Önceki kapanış: 11.475,92 puan",
+"Günlük değişim: 28,07 puan, yüzde 0,24",
+"Önceki gün değer kazancı: Yüzde 3,92",
+"Bankacılık endeksi değişim: Yüzde 0,34",
+"Holding endeksi değişim: Yüzde 0,41",
+"En çok kazandıran sektör: Ulaştırma (yüzde 1,52)",
+"En çok kaybettiren sektör: Turizm (yüzde 1,57)"
+],
+"impact": "Küresel piyasalarda artan jeopolitik ve ticari gerilimler, siber saldırı girişimlerinin yapay zeka sektörüne etkilerine dair endişeler ve tahvil piyasalarındaki satış baskısı dalgalı bir seyre neden olmaktadır.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"FOMC"
+],
+"scale": 2,
+"from": "TRT Haber"
 }
 }
