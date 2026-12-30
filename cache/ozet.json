@@ -1,23 +1,4 @@
 {
-"https://www.dunya.com/kose-yazisi/sanayici-asgari-ucret-artis-orani-genele-yansimaz/852359": {
-"title_tr": "Sanayici: Asgari ücret artış oranı, genele yansımaz",
-"text": "Yazara göre sanayi şehirlerindeki üreticiler yüksek maliyetlerden dert yanarken, asgari ücret artış oranının genele yansımayacağını belirtiyor. Sanayide ortalama ücretin 50 bin lira civarında olduğu, 100 bin liranın üzerinde maaş alanların da bulunduğu ifade ediliyor.",
-"facts": [
-"Sanayide ücret ortalaması: 50 bin lira civarı",
-"Yüksek maaşlar: 100 bin liranın üzerinde"
-],
-"impact": "Yazara göre asgari ücret artışının sanayi sektöründeki genel ücret yapısına doğrudan yansıması beklenmiyor.",
-"from": null,
-"tries": 3
-},
-"https://www.dunya.com/kose-yazisi/okuduguna-degsin/852348": {
-"title_tr": "Okuduğuna değsin",
-"text": "Yazar 2026 yılını geride bırakırken insanlığın ilerleme konusundaki başarılarına ve yaşananlardan ders çıkarma konusundaki eksikliklerine dikkat çekiyor. Yıl boyunca yaşanan gelişmelerin muhasebesi yapılıyor.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3
-},
 "https://www.dunya.com/kose-yazisi/go-ustasi-yildiz-savaslarinda-demir-perdeden-silikon-perdeye-cin-abd-yapay-zeka-iliskisi/852350": {
 "title_tr": "Go Ustası Yıldız Savaşları’nda: Demir Perde’den Silikon Perde’ye Çin–ABD yapay zekâ ilişkisi",
 "text": "Yazar, Çin ve ABD arasındaki yapay zekâ ilişkilerini Demir Perde'den Silikon Perde'ye evrilen süreç üzerinden ele alıyor. Uzaydaki uydular ve teknolojik rekabet bağlamında iki ülkenin pozisyonu değerlendiriliyor.",
@@ -6616,13 +6597,16 @@
 "from": "Hürriyet"
 },
 "https://www.bloomberght.com/iran-hasar-goren-havalimanlarinin-yeniden-acildigini-duyurdu-3799267": {
-"title_tr": "Iran, hasar goren havalimanlarinin yeniden acildigini duyurdu",
-"text": "Iran Havalimanlari Sirketi, gecmis savaslarda ABD ve Israil saldirilari nedeniyle hasar goren tum havalimanlarinin yeniden hizmete acildigini bildirdi. Kontrol kuleleri ve terminallerde olusan hasarlar icin gecici cozumler devreye sokuldu.",
+"title_tr": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
+"text": "İran Havalimanları Şirketi, çatışmalar sırasında zarar gören tüm havalimanlarının yeniden hizmete açıldığını açıkladı. Geçici kuleler ve alternatif terminaller sayesinde uçuşların aksamaması sağlandı.",
 "facts": [
-"Eylul 2026 aciklamasi: 27 havalimaninin pist, terminal, kule ve seyrüsefer sistemlerinde hasar meydana gelmisti"
+"Etkilenen toplam havalimanı sayısı: 27"
 ],
-"impact": "",
-"importance": 4,
+"impact": "Havalimanlarının yeniden açılmasıyla ulaşım altyapısındaki aksaklıklar giderilmektedir.",
+"importance": 5,
+"area": "piyasa",
+"companies": [],
+"codes": [],
 "scale": 2,
 "from": "Bloomberg HT"
 },
@@ -6640,15 +6624,20 @@
 "from": "AA"
 },
 "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261": {
-"title_tr": "Fransa Basbakani Lecornu: Siber saldirilar esi benzeri gorulmemis boyutta",
-"text": "Fransa Basbakani Sebastien Lecornu, ulkenin daha once gorulmemis olcekte siber saldirilara maruz kaldigini ve bilgi sistemlerinin guvenliginin guclendirilecegini acikladi. Saldirilarin onune gecmek icin bazi dijital hizmetler gecici olarak durdurulurken, otomatik savunma sistemlerine butce ayrildi.",
+"title_tr": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+"text": "Fransa Başbakanı Sebastien Lecornu, ülkenin eşi benzeri görülmemiş yoğunlukta siber saldırılara maruz kaldığını belirterek devlet sistemlerinin güvenliğinin artırılacağını duyurdu. Otomatik savunma sistemleri için büyük bir bütçe ayrılırken bakanlıkların siber güvenlik öncelikleri belirlenecek.",
 "facts": [
-"Siber guvenlik yasasi yurlurluk tarihi: 23 Aralik",
-"Bakanliklarin siber guvenlik onceliklerinin belirlenecegi tarih: Ocak 2027",
-"Otomatik savunma sistemleri harcamasi: 130 milyon euro"
+"Otomatik savunma sistemleri için harcanan tutar: 130 milyon euro",
+"Siber güvenlik yasasının yürürlük tarihi: 23 Aralık",
+"Yeni önceliklerin başlangıç tarihi: Ocak 2027"
 ],
-"impact": "",
+"impact": "Kamu kurumları ve şirketlere yönelik siber saldırılar ve alınan tedbirler bazı dijital hizmetlerin geçici olarak durdurulmasına yol açmaktadır.",
 "importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"ANSSI"
+],
 "scale": 2,
 "from": "Bloomberg HT"
 },
@@ -6831,7 +6820,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.borsagundem.com.tr/karel-elektronikten-42-milyar-tllik-tahsisli-sermaye-artirimi": {
 "title_tr": "Karel Elektronik'ten 4,2 Milyar TL'lik Tahsisli Sermaye Artırımı",
@@ -6946,7 +6935,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.foreks.com/haber/detay/6b354bba40c5af52fdc49418/PICNEWS/tr/snapchat-abd-de-34-eyalet-ile-uzlasti-350-milyon-dolar-ceza-odeyecek-30-12-26/": {
 "title_tr": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek",
@@ -6976,25 +6965,34 @@
 "from": "Foreks"
 },
 "https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765": {
-"title_tr": "Turkiye'nin 39 yillik atistirmalik ureticisi iflas etti",
-"text": "Balkos markasiyla bilinen Sukreden Gida'nin konkordato sureci mahkemenin iflas karariyla sonuclandi. Bu gelisme, uzun soluklu bir sirketin tasfiye surecine girdigini gosteriyor.",
-"facts": [],
+"title_tr": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti",
+"text": "Balkos markasıyla üretim yapan Şükreden Gıda'nın konkordato süreci mahkeme kararıyla iflasla sonuçlandı. Şirket, 39 yıldır atıştırmalık sektöründe faaliyet gösteriyordu.",
+"facts": [
+"Şirket: Şükreden Gıda",
+"Marka: Balkos",
+"Faaliyet süresi: 39 yıl",
+"Durum: İflas kararı"
+],
 "impact": "",
 "importance": 3,
-"area": "siyaset",
+"area": "şirket",
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null,
-"tries": 1
+"from": null
 },
 "https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
-"title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasina karsi dava acti",
-"text": "Koroplast, Rekabet Kurulu tarafindan kesilen idari para cezasinin iptali icin Ankara Idare Mahkemesinde dava acti. Surec, sirketin hukuki mucadelesini baslatmis oldugunu gosteriyor.",
-"facts": [],
+"title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasına karşı dava açtı",
+"text": "Koroplast, Rekabet Kurulu tarafından kesilen idari para cezasına karşı Ankara İdare Mahkemesinde iptal davası açtı. Soruşturma sonucunda verilen ceza daha önce kamuoyuna duyurulmuştu.",
+"facts": [
+"Şirket: Koroplast (KRPLS)",
+"Cezayı veren kurum: Rekabet Kurulu",
+"Ceza tutarı: 30 milyon 233 bin 908,16 TL",
+"Yasal süreç: Ankara İdare Mahkemesinde iptal davası"
+],
 "impact": "",
 "importance": 3,
-"area": "siyaset",
+"area": "şirket",
 "companies": [
 [
 "Koroplast",
@@ -7008,20 +7006,24 @@
 "from": "Foreks"
 },
 "https://www.foreks.com/haber/detay/6b35252d8e9c854476983449/PICNEWS/tr/gozde-girisim-penta-nin-yuzde-20-sini-22-milyon-dolara-satiyor-30-12-26/": {
-"title_tr": "Gozde Girisim, Penta'nin yuzde 20'sini 22 milyon dolara satiyor",
-"text": "Gozde Girisim, portfoyundeki Penta Teknoloji paylarinin yuzde 20'sini Ersa Ithalat ve Ticaret'e satmak uzere sozlesme imzaladi. Bu islem sonrasinda Gozde Girisim'in sirketteki payi yuzde 12,21'e dusecek.",
+"title_tr": "Gözde Girişim, Penta'nın yüzde 20'sini 22 milyon dolara satıyor",
+"text": "Gözde Girişim, portföyündeki Penta Teknoloji paylarının yüzde 20'sini Ersa İthalat ve Ticaret'e satmak için sözleşme imzaladı. Satış bedeli peşin ödenecek olup işlem SPK ve Rekabet Kurulu onayına bağlıdır.",
 "facts": [
-"Satis bedeli: 22.000.000 dolar",
-"Pay basina satis fiyati: Yaklasik 0,28 dolar",
-"Gozde Girisim yeni pay orani: %12,21",
-"Gozde Girisim eski pay orani: %32,21"
+"Satıcı: Gözde Girişim Sermayesi Yatırım Ortaklığı (GOZDE)",
+"Alıcı: Ersa İthalat ve Ticaret",
+"Satılan şirket: Penta Teknoloji (PENTA)",
+"Satılan pay oranı: Yüzde 20",
+"Satış bedeli: 22 milyon dolar",
+"Nominal değer: 78 milyon 703 bin 200 TL A grubu pay",
+"Pay başına satış fiyatı: Yaklaşık 0,28 dolar",
+"Gözde Girişim'in kalan payı: Yüzde 12,21"
 ],
 "impact": "",
 "importance": 5,
-"area": "siyaset",
+"area": "şirket",
 "companies": [
 [
-"Gozde Girisim",
+"Gözde Girişim Sermayesi Yatırım Ortaklığı",
 "GOZDE"
 ],
 [
@@ -7037,18 +7039,21 @@
 "from": "Foreks"
 },
 "https://www.foreks.com/haber/detay/6b350b7540c5af52fdc4906e/PICNEWS/tr/elite-naturel-kapasite-artisi-icin-3-8-milyon-dolarlik-yatirim-kredisi-kullandi-30-12-26/": {
-"title_tr": "Elite Naturel, kapasite artisi icin 3,8 milyon dolarlik， yatirim kredisi kullandi",
-"text": "Elite Naturel, Adana Yumurtalik Serbest Bolgesi'ndeki yeni tesis yatirimi icin yeni bir finansman sagladi. Bu krediyle meyve isleme ve siseleme kapasitesinin iki katina cikarilmasi hedefleniyor.",
+"title_tr": "Elite Naturel, kapasite artışı için 3,8 milyon dolarlık yatırım kredisi kullandı",
+"text": "Elite Naturel, Adana Yumurtalık Serbest Bölgesi'ndeki yeni tesis yatırımı için yatırım kredisi temin etti. Bu finansmanla şirketin meyve işleme ve şişeleme kapasitesinin iki katına çıkarılması hedefleniyor.",
 "facts": [
-"Kredi vadesi: Toplam alti yil",
-"Anapara geri odemesiz donem: Ilk iki yil"
+"Şirket: Elite Naturel Organik Gıda (ELITE)",
+"Kredi tutarı: 3 milyon 825 bin dolar",
+"Vade: İlk iki yılı anapara geri ödemesiz toplam altı yıl",
+"Yatırım yeri: Adana Yumurtalık Serbest Bölgesi yeni üretim tesisi",
+"Hedef: Meyve işleme ve şişeleme kapasitesini iki katına çıkarmak"
 ],
 "impact": "",
 "importance": 3,
-"area": "siyaset",
+"area": "şirket",
 "companies": [
 [
-"Elite Naturel",
+"Elite Naturel Organik Gıda",
 "ELITE"
 ]
 ],
@@ -7113,7 +7118,7 @@
 ],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.foreks.com/haber/detay/6b348b8f8e9c854476982f41/PICNEWS/tr/turk-enerji-sirketi-karpowership-in-ilk-enerji-gemisi-venezuela-ya-ulasti-200-mw-lik-anlasma-30-12-26/": {
 "title_tr": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı",
@@ -7237,7 +7242,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
 "title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
@@ -7250,7 +7255,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
 "title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
@@ -7347,7 +7352,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
 "title_tr": "Borsa güne 11.503,99 puandan başladı",
@@ -7478,5 +7483,37 @@
 "codes": [],
 "scale": 2,
 "from": "BBC"
+},
+"https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html": {
+"title_tr": "Elon Musk, SpaceX hisselerini baskılayan New York Times haberine itiraz ediyor",
+"text": "Elon Musk, SpaceX hisselerine baskı yaratan bir New York Times haberine karşı çıkıyor. Bu gelişme piyasa kapanışına doğru yatırımcılara güncel bilgiler sunan Investing Club bülteninde yer aldı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"SpaceX",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": {
+"title_tr": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor",
+"text": "Belçika, artan siber saldırılarla mücadele kapsamında Siber Güvenlik Merkezine ek bütçe tahsis ediyor ve kurumlar arası koordinasyonu güçlendiriyor. Ülkede son dönemde finans, ulaşım ve kamu dahil pek çok sektör siber saldırıların hedefi oldu.",
+"facts": [
+"Belçika Siber Güvenlik Merkezine ek bütçe: 5 milyon avro",
+"Siber suçlarla mücadele birimi için talep edilen ek uzman savcı: 2"
+],
+"impact": "Finans, ulaşım, sağlık ve telekomünikasyon dahil birçok sektör siber saldırılardan olumsuz etkilenmektedir.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA"
 }
 }
