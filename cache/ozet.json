@@ -1,36 +1,4 @@
 {
-"https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main": {
-"title_tr": "ABD'nin Küba'ya Yönelik Saldırısının Ardından Oil Futures Geriledi",
-"text": "ABD'nin Küba askeri üssüne düzenlediği saldırının ardından piyasalar jeopolitik risk primini fiyatlamaya çalışırken, oil futures ilk kazançlarını geri vererek düştü. Yatırımcıların saldırıyı şimdilik görmezden gelmesi petrol fiyatlarında aşağı yönlü harekete neden oldu.",
-"facts": [],
-"impact": "Oil futures, ABD'nin Küba'ya yönelik saldırısı sonrasında ilk kazançlarını vererek aşağı yönde hareket etti.",
-"from": null
-},
-"https://www.dunya.com/ekonomi/iskur-odemelerine-yuzde-30-zam-haberi-852447": {
-"title_tr": "İŞKUR Ödemelerine Yüzde 30 Zam",
-"text": "Çalışma ve Sosyal Güvenlik Bakanlığı tarafından iş sağlığı ve güvenliği politikaları açıklanırken, 2027 asgari ücreti net 36 bin 521 lira olarak duyuruldu. Ayrıca İşgücü Uyum Programı ve İŞKUR Gençlik Programı ödemeleri 2027 yılı itibarıyla yüzde 30 artırılarak günlük 1790 liraya yükseltildi. Bu düzenlemeler çalışanların refahını ve çalışma hayatının standartlarını artırmayı amaçlıyor.",
-"facts": [
-"2027 asgari ücret: net 36 bin 521 lira (yüzde 30 artış)",
-"Asgari ücret desteği: 2 bin 270 lira",
-"İşgücü Uyum Programı ve İŞKUR Gençlik Programı günlük ödeme: 1790 lira (yüzde 30 artış)",
-"Programlar kapsamında aylık azami ödeme: 25 bin 60 lira",
-"Hedef 1: 100 bin çalışan başına ölümlü iş kazası sıklık oranını yüzde 30 azaltmak",
-"Hedef 2: 100 bin çalışan başına meslek hastalığı ön tanı oranını yüzde 100 artırmak"
-],
-"impact": "",
-"from": "TRT Haber"
-},
-"https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603": {
-"title_tr": "Bakan Gürlek: 903 Ton Arek Cevizi Ele Geçirildi, 5 Şüpheli Tutuklandı",
-"text": "Mersin merkezli gerçekleştirilen operasyonlarda uyarıcı etkiye sahip arekolin maddesi içeren toplam 903 ton arek cevizi ele geçirildi. Soruşturma kapsamında gözaltına alınan 5 şüpheli tutuklanırken, olayla ilgili yasal süreç devam ediyor.",
-"facts": [
-"Ele geçirilen arek cevizi miktarı: 903 ton",
-"Tutuklanan şüpheli sayısı: 5",
-"Yasal dayanak: 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkındaki Kanun"
-],
-"impact": "",
-"from": "NTV"
-},
 "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories": {
 "title_tr": "Piyasalar Yıl Sonu Yaklaşırken İki Yeni Tehditle Karşı Karşıya",
 "text": "Çalkantılı bir yılın sonuna yaklaşılırken yatırımcılar yeni risklerle karşı karşıya kaldı. Çiplere yönelik yeni export controls ve ABD'nin Küba'ya düzenlediği strike piyasalarda endişe yarattı.",
@@ -7139,5 +7107,42 @@
 "importance": 6,
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.sozcu.com.tr/evlilik-kredisi-destegi-artirilacak-2027-p395025": {
+"title_tr": "Bakanlık duyurdu: Evlilik kredisi desteği artırıldı",
+"text": "Aile ve Sosyal Hizmetler Bakanlığı, gençlere yönelik faizsiz evlilik kredisi tutarlarını artırdı. Ocak 2027 itibarıyla 18-25 yaş aralığı için 300 bin TL, 26-29 yaş aralığı için 250 bin TL olarak belirlenen destek, genç çiftlere finansal kolaylık sağlamayı amaçlıyor.",
+"facts": [
+"18-25 yaş aralığı kredi desteği: 300 bin TL",
+"26-29 yaş aralığı kredi desteği: 250 bin TL",
+"Kredi koşulları: 2 yıl geri ödemesiz ve faizsiz",
+"Yürürlük tarihi: Ocak 2027"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories": {
+"title_tr": "VIX, Ekim ayından bu yana en düşük seviyesinde ve bu durum yeni yılda hisse senedi piyasaları için sorun yaratabilir",
+"text": "Wall Street'in korku endeksi olan VIX, Ekim ayından bu yana en düşük seviyesine geriledi. Bu durum, yoğun ekonomik veri akışı öncesinde piyasada aşırı rahatlık ve rehavet sinyali veriyor.",
+"facts": [
+"VIX seviyesi: Ekim ayından bu yana en düşük seviye"
+],
+"impact": "Piyasada aşırı rahatlık sinyali vermesi, yeni yılda hisse senetleri için risk oluşturabilir.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
+"title_tr": "Federal Açık Piyasa Komitesi (FOMC) 8-9 Aralık 2026 Toplantı Tutanakları",
+"text": "ABD Merkez Bankası Fed, 8-9 Aralık 2026 tarihlerinde gerçekleştirilen Federal Açık Piyasa Komitesi toplantısının tutanaklarını yayımladı. Tutanaklar, toplantı tarihindeki ekonomik ve finansal koşullara ilişkin değerlendirmeleri içeriyor.",
+"facts": [
+"FOMC toplantı tarihleri: 8-9 Aralık 2026",
+"Tutanak yayım tarihi: Çarşamba"
+],
+"impact": "",
+"importance": 8,
+"scale": 2,
+"from": "Fed"
 }
 }
