@@ -1,73 +1,4 @@
 {
-"https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main": {
-"title_tr": "Cuba Strike, Chip Bill Send Nasdaq Lower",
-"text": "ABD'nin Küba'daki drone ve füze programına yönelik askeri saldırı düzenlemesinin ardından hisse senetleri geriledi. Bu jeopolitik gelişme ve çip yasa tasarısı Nasdaq endeksinde düşüşe neden oldu.",
-"facts": [],
-"impact": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
-"from": null
-},
-"https://www.aa.com.tr/tr/ekonomi/kuresel-ekonomi-2027ye-yapay-zeka-yatirimlarinin-destegi-ve-yuksek-faiz-baskisiyla-giriyor/4173029": {
-"title_tr": "Küresel ekonomi 2027'ye yapay zeka yatırımlarının desteği ve yüksek faiz baskısıyla giriyor",
-"text": "Küresel ekonomi 2027 yılına yapay zeka yatırımlarının desteğiyle girerken, yüksek finansman maliyetleri ve jeopolitik gerilimler büyüme üzerinde risk oluşturuyor. Başlıca merkez bankaları enflasyon ve büyüme dinamiklerine göre faiz politikalarını şekillendirmeye devam ediyor.",
-"facts": [
-"IMF küresel ekonomik büyüme tahmini 2026: yüzde 3,1",
-"IMF küresel ekonomik büyüme tahmini 2027: yüzde 3,4",
-"IMF 2027 ABD büyüme beklentisi: yüzde 2,3",
-"IMF 2027 Avro Bölgesi büyüme beklentisi: yüzde 1,2",
-"IMF 2027 Çin büyüme beklentisi: yüzde 4",
-"IMF küresel enflasyon beklentisi 2026: yüzde 4,7",
-"IMF küresel enflasyon beklentisi 2027: yüzde 4,1",
-"OECD küresel büyüme tahmini 2026: yüzde 3,2 (önceki yüzde 2,9)"
-],
-"impact": "",
-"from": "AA"
-},
-"https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi/4173912": {
-"title_tr": "ABD'nin Küba'ya saldırısı, iki ülke arasındaki 67 yıllık gerilimi yeniden alevlendirdi",
-"text": "ABD'nin Küba'ya düzenlediği askeri saldırı, iki ülke arasındaki on yıllardır süren ambargo ve kriz geçmişini yeniden gündeme taşıdı. Bu hamle, 1961'den bu yana Washington'ın Havana'ya yönelik en doğrudan askeri müdahalesi olarak kaydedildi.",
-"facts": [
-"Küba ve Birleşmiş Milletler (BM) tahminlerine göre ambargonun adaya on yıllar içinde verdiği ekonomik zarar: yaklaşık 130 milyar dolar"
-],
-"impact": "ABD ordusuna ait F-35 savaş uçakları Havana Limanı'ndaki askeri tesisi ve donanma tersanesini vurdu.",
-"from": "AA"
-},
-"https://www.ekonomim.com/ekonomi/altinda-4-bin-500-dolar-beklentisi-icin-uzman-isimden-2027-tahmini-haberi-940294": {
-"title_tr": "Altında 4 bin 500 dolar beklentisi için uzman isimden 2027 tahmini",
-"text": "Uzman isim Mehmet Ali Yıldırımtürk, 2027 yılında altın fiyatlarının ilk yarıda sınırlı hareket edeceğini, ikinci yarıda ise yükseleceğini öngörüyor. Bu beklentide Fed'in faiz politikası ve merkez bankalarının altın alımları etkili oluyor.",
-"facts": [
-"Tahmin sahibi: Mehmet Ali Yıldırımtürk (İMKUSAB Başkan Yardımcısı)",
-"Tahmin yılı: 2027",
-"Altın fiyatı hedefi: 4 bin 500 dolar"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": {
-"title_tr": "Dışişleri: Sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini destekliyoruz",
-"text": "Dışişleri Bakanlığı, Küba'daki gelişmelerin yakından takip edildiğini ve sorunların diyalogla çözülmesi gerektiğini açıkladı. ABD Başkanı Donald Trump, Küba'ya askeri saldırı düzenlediklerini duyururken, Küba Dışişleri Bakanlığı bu saldırıyı kınadı.",
-"facts": [
-"Etkilenen ülke: Küba",
-"İlgili lider: Donald Trump",
-"Gerçekleşen olay: ABD tarafından Küba'nın insansız hava aracı ve füze programına yönelik askeri saldırı düzenlenmesi"
-],
-"impact": "",
-"from": "TRT Haber"
-},
-"https://www.ekonomim.com/ekonomi/lazard-fedin-ilk-ceyrekte-faiz-artirimlarini-sonlandirmasini-bekliyor-haberi-940289": {
-"title_tr": "Lazard, Fed’in ilk çeyrekte faiz artırımlarını sonlandırmasını bekliyor",
-"text": "Lazard Asset Management Baş Piyasa Stratejisti Ronald Temple, 2027 Küresel Görünüm raporunda Fed'in para politikasına ilişkin öngörülerini paylaştı. Rapora göre Fed'in ilk çeyrekte faiz artırımlarını sonlandırması bekleniyor.",
-"facts": [
-"Kurum: Lazard Asset Management",
-"Analist: Ronald Temple (Baş Piyasa Stratejisti)",
-"Rapor tarihi: 7 Aralık 2026",
-"Rapor adı: 2027 Küresel Görünüm",
-"Beklenti: Fed'in ilk çeyrekte faiz artırımlarını sonlandırması"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
 "https://www.cumhuriyet.com.tr/siyaset/hamaney-in-danismanindan-kuba-ya-abd-saldirilarina-karsilik-verme-mesaji-2568759": {
 "title_tr": "Hamaney'in danışmanından Küba'ya 'ABD saldırılarına karşılık verme' mesajı",
 "text": "İranlı yetkililer, ABD'nin Küba'ya yönelik askeri saldırısını kınayarak Küba halkına direnme ve karşılık verme çağrısında bulundu. ABD Başkanı Donald Trump'ın insansız hava aracı ve füze programını hedef alan saldırıları sonrasında Küba, Washington ile diplomatik ilişkilerin kesildiğini açıkladı.",
@@ -6793,7 +6724,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
 "title_tr": "Kritik mahkeme kararı kriptonun en popüler işlemlerinden birini durdurdu",
@@ -7093,5 +7024,79 @@
 "importance": 1,
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.sozcu.com.tr/bakan-fidan-arap-birligi-genel-sekreteri-ile-gorustu-p394997": {
+"title_tr": "Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü",
+"text": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile bir telefon görüşmesi gerçekleştirdi. Görüşmede bölgesel gelişmeler ve Türkiye ile Arap Ligi arasındaki ilişkiler ele alındı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Küba Devlet Başkanı Díaz-Canel: İmparatorluğun önünde diz çökmeyeceğiz",
+"text": "Küba Devlet Başkanı Miguel Díaz-Canel, ABD ordusunun Havana'daki bir tersaneye düzenlediği saldırının ardından ülkesinin boyun eğmeyeceğini belirtti. ABD yönetimi saldırıyı Küba'nın silah geliştirdiği iddiasıyla savunurken, saldırı uluslararası alanda tepki topladı.",
+"facts": [
+"Hedeflenen kaynaklar: nikel, kobalt, çinko ve zeolitler"
+],
+"impact": "ABD'nin Küba'ya yönelik askeri saldırısı ve artan jeopolitik gerilim uluslararası piyasalarda kaygılara yol açtı.",
+"importance": 7,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646": {
+"title_tr": "Borsa günü yükselişle kapattı",
+"text": "BIST 100 endeksi günü önceki kapanışa göre artışla tamamlarken, toplam işlem hacmi 109,9 milyar lira olarak gerçekleşti. Bankacılık ve holding endeksleri değer kazanırken, analistler izlenecek veri takvimini ve teknik seviyeleri paylaştı.",
+"facts": [
+"BIST 100 endeks değişim: 40,94 puan artış",
+"Toplam işlem hacmi: 109,9 milyar lira",
+"Bankacılık endeksi değişim: %0,55 değer kazancı",
+"Holding endeksi değişim: %0,87 değer kazancı",
+"En çok kazandıran sektör endeksi: %3,63 ile finansal kiralama faktoring",
+"En çok kaybettiren sektör endeksi: %2,44 ile turizm",
+"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
+"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
+],
+"impact": "Borsa İstanbul günü yükselişle tamamlarken, yatırımcılar TCMB verilerini ve yurt dışı PMI verilerini bekliyor.",
+"importance": 6,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories": {
+"title_tr": "Fed enflasyonu baskılamak için ne kadar ileri gitmeye istekli?",
+"text": "Federal Reserve yetkilileri aralık ayındaki toplantıda enflasyonu kontrol altına almak için U.S. interest rates oranlarını ne kadar artırabilecekleri konusunda daha agresif bir duruş benimserken, tutanaklar sonraki adımlar için ipuçları sunabilir.",
+"facts": [],
+"impact": "Fed tutanaklarının beklentileri şekillendirmesi bekleniyor.",
+"importance": 8,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/piyasalarda-gunun-ozeti-30-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799260": {
+"title_tr": "Piyasalarda Günün Özeti: 30 Aralık 2026 BIST 100 ve Döviz Fiyatları",
+"text": "BIST 100 endeksi günü %0,36 yükselişle 11.516,85 puandan tamamlarken, döviz ve altın fiyatlarında sınırlı hareketlilik görüldü. Bu özet, günlük piyasa kapanış seviyelerini ve en çok işlem gören varlıkları takip etmek açısından önem taşımaktadır.",
+"facts": [
+"BIST 100 kapanış: 11.516,85 puan, değişim: %0,36",
+"BIST 100 en yüksek: 11.557,93 puan",
+"BIST 100 en düşük: 11.462,83 puan",
+"ISCTR işlem hacmi: 15.990.323.899 TL",
+"ASELS işlem hacmi: 13.267.408.509 TL",
+"AKBNK işlem hacmi: 8.278.534.977 TL",
+"Dolar/TL saat 18:30: 51,70 TL, değişim: %0,05",
+"Euro/TL saat 18:30: 55,02 TL, değişim: %0,15"
+],
+"impact": "BIST 100 günü %0,36 yükselişle tamamladı.",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.hurriyet.com.tr/gundem/devlet-bahceliden-mizgin-turk-icin-taziye-mesaji-43432421": {
+"title_tr": "Devlet Bahçeli’den Mizgin Türk için Taziye Mesajı",
+"text": "MHP Genel Başkanı Devlet Bahçeli, Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün vefat eden evladı Mizgin Türk için taziye mesajı yayınladı. Bu gelişme piyasaları veya ekonomiyi etkilemeyen siyasi bir taziye mesajıdır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "Hürriyet"
 }
 }
