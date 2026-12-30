@@ -1,11 +1,15 @@
 {
+"www.aa.com.tr": {
+"hata": null,
+"ok": 3
+},
 "www.bloomberght.com": {
 "hata": null,
-"ok": 1
+"ok": 2
 },
 "www.cnbc.com": {
-"hata": "metin bulunamadı",
-"ok": 0
+"hata": null,
+"ok": 1
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
