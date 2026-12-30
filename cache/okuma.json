@@ -1,7 +1,7 @@
 {
 "www.cnbc.com": {
 "hata": "metin bulunamadı",
-"ok": 1
+"ok": 0
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -11,7 +11,7 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.trthaber.com": {
+"www.federalreserve.gov": {
 "hata": null,
 "ok": 1
 }

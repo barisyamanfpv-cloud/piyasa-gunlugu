@@ -3816,7 +3816,7 @@
 "scale": 2,
 "from": null,
 "head": "Şirketlerin 2027 sınavı",
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -6612,18 +6612,6 @@
 "from": "Sözcü",
 "head": "Bakanlık duyurdu: Evlilik kredisi desteği artırıldı"
 },
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
-"title_tr": "Federal Açık Piyasa Komitesi (FOMC) 8-9 Aralık 2026 Toplantı Tutanakları",
-"text": "ABD Merkez Bankası Fed, 8-9 Aralık 2026 tarihlerinde gerçekleştirilen Federal Açık Piyasa Komitesi toplantısının tutanaklarını yayımladı. Tutanaklar, toplantı tarihindeki ekonomik ve finansal koşullara ilişkin değerlendirmeleri içeriyor.",
-"facts": [
-"FOMC toplantı tarihleri: 8-9 Aralık 2026",
-"Tutanak yayım tarihi: Çarşamba"
-],
-"impact": "",
-"importance": 8,
-"scale": 2,
-"from": "Fed"
-},
 "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html": {
 "title_tr": "Trump'ın Küba Saldırıları Rubio İçin 2028 Seçimlerinde Riskleri Artırıyor",
 "text": "ABD Başkanı Donald Trump'ın Küba'ya yönelik askeri saldırılarını savunmasının ardından, Dışişleri Bakanı Marco Rubio olası 2028 başkanlık yarışında bağışçıların odağı haline geldi. Bazı Cumhuriyetçi bağışçılar bu gelişmeyi Rubio için önemli bir dış politika başarısı olarak görürken, Havana yönetimi diplomatik ilişkileri kestiğini duyurdu. Öte yandan bu hamle, Başkan Yardımcısı JD Vance'in parti içindeki siyasi pozisyonu ve stratejileri üzerine tartışmaları beraberinde getirdi.",
@@ -7416,7 +7404,7 @@
 "scale": 2,
 "from": null,
 "head": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html": {
 "title_tr": "Bakan Gürlek: İmamoğlu'nun Belçika'da eğitim almak için cezaevi idaresine başvurusu yok",
@@ -7984,7 +7972,7 @@
 "scale": 2,
 "from": null,
 "head": "New York borsası günü düşüşle kapattı",
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
 "title_tr": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon TL ceza kesildi",
@@ -8108,7 +8096,7 @@
 "scale": 2,
 "from": null,
 "head": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
 "title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
@@ -8125,7 +8113,7 @@
 "scale": 2,
 "from": null,
 "head": "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
-"tries": 1
+"tries": 2
 },
 "https://www.borsagundem.com.tr/avrupa-borsalari-yukselisle-kapandi-37": {
 "title_tr": "Avrupa borsaları yükselişle kapandı",
@@ -8238,7 +8226,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu"
+"head": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
+"tries": 1
 },
 "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
 "title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü: 2026 grafiklerle",
@@ -8252,5 +8241,18 @@
 "scale": 2,
 "from": null,
 "head": "Oil shocks, AI jitters and a crypto crash — 2026 in charts"
+},
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
+"title_tr": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
+"text": "Federal Reserve, 8-9 Aralık 2026 tarihlerinde gerçekleştirilen Federal Açık Piyasa Komitesi toplantısının tutanaklarını kamuoyu ile paylaştı. Bu tutanaklar, komitenin politika kararı aldığı dönemdeki ekonomik ve finansal koşullara dair değerlendirmelerini içermektedir.",
+"facts": [],
+"impact": "",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Fed",
+"head": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
 }
 }
