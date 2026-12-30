@@ -5491,7 +5491,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601": {
 "title_tr": "Altın Yatırımcısına Tarih Verildi: Fiyatlarda Yükseliş Ne Zaman Başlayacak?",
@@ -5857,7 +5857,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
 "title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
@@ -5866,7 +5867,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
 "title_tr": "TÜRKPATENT uzman yardımcısı alacak",
@@ -5921,7 +5923,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
 "title_tr": "Türkiye-AB ticaretinde yeni dönem",
@@ -5991,5 +5994,387 @@
 "importance": 6,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.ntv.com.tr/turkiye/bakan-gurlekten-diploma-aciklamasi-imamoglunun-cezaevine-basvurusu-yok-1757960": {
+"title_tr": "Bakan Gürlekten Diploma Açıklaması",
+"text": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlunun Belçika'daki üniversite diplomasıyla ilgili soruşturma yürütüldüğünü ve cezaevinde eğitim için herhangi bir başvurusunun bulunmadığını belirtti. Açıklamada cezaevlerinde eğitim gören tutuklu ve hükümlü sayılarına da yer verildi.",
+"facts": [
+"Lisans eğitimi alan tutuklu ve hükümlü sayısı: 977",
+"Yüksek lisans yapan tutuklu ve hükümlü sayısı: 57",
+"Doktora yapan kişi sayısı: 12",
+"TOEFL sınav puanı şartı: 79"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.haberturk.com/ozel-icerikler/abdurrahman-yildirim-1018/3938865-2027de-kriz-nerede-firsat-nerede": {
+"title_tr": "2027de Kriz Nerede, Fırsat Nerede?",
+"text": "Yazara göre 2027 yılında küresel piyasalar siber güvenlik, Avrupa'nın borç yükü, Fed politikaları, yapay zekâ yatırımlarının kârlılığa dönüşmesi ve Tayvan riski gibi başlıklarla sınanacak. Yazar, yüksek faiz ortamının ve olası düzeltmelerin tahvil, nakit akışı güçlü şirketler ve alternatif borsalar için yeni fırsatlar yaratabileceğini öngörüyor.",
+"facts": [],
+"impact": "Yazara göre yüksek reel faiz ve güçlü dolar altının önünde engel oluşturmaya devam edebilir.",
+"importance": 0,
+"scale": 2,
+"from": "Habertürk"
+},
+"https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671": {
+"title_tr": "DEİK Başkanı Olpaktan \"Made in EU\" Mesajı",
+"text": "DEİK Başkanı Nail Olpak, Avrupa Birliğinin Made in EU politikası ve Sanayi Hızlandırma Yasası sürecinde Türkiye'nin Gümrük Birliği haklarının korunması gerektiğini vurguladı. Türkiye'nin kapsam dışında kalması durumunda mütekabiliyet esasına dayalı farklı adımların atılabileceğini ifade etti.",
+"facts": [],
+"impact": "Türkiye'nin kapsam dışında bırakılmasının ihracat, yeni sanayi yatırımları, teknoloji, istihdam ve rekabet gücü açısından uzun vadeli riskler barındırdığı belirtildi.",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-uluslararasi-zirvelere-ev-sahipligi-yapti-968424.html": {
+"title_tr": "Cumhurbaşkanı Erdoğan Uluslararası Zirvelere Ev Sahipliği Yaptı",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan 2026 yılı boyunca yoğun bir dış politika trafiği yürüterek 9 ülkeye ziyaret gerçekleştirdi ve Türkiye'de çok sayıda uluslararası zirveye ev sahipliği yaptı. BM Genel Kurulu'nda Gazze krizi ve küresel sistem reformu konularında çağrılarda bulundu.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235": {
+"title_tr": "Türk-İş Açlık Sınırı 39 bin 801 TL'ye Yükseldi",
+"text": "Türk-İş'in 2026 Aralık ayı araştırmasına göre Ankara'daki dört kişilik bir ailenin açlık sınırı 39 bin 801 TL'ye, yoksulluk sınırı ise 129 bin 646 TL'ye çıktı. Aylık gıda enflasyonu yüzde 0,74 olarak gerçekleşirken, yıllık değişim oranı yüzde 32,03 oldu. Bu veriler, çalışanların geçim koşullarındaki artan maliyet baskısını ve hanehalkı bütçesindeki harcama zorunluluklarını ortaya koyuyor.",
+"facts": [
+"Bekâr çalışanın yaşama maliyeti: 51.400,30 TL",
+"Aylık gıda enflasyonu: %0,74",
+"12 aylık değişim oranı: %32,03",
+"Yıllık ortalama artış: %37,29"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-kpss-saglik-bakanligi-personel-alimi-tercihleri-basladi-1757889": {
+"title_tr": "Sağlık Bakanlığı 29 bin 61 Sözleşmeli Personel Alımı İçin Tercihler Başladı",
+"text": "Sağlık Bakanlığı'nın merkez ve taşra teşkilatında görevlendirmek üzere 29 bin 61 sözleşmeli personel alımı için KPSS 2026/3 tercih işlemleri başladı. Adaylar tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM'nin internet sitesi üzerinden bireysel olarak yapabilecek. Bu alım, kamunun istihdam süreçleri ve ilgili kadro dağılımları açısından önem taşıyor.",
+"facts": [
+"Tercih dönemi: Bugün itibarıyla 7 Ocak 2027'ye kadar",
+"Lisans mezunu kontenjanı: 16.857",
+"Ön lisans mezunu kontenjanı: 9.582",
+"Ortaöğretim mezunları kontenjanı: 2.622",
+"Tercih adresi: ÖSYM https://ais.osym.gov.tr"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
+"title_tr": "Fed Tutanakları Beklenirken Treasury Yields Yükseldi",
+"text": "Yatırımcıların Fed'in aralık ayı toplantı tutanaklarını beklemesi ve ocak ayında olası bir faiz artırımını fiyatlamasıyla Treasury yields hafifçe yukarı yönlü hareket etti. Öte yandan, EIA haftalık stok verileri öncesinde petrol fiyatları düşüş kaydetti. Bu gelişmeler küresel piyasalarda risk iştahını ve para politikası beklentilerini şekillendiriyor.",
+"facts": [
+"10-year U.S. Treasury note yield: %5,0785 (+1 basis point)",
+"2-year Treasury note yield: %4,8703 (değişmedi)",
+"30-year Treasury note yield: %5,4739 (+1 basis point)",
+"Ocak toplantısında 25 basis point faiz artırım olasılığı: %85",
+"30-year fixed mortgage rate (18 Aralık ile biten hafta): %7,30",
+"U.S. commercial crude stockpiles (18 Aralık ile biten hafta): 423,3 milyon varil (+828.000 varil artış)",
+"W.T.I. futures: %1,25 düşüşle 77,90 dolar",
+"Brent crude: %1,37 düşüşle 88,15 dolar"
+],
+"impact": "Treasury yields ve faiz beklentileri yukarı yönlü seyrederken, ham petrol fiyatları azalan stok beklentileri ve haftalık veriler öncesinde geriledi.",
+"importance": 7,
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html": {
+"title_tr": "Bakan Çiftçi: Yılbaşı Tedbirleri Kapsamında 310 Bini Aşkın Personel Görev Yapacak",
+"text": "İçişleri Bakanlığı yılbaşı tedbirleri kapsamında karada, denizde ve havada güvenlik önlemlerini artırarak ülke genelinde 310 bini aşkın personelin görev yapacağını duyurdu. 81 il valiliğine talimatlar gönderilirken, kutlama alanları, ulaşım merkezleri ve kritik tesislerde denetimler en üst seviyeye çıkarıldı. Bu tedbirler kamu düzeninin korunması ve olası risklerin önlenmesini amaçlıyor.",
+"facts": [
+"Görev yapacak toplam personel: 310 bini aşkın",
+"AFAD personeli: 1.508"
+],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.bloomberght.com/muteahhitler-2027-ye-temkinli-iyimserlikle-bakiyor-3799243": {
+"title_tr": "Müteahhitler 2027 için temkinli iyimser",
+"text": "İMSİAD Başkanı Şeref Demir, inşaat sektörünün 2026'da yüksek maliyetler, finansmana erişim zorlukları ve konut alım gücündeki gerilemeyle mücadele ettiğini belirtti. Demir, 2027 yılına temkinli bir iyimserlikle baktıklarını, finansman maliyetlerinin gerilemesi ve ekonomik öngörülebilirliğin artmasının sektör için kritik olduğunu vurguladı.",
+"facts": [
+"İnşaat maliyet endeksi: Ekim 2026 itibarıyla yıllık yüzde 31,91 arttı",
+"Konut satışları: Ocak-Ekim döneminde geçen yılın aynı dönemine göre yüzde 9,2 geriledi",
+"İpotekli konut satışları: Ocak-Ekim döneminde yüzde 21 arttı",
+"Ülkede konut sahipliği oranı: Yüzde 57 seviyesinde"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/spor/fia-baskani-ben-sulayem-cumhurbaskani-erdogana-verdigi-formula-1-sozunu-tuttu/4175478": {
+"title_tr": "FIA Başkanı Ben Sulayem, Cumhurbaşkanı Erdoğan'a verdiği Formula 1 sözünü tuttu",
+"text": "FIA Başkanı Muhammed bin Sulayem, Türkiye Grand Prix'sinin Formula 1 takvimine dönüş sürecinden duyduğu memnuniyeti dile getirdi. Türkiye'nin motor sporlarındaki potansiyeline dikkat çeken Ben Sulayem, ilerleyen dönemde Motor Sporları Oyunları gibi farklı organizasyonların da Türkiye'de düzenlenebileceğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "AA"
+},
+"https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates": {
+"title_tr": "Yapay zeka patlaması sayesinde Japonya ve Güney Kore borsaları 2026'da yükseldi",
+"text": "Reckitt Benckiser, ABD'deki bebek maması davalarını sonuçlandırmak üzere anlaşmaya vardı. Şirketin iştiraki Mead Johnson, NEC davalarını çözmek için 425 milyon dolara kadar ödeme yapacak. Bu gelişme şirketin finansal belirsizliğini azaltırken, Reckitt hisseleri FTSE 100 endeksinde yükseldi.",
+"facts": [
+"Reckitt Benckiser hisseleri: FTSE 100'de yüzde 1,5 yükseldi",
+"Mead Johnson ödeme tutarı: 425 milyon dolar (335 milyon sterlin) kadar",
+"Çözülen dava sayısı: 15.000'den fazla NEC iddiası"
+],
+"impact": "Reckitt Benckiser hisseleri Londra'da FTSE 100 endeksinde yüzde 1,5 artış kaydetti.",
+"importance": 3,
+"scale": 2,
+"from": "Guardian"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsada-yilbasi-duzenlemesi-takas-tarihleri-belli-oldu-haberi-940665": {
+"title_tr": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
+"text": "Resmi tatil takvimi nedeniyle Borsa İstanbul'da takas işlemlerinin tarihlerinde düzenlemeye gidildi. Pay piyasaları ve VİOP'ta yılbaşı tatili dolayısıyla takas ve fiziki teslimat tarihlerinde kaymalar yaşanacak.",
+"facts": [
+"Pay piyasaları 31 Aralık 2026 işlem takası: 4 Ocak Pazartesi günü gerçekleştirilecek",
+"Pay piyasaları yarınki işlem takası: 5 Ocak Salı günü gerçekleştirilecek",
+"VİOP 31 Aralık 2026 vade sonu T+2 fiziki teslimat işlemleri: 5 Ocak 2027 tarihinde yapılacak"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.ntv.com.tr/turkiye/bahceliden-kuresel-baris-komisyonu-teklifi-turkiye-abd-rusya-cin-ve-ab-yer-almali-1757949": {
+"title_tr": "Bahçeli'den Küresel Barış Komisyonu teklifi",
+"text": "MHP Genel Başkanı Devlet Bahçeli, Türkiye, ABD, Rusya, Çin ve AB'nin katılımıyla Ankara merkezli bir Küresel Barış Komisyonu kurulmasını önerdi. Önerilen yapıda veto yetkisinin bulunmaması ve krizlerin önlenmesi hedefleniyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yandas-nagehan-alci-mhp-li-isimden-aldigi-secim-tarihi-kulisini-paylasti-bir-kenara-yaz-dedi-2569220": {
+"title_tr": "MHP'li isimden seçim tarihi kulisi",
+"text": "Yazar Nagehan Alçı, MHP'li bir isimle yaptığı görüşmeye dayanarak olası seçim tarihleri için 2028 baharını işaret etti. En yüksek olasılıklı tarih olarak 16 Nisan ve 30 Nisan 2028 öne sürüldü.",
+"facts": [
+"Olası birinci tur seçim tarihi: 16 Nisan 2028",
+"Olası ikinci tur seçim tarihi: 30 Nisan 2028",
+"Alternatif birinci tur tarihleri: 5 Mart 2028 veya 19 Mart 2028",
+"Alternatif ikinci tur tarihleri: 12 Mart 2028 veya 26 Mart 2028"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/erdogan-dan-partisine-2027-ve-burokrasi-uyarisi-bazi-seyler-olusmadan-tedbir-almaliyiz-2569215": {
+"title_tr": "Erdoğan'dan partisine 2027 ve bürokrasi uyarısı",
+"text": "AKP MYK toplantısında Hal Yasası teklifi ele alınırken, Cumhurbaşkanı Erdoğan 2027 yılının önemine vurgu yaptı. Erdoğan, raydan çıkmış bürokrasinin siyaset tarafından denetlenmesi gerektiğini belirtti.",
+"facts": [
+"Hedeflenen düzenlemeler: Ticaret Bakanlığının denetimlerde doğrudan devreye girmesi, yüksek idari yaptırımlar, aynı hal içinde tüccardan tüccara mal devrinin yasaklanması"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.dunya.com/sirketler/aselsandan-yil-bitmeden-dev-imza-274-milyon-dolarlik-anlasma-haberi-852625": {
+"title_tr": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma",
+"text": "ASELSAN, Savunma Sanayii Başkanlığı ile güdümlü mühimmat tedarikine yönelik büyük bir sözleşme imzaladı. Anlaşmanın toplam tutarı yüz milyonlarca doları buluyor.",
+"facts": [
+"Sözleşme tutarı: 274.390.000 ABD Doları",
+"Taraflar: ASELSAN ve Türkiye Cumhuriyeti Cumhurbaşkanlığı Savunma Sanayii Başkanlığı",
+"İçerik: Farklı tiplerde güdümlü mühimmatların tedariki"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506": {
+"title_tr": "Türkiye'nin 2027 Ekonomi Ajandasında Dezenflasyon ve Ticaret Diplomasisi Öne Çıkacak",
+"text": "Türkiye ekonomisi, 2027 yılında dezenflasyon süreci, sürdürülebilir büyüme hedefleri ve ticaret diplomasisi odaklı bir gündemle hareket edecek. Yılın ilk haftasında açıklanacak aralık ayı enflasyon ve dış ticaret verileri ile emeklilere yönelik yeni düzenlemeler yakından takip edilecek.",
+"facts": [
+"Kasım 2026 TÜFE yıllık enflasyon: %30,08",
+"Bakan Şimşek 2027 enflasyon öngörüsü: %21",
+"2026 üçüncü çeyrek GSYH büyümesi: %3",
+"2025 yılı büyümesi: %3,7",
+"2026 yılı büyüme tahmini: %3,3",
+"2027 yılı büyüme tahmini (OVP): %4,2",
+"TCMB repo ihale faiz oranı (10 Aralık 2026): %36",
+"TCMB 2027 ilk PPK toplantı tarihi: 21 Ocak"
+],
+"impact": "Açıklanacak enflasyon verileri, TCMB faiz kararları ve emekli maaşı düzenlemeleri iç piyasanın yönünü belirleyecek.",
+"importance": 7,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-yazilimi-natoda-operasyonel-kullanima-sunuldu/4175481": {
+"title_tr": "HAVELSAN'ın Yazılımı NATO'da Operasyonel Kullanıma Sunuldu",
+"text": "HAVELSAN'ın çoklu taktik veri bağı ağ planlama yazılımı NAJT, NATO Müttefik Hava Komutanlığı bünyesinde operasyonel ortama konuşlandırıldı. Yazılım, uluslararası kabul ve güvenlik akreditasyon süreçlerini Almanya'nın Ramstein kentinde başarıyla tamamladı.",
+"facts": [
+"İlgili kurumlar: NATO AIRCOM, NCIA, HAVELSAN",
+"Sözleşme yılı: 2025",
+"Final System Acceptance (FSA) tamamlama tarihi: Aralık 2026",
+"Tamamlandığı yer: Ramstein, Almanya"
+],
+"impact": "HAVELSAN'ın mühendislik birikiminin uluslararası ölçekte kullanılmasını sağlayan önemli bir savunma sanayi gelişmesidir.",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.trthaber.com/haber/gundem/turkiye-2026da-diplomasinin-merkezlerinden-oldu-968418.html": {
+"title_tr": "Türkiye 2026'da Diplomasinin Merkezlerinden Biri Oldu",
+"text": "Dışişleri Bakanı Hakan Fidan, 2026 yılı boyunca çok sayıda uluslararası zirveye katıldı ve Türkiye'de çok sayıda üst düzey ismi ağırladı. Yıl boyunca bölgesel krizler, ikili ilişkiler ve ticaret diplomasisi odaklı yoğun bir görüşme trafiği yürütüldü.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": {
+"title_tr": "ABD Ekonomisi 2027'ye Girerken Büyümesini Sürdürse de Enflasyon Baskısı Devam Ediyor",
+"text": "ABD ekonomisi 2026 yılında tüketici harcamaları ve yapay zeka yatırımlarının desteğiyle büyüse de jeopolitik gerilimler ve enerji maliyetleri enflasyon baskısını artırdı. Fed projeksiyonlarına göre büyüme beklentileri yukarı yönlü revize edilirken, analistler 2027'de faiz artış ihtimallerine dikkat çekiyor.",
+"facts": [
+"2026 1. çeyrek GSYH büyümesi (yıllıklandırılmış): %2,5",
+"2026 2. çeyrek GSYH büyümesi (yıllıklandırılmış): %2,2",
+"2026 3. çeyrek GSYH büyümesi (yıllıklandırılmış): %4,3",
+"İşsizlik oranı aralığı (2026): %4 - %4,4",
+"Kasım 2026 TÜFE yıllık enflasyon: %3,7",
+"Fed 2026 GSYH büyüme tahmini: %2,9",
+"Fed 2027 GSYH büyüme tahmini: %2,5",
+"Fed 2027 enflasyon tahmini: %2,4"
+],
+"impact": "Yapay zeka yatırımları ve enerji fiyatlarındaki seyir piyasalarda volatiliteye ve Fed'in para politikası kararlarına doğrudan etki ediyor.",
+"importance": 8,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": {
+"title_tr": "Yapay Zeka Patlaması Beş Teknoloji Devini S&P 500'ün Kalanından Daha Fazla Harcama Yapmaya Yöneltiyor",
+"text": "Amazon, Alphabet, Meta, Microsoft ve Oracle gibi teknoloji devlerinin 2027 yılında toplam 1,2 trilyon dolar sermaye harcaması yapması bekleniyor. Bu durum yapay zeka yatırımlarının ulaştığı devasa boyutu gözler önüne seriyor.",
+"facts": [
+"Toplu sermaye harcamaları: 1,2 trilyon dolar",
+"Öngörülen yıl: 2027",
+"Etkilenen şirketler: Amazon, Alphabet, Meta, Microsoft, Oracle"
+],
+"impact": "Teknoloji sektöründeki devasa sermaye harcamaları piyasalarda yapay zeka odaklı harcama dalgasını destekliyor.",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/son-dakika-milli-savunma-bakanligi-duyurdu-s-400-ler-ulkemizden-ayrildi-2569219": {
+"title_tr": "Milli Savunma Bakanlığı Duyurdu: S-400'ler Ülkemizden Ayrıldı",
+"text": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını açıkladı. Konuya ilişkin mektup ABD Savaş Bakanı Pete Hegseth'e gönderilirken, sistemlerin nereye gittiği ve detaylar haftalık bilgilendirme toplantısında paylaşılacak.",
+"facts": [
+"Sistem: S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri",
+"İlgili makam: Milli Savunma Bakanlığı",
+"Muhatap: ABD Savaş Bakanı Pete Hegseth"
+],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/2-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852634": {
+"title_tr": "2 Milyon TL'nin Aylık Getirisi Ne Kadar? Aralık Ayı Mevduat Faizleri",
+"text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları yüzde 45 seviyesine ulaşırken, 2 milyon TL'nin 32 günlük net getirisi bankalara göre farklılık gösteriyor. En yüksek ve en düşük getiri arasında 17 bin 358,91 TL fark bulunuyor.",
+"facts": [
+"Mevduat faiz oranları: %45",
+"Anapara tutarı: 2.000.000 TL",
+"Vade: 32 günlük",
+"Tarih: Aralık 2026 / 30 Aralık 2026"
+],
+"impact": "Yatırımcılar için TL mevduat getirileri alternatif getiri arayışında belirleyici olmaya devam ediyor.",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
+"title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
+"text": "Yazara göre 2026 yılında jeopolitik gerilimler ve petrol şoklarına rağmen ekonomik büyüme dirençli kalırken, 2027'de yapay zeka yatırımlarının yarattığı baloncuk ve iklim riskleri küresel finansal kriz tehdidini artırıyor. Piyasaların beklediği yumuşak iniş senaryosunun düşük olasılık olduğunu savunan yazar, yatırımların sürmesi ya da balonun patlaması arasında bir tercih yapılması gerekeceğini öngörüyor.",
+"facts": [
+"Petrol fiyatları: 100 doların üzerine çıktı",
+"İşsizlik oranı: Batı ekonomilerinde %5 seviyesinde kaldı",
+"TS Lombard analisti Dario Perkins'in uyarıları: Döngüsel finansman, Federal Reserve politikalarının sıkılaşması, artan borçlanma",
+"Öngörülen enflasyon hedefi: %2"
+],
+"impact": "Yazara göre yapay zeka yatırımlarındaki olası bir çöküş küresel finansal krizi tetikleyebilir ve borsalarda düşüşlere yol açabilir.",
+"importance": 0,
+"scale": 2,
+"from": "Guardian"
+},
+"https://www.ekonomim.com/dunya/hirvatistanda-bankalara-ve-marketlere-siber-saldiri-duzenlendi-haberi-940677": {
+"title_tr": "Hırvatistan'da bankalara ve marketlere siber saldırı düzenlendi",
+"text": "Hırvatistan'daki bazı bankalar ve büyük bir market zinciri siber saldırının hedefi oldu. Olayın ardından kişisel verilerin güvenliği için resmi soruşturma başlatıldı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
+"title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
+"text": "Yarından itibaren geçerli olmak üzere motorin fiyatlarında indirim yapılması bekleniyor. Bu indirimle birlikte motorinin litre fiyatı Türkiye genelinde 90 TL'nin altına gerileyecek.",
+"facts": [
+"Motorin indirimi: 3 lira 26 kuruş",
+"Yeni motorin litre fiyatı: 90 TL'nin altı"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
+"title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
+"text": "Milli Savunma Bakanlığı tarafından yapılan açıklamada S-400 sistemlerinin Türkiye dışına çıktığı duyuruldu.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
+"title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
+"text": "Yazara göre Türkiye ekonomisi ve iş dünyası 2026'yı geride bırakırken zorlu bir döneme giriyor ve 2027'de rekabet gücünü korumak için belirsizliklerin yönetilmesi gerekiyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
+"title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
+"text": "Petrol piyasasında 2027 yılına yönelik beklentiler Orta Doğu'daki savaşın seyrine ve Asya ekonomilerinin talebine göre şekilleniyor. Analistler varil başına 40 ila 180 dolar arasında değişen tahminlerde bulunurken, jeopolitik risklerin azalması fiyatları düşürebilir, yeni gerilimler ise sert yükselişe yol açabilir.",
+"facts": [
+"Analistlerin petrol fiyatı tahmini: 40 ila 180 dolar"
+],
+"impact": "Jeopolitik risklerin azalması fiyatları aşağı çekebilir, yeni gerilimler ise petrolü yeniden sert yükselişe taşıyabilir.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/mtvye-yuzde-278-zam-geliyor-2027-emekli-maaslarina-yapilacak-zam-da-etkili-oldu-haberi-940678": {
+"title_tr": "MTV'ye Yüzde 27,8 Zam Geliyor",
+"text": "Motorlu Taşıtlar Vergisi'nde yeni yıl artış oranı yüzde 27,8 olarak belirlendi. Hazine ve Maliye Bakanlığı MTV tutarlarını yeniden değerleme oranında artıracak olup, bu düzenlemede kamu mali dengeleri ve 2027 emekli maaşları zammı dikkate alındı.",
+"facts": [
+"MTV artış oranı: %27,8"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-enerji-arzi-ve-ticaret-risklerini-artiriyor/4175438": {
+"title_tr": "ABD'nin Küba'ya Saldırısı Enerji Arzı ve Ticaret Risklerini Artırıyor",
+"text": "ABD ordusunun Küba'ya yönelik hava saldırısı jeopolitik risk algısını yükseltirken, uluslararası alanda tepkilere neden oldu. Bu gelişmenin turizm gelirlerini düşürerek ve dış ticaret maliyetlerini artırarak Küba'nın enerji arz güvenliğini olumsuz etkilemesi bekleniyor.",
+"facts": [
+"Etkilenen ülke: Küba",
+"Etkilenen sektörler: Enerji, turizm, dış ticaret"
+],
+"impact": "Gerilimin deniz ticaret rotalarına sıçraması durumunda fiyatlar genel düzeyinde yukarı yönlü risklerin belirginleşebileceği değerlendiriliyor.",
+"importance": 7,
+"scale": 2,
+"from": "AA"
 }
 }

@@ -1,8 +1,15 @@
 {
 "day": "2026-12-30",
 "morning": true,
-"count": 1,
+"count": 2,
 "list": [
+{
+"id": "2026-12-30T09:04:41+00:00",
+"time": "2026-12-30T09:04:41+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi\nTürk-İş'in 2026 Aralık ayı araştırmasına göre Ankara'daki dört kişilik bir ailenin açlık sınırı 39 bin 801 TL'ye, yoksulluk sınırı ise 129 bin 646 TL'ye çıktı.…",
+"link": "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235"
+},
 {
 "id": "2026-12-30T07:29:15+00:00",
 "time": "2026-12-30T07:29:15+00:00",
@@ -170,6 +177,19 @@
 "ilişk",
 "para",
 "verim"
+]
+},
+{
+"time": "2026-12-30T09:04:41+00:00",
+"link": "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235",
+"topic": null,
+"words": [
+"801",
+"açlık",
+"bin",
+"sınır",
+"türk",
+"yükse"
 ]
 }
 ],
