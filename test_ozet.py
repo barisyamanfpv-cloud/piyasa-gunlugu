@@ -57,7 +57,7 @@ class Ozetleme(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
-        for p in (mock.patch.object(ozet, "CACHE", Path(d.name) / "ozet.json"), mock.patch.object(ozet, "PAUSE", 0),
+        for p in (mock.patch.object(ozet, "CACHE", Path(d.name) / "ozet.json"), mock.patch.object(ozet, "PAUSE", 0), mock.patch.object(ozet, "RETRY_AFTER", -1),
                   mock.patch.object(ozet, "robots_for", lambda h: None),
                   mock.patch.dict(os.environ, {"GEMINI_API_KEY": "deneme"})):
             p.start()
@@ -273,6 +273,18 @@ class Ozetleme(unittest.TestCase):
             self.assertEqual(u.call_count, 2)
             self.assertEqual(later["ekonomi"][0]["summary"]["from"], "AA")
             self.assertNotIn("tries", later["ekonomi"][0]["summary"])
+
+    def test_okunamayan_yazi_her_guncellemede_denenmez(self):
+        """Sayfa 15 dakikada bir güncellenirken deneme hakkı ilk saatte bitmesin."""
+        reads = []
+        with mock.patch("urllib.request.urlopen", side_effect=self.reply), mock.patch.object(ozet, "RETRY_AFTER", 45 * 60), \
+                mock.patch.object(ozet, "article_text", lambda it, robots: reads.append(1) or ("", None)), mock.patch.object(ozet.time, "time") as clock:
+            for minute in range(0, 121, 15):
+                clock.return_value = 1e9 + 60 * minute
+                news = {"ekonomi": [item(1)]}
+                ozet.summarize(news)
+        self.assertEqual(len(reads), 4)  # 0, 15, 60 ve 105. dakika
+        self.assertNotIn("tried", news["ekonomi"][0]["summary"])
 
     def test_okunamayan_yazi_sonsuza_kadar_denenmez(self):
         reads = []

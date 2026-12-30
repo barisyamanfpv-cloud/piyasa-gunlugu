@@ -2,7 +2,9 @@ name: Güncelle ve yayınla
 
 on:
   schedule:
-    - cron: "17 * * * *" # her saat, 17 geçe (UTC)
+    # Saatler UTC'dir; Türkiye 3 saat ileridedir.
+    - cron: "7,22,37,52 4-19 * * *" # gündüz 07:00-23:00 arasında 15 dakikada bir
+    - cron: "17 0-3,20-23 * * *" # gece saatte bir
   push:
     branches: [main]
   workflow_dispatch:

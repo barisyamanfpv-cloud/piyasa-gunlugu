@@ -35,6 +35,7 @@ MIN_TEXT = 300
 KEEP = 600           # önbellekte tutulan özet
 PAYWALLED = {"Financial Times", "WSJ", "MarketWatch"}
 TRIES = 3            # metni okunamayan yazı en fazla bu kadar yeniden denenir
+RETRY_AFTER = 45 * 60  # saniye; sayfa sık güncellense de denemeler birkaç saate yayılır, site geçici olarak kapalıysa hak hemen bitmez
 REWRITES = 3         # Türkçe harfsiz gelen özet en fazla bu kadar yeniden yazdırılır
 
 PROMPT = """Bir yatırım danışmanı için haber özetliyorsun. Aşağıda JSON listesi olarak haberler var.
@@ -433,7 +434,7 @@ def summarize(news):
         # Metinden yazılmış özet için metin yine gerekir; kısa tanıtımdan yazılmışsa metin okunamasa da yeniden yazdırılır.
         if unrated(it) or misspelled(it) and s.get("rewrites", 0) < REWRITES and (not s.get("from") or s.get("tries", 0) < TRIES):
             return True
-        return s and not s.get("from") and s.get("tries", 0) < TRIES and any(
+        return s and not s.get("from") and s.get("tries", 0) < TRIES and time.time() - s.get("tried", 0) >= RETRY_AFTER and any(
             src not in PAYWALLED for src in [it["source"]] + [o["source"] for o in it["others"]])
 
     key, warn = os.environ.get("GEMINI_API_KEY", "").strip(), None
@@ -450,7 +451,7 @@ def summarize(news):
         for it, (text, src) in zip(todo, texts):
             it["_text"], it["_src"] = text or own_words(it), src
             if not src and cached(it):
-                cached(it)["tries"] = cached(it).get("tries", 0) + 1
+                cached(it).update(tries=cached(it).get("tries", 0) + 1, tried=int(time.time()))
         CACHE.parent.mkdir(exist_ok=True)
         CACHE.with_name("okuma.json").write_text(json.dumps(READS, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
         # Metin yine okunamadıysa eldeki özet kalır, boşuna istek gönderilmez.
@@ -510,7 +511,7 @@ def summarize(news):
         s = cached(it)
         if s:
             # closed: metin abonelik duvarı yüzünden okunamadı
-            it["summary"] = {**{k: v for k, v in s.items() if k not in ("tries", "scale", "rewrites", "head")}, "closed": it["source"] in PAYWALLED}
+            it["summary"] = {**{k: v for k, v in s.items() if k not in ("tries", "tried", "scale", "rewrites", "head")}, "closed": it["source"] in PAYWALLED}
             if it.get("lang") == "en" and turkish(s.get("title_tr"), it["title"]):
                 it["title_tr"] = s["title_tr"]
     CACHE.parent.mkdir(exist_ok=True)

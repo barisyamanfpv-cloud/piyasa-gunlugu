@@ -651,6 +651,9 @@ def first_values(items):
         items[id]["first"] = kept[id] = dict(sorted(mine.items())[-20:])
 
 
+HOURLY = 0.8  # Haberler 15 dakikada bir güncellenir; fiyat kaynakları bunun için daha sık yorulmaz, saatte bir okunur.
+
+
 def due(last, hours, now):
     """Bölümün yeniden okunma zamanı geldi mi? Yeni kod yayınlanınca beklenmez, sonucu hemen görünür."""
     return not last or os.environ.get("GITHUB_EVENT_NAME") == "push" or now - datetime.fromisoformat(last) >= timedelta(hours=hours)
@@ -709,9 +712,9 @@ def main():
             e = None
         usdtry = e and e.get("TRY")
         jobs = {
-            "indices": (0, "Yahoo Finance", lambda: indices(market, usdtry)),
-            "risk": (0, "Yahoo Finance", lambda: risk(market, usdtry)),
-            "fx": (0, "ECB", lambda: fx(market, e)),
+            "indices": (HOURLY, "Yahoo Finance", lambda: indices(market, usdtry)),
+            "risk": (HOURLY, "Yahoo Finance", lambda: risk(market, usdtry)),
+            "fx": (HOURLY, "ECB", lambda: fx(market, e)),
             "yields": (2, "Tahvil faizleri", lambda: yields(other)),
             "turkey": (0, "TCMB EVDS", turkey),
             "america": (0, "FRED", america),

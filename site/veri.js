@@ -601,7 +601,8 @@ function showBoard(tab) {
   if (boardTab === tab && drawn === m.updated) return;
   boardTab = tab;
   drawn = m.updated;
-  const t = new Date(m.updated), at = t.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  // Fiyatlar haberlerden seyrek okunur; bu sayfada onların okunduğu saat yazar.
+  const t = new Date(tab === "piyasa" && m.times && m.times.indices || m.updated), at = t.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
   const info = el("p", "about stamp", (tab === "piyasa" ? "Son yenilenme: " + at + ". Her fiyatın kendi günü ve saati yanında yazar (Türkiye saati); saati olmayanlar günde bir yayımlanır." : "Veriler " + at + " itibarıyla.")
     + (m.failed.length ? " Bu saatte alınamayan kaynak: " + m.failed.join(", ") + "; o satırlarda son iyi veri kendi tarihiyle duruyor." : ""));
   board.replaceChildren(...(tab === "takvim" ? [] : [info]), ...BOARDS[tab](m));

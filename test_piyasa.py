@@ -119,6 +119,12 @@ class Akis(unittest.TestCase):
         with mock.patch.dict(p.os.environ, {"GITHUB_EVENT_NAME": "push"}):
             self.assertTrue(p.due(last, 6, now))
 
+    def test_fiyatlar_haberlerden_seyrek_okunur(self):
+        now = datetime(2026, 12, 29, 21, tzinfo=timezone.utc)
+        with mock.patch.dict(p.os.environ, {"GITHUB_EVENT_NAME": "schedule"}):
+            got = [p.due((now - timedelta(minutes=m)).isoformat(), p.HOURLY, now) for m in (15, 30, 45, 55, 60)]
+        self.assertEqual(got, [False, False, False, True, True])
+
     def test_ilk_aciklanan_deger_saklanir(self):
         with mock.patch.object(p, "state", {}):
             items = {"us_nfp": {"date": "2026-11-01", "last": -6.0}, "tr_gross": {"date": "2026-12-18", "last": 143.3}}
