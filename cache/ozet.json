@@ -5858,7 +5858,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
 "title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
@@ -5868,7 +5868,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
 "title_tr": "TÜRKPATENT uzman yardımcısı alacak",
@@ -5924,7 +5924,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
 "title_tr": "Türkiye-AB ticaretinde yeni dönem",
@@ -6289,7 +6289,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
 "title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
@@ -6313,7 +6313,7 @@
 "importance": 1,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
 "title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
@@ -6326,7 +6326,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
 "title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
@@ -6336,7 +6336,7 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -6346,7 +6346,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
 "title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
@@ -6526,6 +6526,300 @@
 ],
 "impact": "Kıta genelindeki siyasi istikrarsızlıklar ve güvenlik krizleri ekonomik faaliyetleri olumsuz etkiledi.",
 "importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main": {
+"title_tr": "Borsa Gündemi: Fed Tutanakları Öncesi Nasdaq Futures Hafif Artıda",
+"text": "Yatırımcılar, gelecek yılın faiz patikasına ilişkin ipuçları elde etmek üzere Fed tutanaklarını bekliyor. Bu beklentiyle Nasdaq futures hafif bir yükseliş eğilimi gösteriyor.",
+"facts": [],
+"impact": "Fed tutanakları öncesinde piyasalarda temkinli ve hafif alıcılı bir seyir izleniyor.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/turkiyenin-sanayi-haritasi-genisliyor-osb-sayisi-376ya-cikti-haberi-940703": {
+"title_tr": "Türkiye'nin Sanayi Altyapısı Genişliyor: Organize Sanayi Bölgesi Sayısı 376'ya Ulaştı",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın açıklamasına göre Ankara ve Çorum'da kurulan yeni OSB'lerle birlikte ülkedeki toplam Organize Sanayi Bölgesi sayısı 376'ya yükseldi. Bu yatırımlarla sanayi alanlarının büyütülmesi, üretim ve istihdamın artırılması hedefleniyor.",
+"facts": [
+"OSB sayısı: 376"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.sozcu.com.tr/dikkat-ceken-secim-kulisi-mhp-nin-gundemindeki-tarih-belli-oldu-p394924": {
+"title_tr": "Kulislere Göre MHP'nin Gündemindeki Erken Seçim Tarihi 2028",
+"text": "Erken seçim tartışmaları devam ederken kulis bilgilerine göre MHP, en yüksek olasılık olarak 2028 yılını değerlendiriyor. Parti kaynakları, 16 Nisan 2028 (ilk tur) ve 30 Nisan 2028 (ikinci tur) tarihlerini öne çıkarırken Mart ayı seçeneklerini de masada tutuyor.",
+"facts": [
+"Olası seçim tarihi birinci tur: 16 Nisan 2028",
+"Olası seçim tarihi ikinci tur: 30 Nisan 2028",
+"Alternatif olası seçim tarihleri: 5 Mart, 12 Mart, 19 Mart ve 26 Mart 2028"
+],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-aylin-nazliaka-bakanligin-2026-karnesini-acikladi-sifira-sifir-elde-var-sifir-2569266": {
+"title_tr": "YENİ Parti'den Aile Bakanlığı'nın 2026 Karnesine Eleştiri",
+"text": "YENİ Parti Genel Başkan Yardımcısı Aylin Nazlıaka, Aile ve Sosyal Hizmetler Bakanlığı'nın 2026 karnesinin başarısız olduğunu savunarak sosyal yardımların azaldığını ve yoksulluğun kalıcı hale geldiğini belirtti. Yazara göre bakanlık bütçesi ve sosyal yardım ödenekleri yetersiz kalırken, faiz giderlerinin bütçeye oranı dikkat çekiyor.",
+"facts": [
+"Bakanlığın 2027 merkezi bütçe payı: Yüzde 2,48",
+"Bakanlığın 2027 bütçesi: 677,3 milyar lira",
+"Sosyal yardım alan hane sayısı (2023): Yaklaşık 5 milyon",
+"Sosyal yardım alan hane sayısı (2025): 4 milyon",
+"2025 elektrik desteği hedefi: 4 milyon 100 bin hane",
+"2025 elektrik desteği gerçekleşeni: 2 milyon 371 bin hane",
+"2026 elektrik desteği hedefi: 2 milyon 441 bin hane"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262": {
+"title_tr": "MHP'den Esenyurt Belediye Başkanı Ahmet Özer'in Görevden Uzaklaştırma Süresinin Uzatılmasına Tepki",
+"text": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı Ahmet Özer'in görevden uzaklaştırma süresini iki ay daha uzattı. MHP Hukuk ve Seçim İşlerinden Sorumlu Genel Başkan Yardımcısı Feti Yıldız karara tepki göstererek, yargılamanın sonuçlanmasını veya Özer'in derhal görevine dönmesini istedi.",
+"facts": [
+"Ahmet Özer hakkında görevden uzaklaştırma süresi: 2 ay uzatıldı (28.12.2026 tarihinden itibaren)"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-yatirimcinin-hukuki-guvenirligi-acisindan-bir-kanun-paketi-hazirlamayi-dusunuyoruz/4175661": {
+"title_tr": "Adalet Bakanı Gürlek: Yatırımcının Hukuki Güvenirliği İçin Kanun Paketi Hazırlanıyor",
+"text": "Adalet Bakanı Akın Gürlek, İBB'ye yönelik yolsuzluk davası ve Ekrem İmamoğlu'na verilen diplomaya ilişkin soruşturma hakkında değerlendirmelerde bulundu. Yatırımcıların mülkiyet hakkı ve hukuki güvenirliğini artırmak amacıyla ocak ve şubat aylarında iş dünyasıyla görüşülerek yeni bir kanun paketi hazırlanacağını açıkladı.",
+"facts": [
+"İddia makamının talebi: 174 milyar liralık kamu zararı",
+"Etkin pişmanlıktan yararlanan itirafçı sayısı: 58 kişi"
+],
+"impact": "İş dünyasında hukuki güvenceyi artırmaya yönelik yeni yasal düzenleme sinyali verildi.",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main": {
+"title_tr": "Bitcoin Moğolunu Nasıl Kaybetti?",
+"text": "En büyük ve en eski kripto para birimi Bitcoin, 18. yaş gününe yaklaşırken orta yaş krizine girdiğini ve eski popülaritesini kaybettiğini konu alan bir değerlendirme.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": null
+},
+"https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-cezaevi-ziyareti-sonrasi-konustu-toplumsal-mutabakat-saglanmis-bir-affa-ihtiyac-var-2569268": {
+"title_tr": "YENİ Parti Genel Başkanı Özgür Özel Buca Cezaevi Ziyareti Sonrası Açıklamalarda Bulundu",
+"text": "YENİ Parti Genel Başkanı Özgür Özel, İzmir Buca Cezaevi'ndeki tutuklu belediye başkanlarını ziyaretinin ardından yaptığı açıklamada, uzun süren tutukluluklara tepki gösterdi. Cezaevlerindeki doluluk oranlarına ve infaz koruma memurlarının sorunlarına değinen Özel, toplumsal mutabakata dayalı bir af çağrısında bulunarak erken seçim talebini yinelendi.",
+"facts": [
+"Cezaevlerindeki toplam tutuklu ve hükümlü sayısı: 465 bin",
+"Kapasite doluluk oranı: Yüzde 150'nin üzerinde"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.bloomberght.com/erdemir-2027-de-ihracatta-yeni-pazarlara-odaklanacak-3799246": {
+"title_tr": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak",
+"text": "Erdemir, küresel çelik sektöründeki kapasite fazlası, maliyet baskıları ve korumacı ticaret politikalarına rağmen 2027 yılında modernizasyon, dijitalleşme ve pazar çeşitlendirmesine odaklanmayı hedefliyor. Şirket, MENA bölgesi, Türk Cumhuriyetleri, Orta Afrika ve Güney Amerika gibi yeni pazarlarla küresel rekabet gücünü artırmayı amaçlıyor.",
+"facts": [
+"Ham çelik üretim kapasite kullanım oranı: %96",
+"Nihai mamul üretimi: 6,5 milyon ton",
+"Nihai mamul satış miktarı: 6,4 milyon ton",
+"9 aylık konsolide satış geliri: 4,3 milyar dolar",
+"9 aylık FAVÖK: 490 milyon dolar",
+"9 aylık ana ortaklık net karı: 245 milyon dolar",
+"Küresel ham çelik üretimi 11 ayda: %1 geriledi",
+"Türkiye ham çelik üretimi 11 ayda: %4,8 artışla 36,3 milyon ton"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/analiz/libya-irak-ve-suriye-de-istikrar-arayislari-ve-turkiyenin-oncu-rolu/4175682": {
+"title_tr": "Libya, Irak ve Suriye'de istikrar arayışları ve Türkiye'nin öncü rolü",
+"text": "Yazara göre ABD, Orta Doğu politikasında demokratikleşme hedeflerinden uzaklaşarak güçlü liderler ve mevcut yönetimlerle işbirliğine dayalı yeni bir strateji benimsemiştir. Türkiye, bu üç ülkede dengeli diplomasi izleyerek bölgesel istikrarda kritik bir rol üstlenmiş ve ABD ile stratejik uyum sağlamıştır.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1": {
+"title_tr": "En büyük hedge fonlar fon toplama yılında büyüme kaydetti",
+"text": "Hedge fon sektörü, yatırımcıların uzun süren düşük nakit dağıtımları nedeniyle private equity sektöründen yorulması sayesinde başarılı bir fon toplama dönemi geçirmiştir. Bu durum en büyük hedge fonların büyümesine olanak sağlamıştır.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdli-gazetenin-analistine-gore-trump-cinin-tayvana-olasi-saldirisinda-abd-mudahalesini-reddediyor/4175651": {
+"title_tr": "ABD'li analiste göre Trump, Çin'in Tayvan'a olası saldırısında ABD müdahalesini reddediyor",
+"text": "Analist Rogin'in aktardığına göre, eski ABD Başkanı Trump, Tayvan'ı ABD-Çin ilişkilerinde bir sorun kaynağı olarak görmekte ve Çin'in olası bir saldırısına karşı ABD'nin yapabileceği bir şey olmadığını ifade ederek müdahaleyi reddetmektedir. Bu durum Pekin için olumlu değerlendirilirken Tayvan açısından risk oluşturmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/spor/israilli-futbol-taraftarlari-arap-milletvekilini-ve-filistinlileri-hedef-aldi/4175650": {
+"title_tr": "İsrailli futbol taraftarlarından Arap milletvekiline ve Filistinlilere yönelik kışkırtıcı eylemler",
+"text": "Batı Kudüs'teki bir futbol maçında Beitar Jerusalem taraftarları, Arap milletvekilini ve Filistinlileri hedef alan sloganlar atarak kışkırtıcı pankartlar sergiledi. Kulüp yönetimi ve yetkililer olayları kınayarak cezai işlem uygulanacağını belirtti.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/ak-partili-yaymandan-terorsuz-turkiye-aciklamasi-2027de-milletimizin-yuregini-ferahlatacak-adimlarin-olacak-43431860": {
+"title_tr": "AK Partili Yayman'dan Terörsüz Türkiye ve 2027 adımları açıklaması",
+"text": "AK Parti Milletvekili Hüseyin Yayman, Terörsüz Türkiye sürecinin kararlılıkla sürdüğünü ve 2027 yılında milleti ferahlatacak yeni adımların atılacağını belirtti. Yayman, AK Parti ve Cumhur İttifakı'nın olası bir seçime tamamen hazır olduğunu vurguladı.",
+"facts": [
+"Terörsüz Türkiye yasası: 467 oyla TBMM'de kabul edildi",
+"Hedef tarih: 2026 yılı biterken sürecin aşılması ve 2027'de yeni adımlar atılması"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.aa.com.tr/tr/dunya/baede-dubai-tel-aviv-seferini-yapan-ucagi-kacirmaya-tesebbusle-suclanan-pilot-terorden-yargilanacak/4175624": {
+"title_tr": "BAE'de Dubai-Tel Aviv seferindeki uçağı kaçırmaya teşebbüs eden pilot terör suçlamasıyla yargılanacak",
+"text": "Birleşik Arap Emirlikleri Başsavcılığı, Dubai-Tel Aviv seferini yapan uçağı kaçırmaya ve düşürmeye teşebbüs eden pilotun ceza mahkemesinde terör suçlamalarıyla yargılanacağını açıkladı. Olayda kaptan pilot ve mürettebat yaralanırken, hava yolu şirketi maddi zarara uğradı.",
+"facts": [
+"Olay tarihi: 30 Eylül",
+"Uçuş güzergahı: Dubai - Tel Aviv",
+"Gönderilen acil durum kodları: 7700 ve 7500"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-alevi-inanci-terorsuz-turkiye-surecinin-en-buyuk-dayanaklarindan/4175623": {
+"title_tr": "Cumhurbaşkanı Yardımcısı Yılmaz: Alevi inancı Terörsüz Türkiye sürecinin en büyük dayanaklarından",
+"text": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Alevilik ve Bektaşilik Ansiklopedisi'nin tanıtım programında yaptığı konuşmada, Alevi inancının Terörsüz Türkiye sürecinin en önemli dayanaklarından biri olduğunu belirtti. Yılmaz, farklılıkların zenginlik kabul edilerek kardeşlik hukukunun güçlendirileceğini vurguladı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": {
+"title_tr": "ABD'li Demokratlardan İsrail'in Alıkoyduğu Filistin Asıllı ABD Vatandaşının Serbest Bırakılması Çağrısı",
+"text": "Maryland Senatörü Chris Van Hollen ile bazı Temsilciler Meclisi üyeleri ve savunuculuk kuruluşları, İsrail tarafından gerekçesiz olarak alıkonulan Filistin asıllı ABD vatandaşı Hatem Mohtaseb'in derhal serbest bırakılmasını talep etti. Olay, ABD ile İsrail arasındaki diplomatik ilişkiler ve bölgedeki insan hakları tartışmaları açısından önem taşımaktadır.",
+"facts": [
+"Alıkonulan ABD vatandaşları: Hatem Mohtaseb ve Adam Karakrah",
+"Ölüm vakaları: Son 4 yılda 9 ABD vatandaşının ölümünden sorumlu tutulanlar"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.trthaber.com/haber/ekonomi/italya-turkiyturkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisie-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html": {
+"title_tr": "İtalya-Türkiye Ticaretinde 2027 İçin 30,7 Milyar Dolar Beklentisi",
+"text": "ITA İstanbul Direktörü Marco Pintus, iki ülke arasındaki ticaret hacminin 2026 sonunda yaklaşık 29,03 milyar dolara, 2027'de ise 30,7 milyar dolara ulaşmasını beklediklerini açıkladı. Orta vadede 40 milyar dolarlık ticaret hacmi hedeflenirken, Türkiye'nin yenilenebilir enerji ve altyapı projeleri İtalyan yatırımcılar için önemli iş birliği fırsatları sunuyor.",
+"facts": [
+"2026 sonu ticaret hacmi öngörüsü: 29,03 milyar dolar",
+"2027 ticaret hacmi beklentisi: 30,7 milyar dolar",
+"Orta vadeli ticaret hacmi hedefi: 40 milyar dolar",
+"Türkiye yenilenebilir enerji 2035 yatırım öngörüsü: 108 milyar dolar",
+"Planlanan yeni demir yolu hattı: 14 bin 500 kilometre",
+"İtalyan sermayeli şirket sayısı: Yaklaşık 1000",
+"İtalyan şirketlerinin yıllık cirosu: Yaklaşık 13 milyar avro",
+"İtalyan şirketlerinin sağladığı istihdam: Yaklaşık 30 bin kişi"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596": {
+"title_tr": "ABD Yeni Uzay Stratejisinde Rakip Güçlerin Yörüngesel Tehditlerine Misilleme Hakkını Vurguladı",
+"text": "Beyaz Saray tarafından yayımlanan yeni Ulusal Uzay Güvenliği Stratejisi ile ABD, uzaydaki ulusal çıkarlarını korumayı ve rakip güçlerin yörünge bazlı tehditlerine karşı silahlı kuvvet kullanımı dahil karşılık verme hakkını saklı tuttuğunu bildirdi. Strateji, savunma teknolojilerine yapılacak yatırımları ve endüstriyel büyümeyi desteklemeyi amaçlıyor.",
+"facts": [
+"Başkanlık Kararnamesi: 14369 sayılı Kararname",
+"Hedeflenen ağ: Otomasyon destekli ve yapay zeka ile güçlendirilmiş C5ISRT Ağı"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710": {
+"title_tr": "İAOSB Başkanı Cenk Karace: Üretimin, İstihdamın ve İhracatın Korunması Enflasyonla Mücadele Kadar Önemli",
+"text": "İzmir Atatürk Organize Sanayi Bölgesi (İAOSB) Yönetim Kurulu Başkanı Cenk Karace, Türk sanayisinin kur, yüksek enflasyon ve krediye ulaşamama gibi ciddi sorunlarla karşı karşıya olduğunu belirtti. Yazara veya konuşmacıya göre, üretimin ve ihracatın korunması enflasyonla mücadele kadar kritik bir öneme sahiptir.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": {
+"title_tr": "Türkiye ile Ukrayna Ticaretinde Yeni Dönem",
+"text": "Türkiye ve Ukrayna arasında mal ticareti, hizmetler, yatırımlar ve gümrük işbirliğini kapsayan yeni bir anlaşma imzalandı. Düzenlemenin 1 Ocak 2027 itibarıyla yürürlüğe girmesi ve ikili ticaret hacminin 10 milyar dolara ulaştırılması hedefleniyor.",
+"facts": [
+"Gümrük vergisi düzenlemesi yürürlük tarihi: 1 Ocak 2027",
+"Hedeflenen ticaret hacmi: 10 milyar dolar",
+"2021 ihracat: 2 milyar 901 milyon dolar",
+"2022 ihracat: 3 milyar 59 milyon dolar",
+"2023 ihracat: 3 milyar 444 milyon dolar",
+"2024 ihracat: 3 milyar 538 milyon dolar",
+"2025 ihracat: 3 milyar 968 milyon dolar",
+"2025 ithalat: 2 milyar 634 milyon dolar"
+],
+"impact": "İki ülke arasındaki ticaret hacminin artması ve taşımacılığın kotasızlaşması ilgili sektörleri olumlu etkileyecektir.",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
+"title_tr": "Yanıltıcı Reklam ve Haksız Ticari Uygulamalara 309 Milyon TL Cezası",
+"text": "Reklam Kurulu, 2026 yılı faaliyetleri kapsamında tüketicileri aldatan ve haksız rekabete yol açan uygulamalar nedeniyle 309 milyon lirayı aşan idari para cezası uyguladı. Kurul, 2027 yılında dijital mecralar, influencer paylaşımları ve yapay zeka destekli reklamlara odaklanacak.",
+"facts": [
+"İdari para cezası: 309 milyon TL",
+"Karara bağlanan dosya sayısı: 1464",
+"Kurula ulaşan başvuru sayısı: 50 bini aştı",
+"Sosyal medya etkileyicileri reklam düzenlemesi yürürlük tarihi: 1 Ağustos"
+],
+"impact": "E-ticaret ve dijital pazarlama sektörlerinde denetimlerin artması ve haksız rekabetin önlenmesi bekleniyor.",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html": {
+"title_tr": "Türkiye'de Doğrudan Turizm Amaçlı İstihdam 5 Yılda Yüzde 51,5 Arttı",
+"text": "TÜİK verilerine göre Türkiye'de toplam istihdam 2025 itibarıyla 32 milyon 566 bine ulaştı. Doğrudan turizm amaçlı istihdam ise son 5 yılda yüzde 51,5 artarak 1 milyon 185 bine yükseldi.",
+"facts": [
+"2021 toplam istihdam: 28 milyon 797 bin kişi",
+"2025 toplam istihdam: 32 milyon 566 bin kişi",
+"Toplam istihdam artış oranı: %13,1",
+"Doğrudan turizm istihdamı artış oranı: %51,5",
+"Doğrudan turizm istihdamı (2025): 1 milyon 185 bin",
+"Kültürel hizmetler istihdam artış oranı: %145,5"
+],
+"impact": "Turizm sektöründeki istihdam büyümesi hizmet sektörünün dinamizmini koruduğunu gösteriyor.",
+"importance": 4,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/analiz/abdnin-kuba-saldirisi-ve-kuresel-duzlemde-stratejik-hedefler/4175658": {
+"title_tr": "ABD'nin Küba'ya Yönelik Askeri Müdahalesi ve Stratejik Hedefleri",
+"text": "Yazara göre ABD'nin Küba'ya düzenlediği hava saldırısı, uluslararası düzlemde kuvvet kullanma normlarının aşındığını ve müdahaleciliğin rutinleştiğini gösteriyor. Yazar, bu hamlenin iç politikadaki sıkışıklığı giderme ve Batı Yarımküre'deki kontrolü sağlama amacı taşıdığını belirtiyor.",
+"facts": [
+"Küba'nın ABD ana karasına uzaklığı: 145 kilometre",
+"Ulusal Güvenlik Strateji Belgesi yayımlanma tarihi: Aralık 2025",
+"Küba hava saldırısı tarihi: 28 Aralık 2026"
+],
+"impact": "Jeopolitik risk algısını artırarak bölgesel piyasalarda belirsizlik yaratabilir.",
+"importance": 7,
 "scale": 2,
 "from": "AA"
 }

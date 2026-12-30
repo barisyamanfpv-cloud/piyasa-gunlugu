@@ -1,15 +1,15 @@
 {
 "www.aa.com.tr": {
 "hata": null,
-"ok": 7
+"ok": 10
 },
 "www.bloomberght.com": {
 "hata": "metin bulunamadı",
 "ok": 1
 },
-"www.cnbc.com": {
+"www.cumhuriyet.com.tr": {
 "hata": null,
-"ok": 1
+"ok": 3
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -29,6 +29,6 @@
 },
 "www.trthaber.com": {
 "hata": null,
-"ok": 3
+"ok": 4
 }
 }
