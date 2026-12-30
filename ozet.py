@@ -455,6 +455,7 @@ def summarize(news):
         CACHE.with_name("okuma.json").write_text(json.dumps(READS, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
         # Metin yine okunamadıysa eldeki özet kalır, boşuna istek gönderilmez.
         todo = [it for it in todo if it["_src"] or not cached(it) or unrated(it) or misspelled(it) and not cached(it).get("from")]
+        requeued = False
         for n in range(MAX_REQUESTS):
             batch, todo = todo[:BATCH], todo[BATCH:]  # harfsiz gelen özet listenin sonuna yeniden eklenir
             if not batch:
@@ -496,8 +497,12 @@ def summarize(news):
                 warn = f"özet servisi hata verdi (HTTP {error_status(e)})"
                 if e.code < 500:
                     break
+                if not requeued:  # servis bir an yanıt vermediyse o grup en sonda bir kez daha sorulur
+                    todo, requeued = todo + batch, True
             except Exception as e:
                 warn = f"özet servisi yanıt vermedi ({type(e).__name__})"
+        if requeued and all(map(cached, order)):
+            warn = None
     for it in order:
         it.pop("_text", None)
         it.pop("_src", None)

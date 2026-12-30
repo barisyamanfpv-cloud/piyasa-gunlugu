@@ -100,6 +100,18 @@ class Ozetleme(unittest.TestCase):
         self.assertTrue(ozet.same_title("Borsa GÜNÜ yükselişle tamamladı!", "Borsa günü yükselişle tamamladı"))
         self.assertFalse(ozet.same_title("Treasury yields inch lower", "Treasury yields inch higher") or ozet.same_title(None, None))
 
+    def test_servis_bir_an_yanit_vermezse_grup_sonda_yeniden_sorulur(self):
+        busy = [urllib.error.HTTPError("u", 503, "", {}, io.BytesIO(b"{}")) for _ in range(2)]
+        with mock.patch("urllib.request.urlopen", side_effect=lambda r, timeout: self.fail_first(busy, r, timeout)) as u:
+            news = {"dunya": [item(i) for i in range(6)]}
+            self.assertIsNone(ozet.summarize(news))
+        self.assertEqual((u.call_count, sum("summary" in n for n in news["dunya"])), (4, 6))
+
+    def fail_first(self, errors, req, timeout):
+        if errors:
+            raise errors.pop()
+        return self.reply(req, timeout)
+
     def test_baslikla_uyusmayan_metin_atilir(self):
         asked = []
 
