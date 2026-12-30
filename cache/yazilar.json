@@ -1,5 +1,16 @@
 [
 {
+"title": "Kaygılar, beklentiler",
+"link": "https://www.cumhuriyet.com.tr/yazarlar/oztin-akguc/kaygilar-beklentiler-2569137",
+"source": "Cumhuriyet",
+"author": "Öztin Akgüç",
+"date": "2026-12-30T01:00:00+00:00",
+"lang": "tr",
+"desc": "Ülkenin siyasal rejiminden, itibar ve Cumhuriyet kazanımlarının yitirilmesinden, yoksulluğun, adaletsizliğin yaygınlaşmasından, eğitim düzeyinin gerilemesinden, olumlu her gösterge açısından dünya sıralamasındaki yerimizin gerilemesinden kaygı, üzüntü duyan vatandaşlar, yazarlar, dekadans çürüme, çöküntü ve benzeri tanımlarla tepki veriyorlar.",
+"img": "https://media.cumhuriyet.com.tr/Archive/yazarlar/sabit/yazar75_cover.jpeg",
+"others": []
+},
+{
 "title": "İşte iş kazalarının bilançosu",
 "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/iste-is-kazalarinin-bilancosu-43431314",
 "source": "Hürriyet",
@@ -15,7 +26,7 @@
 "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/rsvde-ozel-saglik-sigortasinda-nelere-dikkat-edilmeli-43431311",
 "source": "Hürriyet",
 "author": "Noyan Doğan",
-"date": "2026-12-29T23:06:25+00:00",
+"date": "2026-12-29T23:06:00+00:00",
 "lang": "tr",
 "desc": "RSV’nin, yıllık ekonomik yükünün yaklaşık 8 milyar TL’sini doğrudan tıbbi giderler, 2,75 milyar TL’sini tıbbi olmayan doğrudan giderler, 24 milyar TL’sini ise iş gücü kaybı ve bakım ihtiyacı gibi dolaylı maliyetler oluşturuyor. BİKUMM Proje Direktörü Prof. Dr. Simten Malhan RSV’nin sağlık sistemi üzerindeki etkilerini değerlendirirken, Volitan Global CEO’su Ufuk Eren ise konunun özel sağlık sigortaları boyutunu anlattı.",
 "img": "https://image.hurimg.com/i/hurriyet/90/620x350/57bbf91967b0a930747c6900.jpg",
@@ -536,17 +547,6 @@
 "lang": "tr",
 "desc": "Yüz yıldır şirketler işleri küçük parçalara bölerek, dar uzmanlık kutucukları açarak ve bu kutucukları denetleyen ara kademeler ekleyerek büyüdü. 2027 itibarıyla yapay zekâ (YZ) bu...",
 "img": "https://image.dunya.com/rcman/Cw200h200q90gc/storage/files/images/2024/07/05/ufuk-turhan-jqa2.jpg",
-"others": []
-},
-{
-"title": "Türkiye’nin 2026 Yılı Karşılaştırmalı Ekonomi Karnesi",
-"link": "https://www.mahfiegilmez.com/2026/12/turkiyenin-2026-yl-karslastrmal-ekonomi.html",
-"source": "mahfiegilmez.com",
-"author": "Mahfi Eğilmez",
-"date": "2026-12-28T13:15:52+00:00",
-"lang": "tr",
-"desc": "2026 yılının sonuna yaklaşırken dünya ekonomisi ve Türkiye ekonomisi açısından nasıl bir yılı geride bıraktığımızı değerlendirmek gerekiyor. Yıl boyunca açıklanan ekonomik veriler, piyasa göstergeleri ve yaşanan gelişmeler farklı yorumlara konu oldu. Ancak Türkiye ekonomisi açısından büyümeden enflasyona, işsizlikten risk primine kadar uzanan göstergeler, başarılı bir yıldan söz etmeyi güçleştiriyor. Bu yazıda Türkiye'nin başlıca makroekonomik göstergelerini ele alacak, bunları Türkiye ile…",
-"img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzeBl0whyphenhyphenR7uF9Iu3ZiuKfKxSVbDJUhrJd2M_bUmEoGK7Q3ybFUDrlFgVXIRW0vQ4VJTXRK5SWe1bR41ahXt0a-FnISQkkvIuHRXF3FZ1eyQQTYK8QboEcmOfjIBynfuI-Hbu0tHkWukNHuoa7k8qgKNacOzp_zO0LDevhT3Wjv1mA4cs3klrD2oPKQ9g/s72-c/image.png",
 "others": []
 }
 ]

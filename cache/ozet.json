@@ -2954,13 +2954,13 @@
 "from": "Guardian"
 },
 "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main": {
-"title_tr": "Wall Street Megacap Tech Hisselerini Yeniden Zirveye Yerleştirdi",
-"text": "Wall Street, megacap tech hisselerini yeniden piyasanın zirvesine taşıdı. Gelişme, yatırım ve varlık yönetimi işine dair önemli analiz ve öngörüler sunuyor.",
+"title_tr": "Wall Street Büyük Teknoloji Hisselerini Yeniden Zirveye Taşıdı",
+"text": "Wall Street, yatırım ve varlık yönetimi iş kolu üzerine en iyi analiz ve içgörüleri sunarak megacap tech hisselerini tekrar zirveye taşıdı. Bu gelişmeler piyasadaki teknoloji ağırlıklı görünümü desteklemektedir.",
 "facts": [],
 "impact": "",
 "importance": 3,
-"from": null,
-"tries": 1
+"scale": 2,
+"from": null
 },
 "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html": {
 "title_tr": "Akaryakıtta ÖTV artışı uygulanmayacak",
@@ -5113,5 +5113,176 @@
 "importance": 3,
 "scale": 2,
 "from": "AA"
+},
+"https://www.cumhuriyet.com.tr/yazarlar/oztin-akguc/kaygilar-beklentiler-2569137": {
+"title_tr": "Kaygılar ve Beklentiler",
+"text": "Yazara göre Türkiye'nin en büyük sorunu kurumlar, yargı ve bürokrasi dahil her alanda yaşanan derin güvensizlik ortamıdır. Bu durumun toplumsal çürümeye, beyin göçüne ve geleceğe yönelik ciddi kaygılara yol açtığı belirtilmektedir. Yazara göre bu kaygının giderilmesi için toplumsal güvenin ve hukukun yeniden tesis edilmesi gerekmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main": {
+"title_tr": "Altın Sakin Seyrediyor; Piyasa ABD'nin Küba Saldırısına Tepkisiz Görünüyor",
+"text": "ABD'nin Küba'daki bir deniz tesisine düzenlediği saldırı haberine rağmen altın fiyatları yatay seyretti. XM'e göre, sarı metal bu gelişmeye rağmen güvenli liman akışlarını çekmeyi başaramadı.",
+"facts": [],
+"impact": "Altın fiyatları, ABD'nin Küba'ya yönelik saldırı haberinden etkilenmeyerek yatay bir seyir izledi.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/iste-is-kazalarinin-bilancosu-43431314": {
+"title_tr": "İşte İş Kazalarının Bilançosu",
+"text": "Yeni yayımlanan Ulusal İş Sağlığı ve Güvenliği Politika Belgesi, Türkiye'deki iş kazalarının ve ölüm oranlarının sektörel dağılımını gözler önüne serdi. 1 Ocak 2025 itibarıyla 50'den az çalışanı olan az tehlikeli işyerleri için de iş güvenliği uzmanı ve hekim bulundurma zorunluluğu başladı. Bakanlık, gelecek dönemde ölümlü iş kazalarını azaltmak için denetimleri ve teşvikleri sürdürmeyi hedefliyor.",
+"facts": [
+"2013 yılı toplam iş kazası: 191 bin 389",
+"2013 yılı ölümle sonuçlanan iş kazası: bin 360",
+"2025 yılı toplam iş kazası: 766 bin 625",
+"2025 yılı ölümle sonuçlanan iş kazası: bin 944",
+"2025 inşaat sektörü ölüm oranı: yüzde 30.1 (586 çalışan)",
+"2025 imalat sektörü ölüm oranı: yüzde 21.7 (423 çalışan)",
+"2025 ulaştırma ve depolama sektörü ölüm oranı: yüzde 17.6 (343 çalışan)",
+"KOBİ'lerde meydana gelen iş kazası oranı: yüzde 54.4"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
+"title_tr": "Çin Borsası 2022'den Bu Yana En Kötü Yılına Doğru Gidiyor: 2027'de Ne Beklenmeli?",
+"text": "Çin hisse senedi piyasaları, teknoloji odaklı küresel rallinin dışında kalarak 2022'den bu yana en kötü yıllık performansına doğru ilerliyor. Uzmanlar, yapay zeka alanındaki güçlü potansiyele rağmen mülkiyet sektöründeki kriz, zayıf iç talep ve jeopolitik baskıların şirket karlılıklarını baskıladığını belirtiyor.",
+"facts": [
+"MSCI China Index 2026 yılı düşüşü: yüzde 22.2",
+"CSI 300 2026 yılı düşüşü: yüzde 15.51",
+"South Korea's Kospi 2026 yılı kazancı: yüzde 24'ün üzerinde",
+"Taiwan's Taiex 2026 yılı kazancı: yüzde 34'e yakın",
+"Hang Seng Tech Index yıllık düşüşü: yüzde 36",
+"Yeni konut başlangıçları düşüşü (2026 ilk 10 ay): yüzde 25",
+"Yeni konut satışları düşüşü (2026 ilk 10 ay): yüzde 14",
+"Çin'in yapay zeka pazar büyüklüğü tahmini (2030): 3 trilyon dolar ila 4 trilyon dolar"
+],
+"impact": "Zayıf iç talep ve mülkiyet krizi Çin hisse senetlerinde sert satışlara ve değer kayıplarına yol açtı.",
+"importance": 6,
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/rsvde-ozel-saglik-sigortasinda-nelere-dikkat-edilmeli-43431311": {
+"title_tr": "RSV ve Özel Sağlık Sigortasında Dikkat Edilmesi Gerekenler",
+"text": "Yazara göre, 0-5 yaş grubunda RSV enfeksiyonunun yarattığı ekonomik yük Türkiye'de oldukça yüksektir ve bu durum hastane yatış maliyetlerini artırmaktadır. Uzmanlar, özel sağlık sigortalarında koruyucu teminatların ve monoklonal antikor gibi bağışıklama seçeneklerinin hastane yatış riskini önemli ölçüde azaltabileceğini belirtmektedir. Sigorta şirketlerinin bu teminatları kendi hasar verileriyle pilot çalışmalar yaparak sınaması önerilmektedir.",
+"facts": [
+"0-5 yaş grubu yıllık ekonomik yükü: 34,7 milyar TL",
+"Doğrudan tıbbi giderler: 8 milyar TL",
+"Servis yatış maliyeti (HUV): 229.278 TL",
+"Yoğun bakım yatış maliyeti (HUV): 558.094 TL",
+"Ayaktan tedavi gören çocuk sayısı tahmini: 792 bin",
+"Serviste tedavi gören çocuk sayısı tahmini: 103 bin",
+"Yoğun bakımda tedavi gören çocuk sayısı tahmini: 11 bin 700",
+"Hastaneye yatış riskinde düşüş: %83,2"
+],
+"impact": "Özel sağlık sigortası şirketlerinin koruyucu teminat ve pilot çalışmalar yoluyla hasar maliyetlerini optimize etmesi beklenmektedir.",
+"importance": 0,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1": {
+"title_tr": "Trump Bağlantılı Yatırımcısı Olan Kanadalı Madencilik Şirketi Küba'da Faaliyetleri Yeniden Başlatmak İstiyor",
+"text": "Kanadalı madencilik şirketi Sherritt International, Küba'daki operasyonlarını yeniden başlatmak amacıyla US Treasury onayını mümkün olan en kısa sürede almayı hedeflemektedir. Şirketin Trump bağlantılı bir yatırımcısı bulunması sürece dikkat çekmektedir.",
+"facts": [
+"US Treasury onayı bekleniyor"
+],
+"impact": "Şirket hisseleri üzerinde US Treasury onay sürecine bağlı olarak hareketlilik beklenmektedir.",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192": {
+"title_tr": "SPK Yatırım Fonları Düzenlemelerinin Ayrıntılarını Açıkladı",
+"text": "Sermaye Piyasası Kurulu, yatırımcı tasarruflarını korumak ve finansal istikrarı güçlendirmek amacıyla yatırım fonlarına yönelik kapsamlı düzenlemeler ve tasfiye süreçlerini açıklamıştır. Yeni kararlar kapsamında fon işlemlerine ek teminat zorunluluğu getirilirken, BIST 100 dışı hisseler için uyum tarihi belirlenmiş ve Kamuyu Aydınlatma Platformu'nda pay sahipliği bilgileri detaylandırılmıştır.",
+"facts": [
+"BIST 100 dışı hisseler için uyum tarihi: 31 Ocak 2027",
+"Tasfiyesine karar verilen 131 fonun 97'sinde süreç tamamlandı",
+"İşleme kapatılan 69 fondan 29'u yeniden alım satıma açılıyor",
+"Faaliyetleri durdurulan portföy yönetim şirketi sayısı: 2",
+"Faaliyetleri durdurulan aracı kurum sayısı: 6",
+"Ek teminat uygulanacak işlemler: Borsa Pay Repo, Menkul Kıymet Tercihli Repo ve Borsa Para Piyasası",
+"MKK detaylı ortaklık ve pay sahipliği yayım tarihi: 25 Ocak 2027"
+],
+"impact": "Sermaye piyasalarında şeffaflığın artması, sistemik risklerin sınırlandırılması ve fon işlemlerinde teminat yapısının güçlenmesi beklenmektedir.",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main": {
+"title_tr": "Nikkei Çip Hisselerinin Baskısıyla %0,2 Geriledi",
+"text": "Nikkei Stock Average endeksi, çip bağlantılı hisselerdeki düşüşlerin otomotiv hisselerindeki kazançları dengelemesiyle güne erken işlemlerde düşüşle başlamıştır.",
+"facts": [
+"Nikkei Stock Average değişim: %-0,2"
+],
+"impact": "Çip hisselerindeki satış baskısı endekste hafif gerilemeye yol açtı.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/abdde-bomba-ihbari-yapilan-yolcu-ucagi-new-yorktaki-havalimanina-indi/4175151": {
+"title_tr": "ABD'de Bomba İhbarı Yapılan Yolcu Uçağı New York'taki Havalimanına İndi",
+"text": "Detroit'ten New York'a giden Frontier Airlines yolcu uçağı, bomba ihbarı almasının ardından LaGuardia Havalimanı'na güvenli bir şekilde iniş yaptı. Yolcular tahliye edilirken, güvenlik güçlerinin yaptığı aramada herhangi bir şüpheli bulguya rastlanmadı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Dünyanın Sonu mu? Uzmanların Yapay Zeka ve Nükleer Tehdit Endişeleri",
+"text": "2026 yılında yapay zekanın varoluşsal riskleri, nükleer savaş tehditleri ve iklim krizi küresel gündemde öne çıkarken, uzmanlar yapay zekanın kontrolden çıkma senaryolarını tartışıyor. Anthropic gibi şirketler izahnamelerinde yapay zekanın risklerine dikkat çekerken, bazı uzmanlar bu endişelerin abartılı olduğunu savunuyor.",
+"facts": [
+"Anthropic safety researcher Evan Hubinger tahmini: AI türünün insanlığı yok etme ihtimali önümüzdeki on yılda %10'dan fazla"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Evlat Edinme Hakları Aktivisti Philomena Lee 93 Yaşında Vefat Etti",
+"text": "Oscar adayı Philomena filmine ilham olan İrlandalı evlat edinme hakları aktivisti Philomena Lee 93 yaşında hayatını kaybetti. Hayatı boyunca zorla evlat verdirilen annelerin haklarını savunan Lee'nin adını taşıyan yasa ekim ayında İngiltere'de yürürlüğe girmişti.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194": {
+"title_tr": "Gümrük Müşavirliği Asgari Ücret Tarifesinde Değişiklik",
+"text": "Ticaret Bakanlığı tarafından hazırlanan tebliğ ile gümrük müşavirliği asgari ücret tarifesinde güncellemeye gidildi. Belirli firmaların ihracat işlemlerinde uygulanabilecek indirim oranı yüzde 20'den yüzde 15'e düşürüldü.",
+"facts": [
+"Sektörel dış ticaret firmaları, dış ticaret sermaye şirketleri ve Yetkilendirilmiş Yükümlü Sertifikası sahibi firmaların ihracat işlemleri için indirim oranı: %15",
+"Önceki indirim oranı: %20",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html": {
+"title_tr": "SPK: Tasfiye Sürecindeki 131 Fondan 97'sinin Tasfiyesi Tamamlandı",
+"text": "Sermaye Piyasası Kurulu tasfiye sürecindeki yatırım fonlarında gelinen aşamaları paylaştı ve serbest fonların pay yatırımları ile KAP bilgilendirmelerinde yeni düzenlemelere gitti. Alınan kararlar piyasa şeffaflığını artırmayı ve yatırımcı tasarruflarını korumayı amaçlamaktadır.",
+"facts": [
+"Tasfiye kararı alınan toplam fon sayısı: 131",
+"Tasfiyesi tamamlanan fon sayısı: 97",
+"Kalan 34 fondan 12'sinin tasfiye sürecinin nihai aşamasına geçiş tarihi: 31.12.2026",
+"Faaliyetleri durdurulan portföy yönetim şirketi sayısı: 2",
+"Faaliyetleri durdurulan toplam fon sayısı: 26",
+"İşlemlere tekrar açılan yatırım fonu sayısı: 29",
+"Faaliyetleri geçici olarak durdurulan aracı kurum sayısı: 6",
+"Yatırımcılarının tazminine ve tedrici tasfiyesine karar verilen aracı kurum sayısı: 1"
+],
+"impact": "SPK düzenlemeleri ve fon tasfiyeleri piyasa şeffaflığını ve güvenilirliğini artırmayı hedeflerken, serbest fonların BIST 100 muafiyeti sektörel dengeyi etkilemektedir.",
+"importance": 7,
+"scale": 2,
+"from": "TRT Haber"
 }
 }
