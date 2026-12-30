@@ -413,7 +413,8 @@ def summarize(news):
     def retry(it):
         """Önemi bu ölçekle sorulmamış, Türkçe harfsiz özetlenmiş ya da kısa tanıtımdan özetlenmiş ama metni açık olması gereken yazı."""
         s = cached(it)
-        if unrated(it) or misspelled(it) and s.get("rewrites", 0) < REWRITES and s.get("tries", 0) < TRIES:
+        # Metinden yazılmış özet için metin yine gerekir; kısa tanıtımdan yazılmışsa metin okunamasa da yeniden yazdırılır.
+        if unrated(it) or misspelled(it) and s.get("rewrites", 0) < REWRITES and (not s.get("from") or s.get("tries", 0) < TRIES):
             return True
         return s and not s.get("from") and s.get("tries", 0) < TRIES and any(
             src not in PAYWALLED for src in [it["source"]] + [o["source"] for o in it["others"]])

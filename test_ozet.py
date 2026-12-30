@@ -115,6 +115,12 @@ class Ozetleme(unittest.TestCase):
                 news = {"sirket": [item(1)]}
                 ozet.summarize(news)
         self.assertEqual((u.call_count, news["sirket"][0]["summary"]["text"]), (0, old["text"]))
+        # Kısa tanıtımdan yazılmış özet, metni artık denenmiyor olsa da yeniden yazdırılır.
+        ozet.CACHE.write_text(json.dumps({item(1)["link"]: {**old, "from": None, "tries": ozet.TRIES}}), "utf-8")
+        news = {"sirket": [item(1)]}
+        with mock.patch("urllib.request.urlopen", side_effect=self.reply) as u, mock.patch.object(ozet, "article_text", lambda it, robots: ("", None)):
+            ozet.summarize(news)
+        self.assertEqual((u.call_count, news["sirket"][0]["summary"]["text"]), (1, "Özet Haber 1"))
 
     def test_onem_ozetle_birlikte_gelir(self):
         news = {"dunya": [item(1)], "yazarlar": [{**item(2), "author": "Yazar"}]}
