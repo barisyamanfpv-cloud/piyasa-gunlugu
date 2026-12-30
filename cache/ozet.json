@@ -6977,7 +6977,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266": {
 "title_tr": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
@@ -7027,7 +7028,8 @@
 "impact": "Teknoloji hisselerinde toparlanma görülürken borsa genelinde karışık bir açılış gerçekleşti.",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html": {
 "title_tr": "Trump Küba'da rejim değişikliği için Venezuela'nın petrolünü nasıl kullanıyor?",
@@ -7074,7 +7076,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-muradiyede-devletin-sefkatli-eli-ile-milletimizin-engin-merhametinin-bulusmasina-sahitlik-ettik-43432428": {
 "title_tr": "Bakan Çiftçi'den Van Muradiye Depremzedelerine Ziyaret",
