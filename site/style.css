@@ -325,9 +325,13 @@ li > .story ul li { border-bottom-color: var(--bar-muted); }
 #borsalar line { stroke: #dfe8ef; stroke-width: 1; transition: opacity .35s; }
 #borsalar i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border: 2px solid #fff; border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 1px rgb(0 0 0 / .5); transition: opacity .35s; }
 #borsalar i.up { background: #2fae62; } #borsalar i.down { background: #e2574c; }
-#borsalar .tag { position: absolute; left: 0; top: 0; display: grid; grid-template-columns: auto auto auto; gap: 0 9px; padding: 2px 8px; border-radius: 4px; background: rgb(4 8 12 / .78); color: #fff; font-size: 14px; line-height: 21px; white-space: nowrap; font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .45s; will-change: transform; }
-#borsalar .tag > :nth-child(3n) { text-align: right; font-weight: 600; } #borsalar .tag > b { text-align: right; }
-#borsalar .tag .more { padding-left: 1.76em; }
+#borsalar .tag { position: absolute; left: 0; top: 0; display: grid; grid-template-columns: repeat(5, auto); gap: 0 7px; padding: 2px 8px; border-radius: 4px; background: rgb(4 8 12 / .78); color: #fff; font-size: 14px; line-height: 21px; white-space: nowrap; font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .45s; will-change: transform; }
+#borsalar .tag > * { grid-column: 5; text-align: right; font-weight: 600; } #borsalar .tag > b { grid-column: 4; font-weight: 700; }
+#borsalar .tag > .ad { grid-column: 3; text-align: left; font-weight: 400; color: #cfdae2; } #borsalar .tag > strong { grid-column: 2; text-align: left; }
+#borsalar .tag .flag { grid-column: 1; align-self: center; margin: 0; }
+#borsalar .tag > .cift { grid-area: 1 / 6; margin-left: 2px; padding-left: 9px; border-left: 1px solid rgb(255 255 255 / .28); font-weight: 400; color: #cfdae2; } #borsalar .tag > .kur { grid-area: 1 / 7; }
+#borsalar.dar .tag > .cift { grid-area: 2 / 3; margin: 0; padding: 0; border: 0; text-align: left; } #borsalar.dar .tag > .kur { grid-area: 2 / 4; }
+#borsalar.dar .tag { line-height: 19px; } #borsalar.tek .tag:not(.secili) > :is(.cift, .kur) { display: none; }
 #borsalar .up { color: var(--up); } #borsalar .down { color: var(--down); }
 [data-tema="dunya"] header > :not(#borsalar) { z-index: 1; }
 [data-tema="dunya"] header { touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; } [data-tema="dunya"] header.tutuyor { cursor: grabbing; }

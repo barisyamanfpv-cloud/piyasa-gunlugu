@@ -333,6 +333,13 @@ class Dunya(unittest.TestCase):
             self.assertTrue(abs(float(lat)) < 66 and abs(float(lon)) <= 180, area)
             self.assertLessEqual(set(re.findall(r'"([^"]+)"', ids)), known, area)
 
+    def test_kuredeki_her_ulkenin_dolar_kuru_var(self):
+        js = (self.site / "borsa.js").read_text(encoding="utf-8")
+        money = dict(re.findall(r'([A-Z]{2}): "([A-Z]{3})"', re.search(r"const MONEY = \{(.*?)\};", js)[1]))
+        areas = set(re.findall(r'\["([A-Z]{2})", "', re.search(r"const CITIES = \[(.*?)\];", js, re.S)[1]))
+        self.assertEqual(areas - set(money), {"US"})  # ABD'nin parası dolar
+        self.assertLessEqual(set(money.values()), {*p.DM, *p.EM, *p.MANAGED})
+
     def test_kurenin_goruntuleri_sitede(self):
         for name in re.findall(r'"(doku/[^"]+)"', (self.site / "dunya.js").read_text(encoding="utf-8")):
             self.assertTrue((self.site / name).is_file(), name)

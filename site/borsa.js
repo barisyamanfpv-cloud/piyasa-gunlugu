@@ -6,12 +6,15 @@ const Borsa = (() => {
     ["CN", "Çin", 31.23, 121.47, "000001.SS"], ["HK", "Hong Kong", 22.28, 114.16, "^HSI"], ["IN", "Hindistan", 19.06, 72.86, "^NSEI"], ["FR", "Fransa", 48.87, 2.34, "^FCHI"], ["KR", "Güney Kore", 37.52, 126.93, "^KS11"], ["BR", "Brezilya", -23.55, -46.63, "^BVSP"],
     ["ZA", "Güney Afrika", -26.1, 28.06, "^J203.JO"], ["AU", "Avustralya", -33.86, 151.21, "^AXJO"], ["IT", "İtalya", 45.46, 9.18, "FTSEMIB.MI"], ["ES", "İspanya", 40.42, -3.69, "^IBEX"], ["PL", "Polonya", 52.23, 21.02, "WIG20.WA"], ["MX", "Meksika", 19.43, -99.17, "^MXX"],
     ["TW", "Tayvan", 25.03, 121.56, "^TWII"], ["ID", "Endonezya", -6.22, 106.81, "^JKSE"]];
+  // Dolar kuru, Piyasalar sayfasındaki kur tablosundan; ABD'nin parası dolar olduğu için kuru yok.
+  const MONEY = { TR: "TRY", DE: "EUR", FR: "EUR", IT: "EUR", ES: "EUR", GB: "GBP", PL: "PLN", ZA: "ZAR", JP: "JPY", CN: "CNY", HK: "HKD", IN: "INR", KR: "KRW", TW: "TWD", ID: "IDR", AU: "AUD", BR: "BRL", MX: "MXN" };
   const header = document.querySelector("header"), box = document.getElementById("borsalar"), panel = document.getElementById("ozet");
   const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
   let chosen = null, retry = 0, list = [], seen = "", walls = [], area = null;
 
   function build() {
     const rows = new Map((MARKETS.indices || []).flatMap(g => g.rows.map(r => [r.id, r])));
+    const fx = MARKETS.fx || {}, money = new Map(["dm", "em", "managed"].flatMap(n => (fx[n] || []).map(r => [r.id, r])));
     seen = MARKETS.updated;
     svg.replaceChildren();
     box.replaceChildren(svg);
@@ -19,13 +22,14 @@ const Borsa = (() => {
       const own = ids.map(i => rows.get(i)).filter(r => r && r.d !== null && r.d !== undefined);
       if (!own.length) return null;
       const line = document.createElementNS(NS, "line"), dot = el("i", own[0].d < 0 ? "down" : "up"), tag = el("div", "tag");
-      own.forEach((r, i) => {
-        const what = el("span", "", r.name.replace(/ \(.*\)| Bileşik/g, ""));
-        if (!i) what.prepend(flag(id)); else what.className = "more";
-        tag.append(what, el("b", "", num(r.last, r.last >= 1000 ? 0 : r.dec)), el("span", r.d < 0 ? "down" : r.d > 0 ? "up" : "", valued(r.d, "%", 2)));
-      });
+      // Bayrak, ülke adı, endeks, değer, değişim ve dolar kuru; ülkenin öteki endeksleri alt satırlarda hizalı durur.
+      const rate = money.get(MONEY[id]);
+      tag.append(flag(id), el("strong", "", name), ...own.flatMap(r => [el("span", "ad", r.name.replace(/ \(.*\)| Bileşik/g, "")),
+        el("b", "", num(r.last, r.last >= 1000 ? 0 : r.dec)), el("span", r.d < 0 ? "down" : r.d > 0 ? "up" : "", valued(r.d, "%", 2))]));
+      if (rate) tag.append(el("span", "cift", rate.pair), el("b", "kur", num(rate.last, rate.dec)));
       svg.append(line);
-      box.append(dot, tag);
+      svg.after(dot); // noktalar altta kalır, yazının üstüne gelmez
+      box.append(tag);
       return { id, name, ids, lat, lon, line, dot, tag, w: tag.offsetWidth, h: tag.offsetHeight, spot: null, ox: 0, oy: 0, shown: false, since: 0 };
     }).filter(Boolean);
     mark();
@@ -37,10 +41,14 @@ const Borsa = (() => {
     const h = header.getBoundingClientRect(), top = h.top;
     walls = [...header.querySelectorAll("h1, #date, #status, #tools, #gun"), panel].map(x => x.getBoundingClientRect()).filter(r => r.width).map(r => [r.left - 8, r.top - top - 6, r.right + 8, r.bottom - top + 6]);
     area = [8, 58, h.width - 8, h.height - 8];
+    // Yer darsa (iPad dik) kur alt satıra iner, özet penceresi açıkken yalnızca seçilen borsada yazar; ölçü değişince etiketin yeri yeniden aranır.
+    const shape = panel.offsetWidth ? "dar tek" : h.width < 1000 ? "dar" : "";
+    if (box.className !== shape) { box.className = shape; list.forEach(c => { c.spot = null; c.shown = false; }); }
+    list.forEach(c => { c.w = c.tag.offsetWidth; c.h = c.tag.offsetHeight; });
   }
 
   const SPOTS = [];
-  [16, 58, 104, 150].forEach(dx => [0, -28, 28, -56, 56, -84, 84, -112, 112].forEach(dy => { if (dx > 16 || Math.abs(dy) < 30) [1, -1].forEach(side => SPOTS.push([side * dx, dy, dx * .9 + Math.abs(dy)])); }));
+  [16, 58, 104, 150, 200].forEach(dx => [0, -28, 28, -56, 56, -84, 84, -112, 112, -140, 140, -168, 168].forEach(dy => { if (dx > 16 || Math.abs(dy) < 30) [1, -1].forEach(side => SPOTS.push([side * dx, dy, dx * .9 + Math.abs(dy)])); }));
   const rect = (c, s) => { const x = s[0] > 0 ? c.x + s[0] : c.x + s[0] - c.w, y = c.y + s[1] - c.h / 2; return [x, y, x + c.w, y + c.h]; };
   // Etiketi noktaya bağlayan çizgiler birbirini kesmesin, başka etiketin üstünden geçmesin.
   const side = (a, b, c) => Math.sign((b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]));
@@ -65,7 +73,7 @@ const Borsa = (() => {
       let sum = s[2] + (c.shown && s === c.spot ? -30 : 0);
       if (s[0] * (c.x - c.mx) < 0) sum += c.pull ? 20 + Math.min(60, Math.abs(c.x - c.mx)) : 12;
       if (c.pull && s[1] * (c.y - c.my) < 0) sum += Math.min(30, Math.abs(s[1]) * .5);
-      front.forEach(o => { if (o !== c && (hit(r, [o.x - 6, o.y - 6, o.x + 6, o.y + 6], 0) || over(l, [o.x - 6, o.y - 6, o.x + 6, o.y + 6]))) sum += 80; });
+      front.forEach(o => { if (o !== c && (hit(r, [o.x - 6, o.y - 6, o.x + 6, o.y + 6], 0) || over(l, [o.x - 6, o.y - 6, o.x + 6, o.y + 6]))) sum += 260; });
       others.forEach(o => {
         if (!o.spot) return;
         const q = rect(o, o.spot), k = link(o, o.spot);
@@ -141,6 +149,7 @@ const Borsa = (() => {
   const watch = new ResizeObserver(measure);
   watch.observe(document.getElementById("gun"));
   watch.observe(panel);
+  panel.addEventListener("animationend", measure); // pencere kayarak açılır, yeri durunca kesinleşir
   addEventListener("scroll", () => { box.style.opacity = Math.max(0, 1 - scrollY / 50); }, { passive: true });
 
   measure();
@@ -155,6 +164,6 @@ const Borsa = (() => {
     const near = c => Math.hypot(c.x - x, c.y - top), dot = list.filter(c => c.front && near(c) < 18).sort((a, b) => near(a) - near(b))[0];
     return tag || dot || null;
   }
-  const select = id => { chosen = id; mark(); Dunya.touch(); };
+  const select = id => { chosen = id; mark(); measure(); Dunya.touch(); };
   return { at, select };
 })();
