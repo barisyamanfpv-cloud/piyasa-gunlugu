@@ -244,6 +244,7 @@ function marketDetail(r, unit, dec, extra) {
     extra = r.em ? extra.concat("Türkiye CDS'inin son bir yıldaki en düşüğü " + low + ", en yükseği " + high + ".") : ["Son bir yılın en düşüğü " + low + ", en yükseği " + high + "."].concat(extra || []);
   } else extra = ["Bu göstergenin geçmişi sayfa güncellendikçe birikiyor."].concat(extra || []);
   box.append(el("p", "about", extra.concat(r.at ? "Son fiyat: " + fullDay(r.at.slice(0, 10)) + " " + r.at.slice(11) + ", Türkiye saati." : "Son veri: " + (r.monthly ? periodName("ay", r.date, true) + " ortalaması" : fullDay(r.date)) + ".").join(" ")));
+  if (r.id === revealed) box.append(button("Yukarı dön", "translate up-again", goBack));
   return box;
 }
 
@@ -356,13 +357,29 @@ function apartText(fx) {
 }
 
 // Üstteki kutudan aynı verinin aşağıdaki satırına iner, fiyatını ve grafiğini açar; önceki kutunun açtığı satır kapanır.
-let revealed = "";
+let revealed = "", from = 0; // kutunun açtığı satır ve kutuya dokunulduğunda sayfanın yeri
+const rowOf = id => $("board").querySelector(`tr[data-id="${CSS.escape(id)}"] .name`);
+function fold(id) {
+  const btn = rowOf(id);
+  if (btn && btn.getAttribute("aria-expanded") === "true") btn.click();
+}
+
+// Grafiğin altındaki düğme: satırı kapatır, kutuya dokunulan yere döner.
+function goBack() {
+  const tile = $("board").querySelector(`.tile[data-row="${CSS.escape(revealed)}"]`);
+  fold(revealed);
+  revealed = "";
+  if (tile) tile.focus({ preventScroll: true });
+  scrollTo({ top: from, behavior: "smooth" });
+}
+
 function reveal(id) {
-  const row = i => $("board").querySelector(`tr[data-id="${CSS.escape(i)}"] .name`), isOpen = b => b && b.getAttribute("aria-expanded") === "true";
-  const btn = row(id), last = row(revealed);
-  if (revealed !== id && isOpen(last)) last.click();
-  if (revealed !== id) revealed = "";
-  if (!isOpen(btn)) { btn.click(); revealed = id; }
+  const btn = rowOf(id);
+  fold(revealed);
+  fold(id); // elle açılmışsa düğmesiyle birlikte yeniden açılır
+  revealed = id;
+  from = scrollY;
+  btn.click();
   btn.focus({ preventScroll: true });
   // Grafik bir sonraki karede çizilir ve satır yüksekliklerini değiştirebilir; önce onun yerleşmesi beklenir.
   requestAnimationFrame(() => requestAnimationFrame(() => btn.scrollIntoView({ block: "start", behavior: "smooth" })));
@@ -370,6 +387,7 @@ function reveal(id) {
 
 function tile(name, r, dec, unit, deltaDec, moveUnit) {
   const d = button("", "tile", () => reveal(r.id)), change = el("span", "changes");
+  d.dataset.row = r.id;
   d.append(el("span", "what", name), el("strong", "", valued(r.last, unit, dec)));
   for (const [key, text] of [["d", "gün"], ["w", "hafta"]]) {
     const x = delta(r[key], deltaDec, false, moveUnit), s = el("span", x.className);
