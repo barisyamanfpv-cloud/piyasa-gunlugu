@@ -1,11 +1,4 @@
 {
-"https://www.ntv.com.tr/turkiye/disislerinden-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuk-vurgusu-1757670": {
-"title_tr": "Dışişleri'nden ABD'nin Küba Saldırısı Sonrası Uluslararası Hukuk Vurgusu",
-"text": "Türkiye Dışişleri Bakanlığı, TBMM Başkanı Numan Kurtulmuş ve AK Parti Sözcüsü Ömer Çelik, ABD'nin Küba'ya yönelik askeri saldırısını kınayarak uluslararası hukuk ve diyalog çağrısında bulundu. Yetkililer, bölgesel istikrarın ve devletlerin egemen eşitliğinin korunmasının önemine dikkat çekti.",
-"facts": [],
-"impact": "",
-"from": "NTV"
-},
 "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main": {
 "title_tr": "ABD'nin Küba'ya Yönelik Saldırısının Ardından Oil Futures Geriledi",
 "text": "ABD'nin Küba askeri üssüne düzenlediği saldırının ardından piyasalar jeopolitik risk primini fiyatlamaya çalışırken, oil futures ilk kazançlarını geri vererek düştü. Yatırımcıların saldırıyı şimdilik görmezden gelmesi petrol fiyatlarında aşağı yönlü harekete neden oldu.",
@@ -6945,7 +6938,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266": {
 "title_tr": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
@@ -6996,7 +6989,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html": {
 "title_tr": "Trump Küba'da rejim değişikliği için Venezuela'nın petrolünü nasıl kullanıyor?",
@@ -7128,5 +7121,23 @@
 "importance": 3,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-940774": {
+"title_tr": "Avrupa borsaları günü yükselişle kapattı",
+"text": "BIST 100 endeksi önceki kapanışa göre artış kaydederken, işlem hacmi 109,9 milyar lira olarak gerçekleşti. Sektörler arasında en çok kazandıran finansal kiralama faktoring, en çok kaybettiren ise turizm sektörü oldu.",
+"facts": [
+"BIST 100 artış: 40,94 puan",
+"İşlem hacmi: 109,9 milyar lira",
+"Bankacılık endeksi değişim: yüzde 0,55",
+"Holding endeksi değişim: yüzde 0,87",
+"En çok kazandıran sektör: yüzde 3,63 ile finansal kiralama faktoring",
+"En çok kaybettiren sektör: yüzde 2,44 ile turizm",
+"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
+"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
+],
+"impact": "Piyasada BIST 100 endeksi yükselişle kapanırken, yarın TCMB veri açıklamaları ile Çin PMI verileri takip edilecek.",
+"importance": 6,
+"scale": 2,
+"from": "TRT Haber"
 }
 }
