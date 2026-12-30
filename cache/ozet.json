@@ -1,54 +1,4 @@
 {
-"https://www.cumhuriyet.com.tr/siyaset/abd-nin-disisleri-bakani-rubio-kuba-saldirisina-iliskin-ifade-verecek-2568797": {
-"title_tr": "ABD Dışişleri Bakanı Rubio, Küba Saldırısına İlişkin İfade Verecek",
-"text": "ABD'nin Küba'ya yönelik hava saldırılarının ardından Kongre'de Trump yönetimine yönelik eleştiriler artarken, Demokrat Senatör Chris Coons Dışişleri Bakanı Marco Rubio'nun Senato Dış İlişkiler Komitesi önünde ifade vermeyi kabul ettiğini açıkladı. Coons, 27 Ocak 2027'de düzenlenmesi planlanan oturumda Rubio'nun saldırıların yanı sıra diğer dış politika başlıklarında da soruları yanıtlamasının beklendiğini bildirdi.",
-"facts": [
-"Oturum Tarihi: 27 Ocak 2027"
-],
-"impact": "",
-"from": "Cumhuriyet",
-"head": "ABD Dışişleri Bakanı Rubio, Küba Saldırısına İlişkin İfade Verecek"
-},
-"https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main": {
-"title_tr": "U.S. Stocks Decline Slightly After Cuba Strike",
-"text": "ABD hisse senetleri, yatırımcıların Küba'ya düzenlenen saldırının daha büyük bir çatışmaya dönüşmemesini ummasıyla hafif bir düşüşle kapandı.",
-"facts": [],
-"impact": "U.S. stocks ended modestly lower as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
-"from": null
-},
-"https://www.bloomberght.com/kamu-konutlarinda-2027-kira-bedelleri-aciklandi-3799101": {
-"title_tr": "Kamu Konutlarında 2027 Kira Bedelleri Açıklandı",
-"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hazırlanan Milli Emlak Genel Tebliği ile yurt içindeki kamu konutlarının 2027 yılı aylık metrekare kira ve ek hizmet bedelleri belirlendi. Yeni düzenleme 15 Ocak 2027 tarihinde yürürlüğe girecek.",
-"facts": [
-"Kerpiç, ahşap, bağdadi ve benzeri konutlar aylık metrekare kira bedeli: 13,08 lira",
-"Kalorifersiz konutlar aylık metrekare kira bedeli: 20,44 lira",
-"Kaloriferli konutlar aylık metrekare kira bedeli: 26,81 lira",
-"Kaloriferci veya kapıcı hizmeti ek bedeli: metrekare başına aylık 3,14 lira",
-"Elektrik sayacının ayrılamadığı konutlar ek bedeli: metrekare başına aylık 5,96 lira",
-"Su sayacının ayrılamadığı konutlar ek bedeli: metrekare başına aylık 5,16 lira",
-"Her iki sayacın da ayrılamaması ek bedeli: metrekare başına aylık 11,10 lira",
-"Yürürlük Tarihi: 15 Ocak 2027"
-],
-"impact": "",
-"from": "Bloomberg HT",
-"head": "Kamu Konutlarında 2027 Kira Bedelleri Açıklandı"
-},
-"https://www.ekonomim.com/ekonomi/new-york-borsasina-cifte-darbe-kuba-gerilimi-ve-cip-kisitlamalari-haberi-940297": {
-"title_tr": "New York borsası günü düşüşle kapattı",
-"text": "BIST 100 endeksi düşüşle kapanırken, ABD ile Çin arasındaki ticari gerilim endişeleri ve ABD'nin Küba'ya saldırısı küresel piyasalarda satış baskısını artırdı. Analistler risk algısının yükseldiğine dikkat çekiyor.",
-"facts": [
-"BIST 100 endeksi: 30,17 puan azaldı",
-"Toplam işlem hacmi: 96,5 milyar lira",
-"Bankacılık endeksi: yüzde 0,65 değer kaybetti",
-"Holding endeksi: yüzde 2,04 değer kaybetti",
-"Spor sektörü: yüzde 6,73 kazandırdı",
-"Menkul kıymet yatırım ortaklığı sektörü: yüzde 2,05 kaybetti",
-"BIST 100 destek seviyeleri: 10.900 ve 10.800 puan",
-"BIST 100 direnç seviyeleri: 11.100 ve 11.200 puan"
-],
-"impact": "Küresel piyasalarda tırmanan jeopolitik gerilimler ve ABD'nin Küba'ya saldırısı risk algısını artırarak piyasalar üzerinde satış baskısına neden oldu.",
-"from": "AA"
-},
 "https://www.ekonomim.com/kose-yazisi/kimdir-bu-at-rahmon83-hesabinin-sahibi-ve-ne-yapmak-istemektedir/940344": {
 "title_tr": "Kimdir bu @Rahmon83 hesabının sahibi ve ne yapmak istemektedir?",
 "text": "Yazar, @Rahmon83 hesabının sahibinin kim olduğunu ve niyetini sorgularken, okuyucuya konuya ister komplo teorisi ister bu teorilerden uzak bir bakış açısıyla yaklaşma seçeneği sunuyor.",
@@ -8008,7 +7958,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?"
+"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -8021,7 +7973,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!"
+"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -8036,7 +7990,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 iklim bilançosu"
+"head": "2026 iklim bilançosu",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565": {
 "title_tr": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
@@ -8066,7 +8022,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor"
+"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
 "title_tr": "Quo Vadis S-400?",
@@ -8079,7 +8037,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Quo Vadis S-400?"
+"head": "Quo Vadis S-400?",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -8096,7 +8056,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?"
+"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
@@ -8109,7 +8071,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor"
+"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -8124,7 +8088,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!"
+"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -8139,7 +8105,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türk lirası 2027’de nasıl bir yol izlemeli?"
+"head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -8152,7 +8120,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027’de Türkiye ekonomisi (2)"
+"head": "2027’de Türkiye ekonomisi (2)",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.bloomberght.com/ispanya-futbol-federasyonu-na-siber-saldiri-3799286": {
 "title_tr": "İspanya Futbol Federasyonu'na siber saldırı",
@@ -8186,7 +8156,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Asgari ücret ve dezenflasyon programı"
+"head": "Asgari ücret ve dezenflasyon programı",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -8199,7 +8171,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri"
+"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -8212,7 +8186,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması"
+"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -8246,7 +8222,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor"
+"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -8259,7 +8237,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 yılı vergi ajandası ve 2027 yansımaları"
+"head": "2026 yılı vergi ajandası ve 2027 yansımaları",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": {
 "title_tr": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
@@ -8285,7 +8265,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…"
+"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main": {
 "title_tr": "ABD Borsaları Year-End Rally Beklentilerinin Zayıflamasıyla Kayıplarını Uzattı",
@@ -8316,7 +8298,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu"
+"head": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.dunya.com/sirketler/2027-kuresel-olcekte-derinlesme-yili-olacak-haberi-852698": {
 "title_tr": "2027 küresel ölçekte derinleşme yılı olacak",
@@ -8332,7 +8316,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027 küresel ölçekte derinleşme yılı olacak"
+"head": "2027 küresel ölçekte derinleşme yılı olacak",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.ekonomim.com/ekonomi/issizlik-cift-haneye-goz-kirpti-yuzde-93-haberi-940780": {
 "title_tr": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
@@ -8348,29 +8334,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İşsizlik çift haneye göz kırptı: Yüzde 9.3"
-},
-"https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
-"title_tr": "ABD Doları Hisseler Yerine Santa Rally Alıyor",
-"text": "Interactive Brokers'a göre ABD doları, Federal Reserve'ün aşırı sıkılaşma risklerinin etkisiyle dördüncü ardışık ayda da değer kazanma yolunda ilerliyor. Bu süreçte hisse senetleri yerine ABD doları rally yapıyor.",
-"facts": [
-"Doların değer kazanma serisi: 4. ardışık ay",
-"Sürücü faktör: Federal Reserve overtightening tehlikeleri",
-"Kaynak: Interactive Brokers"
-],
-"impact": "ABD doları, Fed'in aşırı sıkılaşma riskleriyle dördüncü ay üst üste değer kazanma trendinde.",
-"importance": 7,
-"area": "piyasa",
-"companies": [
-[
-"Interactive Brokers",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Dollar Getting Santa Rally Instead of Stocks"
+"head": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
 "title_tr": "Gümrük Birliği var, “Made in EU” hakkı yok!",
@@ -8385,7 +8351,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Gümrük Birliği var, “Made in EU” hakkı yok!"
+"head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -8398,7 +8366,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok"
+"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
+"tries": 1,
+"tried": 1798671245
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": {
 "title_tr": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu",
@@ -8415,5 +8385,99 @@
 "scale": 2,
 "from": "AA",
 "head": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu"
+},
+"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/yipranmadan-dolayi-erken-emekli-olunamayacak-mi-43432571": {
+"title_tr": "Yıpranmadan dolayı erken emekli olunamayacak mı?",
+"text": "Yazara göre, yıpranma hakkı olarak bilinen fiili hizmet süresi zammı riskli mesleklerde çalışanlar için kalkmamıştır ve bu çalışanlar erken emekli olmaya devam edebilecektir. SGK’nın yayımladığı listede yer alan genel müdür, rektör, finans müdürü gibi 4 binden fazla meslek ise bu haktan yararlanamayacaktır. Ayrıca okurun sorusuna istinaden, emeklilik dilekçesinin 2026 sonunda verilmesi halinde 2026 zamlarından yararlanılacağı, emekliliğin 2027'ye ertelenmesi durumunda ise bu zamlardan yararlanılmayacağı, ancak her iki durumda da sene başındaki seyyanen zam ve refah payı iyileştirmelerinin maaşa yansıyacağı belirtilmektedir.",
+"facts": [
+"Fiili hizmet süresi zammı ilave hizmet süresi: en fazla 5 yıl",
+"Emeklilik yaşından indirilen süre: en fazla 3 yıl",
+"SGK listesinde yer alan ve yıpranma hakkı olmayan meslek sayısı: 4 binden fazla",
+"Okurun prim gün sayısı: 9861",
+"Okurun e-devlette görünen maaşı: 100 bin 680 TL",
+"2026 yılı toplam zam oranı: yüzde 29.95"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Yıpranmadan dolayı erken emekli olunamayacak mı?"
+},
+"https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333": {
+"title_tr": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+"text": "ABD Başkanı Donald Trump, Mar-a-Lago'da ulusal güvenlik ekibi ve kabine üyeleriyle basına kapalı bir toplantı gerçekleştirerek İran konusunu değerlendirdi. Toplantıya ABD Savunma Bakanı Pete Hegseth ile Genelkurmay Başkanı Dan Caine de katıldı. Beyaz Saray'dan toplantıya ilişkin resmi bir açıklama yapılmadı.",
+"facts": [
+"Toplantının yapıldığı yer: Mar-a-Lago",
+"Katılan yetkililer: ABD Savunma Bakanı Pete Hegseth, Genelkurmay Başkanı Dan Caine"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor"
+},
+"https://www.ekonomim.com/sirketler/dogan-holdingden-3-milyar-660-milyon-tllik-karel-hamlesi-haberi-940805": {
+"title_tr": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
+"text": "Doğan Holding'in bağlı ortaklığı Öncü GSYO, Karel Elektronik'in tahsisli sermaye artırımına büyük bir fonla katılma kararı aldı. Bu hamleyle şirket, Karel Elektronik'in finansmanına 3 milyar 660 milyon TL katkı sağlayacak.",
+"facts": [
+"Karel Elektronik tahsisli sermaye artırımı tutarı: 4 milyar 200 milyon TL",
+"Öncü GSYO'nun katılım tutarı: 3 milyar 660 milyon TL",
+"İşlemi gerçekleştiren ortaklık: Öncü GSYO"
+],
+"impact": "Doğan Holding ve Karel Elektronik hisseleri üzerinde doğrudan sermaye ve ortaklık yapısı kaynaklı hareketlilik yaratması beklenmektedir.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Doğan Holding",
+"DOHOL"
+],
+[
+"Karel Elektronik",
+"KAREL"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi"
+},
+"https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
+"title_tr": "WSJ Dollar Index Rises 0.08% to 100.87",
+"text": "WSJ Dollar Index yüzde 0.08 oranında artış kaydederek 100.87 seviyesine yükseldi. Endeks böylece art arda üç işlem gününde de yükseliş kaydetmiş oldu.",
+"facts": [
+"WSJ Dollar Index değişim: yüzde 0.08 artış",
+"WSJ Dollar Index seviye: 100.87",
+"Seri: Art arda üç işlem günü yükseliş"
+],
+"impact": "Dolar endeksindeki artış küresel döviz piyasalarında doların güçlendiğini göstermektedir.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "WSJ Dollar Index Rises 0.08% to 100.87"
+},
+"https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852704": {
+"title_tr": "New York borsası düşüşle kapandı",
+"text": "New York borsası, yapay zeka sektörüne yönelik endişeler ve Fed tutanaklarının ilave faiz artışlarına işaret etmesiyle günü düşüşle tamamladı. Bu gelişme piyasalarda risk iştahını baskıladı.",
+"facts": [
+"Fed tutanakları: Yetkililerin çoğunun ilave faiz artışları öngördüğü belirtildi"
+],
+"impact": "Piyasalarda yapay zeka endişeleri ve şahin Fed beklentileriyle düşüş görüldü.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "New York borsası düşüşle kapandı"
 }
 }
