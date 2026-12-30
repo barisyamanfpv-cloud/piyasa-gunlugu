@@ -1,4 +1,8 @@
 {
+"www.bloomberght.com": {
+"hata": null,
+"ok": 1
+},
 "www.cnbc.com": {
 "hata": "metin bulunamadı",
 "ok": 0
@@ -10,9 +14,5 @@
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
-},
-"www.federalreserve.gov": {
-"hata": null,
-"ok": 1
 }
 }

@@ -1,20 +1,4 @@
 {
-"https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-dunyadan-tepkiler-yukseldi-mamdani-den-sert-cikis-kongre-de-itiraz-sokaklarda-protesto-2568793": {
-"title_tr": "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada ve ABD'de Büyük Tepki Çekti",
-"text": "ABD'nin Havana'ya düzenlediği askeri saldırı uluslararası alanda ve iç siyasette geniş çaplı protestolara ve eleştirilere yol açtı. Kongre üyeleri ve çeşitli sivil toplum kuruluşları operasyonun yasal olmadığını belirterek finansal kaynak sağlanmasına karşı çıktı.",
-"facts": [],
-"impact": "",
-"from": "Cumhuriyet",
-"head": "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada ve ABD'de Büyük Tepki Çekti"
-},
-"https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html": {
-"title_tr": "Hisseler Çifte Darbe Aldı ve Anthropic Yatırım Tezi",
-"text": "Hisse senetleri piyasada çift yönlü bir baskıyla karşı karşıya kalırken, Investing Club her hafta içi seansın son saatinde güncel analizler yayınlıyor. Yazıda ayrıca Anthropic yatırım tezine yer veriliyor.",
-"facts": [],
-"impact": "Stocks are hit with a double-whammy",
-"from": null,
-"tries": 3
-},
 "https://www.ntv.com.tr/turkiye/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-1757682": {
 "title_tr": "Bakan Ersoy ve Bakan Çiftçi'den Vize Zirvesi",
 "text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy ile İçişleri Bakanı Mustafa Çiftçi, turizm hedefleri ve güvenlik hassasiyetleri doğrultusunda Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi. Toplantıda kurumlar arası koordinasyonun güçlendirilmesi ve seyahat hareketliliğinin artırılması ele alındı.",
@@ -4225,15 +4209,6 @@
 "scale": 2,
 "from": null
 },
-"https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main": {
-"title_tr": "Asya Borsaları Fed Tutanakları Beklenirken Düşük İşlem Hacmiyle Karışık Seyretti",
-"text": "Asya hisse senetleri, tatil nedeniyle düşük hacimli geçen çarşamba seansında karışık bir seyir izledi. Yatırımcılar, Federal Reserve'ün bir sonraki adımlarına dair ipuçları bulmak için en son toplantı tutanaklarını bekledi.",
-"facts": [],
-"impact": "Fed toplantı tutanakları öncesi Asya hisselerinde karışık seyir görüldü.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
 "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": {
 "title_tr": "Asya Bankalarındaki Siber Saldırılar 20 Milyon Dolar Yetkisiz Transfere Yol Açtı. 2027'de Ne Değişebilir",
 "text": "Singapur, Hindistan, Tayvan ve Endonezya'daki bankalarda gerçekleşen dört siber olayda müşteri hesaplarından yaklaşık 20 milyon dolar yetkisiz transfer yapıldı. Uzmanlar 2027 yılında bankacılık işlemlerinde daha sıkı transfer limitleri ve ani hizmet askıya alma işlemlerinin görülebileceğini belirtiyor. Sektördeki yapay zeka destekli saldırı artışları bankaları güvenlik önlemlerini artırmaya zorluyor.",
@@ -7263,23 +7238,6 @@
 "from": "AA",
 "head": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor"
 },
-"https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories": {
-"title_tr": "Fed yetkilileri aralık ayındaki faiz artışını destekledi ve enflasyon mücadelesindeki duraksama sonrası gelecekteki artışlar için sinyal verdi, tutanaklar gösteriyor",
-"text": "Fed yetkilileri, erken aralık ayında inatçı ABD enflasyonu konusunda endişe duyarak daha agresif faiz artışlarına istekli olduklarını belirtti. Bu adım, fiyat artışlarını yavaşlatma kararlılığını kamuoyuna net bir şekilde iletmek amacıyla atıldı.",
-"facts": [
-"Fed yetkilileri aralık ayında faiz artışını destekledi",
-"Gelecekteki artışlar için sinyal verildi",
-"Enflasyon mücadelesi duraksadı"
-],
-"impact": "Piyasalarda hawkish duruşun süreceğine dair endişeleri artırdı.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show"
-},
 "https://www.sozcu.com.tr/bakan-fidan-arap-birligi-genel-sekreteri-ile-gorustu-p394997": {
 "title_tr": "Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü",
 "text": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile telefon görüşmesi gerçekleştirdi. Görüşmede bölgesel gelişmeler ve Türkiye ile Arap Ligi arasındaki ilişkiler ele alındı.",
@@ -7404,7 +7362,8 @@
 "scale": 2,
 "from": null,
 "head": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-"tries": 2
+"tries": 3,
+"tried": 1798661089
 },
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html": {
 "title_tr": "Bakan Gürlek: İmamoğlu'nun Belçika'da eğitim almak için cezaevi idaresine başvurusu yok",
@@ -7972,7 +7931,8 @@
 "scale": 2,
 "from": null,
 "head": "New York borsası günü düşüşle kapattı",
-"tries": 2
+"tries": 3,
+"tried": 1798661089
 },
 "https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
 "title_tr": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon TL ceza kesildi",
@@ -8096,7 +8056,8 @@
 "scale": 2,
 "from": null,
 "head": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
-"tries": 2
+"tries": 3,
+"tried": 1798661089
 },
 "https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
 "title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
@@ -8113,7 +8074,8 @@
 "scale": 2,
 "from": null,
 "head": "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
-"tries": 2
+"tries": 3,
+"tried": 1798661089
 },
 "https://www.borsagundem.com.tr/avrupa-borsalari-yukselisle-kapandi-37": {
 "title_tr": "Avrupa borsaları yükselişle kapandı",
@@ -8227,7 +8189,8 @@
 "scale": 2,
 "from": null,
 "head": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
-"tries": 1
+"tries": 2,
+"tried": 1798661089
 },
 "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
 "title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü: 2026 grafiklerle",
@@ -8254,5 +8217,70 @@
 "scale": 2,
 "from": "Fed",
 "head": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+},
+"https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories": {
+"title_tr": "Fed yetkilileri, enflasyon mücadelesinin duraksamasının ardından 2027'de daha agresif rate hikes desteği verdi",
+"text": "Fed yetkilileri, ABD'de enflasyon mücadelesinin duraksaması nedeniyle aralık başında endişe duyduklarını belirtti. Fiyat artışlarını yavaşlatma kararlılıklarını göstermek için 2027'de daha agresif rate hikes yapmaya istekli olduklarını sinyalini verdiler.",
+"facts": [
+"Dönem: Aralık başı",
+"Hedef dönem: 2027",
+"Politika: Daha agresif rate hikes"
+],
+"impact": "Piyasalarda sıkı para politikası beklentilerini güçlendirdi.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’"
+},
+"https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories": {
+"title_tr": "69 yaşında 4.000 dolar aylık gelir ve 146.000 dolar borç durumu",
+"text": "69 yaşında tam zamanlı çalışan bir birey, aylık 4.000 dolar geliri ve 146.000 dolar borcu olduğunu belirtti. Evinde 164.000 dolar özkaynağı ve 60.000 dolar değerinde arazisi bulunduğunu ifade etti.",
+"facts": [
+"Yaş: 69",
+"Aylık gelir: 4.000 dolar",
+"Borç: 146.000 dolar",
+"Ev özkaynağı: 164.000 dolar",
+"Arazi değeri: 60.000 dolar"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+},
+"https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main": {
+"title_tr": "Asya Borsaları Fed Tutanakları Öncesinde Karışık Seyretti",
+"text": "Asya hisse senetleri, tatil nedeniyle düşük hacimli işlemlerde karışık bir seyir izledi. Yatırımcılar, Federal Reserve'ün bir sonraki adımlarına dair ipuçları bulmak için en son toplantı tutanaklarını bekliyor.",
+"facts": [],
+"impact": "Yatırımcılar Fed tutanakları öncesinde temkinli ve karışık bir seyir izledi.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes"
+},
+"https://www.bloomberght.com/istatistik-pozisyonlarina-bolunmus-turk-gumruk-tarife-cetveli-yayimlandi-3799282": {
+"title_tr": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli yayımlandı",
+"text": "Yeni yıla ilişkin İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli'ndeki ürünlerin ithalatında uygulanacak vergi hadleri belirlendi. Resmi Gazete'nin mükerrer sayısında yayımlanan Cumhurbaşkanlığı Kararı kapsamındaki tarife cetveli 1 Ocak 2027'de yürürlüğe girecek.",
+"facts": [
+"Karar Sayısı: 12174",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "İthalatta uygulanacak vergi hadleri belirlenmiş oldu.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli yayımlandı"
 }
 }
