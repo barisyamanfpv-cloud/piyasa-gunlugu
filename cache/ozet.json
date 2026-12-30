@@ -3372,9 +3372,11 @@
 },
 "https://www.sozcu.com.tr/antalya-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-p394712": {
 "title_tr": "NATO boru hattı delindi, jet yakıtı mahalleye yayıldı! 3 kişi hastanelik oldu",
-"text": "Antalya'nın Kepez ilçesinde Orman Bölge Müdürlüğü ekiplerinin çalışması sırasında yanlışlıkla NATO'ya ait boru hattı delindi. Sızan jet yakıtı mahalle aralarına yayılırken, yoğun kokudan etkilenen 3 kişi hastaneye kaldırıldı.",
+"text": "Antalya'nın Kepez ilçesinde ormanlık alanda çalışan ekipler yanlışlıkla NATO boru hattını deldi. Sızan jet yakıtı mahalle aralarına yayıldı ve bölge trafiğe kapatıldı. Yoğun kokudan etkilenen 3 kişi hastaneye kaldırıldı.",
 "facts": [],
 "impact": "",
+"importance": 0,
+"scale": 2,
 "from": "Sözcü"
 },
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-mustafa-ciftci-katarli-mevkidasi-ile-gorustu-43430996": {
@@ -5489,7 +5491,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601": {
 "title_tr": "Altın Yatırımcısına Tarih Verildi: Fiyatlarda Yükseliş Ne Zaman Başlayacak?",
@@ -5659,7 +5661,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/borsada-kayip-donemi-bitiyor-mu-mehmet-ascioglu-2027-beklentilerini-paylasti-haberi-940619": {
 "title_tr": "Borsada kayip donemi bitiyor mu? Mehmet Ascioglu 2027 beklentilerini paylasti",
@@ -5728,5 +5731,265 @@
 "importance": 7,
 "scale": 2,
 "from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/issizlik-orani-kasim-ayinda-35-yilin-zirvesine-cikti-haberi-940648": {
+"title_tr": "İşsizlik Oranı Kasım Ayında 3,5 Yılın Zirvesine Çıktı",
+"text": "TÜİK verilerine göre kasım ayında mevsim etkisinden arındırılmış işsizlik oranı yüzde 9,3 seviyesine yükseldi. Artışta kadın işsizliğindeki yükseliş etkili olurken, geniş tanımlı atıl işgücü oranı ise yüzde 31,4 olarak gerçekleşti.",
+"facts": [
+"İşsizlik oranı: %9,3",
+"Önceki ay işsizlik oranı: %8,4",
+"İşsiz sayısı: 3 milyon 352 bin kişi",
+"İstihdam edilenlerin sayısı: 32 milyon 689 bin kişi",
+"İstihdam oranı: %48,6",
+"İşgücüne katılma oranı: %53,6",
+"Genç kadınlarda işsizlik oranı: %26,4",
+"Atıl işgücü oranı: %31,4"
+],
+"impact": "İstihdam piyasasındaki zayıflama makroekonomik görünüm açısından takip ediliyor.",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/ithal-elektronik-esyalar-icin-euro-cinsinden-bandrol-bedeli-degismedi-3799220": {
+"title_tr": "İthal Elektronik Eşyalar İçin Euro Cinsinden Bandrol Bedeli Değişmedi",
+"text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile ithal elektronik cihazlar için uygulanan euro cinsinden bandrol bedellerinin 2027 yılında da aynı şekilde geçerli olacağı duyuruldu. Bu kapsamda televizyon, cep telefonu ve bilgisayar gibi birçok ürün grubu için belirlenen euro tutarları korunuyor.",
+"facts": [
+"Cep telefonları bandrol bedeli: 20 euro",
+"Bilgisayarlar bandrol bedeli: 10 euro",
+"Televizyon bandrol bedeli: 8-80 euro",
+"Set üstü medya kutuları ve uydu alıcı bandrol bedeli: 7 euro"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321": {
+"title_tr": "Borsa Güne Yükselişle Başladı",
+"text": "BIST 100 endeksi önceki günü artışla tamamlarken, yeni güne de sınırlı bir yükselişle başladı. Piyasalar içeride işsizlik verisi ile dışarıda Fed tutanaklarını takip ederken, SPK bazı fonların tasfiye sürecine ilişkin bilgilendirme yaptı.",
+"facts": [
+"BIST 100 endeksi: 11.503,99 puan",
+"Günlük değişim: %0,24 artış",
+"BIST 100 direnç seviyeleri: 11.600 ve 11.700",
+"BIST 100 destek seviyeleri: 11.400 ve 11.300",
+"Tasfiye kararı alınan fon sayısı: 131",
+"Tasfiyesi tamamlanan fon sayısı: 97"
+],
+"impact": "Borsa İstanbul güne alıcılı bir seyirle başladı.",
+"importance": 6,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Artemis III Uzay Görevi İçin Hazırlıklar Sürüyor",
+"text": "Astronot Luca Parmitano, NASA'nın gelecek yıl gerçekleştirmeyi planladığı Artemis III görevi için yeni sistemlere uyum sağlamaya çalıştıklarını belirtti. Görev kapsamında Blue Origin ve SpaceX'e ait prototip lander araçları ile testler ve kenetlenmeler gerçekleştirilmesi hedefleniyor.",
+"facts": [
+"Artemis III misyon süresi: 14-17 gün",
+"Artemis III planlanan fırlatma tarihi: 2027 ortası sonu arası",
+"Artemis IV planlanan tarih: 2028"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340": {
+"title_tr": "Hizmet Üretici Fiyat Endeksi kasımda aylık yüzde 0,18 azaldı, yıllık yüzde 35,11 arttı",
+"text": "TÜİK verilerine göre kasım ayında Hizmet Üretici Fiyat Endeksi aylık bazda yüzde 0,18 gerilerken yıllık bazda yüzde 35,11 artış kaydetti. Veri, hizmet sektöründeki maliyet ve fiyat değişimlerinin seyrini göstermesi açısından takip ediliyor.",
+"facts": [
+"H-ÜFE aylık değişim: %-0,18",
+"H-ÜFE yıllık değişim: %35,11",
+"H-ÜFE aralık ayına göre değişim: %34,07",
+"H-ÜFE 12 aylık ortalamalara göre değişim: %34,32",
+"Ulaştırma ve depolama yıllık artış: %43,95",
+"Konaklama ve yiyecek yıllık artış: %29,5",
+"Bilgi ve iletişim yıllık artış: %28,08",
+"Gayrimenkul hizmetleri yıllık artış: %22,79"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html": {
+"title_tr": "Ticaret Bakanlığı'na 245 personel alınacak",
+"text": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere toplam 245 sözleşmeli ve kadrolu personel alacağını duyurdu. Başvurular 11 Ocak 2027 ile 22 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden alınacak.",
+"facts": [
+"Toplam personel alımı: 245 kişi",
+"Sözleşmeli personel sayısı: 225",
+"Kadrolu personel sayısı: 20",
+"Başvuru başlangıç tarihi: 11 Ocak 2027 saat 10.00",
+"Başvuru bitiş tarihi: 22 Ocak 2027 saat 17.00"
+],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281": {
+"title_tr": "Akredite olmadan helal uygunluk hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
+"text": "Resmi Gazete'de yayımlanan tebliğe göre, akredite olmadan helal uygunluk değerlendirme hizmeti veren kuruluşlara kesilecek idari para cezaları yeniden değerleme oranına göre artırıldı. Bu kapsamda cezaların alt ve üst limitleri güncellendi.",
+"facts": [
+"Yeniden değerleme oranı artışı: %27,83"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bloomberght.com/yendeki-ani-yukselis-mudahale-beklentisini-artirdi-3799209": {
+"title_tr": "Yendeki ani yükseliş müdahale beklentisini artırdı",
+"text": "Japon yeni dolar karşısında 162,79 seviyesinden 162,05 seviyesine yükselerek olası bir döviz müdahalesi ve kâr satışları piyasa gündemine geldi. Uzmanlar yükselişin doğrudan müdahaleden kaynaklanma ihtimalinin düşük olduğunu belirtirken tatil dönemi öncesi endişelerin sürdüğünü ifade ediyor.",
+"facts": [
+"Dolar/yen başlangıç seviyesi: 162,79",
+"Dolar/yen gün içi en yüksek yen seviyesi: 162,05",
+"Yeniden değerleme veya artış oranı: Temmuz ayından bu yana en düşük seviyeler"
+],
+"impact": "Yendeki hareketlilik ve artan müdahale endişeleri döviz piyasalarında volatiliteyi artırıyor.",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.dunya.com/kose-yazisi/kuresel-ticarette-kalici-olmanin-yolu-limanlardan-geciyor/852579": {
+"title_tr": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
+"text": "Yazara göre Türkiye ekonomisi ve iş dünyası açısından zorlu bir döneme girilmektedir. 2026 yılına doğru ilerlerken ekonomik göstergeler ve jeopolitik gelişmeler yakından takip edilmektedir. Yazar, küresel ticarette kalıcı olmanın limanlardan geçtiğini vurgulamaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
+"title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
+"text": "Ticaret Bakanlığı tarafından hazırlanan yönetmelik değişikliği Resmi Gazete’de yayımlanarak yürürlüğe girdi. Yapılan düzenleme ile TOBB Yüksek Disiplin Kurulu üyelerinin dört yıllığına seçilmesine ilişkin hüküm yönetmelikten çıkarıldı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
+"title_tr": "TÜRKPATENT uzman yardımcısı alacak",
+"text": "Türk Patent ve Marka Kurumu, sözlü giriş sınavı ile 18 sınai mülkiyet uzman yardımcısı alacağını açıkladı. Adaylar başvurularını e-Devlet Kapısı ve Kariyer Kapısı üzerinden gerçekleştirebilecek.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html": {
+"title_tr": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi",
+"text": "Cumhurbaşkanı Kararı ile yurt dışından getirilecek cihazlar için avro cinsinden bandrol bedelleri 2027 yılında da aynen geçerli olacak şekilde belirlendi. Televizyon, cep telefonu, bilgisayar ve radyo gibi çeşitli cihazlar için belirlenen avro karşılığı Türk lirası bandrol ücretleri korundu.",
+"facts": [
+"Televizyon bandrol bedeli: 8-80 avro",
+"Radyo bandrol bedeli: 1-2 avro",
+"Video bandrol bedeli: 18 avro",
+"Televizyon ağırlıklı birleşik cihazlar: 9-21 avro",
+"Set üstü medya kutuları ve uydu alıcılar: 7 avro",
+"Radyo ağırlıklı birleşik cihazlar: 1-18 avro",
+"Görsel ve işitsel yayınları alabilen diğer cihazlar: 2-18 avro",
+"Cep telefonları bandrol bedeli: 20 avro"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216": {
+"title_tr": "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
+"text": "Sivil Havacılık Genel Müdürlüğü, 2027 yılı için idari para cezalarının yeniden değerleme oranında yüzde 27,83 artırıldığını açıkladı. Yeni düzenlemeyle birlikte ihlallere yönelik uygulanacak ceza tutarları ve kapsamı Resmi Gazete'de yayımlandı.",
+"facts": [
+"Yeniden değerleme oranı: yüzde 27,83",
+"Uygulama tarihi: 1 Ocak 2027",
+"İdari para cezası aralığı: 23 bin 87 lira ile 1 milyon 154 bin 417 lira",
+"İzinsiz uçuş ve açık arızayla sefere verme cezası: 210 bin 424 lira",
+"Uçuş emniyetini riske eden pilotlara ceza: 210 bin 424 lira",
+"İzinsiz lazer/havai fişek gösterisi ve uçakta duman çıkaran cihaz kullanımı cezası: 31 bin 549 lira"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.ekonomim.com/ekonomi/2027de-asgari-ucrete-ara-zam-gelecek-mi-isverenin-1000-dolar-hesabi-haberi-940633": {
+"title_tr": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı",
+"text": "2027 yılı için net 36 bin 521 TL olarak belirlenen asgari ücretin ardından, çalışanların alım gücü kaybı nedeniyle ara zam beklentisi gündeme geldi. Ekonomi Gazetesi Genel Koordinatörü Vahap Munyar, işverenlerin artan personel giderlerine ve yan haklar dahil maliyetin 1.000 doları aşmasına dikkat çektiğini belirtti.",
+"facts": [
+"2027 net asgari ücret: 36 bin 521 TL",
+"İşverene maliyet (yan haklar dahil): 1.000 doların üzerinde"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
+"title_tr": "Türkiye-AB ticaretinde yeni dönem",
+"text": "Ticaret Bakanlığı, Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de yürürlüğe gireceğini duyurdu. Bu karar ile Türk firmalarının AB ülkelerindeki gümrük işlemlerinde güvenilir ticaret ortağı olarak tanınması ve rekabet güçlerinin artırılması hedefleniyor.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak 2027",
+"AB Konseyi Karar tarihi: 4 Aralık 2025",
+"AB Resmi Gazete yayım tarihi: 11 Aralık 2025 ve 13 Ekim",
+"Gümrük İşbirliği Komitesi Karar tarihi: 16 Temmuz 2026",
+"Türkiye onay tarihi (Cumhurbaşkanı Kararı): 26 Kasım"
+],
+"impact": "Firmaların uluslararası ticaretteki rekabet gücünün artması, ihracat süreçlerinin öngörülebilir hale gelmesi ve gümrük işlemlerinde zaman ve maliyet avantajı elde edilmesi bekleniyor.",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631": {
+"title_tr": "Brent petrolün varili 88,50 dolardan işlem görüyor",
+"text": "Brent petrolün uluslararası piyasalardaki şubat vadeli varil fiyatı 88,50 dolar seviyesinde bulunuyor. Bu gelişme, küresel enerji piyasalarındaki mevcut fiyatlama seviyelerini yansıtıyor.",
+"facts": [
+"Brent petrol şubat vadeli varil fiyatı: 88,50 dolar"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/dunya/petrol-ablukasi-askeri-saldiri-ekonomik-cokus-kubayi-simdi-ne-bekliyor-haberi-940637": {
+"title_tr": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?",
+"text": "ABD'nin askeri saldırısı ve petrol ablukası, ekonomik kriz yaşayan Küba'da hayatı olumsuz etkiliyor. Ülke ekonomisinin bu yıl yüzde 12 küçülmesi beklenirken elektrik, gıda ve ilaç sıkıntısı derinleşiyor. Turizm sektöründe otellerin yaklaşık dörtte üçü kapandı ve halk temel ihtiyaçlara erişmekte zorlanıyor.",
+"facts": [
+"Ekonomi büyüme: yüzde 12 küçülme bekleniyor"
+],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/ekonomi/serbest-muhasebecilikte-2027-tarifesi-belli-oldu-968402.html": {
+"title_tr": "Serbest muhasebecilikte 2027 tarifesi belli oldu",
+"text": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı tarafından hazırlanan 2027 yılı asgari ücret tarifesi Resmi Gazete'de yayımlandı. 1 Ocak 2027'den itibaren geçerli olacak tarifeye göre defter tutma bedelleri ile kuruluş ve değişiklik işlemlerine yönelik ücretler belirlendi.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak 2027",
+"Defter tutma bedeli: 659 lira ile 15 bin lira arasında",
+"Kuruluş işlemleri ücreti: 18 bin 659 liraya kadar",
+"Değişiklik işlemleri ücreti: 20 bin 49 liraya kadar"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-30-aralik-2026-doviz-fiyatlari-pkh2-3799213": {
+"title_tr": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları",
+"text": "Serbest piyasada döviz kurları 30 Aralık 2026 sabahı itibarıyla işlem görmeye başladı. Dolar güne yüzde 0.05 yükselişle başlarken, euro ve sterlinin dönemsel değişim oranları da açıklandı.",
+"facts": [
+"Dolar alış: 51.7000 TL",
+"Dolar satış: 51.7046 TL",
+"Dolar günlük değişim: yüzde 0.05 yükseliş",
+"Euro alış: 55.0343 TL",
+"Euro satış: 55.0918 TL",
+"Euro günlük değişim: yüzde 0.26",
+"Sterlin işlem fiyatı: 65.9907 TL",
+"Dolar yıllık değişim: yüzde 20,40 değer kazancı"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
 }
 }

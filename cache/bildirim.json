@@ -1,8 +1,15 @@
 {
 "day": "2026-12-30",
 "morning": true,
-"count": 0,
+"count": 1,
 "list": [
+{
+"id": "2026-12-30T07:29:15+00:00",
+"time": "2026-12-30T07:29:15+00:00",
+"title": "Önemli gelişme · 4 kaynakta",
+"body": "Enerji verimliliğine ilişkin idari para cezaları artırıldı\nEnerji Verimliliği Kanunu kapsamında uygulanan idari para cezaları 2026 yılı için belirlenen yeniden değerleme oranına göre güncellendi. Yeni düzenleme 1 Ocak…",
+"link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html"
+},
 {
 "id": "2026-12-30T05:12:51+00:00",
 "time": "2026-12-30T05:12:51+00:00",
@@ -149,6 +156,20 @@
 "ran",
 "saldı",
 "tepki"
+]
+},
+{
+"time": "2026-12-30T07:29:15+00:00",
+"link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html",
+"topic": null,
+"words": [
+"artır",
+"cezal",
+"enerj",
+"idari",
+"ilişk",
+"para",
+"verim"
 ]
 }
 ],
