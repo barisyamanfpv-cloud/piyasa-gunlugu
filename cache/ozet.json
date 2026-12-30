@@ -3790,16 +3790,21 @@
 "tries": 3
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
-"title_tr": "Sirketlerin 2027 sinavi",
-"text": "Yazara gore dunya 2026 yilini rekor bir borcla kapatmaya hazirlaniyor. Uluslararasi Finans Enstitusu verilerine atifta bulunan yazar, kuresel borcun ucuncu ceyrekte yuksek seviyelere ulastigini ve bu artisin baslica kaynaklarinin ABD ve Cin oldugunu belirtiyor. Yazara gore bu yuksek borclanma egrisi sirketler icin 2027 yilinda onemli bir sinav olusturacak.",
+"title_tr": "Şirketlerin 2027 Sınavı",
+"text": "Yazara göre dünya, 2026 yılını rekor düzeyde borçla kapatmaya hazırlanıyor. Uluslararası Finans Enstitüsü verilerine atıfta bulunarak, küresel borcun üçüncü çeyrekte devasa boyutlara ulaştığını ve bu durumun şirketler için 2027 yılında büyük bir sınav olacağını öngörüyor.",
 "facts": [
-"Kuresel borc: 372 trilyon dolar"
+"Küresel borç: 372 trilyon dolar",
+"Dönem: Üçüncü çeyrek",
+"Kaynak: Uluslararası Finans Enstitüsü (IIF)",
+"Hedef yıl: 2027"
 ],
-"impact": "Kuresel borc artisinin devam etmesi piyasalarda risk istahini baskilayabilir.",
+"impact": "",
 "importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
 "scale": 2,
-"from": null,
-"tries": 3
+"from": null
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -6820,7 +6825,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.borsagundem.com.tr/karel-elektronikten-42-milyar-tllik-tahsisli-sermaye-artirimi": {
 "title_tr": "Karel Elektronik'ten 4,2 Milyar TL'lik Tahsisli Sermaye Artırımı",
@@ -6935,7 +6940,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.foreks.com/haber/detay/6b354bba40c5af52fdc49418/PICNEWS/tr/snapchat-abd-de-34-eyalet-ile-uzlasti-350-milyon-dolar-ceza-odeyecek-30-12-26/": {
 "title_tr": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek",
@@ -6979,7 +6984,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
 "title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasına karşı dava açtı",
@@ -7118,7 +7124,7 @@
 ],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.foreks.com/haber/detay/6b348b8f8e9c854476982f41/PICNEWS/tr/turk-enerji-sirketi-karpowership-in-ilk-enerji-gemisi-venezuela-ya-ulasti-200-mw-lik-anlasma-30-12-26/": {
 "title_tr": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı",
@@ -7242,7 +7248,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
 "title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
@@ -7255,7 +7261,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
 "title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
@@ -7352,7 +7358,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
 "title_tr": "Borsa güne 11.503,99 puandan başladı",
@@ -7499,7 +7505,8 @@
 ],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": {
 "title_tr": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor",
