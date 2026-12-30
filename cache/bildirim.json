@@ -1,7 +1,7 @@
 {
-"day": "2026-12-30",
-"morning": true,
-"count": 3,
+"day": "2026-12-31",
+"morning": false,
+"count": 0,
 "list": [
 {
 "id": "2026-12-30T10:00:31+00:00",
@@ -9,13 +9,6 @@
 "title": "Önemli gelişme · 3 kaynakta",
 "body": "DEİK Başkanı Olpak'tan \"Made in EU\" mesajı: Türkiye kapsam dışında kalırsa farklı adımlar gündeme gelebilir\nDEİK Başkanı Nail Olpak, Avrupa Birliğinin Made in EU politikası ve Sanayi Hızlandırma Yasası sürecinde Türkiye'nin Gümrük Birliği haklarının korunması…",
 "link": "https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671"
-},
-{
-"id": "2026-12-30T09:04:41+00:00",
-"time": "2026-12-30T09:04:41+00:00",
-"title": "Önemli gelişme · 3 kaynakta",
-"body": "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi\nTürk-İş'in 2026 Aralık ayı araştırmasına göre Ankara'daki dört kişilik bir ailenin açlık sınırı 39 bin 801 TL'ye, yoksulluk sınırı ise 129 bin 646 TL'ye çıktı.…",
-"link": "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235"
 }
 ],
 "sent": [
