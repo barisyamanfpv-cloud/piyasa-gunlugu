@@ -109,7 +109,8 @@ button.item.active { background: var(--tint); }
 .tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: solid var(--line); border-width: 1px 0 0 1px; }
 .tile:last-child:nth-child(odd) { grid-column: span 2; } /* tek sayıda kutuda boş göz kalmasın */
 .tiles + .about { margin-top: 8px; }
-.tile { display: flex; flex-direction: column; gap: 1px; padding: 9px 12px 10px; border: solid var(--line); border-width: 0 1px 1px 0; }
+.tile { display: flex; flex-direction: column; gap: 1px; padding: 9px 12px 10px; border: solid var(--line); border-width: 0 1px 1px 0; border-radius: 0; background: none; color: var(--text); text-align: left; }
+.tile:active { background: var(--tint); } @media (hover: hover) { .tile:hover { background: var(--tint); } } .tile:focus-visible { outline-offset: -3px; }
 .tile .what { color: var(--muted); font-size: 15px; }
 .tile strong { font-size: 21px; line-height: 1.3; }
 .tile .changes { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--muted); font-size: 15px; }
@@ -139,6 +140,7 @@ tr.row.open, tr.detail { background: var(--tint); }
 tr.row.open > * { border-bottom-color: transparent !important; }
 button.name { display: block; width: 100%; min-height: 44px; padding: 8px 6px; border: 0; background: none; color: var(--text); text-align: left; font-weight: inherit; line-height: 1.3; }
 button.name:focus-visible { outline-offset: -3px; }
+button.name { scroll-margin-top: 112px; } /* sabit başlığın altında bir önceki satır ya da sütun adları da görünsün */
 button.name small, dd small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
 th.sub button.name { padding-left: 22px; }
 td.up, span.up, strong.up { color: var(--up); }

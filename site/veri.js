@@ -163,6 +163,7 @@ function table(caption, cols, rows, detail) {
   thead.append(head);
   rows.forEach(r => {
     const tr = el("tr", "row"), name = el("th", (cols[0].cls || "") + (/^ {2}/.test(r.name) ? " sub" : "")), btn = el("button", "name");
+    tr.dataset.id = r.id;
     name.scope = "row";
     btn.type = "button";
     btn.append(cols[0].cell(r));
@@ -354,8 +355,21 @@ function apartText(fx) {
   return box;
 }
 
+// Üstteki kutudan aynı verinin aşağıdaki satırına iner, fiyatını ve grafiğini açar; önceki kutunun açtığı satır kapanır.
+let revealed = "";
+function reveal(id) {
+  const row = i => $("board").querySelector(`tr[data-id="${CSS.escape(i)}"] .name`), isOpen = b => b && b.getAttribute("aria-expanded") === "true";
+  const btn = row(id), last = row(revealed);
+  if (revealed !== id && isOpen(last)) last.click();
+  if (revealed !== id) revealed = "";
+  if (!isOpen(btn)) { btn.click(); revealed = id; }
+  btn.focus({ preventScroll: true });
+  // Grafik bir sonraki karede çizilir ve satır yüksekliklerini değiştirebilir; önce onun yerleşmesi beklenir.
+  requestAnimationFrame(() => requestAnimationFrame(() => btn.scrollIntoView({ block: "start", behavior: "smooth" })));
+}
+
 function tile(name, r, dec, unit, deltaDec, moveUnit) {
-  const d = el("div", "tile"), change = el("span", "changes");
+  const d = button("", "tile", () => reveal(r.id)), change = el("span", "changes");
   d.append(el("span", "what", name), el("strong", "", valued(r.last, unit, dec)));
   for (const [key, text] of [["d", "gün"], ["w", "hafta"]]) {
     const x = delta(r[key], deltaDec, false, moveUnit), s = el("span", x.className);
@@ -396,7 +410,7 @@ function marketsBoard(m) {
       return table(g.name, cols, g.rows, r => marketDetail(r, "%", 2, g.monthly ? ["Günlük resmî ve ücretsiz veri bulunmadığından aylık ortalama gösterilir (OECD)."] : []));
     }))));
   }
-  const cds = find("TRCDS"), about = cds ? [el("p", "about", "Türkiye CDS baz puandır ve " + when(cds.date, { day: "numeric", month: "long" }) + " kapanışını gösterir (Halkbank günlük bülteni). VIX'te değişim puandır.")] : [];
+  const cds = find("TRCDS"), about = [el("p", "about", "Bir kutuya dokununca aşağıdaki satırına inilir ve son bir yılın grafiği açılır." + (cds ? " Türkiye CDS baz puandır ve " + when(cds.date, { day: "numeric", month: "long" }) + " kapanışını gösterir (Halkbank günlük bülteni). VIX'te değişim puandır." : ""))];
   return [tiles, ...about, jump(parts), ...parts.map(p => p[1])];
 }
 
