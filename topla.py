@@ -250,7 +250,11 @@ def load_feed(feed, now):
             continue
         if category == "sirket" and not company(title, link, source):
             continue
-        if filt and not KEYWORD_RE[filt].search(fold(title, category)) and not SECTION_RE.search(link) and not company(title, link, source):
+        if category == "siyaset" and "/ekonomi/" in link and company(title, link, source):
+            continue
+        # Ekonomi sayfasındaki ve şirketlerle ilgili haberler kelime geçmese de alınır; siyaset akışında bu ayrıcalık yok.
+        known = category == "ekonomi" and (SECTION_RE.search(link) or company(title, link, source))
+        if filt and not known and not KEYWORD_RE[filt].search(fold(title, category)):
             continue
         out.append({"title": title, "link": link, "source": source, "date": min(date, now),
                     "desc": short_desc(r.get("desc", ""), title), "img": r["img"]})
@@ -322,6 +326,8 @@ def separate(pools):
         out["sirket" if 2 * mine >= len(g["items"]) else "ekonomi"] += g["items"]
     for k in ("dunya", "sirket"):  # aynı haber iki akışta da olabilir
         out[k] = list({it["link"]: it for it in out[k]}.values())
+    links = {it["link"] for it in out["sirket"]}
+    out["siyaset"] = [it for it in pools["siyaset"] if it["link"] not in links]
     return out
 
 

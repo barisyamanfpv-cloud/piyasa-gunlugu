@@ -182,6 +182,17 @@ class Akis(unittest.TestCase):
             _, got, _ = topla.load_feed(("ekonomi", "Dünya", "u", "ekonomi_tr"), NOW)
         self.assertEqual([i["title"] for i in got], ["Kavcıoğlu kararı", "Faiz kararı"])
 
+    def test_sirket_haberi_siyasete_girmez(self):
+        rss = "<rss><channel>" + "".join(f"<item><title>{t}</title><link>{l}</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate></item>" for t, l in (
+            ("Kia ABD'de 93 bin aracını geri çağırıyor", "https://www.aa.com.tr/tr/ekonomi/kia/1"), ("CHP'den Meclis'te açıklama", "https://www.aa.com.tr/tr/politika/2"))) + "</channel></rss>"
+        with mock.patch.object(topla, "fetch", return_value=rss.encode()):
+            _, politics, _ = topla.load_feed(("siyaset", "AA", "u", "siyaset_tr"), NOW)
+            _, economy, _ = topla.load_feed(("ekonomi", "AA", "u", "ekonomi_tr"), NOW)
+        self.assertEqual([i["title"] for i in politics], ["CHP'den Meclis'te açıklama"])
+        self.assertIn("Kia ABD'de 93 bin aracını geri çağırıyor", [i["title"] for i in economy])
+        both = {"title": "Kia 93 bin aracını geri çağırıyor", "link": "l", "source": "AA", "date": NOW}
+        self.assertEqual(topla.separate({"dunya": [], "ekonomi": [both], "siyaset": [dict(both)], "sirket": []})["siyaset"], [])
+
 
 if __name__ == "__main__":
     unittest.main()
