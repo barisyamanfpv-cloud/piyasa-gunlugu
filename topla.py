@@ -106,8 +106,15 @@ GENERIC = set("trump marke stock share price inves rates rate year years more fi
 # Şirket haberlerinde olayı ayırt etmeyen kökler: "X'ten 5 milyon dolarlık sözleşme" ile "Y'den 9 milyon dolarlık sözleşme" ayrı olaydır.
 COMMON = set("milyo milya dolar lira euro sözle anlaş yatır hisse hisle satış satın şirke dolara dan den tan ten nin nın nun nün lik lık luk lük "
              "deki daki abd bin yıl geri yapay zeka 2026 2027 milli billi share stock deal pay agree chief ceo year".split())
-# Farklı borsaların kapanış haberleri aynı olay sayılmaz.
+# Biri Avrupa borsasını, öteki Borsa İstanbul'u ya da biri altını, öteki doları anlatan haberler aynı olay sayılmaz.
 PLACES = {"avrup", "york", "wall", "asya", "japon", "nasda"}
+ASSETS = {"altın", "gümüş", "petro", "bitco", "brent", "bakır", "alümi", "gold", "oil", "ethe"}
+# Çok başlıkta geçtiği için iki haberin aynı olduğunu göstermeyen kökler.
+WEAK_TR = COMMON | set("2025 2028 türki dönem belli gözle yılın yılda aylık yıllı yüzde bakan cumhu erdoğ yardı genel içişl dışiş başla çıktı çıkan "
+                       "fiyat karar parti büyük küres piyas ekono ticar artış arttı düşüş düştü yükse kapan kapat açıld günü güne borsa hedef etti edild "
+                       "gelir tarif ücret asgar belir perso alına ziyar mesaj payla sekre haber kritik uzman tarih verdi işte spk banka".split())
+WEAK_EN = GENERIC | set("2025 2026 2027 2028 high low recor hits climb slip fall rise yield treas dolla futur gains".split())
+NUMBER_WORDS = {"iki": "2", "üç": "3", "dört": "4", "beş": "5", "altı": "6", "yedi": "7", "sekiz": "8", "dokuz": "9"}
 KEYWORD_RE = {k: re.compile(r"(?<!\w)(?:" + v + ")", re.I) for k, v in KEYWORDS.items()}
 # Başlığında bu kelimeler geçmese de sitenin kendi ekonomi ve finans bölümündeki haber alınır.
 SECTION_RE = re.compile(r"^https://www\.(?:dunya|ekonomim)\.com/(?:ekonomi|finans|emtia|kuresel-ekonomi)/")
@@ -252,6 +259,7 @@ def load_feed(feed, now):
             continue
         if category == "siyaset" and "/ekonomi/" in link and company(title, link, source):
             continue
+        title = re.sub(r"\bTürkiye(?=[A-ZÇĞİÖŞÜ])", "Türkiye-", title)  # TRT akışı kısa çizgiyi yutuyor: "TürkiyeAB"
         # Ekonomi sayfasındaki ve şirketlerle ilgili haberler kelime geçmese de alınır; siyaset akışında bu ayrıcalık yok.
         known = category == "ekonomi" and (SECTION_RE.search(link) or company(title, link, source))
         if filt and not known and not KEYWORD_RE[filt].search(fold(title, category)):
@@ -293,18 +301,62 @@ def tokens(title, category):
     return found - COMMON if category == "sirket" else found
 
 
+def figures(title):
+    """Başlıktaki sayıların tam kısmı; yıllar ve "3. çeyrek" gibi sıra sayıları sayılmaz."""
+    found = {n for n in re.findall(r"(?<![\w.,])\d+(?!\.\s)", title) if not re.fullmatch(r"20[23]\d", n)}
+    return found | {NUMBER_WORDS[w] for w in re.findall(r"\w+", lower_tr(title)) if w in NUMBER_WORDS}
+
+
+def names(title):
+    """Türkçe başlıktaki özel adların kökleri. Her kelimesi büyük harfle başlayan başlıkta ayırt edilemez, boş döner."""
+    title = re.sub(r"['’]\w+", "", title)
+    words = re.findall(r"[^\W\d_]+", title)
+    first = set(re.findall(r"(?:^|[:.!?…\"“‘']\s*|-\s+)([^\W\d_]+)", title))  # cümle başı zaten büyük harflidir
+    big = [w for w in words if w[0].isupper() and len(w) > 1]
+    if len(big) > 0.6 * len(words):
+        return set()
+    return {lower_tr(w)[:5] for w in big if w not in first or w.isupper()} - WEAK_TR - {"tl"}
+
+
+ROUTINE_RE = re.compile(r"\b(?:borsa|stocks?|wall street)", re.I)
+OPEN, CLOSE = {"açıld", "başla", "güne"}, {"kapan", "kapat", "tamam"}
+
+
+def same_event(a, b, category, ta=None, tb=None):
+    """İki başlık aynı olayı mı anlatıyor? Kararsız kalınan yerde hayır der: iki ayrı haber, yanlış eşleşen haberden iyidir."""
+    ta, tb = ta or tokens(a["title"], category), tb or tokens(b["title"], category)
+    common = ta & tb
+    n, share = len(common), len(common) / max(1, min(len(ta), len(tb)))
+    strong = len(common - (WEAK_EN if category == "dunya" else WEAK_TR))
+    routine = ROUTINE_RE.search(a["title"]) and ROUTINE_RE.search(b["title"])
+    # Şirket başlığında genel kelimeler sayılmadığı için iki ortak kelime de yeter, ama başlığın çoğu olmalı.
+    if not (n >= 4 and share >= 0.5 or n == 3 and (share >= 0.6 or strong == 3 and share >= 0.5) or category == "sirket" and n == 2 and share > 0.6):
+        return False
+    if not (strong >= 2 or n >= 3 and share >= 0.8 or routine):
+        return False
+    if (ta ^ tb) & ASSETS or (routine or category == "sirket") and (ta ^ tb) & PLACES:
+        return False
+    if routine and (ta & OPEN and tb & CLOSE or ta & CLOSE and tb & OPEN):  # açılış ile kapanış ayrı haberdir
+        return False
+    if abs(a["date"] - b["date"]) > timedelta(hours=8 if routine else 24):  # dünkü kapanış bugünkü kapanış değildir
+        return False
+    na, nb = figures(a["title"]), figures(b["title"])
+    if na and nb and not na & nb:
+        return False
+    if category != "dunya" and not (n >= 4 and share >= 0.65):
+        pa, pb = names(a["title"]), names(b["title"])
+        if pa - pb and pb - pa:  # "Türkiye-AB ticareti" ile "Türkiye-Ukrayna ticareti"
+            return False
+    return True
+
+
 def cluster(items, category):
     """Aynı olayı anlatan başlıkları gruplar."""
     groups = []
     for it in sorted(items, key=lambda x: x["date"], reverse=True):
         tk = tokens(it["title"], category)
         for g in groups:
-            common = len(tk & g["tokens"])
-            if category == "sirket" and tk & PLACES != g["tokens"] & PLACES:
-                continue
-            share = common / max(1, min(len(tk), len(g["tokens"])))
-            # Şirket başlığında genel kelimeler sayılmadığı için iki ortak kelime de yeter, ama başlığın çoğu olmalı.
-            if (common >= 3 and share >= 0.5) or (category == "sirket" and common == 2 and share > 0.6):
+            if same_event(g["items"][0], it, category, g["tokens"], tk):
                 g["items"].append(it)
                 break
         else:
@@ -375,7 +427,7 @@ def rank(items, category, now):
             "lang": "en" if category == "dunya" or lead["source"] in ENGLISH else "tr",
             "desc": lead["desc"],
             "img": next((i["img"] for i in g["items"] if i["img"]), ""),
-            "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
+            "others": [{"source": s, "link": i["link"], "title": i["title"]} for s, i in by_source.items() if s != lead["source"]],
             "score": score,
             # Son 3 saatte bu olayı yazan ayrı kaynak sayısı; bildirim kararında kullanılır.
             "recent": len({i["source"] for i in g["items"] if now - i["date"] <= timedelta(hours=3)}),

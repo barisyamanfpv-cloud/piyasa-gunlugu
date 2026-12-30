@@ -79,6 +79,45 @@ class Ozetleme(unittest.TestCase):
             ozet.summarize({"dunya": [item(i) for i in range(6)]})
             self.assertEqual(u.call_count, 2)
 
+    def test_ozet_yalniz_yazildigi_basliga_aittir(self):
+        bist = {**item(1), "title": "Borsa günü yükselişle tamamladı", "lang": "tr"}
+        avrupa = {**item(2), "title": "Avrupa borsaları yükselişle kapandı", "lang": "tr"}
+        with mock.patch("urllib.request.urlopen", side_effect=self.reply) as u, mock.patch.object(ozet, "article_text", lambda it, robots: ("Metin", "AA")):
+            ozet.summarize({"sirket": [bist]})
+            # Aynı olayı veren öteki sitenin özeti kullanılır, yeniden sorulmaz.
+            news = {"sirket": [{**item(3), "title": "Borsa yükseldi", "others": [{"source": "AA", "link": bist["link"], "title": bist["title"]}]}]}
+            ozet.summarize(news)
+            self.assertEqual((u.call_count, news["sirket"][0]["summary"]["text"]), (1, "Özet Borsa günü yükselişle tamamladı"))
+            # Site aynı bağlantıda başka habere geçtiyse eski özet kullanılmaz: ne kendi haberinde ne de ona bağlanan haberde.
+            news = {"sirket": [{**avrupa, "link": bist["link"]}]}
+            ozet.summarize(news)
+            self.assertEqual((u.call_count, news["sirket"][0]["summary"]["text"]), (2, "Özet Avrupa borsaları yükselişle kapandı"))
+            self.assertNotIn("head", news["sirket"][0]["summary"])
+        with mock.patch("urllib.request.urlopen", side_effect=OSError), mock.patch.object(ozet, "article_text", lambda it, robots: ("Metin", "AA")):
+            news = {"sirket": [{k: v for k, v in bist.items() if k != "summary"}]}  # özet servisi yanıt vermezse yanlış özet yerine özet hiç gösterilmez
+            ozet.summarize(news)
+            self.assertNotIn("summary", news["sirket"][0])
+        self.assertTrue(ozet.same_title("Borsa GÜNÜ yükselişle tamamladı!", "Borsa günü yükselişle tamamladı"))
+        self.assertFalse(ozet.same_title("Treasury yields inch lower", "Treasury yields inch higher") or ozet.same_title(None, None))
+
+    def test_baslikla_uyusmayan_metin_atilir(self):
+        asked = []
+
+        def reply(req, timeout):
+            news = json.loads(json.loads(req.data)["contents"][0]["parts"][0]["text"].split("HABERLER:\n")[1])
+            asked.append([x["metin"] for x in news])
+            out = [{"id": x["id"], "metin_konusu": "Borsa İstanbul kapanışı", "uyumlu": "BIST" not in x["metin"], "baslik_tr": "B",
+                    "ozet": "BIST yükseldi." if "BIST" in x["metin"] else "Avrupa yükseldi.", "kritik": [], "etki": "", "onem": 5} for x in news]
+            return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
+
+        with mock.patch("urllib.request.urlopen", side_effect=reply), mock.patch.object(ozet, "article_text", lambda it, robots: ("BIST 100 yükseldi", "TRT Haber")):
+            for _ in range(3):  # sonraki saatlerde aynı yanlış metin için yeniden istek gitmez
+                news = {"sirket": [{**item(1), "title": "Avrupa borsaları yükseldi"}]}
+                ozet.summarize(news)
+                self.assertEqual((news["sirket"][0]["summary"]["text"], news["sirket"][0]["summary"]["from"]), ("Avrupa yükseldi.", None))
+        self.assertEqual(asked, [["BIST 100 yükseldi"], ["Avrupa borsaları yükseldi. Tanıtım"]])
+        self.assertNotIn("_other", news["sirket"][0])
+
     def test_harfsiz_ozet_yeniden_yazdirilir(self):
         plain = "Gozde Girisim, portfoyundeki Penta Teknoloji paylarinin yuzde 20'sini satmak uzere sozlesme imzaladi ve islem sonrasi payi dusecek."
         good = "Gözde Girişim, portföyündeki Penta Teknoloji paylarının bir bölümünü satmak üzere sözleşme imzaladı ve işlem sonrası payı düşecek."
@@ -108,7 +147,7 @@ class Ozetleme(unittest.TestCase):
 
     def test_harfsiz_ozet_metin_okunamazsa_kalir(self):
         old = {"title_tr": "B", "text": "Sirket yeni tesis yatirimi icin finansman sagladi ve uretim kapasitesini gelecek yil iki katina cikarmayi planliyor.",
-               "facts": [], "impact": "", "from": "Foreks", "scale": ozet.SCALE}
+               "facts": [], "impact": "", "from": "Foreks", "scale": ozet.SCALE, "head": item(1)["title"]}
         ozet.CACHE.write_text(json.dumps({item(1)["link"]: old}), "utf-8")
         with mock.patch("urllib.request.urlopen") as u, mock.patch.object(ozet, "article_text", lambda it, robots: ("", None)):
             for _ in range(5):
@@ -125,7 +164,7 @@ class Ozetleme(unittest.TestCase):
     def test_onem_ozetle_birlikte_gelir(self):
         news = {"dunya": [item(1)], "yazarlar": [{**item(2), "author": "Yazar"}]}
         old = {"title_tr": "Eski", "text": "Eski özet", "facts": [], "impact": "", "from": "AA"}
-        ozet.CACHE.write_text(json.dumps({i["link"]: old for l in news.values() for i in l}), "utf-8")
+        ozet.CACHE.write_text(json.dumps({i["link"]: {**old, "head": i["title"]} for l in news.values() for i in l}), "utf-8")
         with mock.patch("urllib.request.urlopen", side_effect=lambda r, timeout: self.reply(r, timeout, 8)) as u:
             ozet.summarize(news)  # önemi hiç sorulmamış haber bir kez yeniden sorulur, köşe yazısı sorulmaz
             self.assertEqual((u.call_count, news["dunya"][0]["summary"]["importance"]), (1, 8))

@@ -5,7 +5,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Go Ustası Yıldız Savaşları’nda: Demir Perde’den Silikon Perde’ye Çin–ABD yapay zekâ ilişkisi"
 },
 "https://www.dunya.com/kose-yazisi/kriptoda-yeni-kurallar-yeni-dengeler/852352": {
 "title_tr": "Kriptoda yeni kurallar, yeni dengeler",
@@ -13,7 +14,8 @@
 "facts": [],
 "impact": "Yazara göre sektörün küresel finans sistemiyle bütünleşmesi kripto piyasasında yeni dengelerin oluşmasını sağlıyor.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Kriptoda yeni kurallar, yeni dengeler"
 },
 "https://www.hurriyet.com.tr/yazarlar/zeynel-balci/iste-piyasalarda-2027-beklentileri-43428300": {
 "title_tr": "İşte piyasalarda 2027 beklentileri",
@@ -29,7 +31,8 @@
 "2027 yılı TCMB enflasyon tahmini: %21"
 ],
 "impact": "Faiz indirimlerinin gerçekleşmesi durumunda borsa ve riskli varlıklarda alım gelmesi, altın ve gümüş fiyatlarında toparlanma yaşanması bekleniyor.",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İşte piyasalarda 2027 beklentileri"
 },
 "https://www.mahfiegilmez.com/2026/12/uzay-yars-nereye-evrildi.html": {
 "title_tr": "Uzay Yarışı Nereye Evrildi?",
@@ -60,7 +63,8 @@
 "Yaşı nedeniyle dezavantaj yaşayanların oranı: %67"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Türkiye geleceğini tüketiyor"
 },
 "https://www.cumhuriyet.com.tr/yazarlar/nergis-simsek/2027-yilinda-asgari-ucret-ile-sgk-prim-borclanma-ve-odenek-miktarlari-2568145": {
 "title_tr": "2027 yılında asgari ücret ile SGK prim, borçlanma ve ödenek miktarları",
@@ -75,7 +79,8 @@
 "Bağ-Kur prim ihya talep son tarihi: 31/12/2026"
 ],
 "impact": "Asgari ücret ve prim artışları ile borçlanma maliyetlerinin 2027 yılında sigortalı ve işverenler üzerinde ek finansal yük oluşturması beklenmektedir.",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "2027 yılında asgari ücret ile SGK prim, borçlanma ve ödenek miktarları"
 },
 "https://www.cumhuriyet.com.tr/yazarlar/nergis-simsek/yas-haddi-disinda-emeklilik-2567877": {
 "title_tr": "Yaş Haddi Dışında Emeklilik",
@@ -87,14 +92,16 @@
 "E-Devlet hesaplanan emekli maaşı: 60 bin TL"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Yaş Haddi Dışında Emeklilik"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-uzgel-den-disisleri-nin-kuba-aciklamasina-tepki-butun-dunya-kinarken-2568781": {
 "title_tr": "YENİ Partili Uzgel'den, Dışişleri'nin 'Küba' açıklamasına tepki",
 "text": "YENİ Parti Dış Politika Koordinatörü İlhan Uzgel, Dışişleri Bakanlığı'nın ABD'nin Küba'ya düzenlediği saldırıya ilişkin kınama içermeyen açıklamasına tepki gösterdi. Uzgel, dünyanın birçok ülkesinin saldırıyı kınadığını belirterek Türkiye'nin tutumunu eleştirdi.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Partili Uzgel'den, Dışişleri'nin 'Küba' açıklamasına tepki"
 },
 "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html": {
 "title_tr": "ABD'li Yatırımcılar Hindistan'daki Düzenleme Kayıplarının Ardından ABD Tahmin Piyasalarına Yöneliyor",
@@ -117,7 +124,8 @@
 "facts": [],
 "impact": "Teknoloji ve savunma hisselerinin öncülüğünde Avrupa borsaları haftanın ilk işlem gününü yükselişle kapattı.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Avrupa borsaları yükselişle kapandı"
 },
 "https://www.ekonomim.com/ekonomi/abd-kubayi-vurdu-piyasalar-yon-degistirdi-hangi-yatirim-araci-nasil-etkilendi-haberi-940311": {
 "title_tr": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?",
@@ -125,7 +133,8 @@
 "facts": [],
 "impact": "Petrol fiyatları ilk yükselişini geri verirken altın, gümüş ve kripto paralarda satış baskısı derinleşti, dolar güç kazandı ve dünya borsalarında farklı seyirler izlendi.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?"
 },
 "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main": {
 "title_tr": "Gold Futures ABD Doları ve Yields Yükselirken Düşüşle Kapandı",
@@ -160,7 +169,8 @@
 "Ambargonun Küba'ya toplam maliyeti: 1 trilyon dolar"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Sendikalar, meslek örgütleri ve sol, sosyalist partiler ABD'nin Küba'ya saldırısını protesto etti"
 },
 "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories": {
 "title_tr": "Dogs of the Dow, yıllardır S&P 500'ün gerisinde kaldı. Bu blue-chip stratejisi daha iyi performans gösteriyor",
@@ -176,14 +186,16 @@
 "Atılan mühimmat tahmini: 7 ila 8 mühimmat"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı"
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-dunyadan-tepkiler-yukseldi-mamdani-den-sert-cikis-kongre-de-itiraz-sokaklarda-protesto-2568793": {
 "title_tr": "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada ve ABD'de Büyük Tepki Çekti",
 "text": "ABD'nin Havana'ya düzenlediği askeri saldırı uluslararası alanda ve iç siyasette geniş çaplı protestolara ve eleştirilere yol açtı. Kongre üyeleri ve çeşitli sivil toplum kuruluşları operasyonun yasal olmadığını belirterek finansal kaynak sağlanmasına karşı çıktı.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada ve ABD'de Büyük Tepki Çekti"
 },
 "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html": {
 "title_tr": "Hisseler Çifte Darbe Aldı ve Anthropic Yatırım Tezi",
@@ -198,7 +210,8 @@
 "text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy ile İçişleri Bakanı Mustafa Çiftçi, turizm hedefleri ve güvenlik hassasiyetleri doğrultusunda Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi. Toplantıda kurumlar arası koordinasyonun güçlendirilmesi ve seyahat hareketliliğinin artırılması ele alındı.",
 "facts": [],
 "impact": "",
-"from": "NTV"
+"from": "NTV",
+"head": "Bakan Ersoy ve Bakan Çiftçi'den Vize Zirvesi"
 },
 "https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042": {
 "title_tr": "Belçika'da Fransızca Konuşan Topluluğun Hükümeti Siber Saldırıya Uğradı",
@@ -209,7 +222,8 @@
 "Belçika Federal Maliye İdaresi veri sızıntısı (18 Aralık): Yaklaşık 600 bin kişinin kişisel verileri çalındı, 27 bin kişinin adres ve banka hesap bilgileri ele geçirildi"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Belçika'da Fransızca Konuşan Topluluğun Hükümeti Siber Saldırıya Uğradı"
 },
 "https://www.ekonomim.com/kose-yazisi/ar-gemiz-ankaraya-tasindi-yuzde-30-tasarruf-oldu-simdi-maliyeti-polonyadan-yuksek/940327": {
 "title_tr": "Ar-Ge’miz Ankara’ya taşındı, yüzde 30 tasarruf oldu, şimdi maliyeti Polonya’dan yüksek",
@@ -220,7 +234,8 @@
 ],
 "impact": "Şirketin operasyonel maliyetlerindeki bu artış, uzun vadeli rekabet gücü ve bölgesel yatırım kararları üzerinde etkili olabilir.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ar-Ge’miz Ankara’ya taşındı, yüzde 30 tasarruf oldu, şimdi maliyeti Polonya’dan yüksek"
 },
 "https://www.ekonomim.com/kose-yazisi/domuzlar-korfezi-20/940329": {
 "title_tr": "Domuzlar Körfezi 2.0",
@@ -230,7 +245,8 @@
 ],
 "impact": "Jeopolitik gerilimlerin artması, ilgili bölge ülkeleri ve risk algısı üzerinde baskı yaratabilir.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Domuzlar Körfezi Çıkarması 2.0"
 },
 "https://www.ekonomim.com/kose-yazisi/kadinlar-daha-az-calismak-degil-daha-cok-yasamak-istiyor/940333": {
 "title_tr": "Kadınlar daha az çalışmak değil, daha çok yaşamak istiyor",
@@ -240,7 +256,8 @@
 ],
 "impact": "Toplumsal cinsiyet eşitsizliği ve iş gücü piyasasındaki dinamikler, şirketlerin insan kaynakları politikaları açısından önem taşımaktadır.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Kadınlar daha az çalışmak değil, daha çok yaşamak istiyor"
 },
 "https://www.ekonomim.com/kose-yazisi/anadolu-efeste-surdurulebilirligin-merkezinde-calisanlarin-bilgi-ve-deneyimi-var/940334": {
 "title_tr": "Anadolu Efes'te sürdürülebilirliğin merkezinde çalışanların bilgi ve deneyimi var",
@@ -251,7 +268,8 @@
 ],
 "impact": "Şirketin sürdürülebilirlik ve çalışan odaklı projeleri, kurumsal itibar ve uzun vadeli operasyonel verimlilik açısından olumlu yansımalar bulabilir.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Anadolu Efes'te sürdürülebilirliğin merkezinde çalışanların bilgi ve deneyimi var"
 },
 "https://www.ekonomim.com/kose-yazisi/enflasyon-nedir/940324": {
 "title_tr": "Enflasyon nedir?",
@@ -259,7 +277,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Enflasyon nedir?"
 },
 "https://www.ekonomim.com/kose-yazisi/bu-yil-165-milyon-tl-yatirima-imza-atan-sekerci-cafer-erol-orta-doguda-buyuyecek/940323": {
 "title_tr": "Bu yıl 165 milyon TL yatırıma imza atan Şekerci Cafer Erol, Orta Doğu'da büyüyecek",
@@ -272,7 +291,8 @@
 ],
 "impact": "Şirket için büyüme ve yatırım odaklı olumlu bir görünüm sunmaktadır.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Bu yıl 165 milyon TL yatırıma imza atan Şekerci Cafer Erol, Orta Doğu'da büyüyecek"
 },
 "https://www.ekonomim.com/kose-yazisi/ekonominin-ufkunda-ne-var/940331": {
 "title_tr": "Ekonominin ufkunda ne var?",
@@ -284,7 +304,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ekonominin ufkunda ne var?"
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi/940328": {
 "title_tr": "2027’de Türkiye ekonomisi",
@@ -295,7 +316,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027’de Türkiye ekonomisi"
 },
 "https://www.ekonomim.com/kose-yazisi/yeni-yiliniz-kutlu-olsun/940330": {
 "title_tr": "Yeni yılınız kutlu olsun",
@@ -303,7 +325,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Yeni yılınız kutlu olsun"
 },
 "https://www.ekonomim.com/kose-yazisi/reel-sektor-yatirima-kus/940332": {
 "title_tr": "Reel sektör yatırıma küs",
@@ -311,7 +334,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Reel sektör yatırıma küs"
 },
 "https://www.ekonomim.com/kose-yazisi/zeytinden-milyar-dolarlik-ekonomi-cikar-mi/940304": {
 "title_tr": "Zeytinden milyar dolarlık ekonomi çıkar mı?",
@@ -319,7 +343,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Zeytinden milyar dolarlık ekonomi çıkar mı?"
 },
 "https://www.ekonomim.com/kose-yazisi/100-milyar-dolarlik-ticaret-icin-eyalet-bazli-strateji/940325": {
 "title_tr": "100 milyar dolarlık ticaret için eyalet bazlı strateji",
@@ -333,7 +358,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "100 milyar dolarlık ticaret için eyalet bazlı strateji"
 },
 "https://www.ekonomim.com/kose-yazisi/22-hissede-yabanci-payi-artarken-fiyatlar-ayni-hizla-eslik-etmedi/940326": {
 "title_tr": "22 hissede yabancı payı artarken fiyatlar aynı hızla eşlik etmedi",
@@ -348,7 +374,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "22 hissede yabancı payı artarken fiyatlar aynı hızla eşlik etmedi"
 },
 "https://www.dunya.com/kose-yazisi/ekonomik-guven-2026yi-dipte-kapiyor/852452": {
 "title_tr": "Ekonomik güven 2026’yı dipte kapıyor",
@@ -359,7 +386,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ekonomik güven 2026’yı dipte kapıyor"
 },
 "https://www.dunya.com/kose-yazisi/zarar-mahsubu-fon-magdurlari-ve-anayasa/852462": {
 "title_tr": "Zarar mahsubu, fon mağdurları ve anayasa",
@@ -370,7 +398,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Zarar mahsubu, fon mağdurları ve anayasa"
 },
 "https://www.dunya.com/kose-yazisi/kucuk-olsun-benim-olsun-kulturu-mu-ortaklikla-buyuyebiliriz-kulturu-mu/852463": {
 "title_tr": "Küçük olsun benim olsun kültürü mü, ortaklıkla büyüyebiliriz kültürü mü?",
@@ -380,7 +409,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "“Küçük olsun, benim olsun…” kültürü mü; “ortaklıkla büyüyebiliriz” kültürü mü?"
 },
 "https://www.dunya.com/kose-yazisi/kuba-saldirisi-artik-guclunun-hukuku-gecerli/852466": {
 "title_tr": "Küba saldırısı: Artık güçlünün hukuku geçerli",
@@ -391,7 +421,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Küba saldırısı: Artık güçlünün hukuku geçerli"
 },
 "https://www.dunya.com/kose-yazisi/sigortanin-2026-karnesi-buyuduk-ama-nasil/852458": {
 "title_tr": "Sigortanın 2026 karnesi: Büyüdük, ama nasıl?",
@@ -402,7 +433,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Sigortanın 2026 karnesi: Büyüdük, ama nasıl?"
 },
 "https://www.dunya.com/kose-yazisi/2026da-dunyada-ve-turkiyede-tarim-ekonomisi/852469": {
 "title_tr": "2026'da dünyada ve Türkiye'de tarım ekonomisi",
@@ -413,7 +445,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2026'da dünyada ve Türkiye'de tarım ekonomisi"
 },
 "https://www.dunya.com/kose-yazisi/karayip-korsanlari/852451": {
 "title_tr": "Karayip Korsanları",
@@ -423,7 +456,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Karayip Korsanları"
 },
 "https://www.dunya.com/kose-yazisi/2027-isleri-yeniden-paketleme-donemi/852457": {
 "title_tr": "2027 işleri yeniden paketleme dönemi",
@@ -431,7 +465,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027 işleri yeniden paketleme dönemi"
 },
 "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories": {
 "title_tr": "Trump, Fed'i Amerika'nın en büyük düşmanı olarak nitelendirdi",
@@ -450,7 +485,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Borsa şirketlerinin yüzde 75'i yatırımcısına kaybettirdi"
 },
 "https://www.dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467": {
 "title_tr": "ASHİB Başkan Yardımcısı Yamanyılmaz: Liman tarifeleri ihracatçının rekabetini zayıflatıyor",
@@ -461,7 +497,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "ASHİB Başkan Yardımcısı Yamanyılmaz: Liman tarifeleri ihracatçının rekabetini zayıflatıyor"
 },
 "https://www.ekonomim.com/ekonomi/kuresel-ticaretin-haritasi-sekilleniyor-turkiyenin-buyume-rotasi-degisiyor-haberi-940317": {
 "title_tr": "Küresel ticaretin haritası şekilleniyor, Türkiye'nin büyüme rotası değişiyor",
@@ -473,7 +510,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Küresel ticaretin haritası şekilleniyor, Türkiye'nin büyüme rotası değişiyor"
 },
 "https://www.ekonomim.com/ekonomi/etoguler-2027-yili-uretim-ve-ticaretin-onunu-acma-zamani-olmali-haberi-940320": {
 "title_tr": "ETO/Güler: 2027 yılı üretim ve ticaretin önünü açma zamanı olmalı",
@@ -484,7 +522,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "ETO/Güler: 2027 yılı üretim ve ticaretin önünü açma zamanı olmalı"
 },
 "https://www.dunya.com/sektorler/emlak/bursada-kentsel-donusum-devrimi-hedef-30-bin-yeni-konut-haberi-852454": {
 "title_tr": "Bursa'da kentsel dönüşüm devrimi: Hedef 30 bin yeni konut",
@@ -500,7 +539,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Bursa'da kentsel dönüşüm devrimi: Hedef 30 bin yeni konut"
 },
 "https://www.dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468": {
 "title_tr": "219 yıllık lezzet mirasına 165 milyon TL’lik yatırım",
@@ -513,7 +553,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "219 yıllık lezzet mirasına 165 milyon TL’lik yatırım"
 },
 "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1": {
 "title_tr": "Demokratlar artan uluslararası kınamalar ortasında yeni saldırıları engellemek için harekete geçti",
@@ -532,7 +573,8 @@
 "Oturum Tarihi: 27 Ocak 2027"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ABD Dışişleri Bakanı Rubio, Küba Saldırısına İlişkin İfade Verecek"
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main": {
 "title_tr": "U.S. Stocks Decline Slightly After Cuba Strike",
@@ -555,7 +597,8 @@
 "Yürürlük Tarihi: 15 Ocak 2027"
 ],
 "impact": "",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Kamu Konutlarında 2027 Kira Bedelleri Açıklandı"
 },
 "https://www.ekonomim.com/ekonomi/new-york-borsasina-cifte-darbe-kuba-gerilimi-ve-cip-kisitlamalari-haberi-940297": {
 "title_tr": "New York borsası günü düşüşle kapattı",
@@ -579,7 +622,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Kimdir bu @Rahmon83 hesabının sahibi ve ne yapmak istemektedir?"
 },
 "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main": {
 "title_tr": "Trump, Kamu Hizmeti İflası Sürerken Porto Riko Yönetim Kurulu Üyelerini Atayacak",
@@ -600,7 +644,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Acil sağlık hizmetlerinde yeni dönem: Belirlenen tarifenin iki katı aşılamayacak"
 },
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": {
 "title_tr": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
@@ -610,7 +655,8 @@
 "Küba Dışişleri Bakanı Bruno Rodriguez, ABD ordusunun hava saldırısının ardından Washington ile diplomatik ilişkilerin kesildiğini bildirdi."
 ],
 "impact": "ABD'nin Küba'ya askeri saldırı düzenlemesi ve Küba'nın diplomatik ilişkileri kesmesi üzerine taraflar arasında gerilim tırmandı.",
-"from": "AA"
+"from": "AA",
+"head": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız"
 },
 "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": {
 "title_tr": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
@@ -622,7 +668,8 @@
 "Altyapı tahribatı: Yüzde 90"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık"
 },
 "https://www.ekonomim.com/sirketler/nivak-entegre-is-modeliyle-buyumesini-surduruyor-haberi-940259": {
 "title_tr": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor",
@@ -634,7 +681,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 2,
+"head": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor"
 },
 "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main": {
 "title_tr": "Tatil Sebebiyle Düşük Hacimli İşlemler Dolar Hareketlerini Abartabilir",
@@ -670,7 +718,8 @@
 "text": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba'ya yönelik askeri saldırısını kınayarak BMGK'yi acil toplantıya çağırdı. Lula, bu saldırının uluslararası barışı tehdit ettiğini ve Latin Amerika'nın barış bölgesi konumunu zedelediğini belirtti.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba Saldırısı Nedeniyle BMGK'yi Acil Toplantıya Çağırdı"
 },
 "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html": {
 "title_tr": "İran Savaşı Kripto Piyasasını Test Etti",
@@ -690,7 +739,8 @@
 "text": "Yeni Parti Genel Başkanı Özgür Özel, 2023 seçimlerindeki başarısızlığın yanlış aday tercihinden kaynaklandığını belirterek, önümüzdeki seçimlerde AK Parti karşısında mutlaka en güçlü ve kazanacak adayın çıkarılması gerektiğini vurguladı. Adayın Ekrem İmamoğlu veya Mansur Yavaş olabileceğini ifade eden Özel, gerektiğinde her iki ismin de fedakarlık yapacağını belirtti. Ayrıca 50+1 sisteminin partileri ittifaka zorladığını ve uzlaşıya açık olduklarını söyledi.",
 "facts": [],
 "impact": "",
-"from": "NTV"
+"from": "NTV",
+"head": "Özgür Özel'den Cumhurbaşkanı Adayı Açıklaması: \"En Güçlü Aday Kimse O Olacak\""
 },
 "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main": {
 "title_tr": "Oil futures Orta Doğu odaklı olarak düşüşünü sürdürüyor",
@@ -726,7 +776,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "PET cips için tarife kontenjanı açıldı"
 },
 "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Hasina'nın engellenen eve dönüşü Hindistan'ın Bangladeş kumarını test ediyor",
@@ -775,7 +826,8 @@
 "text": "YENİ Parti Genel Başkanı Özgür Özel, iktidarın demokratik süreçlere ve sandığa müdahale ettiğini belirterek halkın ilk seçimlerde duruma müdahale edeceğini ifade etti. Ayrıca fon soruşturmasındaki tahliyelere ve ABD'nin Küba'ya yönelik politikalarına tepki gösterdi.",
 "facts": [],
 "impact": "",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Özel: Milletin Oyları Her Şeyi Düzene Koyar"
 },
 "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main": {
 "title_tr": "Avrupa Hisse Senedi Piyasaları Enerji Sektörünün Desteğiyle Yüksek Açıldı",
@@ -800,7 +852,8 @@
 "Dolar yıllık kazanç: %20,36"
 ],
 "impact": "Döviz kurları güne sınırlı yükselişlerle başladı.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Dolar/TL'de son durum ne? 29 Aralık 2026 Euro ve döviz fiyatları…"
 },
 "https://www.ekonomim.com/finans/kripto-para/dunyanin-en-buyuk-kurumsal-bitcoin-yatirimcisi-alimlara-ara-verdi-haberi-940380": {
 "title_tr": "Dünyanın en kurumsal Bitcoin yatırımcısı alımlara ara verdi",
@@ -837,7 +890,8 @@
 "Öngörülen yükseliş oranı: Yaklaşık yüzde 25"
 ],
 "impact": "Standard Chartered'ın yukarı yönlü tahmini altın piyasasında iyimserliği destekliyor.",
-"from": null
+"from": null,
+"head": "Standard Chartered altın tahminini açıkladı: Altın 2027'de yeniden yükselecek mi?"
 },
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-karisik-seyrediyor-968208.html": {
 "title_tr": "Küresel piyasalar karışık seyrediyor",
@@ -852,7 +906,8 @@
 "ABD mal ticareti açığı (kasım): 162,7 milyar dolar (aylık yüzde 8,7 artış)"
 ],
 "impact": "Artan jeopolitik riskler küresel piyasalarda risk iştahının törpülenmesine ve New York borsasının negatif seyretmesine neden olurken, Asya borsalarında iyimser bir seyir öne çıktı.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Küresel piyasalar karışık seyrediyor"
 },
 "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html": {
 "title_tr": "Jet yakıtı krizinden yapay zeka çılgınlığına: Küresel piyasalarda yılı belirleyen 8 grafik",
@@ -885,7 +940,8 @@
 "Kamu Yatırım Fonu'nun (PIF) Kingdom Holding'deki hissedarlık oranı: Yaklaşık yüzde 17"
 ],
 "impact": "Kingdom Holding'in portföy yeniden şekillendirme ve varlık satışı hamlesi, şirketin yatırımlarını Suudi Arabistan'ın yerel ekonomik öncelikleriyle uyumlu hale getirme stratejisini yansıtıyor.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Suudi Prens hisse portföyünden 2 milyar dolarlık satış yaptı"
 },
 "https://www.dunya.com/ekonomi/trump-yeni-cephe-acti-piyasalarin-dengesi-degisti-altin-ve-petrol-yukseliste-haberi-852501": {
 "title_tr": "Trump yeni cephe açtı, piyasaların dengesi değişti! Altın ve petrol yükselişte",
@@ -895,14 +951,16 @@
 ],
 "impact": "Artan jeopolitik riskler ve ticaret gerilimleri küresel piyasalarda risk iştahını azaltırken altın ve petrol fiyatlarını yukarı taşıdı.",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Trump yeni cephe açtı, piyasaların dengesi değişti! Altın ve petrol yükselişte"
 },
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-kuba-saldirilari-nedeniyle-baskan-trumpin-azledilmesini-istedi/4174155": {
 "title_tr": "ABD'li Kongre üyesi, Küba saldırıları nedeniyle Başkan Trump'ın azledilmesini istedi",
 "text": "ABD'li Kongre üyesi Khanna, Başkan Trump'ın Küba'ya yönelik askeri saldırıları gerekçesiyle 3 Ocak'ta göreve başlayacak yeni Kongre tarafından azledilmesi çağrısında bulundu. Bu gelişme üzerine Küba Dışişleri Bakanlığı saldırıyı kınayarak Washington ile diplomatik ilişkilerin kesildiğini duyurdu.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'li Kongre üyesi, Küba saldırıları nedeniyle Başkan Trump'ın azledilmesini istedi"
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-2027-ekonomisi-icin-enflasyon-tahminini-acikladi-haberi-940370": {
 "title_tr": "Prof. Dr. Derya Hekim 2027 ekonomisi için enflasyon tahminini açıkladı",
@@ -913,7 +971,8 @@
 "Etkilenen sektör: Türk otomotiv sektörü"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Prof. Dr. Derya Hekim 2027 ekonomisi için enflasyon tahminini açıkladı"
 },
 "https://www.sozcu.com.tr/turkiye-nin-seker-devi-suriye-de-uretim-yapacak-katarlilarla-el-sikisti-p394523": {
 "title_tr": "Türkiye'nin şeker devi Suriye'de üretim yapacak: Katarlılarla el sıkıştı",
@@ -925,7 +984,8 @@
 "KAP Açıklama Tarihi: 28 Aralık"
 ],
 "impact": "",
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Türkiye'nin şeker devi Suriye'de üretim yapacak: Katarlılarla el sıkıştı"
 },
 "https://www.ekonomim.com/kuresel-ekonomi/goldman-sachs-fed-tahminini-degistirdi-2027de-iki-faiz-artisi-bekliyor-haberi-940358": {
 "title_tr": "Goldman Sachs Fed tahminini değiştirdi: 2027'de iki faiz artışı bekliyor",
@@ -936,7 +996,8 @@
 "Önceki beklenti: Tek faiz artırımı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Goldman Sachs Fed tahminini değiştirdi: 2027'de iki faiz artışı bekliyor"
 },
 "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main": {
 "title_tr": "ABD'nin Küba'ya Yönelik Saldırısının Büyümeyeceği Beklentisiyle Asya Hisseleri Yükseldi",
@@ -950,7 +1011,8 @@
 "text": "Altın fiyatları, doların yükseliş ivmesinin yavaşlamasıyla haftanın ikinci işlem gününde sınırlı bir artış gösterdi. Yatırımcılar Fed’in faiz politikasına yönelik ipuçları için toplantı tutanaklarına odaklanırken, değerli metal 2013’ten bu yana en büyük yıllık kaybını kaydetmeye hazırlanıyor.",
 "facts": [],
 "impact": "Altın fiyatları sınırlı yükseldi.",
-"from": null
+"from": null,
+"head": "Altın Fiyatları Toparlanıyor: Gözler Fed Tutanaklarına Çevrildi"
 },
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi-968212.html": {
 "title_tr": "Altın Fiyatlarında Dalgalanma Sürüyor: Güne Yükselişle Başladı",
@@ -964,7 +1026,8 @@
 "Yurt dışı veri gündemi: ABD Dallas Fed hizmet aktivite endeksi"
 ],
 "impact": "ABD'nin Küba'ya yönelik saldırısına misilleme gelmemesi piyasalarda rahatlama sağladı ve yeni günde altın fiyatlarını destekledi.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Altın Fiyatlarında Dalgalanma Sürüyor: Güne Yükselişle Başladı"
 },
 "https://www.bloomberght.com/petrol-diplomasinin-cikmaza-girmesiyle-yukseldi-3799108": {
 "title_tr": "Diplomasinin Çıkmaza Girmesiyle Petrol Yükseldi",
@@ -975,14 +1038,16 @@
 "Yıllık durum (Brent): 2021'den bu yana en büyük yıllık kazanç"
 ],
 "impact": "Saldırı, haftanın açılış seansında ABD dolarını güçlendirdi ve dolar cinsinden fiyatlandırılan emtialar için olumsuz bir etki yarattı.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Diplomasinin Çıkmaza Girmesiyle Petrol Yükseldi"
 },
 "https://www.cumhuriyet.com.tr/siyaset/kuba-liderinden-abd-nin-saldirisi-sonrasi-egemenlik-mesaji-vazgecmeyecegiz-2568798": {
 "title_tr": "Küba liderinden ABD'nin saldırısı sonrası 'egemenlik' mesajı: 'Vazgeçmeyeceğiz'",
 "text": "ABD'nin askeri tesislerini hedef alan hava saldırısının ardından Küba lideri Miguel Diaz-Canel, ülkesinin egemenlik hakkından vazgeçmeyeceğini duyurdu. Küba Dışişleri Bakanlığı saldırıyı uluslararası hukukun ihlali olarak kınarken, Washington ile diplomatik ilişkilerin kesildiği açıklandı.",
 "facts": [],
 "impact": "ABD ordusunun hava saldırısı ve Küba'nın diplomatik ilişkileri kesmesi iki ülke arasındaki jeopolitik riskleri artırdı.",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Küba liderinden ABD'nin saldırısı sonrası 'egemenlik' mesajı: 'Vazgeçmeyeceğiz'"
 },
 "https://www.dunya.com/ekonomi/asgari-ucret-zammi-sonrasi-81-ilde-denetim-2-milyondan-fazla-urun-incelendi-haberi-852502": {
 "title_tr": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
@@ -991,7 +1056,8 @@
 "Denetlenen işletme sayısı: 11 bin 289"
 ],
 "impact": "Haksız fiyat artışlarına yönelik denetimlerin sıkılaştırılması perakende ve gıda sektöründeki fiyatlama davranışlarını disipline etmeyi amaçlamaktadır.",
-"from": null
+"from": null,
+"head": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi"
 },
 "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyenlere-taviz-yok-968211.html": {
 "title_tr": "Asgari ücret artışını fırsata çevirmek isteyenlere taviz yok",
@@ -1007,7 +1073,8 @@
 "Diğer iş kolları denetimi: bin 953"
 ],
 "impact": "Yoğunlaşan denetimler ve idari yaptırımlar, asgari ücret zammının enflasyonist etkilerini ve fırsatçı fiyatlamaları sınırlamayı hedeflemektedir.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Asgari ücret artışını fırsata çevirmek isteyenlere taviz yok"
 },
 "https://www.ekonomim.com/ekonomi/ekmege-zam-kapida-firincilarin-talep-ettigi-yeni-fiyat-belli-oldu-haberi-940377": {
 "title_tr": "Ekmeğe zam kapıda: Fırıncıların talep ettiği yeni fiyat belli oldu",
@@ -1018,7 +1085,8 @@
 "Talep edilen yeni fiyat: 27 lira (230 gram)"
 ],
 "impact": "Ekmek fiyatlarındaki olası artış, temel gıda enflasyonunu yukarı yönlü baskılayabilir.",
-"from": null
+"from": null,
+"head": "Ekmeğe zam kapıda: Fırıncıların talep ettiği yeni fiyat belli oldu"
 },
 "https://www.ekonomim.com/foto-galeri/ekonomi/asgari-ucret-zammi-269-kalemi-degistirdi-iste-2027de-yeni-odeme-tutarlari-38-bin-152-tl-avantaj-galeri-940374": {
 "title_tr": "Asgari Ücret Zammı 269 Kalemi Değiştirdi! İşte 2027'de Yeni Ödeme Tutarları",
@@ -1030,7 +1098,8 @@
 "Açıklayan: SGK Başuzmanı İsa Karakaş"
 ],
 "impact": "Milyonlarca vatandaşı ve çeşitli sosyal güvenlik ile tazminat ödemelerini doğrudan etkiledi.",
-"from": null
+"from": null,
+"head": "Asgari Ücret Zammı 269 Kalemi Değiştirdi! İşte 2027'de Yeni Ödeme Tutarları"
 },
 "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss": {
 "title_tr": "BM Sudan'dan Gelen Endişe Verici Raporlar Konusunda Uyardı",
@@ -1055,7 +1124,8 @@
 "Yorumlayan: Doç. Dr. Hakan Bektaş"
 ],
 "impact": "Vatandaşın alım gücünde daralma ve ekonomik yavaşlamanın sektör geneline yayılması bekleniyor.",
-"from": null
+"from": null,
+"head": "Doç. Dr. Hakan Bektaş: Güven Geriledi, Gıda Enflasyonu Tırmandı"
 },
 "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Trump Küba'nın İnsansız Hava Araçları ve Silahlarının Tehdit Oluşturduğunu Söyledi - Analistler Ne Düşünüyor?",
@@ -1092,7 +1162,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı Bin Ferhan ile görüştü"
 },
 "https://www.ekonomim.com/video-galeri/ekonomi/abd-kubaya-saldirdi-piyasalarda-simdi-ne-olacak-ekonomi-masasi-29-aralik-video-940401": {
 "title_tr": "ABD'nin Küba'ya Yönelik Saldırısı ve Çip Kısıtlamaları Piyasaları Sarstı",
@@ -1124,7 +1195,8 @@
 "BIST 100 destek seviyeleri: 10.900 ve 10.800 puan"
 ],
 "impact": "Artan jeopolitik ve ticari gerilimler küresel piyasalarda risk algısının artmasına neden olmaktadır.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Borsa güne 11.070,16 puandan başladı"
 },
 "https://www.trthaber.com/haber/ekonomi/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-968229.html": {
 "title_tr": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı",
@@ -1140,7 +1212,8 @@
 "Doğrudan turizm amaçlı istihdam edilen kişi sayısı (2025): 1 milyon 185 bin kişi (önceki yıla göre %1,7 azalış)"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı"
 },
 "https://www.trthaber.com/haber/ekonomi/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak-968225.html": {
 "title_tr": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak",
@@ -1151,7 +1224,8 @@
 "Sınav aşamaları: Yazılı ve sözlü"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak"
 },
 "https://www.aa.com.tr/tr/ekonomi/hak-kararlariyla-3-bine-yakin-uretim-tesisinin-helal-belgesi-guvence-altina-alindi/4174272": {
 "title_tr": "HAK Kararlarıyla 3 Bine Yakın Üretim Tesisinin Helal Belgesi Güvence Altına Alındı",
@@ -1164,7 +1238,8 @@
 "Eğitim programı katılımcı sayısı: 35 ülkeden 1700'ün üzerinde"
 ],
 "impact": "Farklı ülke pazarlarına ihracat gerçekleştiren firmaların mükerrer helal belgelendirmeye tabi tutulmasının önüne geçilmesi ve helal belgeli ürünlerin uluslararası dolaşımının kolaylaştırılması öngörülüyor.",
-"from": "AA"
+"from": "AA",
+"head": "HAK Kararlarıyla 3 Bine Yakın Üretim Tesisinin Helal Belgesi Güvence Altına Alındı"
 },
 "https://www.ekonomim.com/video-galeri/ekonomi/borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi-paranin-izinde-mehmet-ascioglu-video-940403": {
 "title_tr": "Borsa Şirketlerinin Yüzde 75'i Yatırımcısına Kaybettirdi",
@@ -1173,7 +1248,8 @@
 "Yatırımcısına kaybettiren borsa şirketlerinin oranı: Yüzde 75"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Borsa Şirketlerinin Yüzde 75'i Yatırımcısına Kaybettirdi"
 },
 "https://www.ntv.com.tr/turkiye/devlet-bahceli-kalici-baris-herkes-icin-guvenlik-temelinde-mumkundur-1757765": {
 "title_tr": "Devlet Bahçeli: Kalıcı Barış Herkes İçin Güvenlik Temelindedir",
@@ -1182,7 +1258,8 @@
 "PKK terör örgütünün fesih ve silahlı mücadeleyi sonlandırma karar tarihi: Mayıs 2025"
 ],
 "impact": "",
-"from": "NTV"
+"from": "NTV",
+"head": "Devlet Bahçeli: Kalıcı Barış Herkes İçin Güvenlik Temelindedir"
 },
 "https://www.aa.com.tr/tr/dunya/abdnin-kuzeydogusundaki-siddetli-yagislar-nedeniyle-700-binden-fazla-abone-elektriksiz-kaldi/4174212": {
 "title_tr": "ABD'nin Kuzeydoğusundaki Şiddetli Yağışlar Nedeniyle 700 Binden Fazla Abone Elektriksiz Kaldı",
@@ -1193,21 +1270,24 @@
 "New York eyaletindeki kar kalınlığı: yaklaşık 15 santimetre"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin Kuzeydoğusundaki Şiddetli Yağışlar Nedeniyle 700 Binden Fazla Abone Elektriksiz Kaldı"
 },
 "https://www.cumhuriyet.com.tr/siyaset/akp-ye-gecen-meclis-uyesini-oyumu-geri-istiyorum-diyerek-protesto-etmisti-uzaklastirma-karari-cikti-2568871": {
 "title_tr": "AKP'ye Geçen Meclis Üyesini Protesto Eden Kişi Hakkında Uzaklaştırma Kararı Çıktı",
 "text": "Bodrum'da CHP'den istifa ederek AKP'ye geçen meclis üyesini protesto eden Ayhan Karahan hakkında, mahkeme kararıyla belediye binası ve meclis toplantı merkezine 3 ay girmeme cezası verildi. Karahan karara itiraz ederek belediye meclis üyeliğinin meslek olmadığını ve buraların iş yeri sayılamayacağını belirtti.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "AKP'ye Geçen Meclis Üyesini Protesto Eden Kişi Hakkında Uzaklaştırma Kararı Çıktı"
 },
 "https://www.aa.com.tr/tr/dunya/abdde-demokratlardan-kubaya-saldirilari-hakli-cikaracak-yakin-bir-tehdit-bulunmuyor-aciklamasi/4174177": {
 "title_tr": "ABD'li Demokratlardan \"Küba'ya Saldırıları Haklı Çıkaracak Yakın Bir Tehdit Bulunmuyor\" Açıklaması",
 "text": "ABD'li Demokrat milletvekilleri, Küba'ya yönelik askeri saldırıları haklı kılacak yakın bir tehdit bulunmadığını ve bu hamlenin bölgede gerilimi tırmandırabileceğini belirtti. Küba yönetimi saldırıyı kınayarak Washington ile diplomatik ilişkilerin kesildiğini duyururken, ABD Başkanı Trump ülkeye askeri saldırı düzenlendiğini açıklamıştı.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'li Demokratlardan \"Küba'ya Saldırıları Haklı Çıkaracak Yakın Bir Tehdit Bulunmuyor\" Açıklaması"
 },
 "https://www.ekonomim.com/sirketler/ggyd-baskani-allioglu-turkiyenin-uretim-gucune-inaniyoruz-haberi-940423": {
 "title_tr": "GGYD Başkanı Allıoğlu: Türkiye’nin Üretim Gücüne İnanıyoruz",
@@ -1217,7 +1297,8 @@
 "Hedeflenen yıl: 2027"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "GGYD Başkanı Allıoğlu: Türkiye’nin Üretim Gücüne İnanıyoruz"
 },
 "https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-rubioyu-kuba-ve-iran-konusunda-kongrede-ifade-vermeye-cagirdi/4174175": {
 "title_tr": "ABD'li Demokrat senatör, Rubio'yu Küba ve İran konusunda Kongre'de ifade vermeye çağırdı",
@@ -1227,7 +1308,8 @@
 "Zamanlama: Ocak ayının sonları"
 ],
 "impact": "Küba Dışişleri Bakanı Bruno Rodriguez, hava saldırısının ardından Washington ile diplomatik ilişkilerin kesildiğini bildirdi.",
-"from": "AA"
+"from": "AA",
+"head": "ABD'li Demokrat senatör, Rubio'yu Küba ve İran konusunda Kongre'de ifade vermeye çağırdı"
 },
 "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligina-74-uzman-yardimcisi-alinacak/4174172": {
 "title_tr": "Hazine ve Maliye Bakanlığına 74 uzman yardımcısı alınacak",
@@ -1237,7 +1319,8 @@
 "Başvuru tarihleri: 11-22 Ocak 2027"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Hazine ve Maliye Bakanlığına 74 uzman yardımcısı alınacak"
 },
 "https://www.dunya.com/ekonomi/tuik-acikladi-turkiye-ekonomisinde-turizmin-payi-ne-kadar-haberi-852512": {
 "title_tr": "TÜİK açıkladı: Türkiye ekonomisinde turizmin payı ne kadar?",
@@ -1248,7 +1331,8 @@
 "Doğrudan istihdam değişimi: Yüzde 1,7 azaldı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "TÜİK açıkladı: Türkiye ekonomisinde turizmin payı ne kadar?"
 },
 "https://www.trthaber.com/haber/gundem/bahceli-uluslararasi-sistem-orgorulemez-bir-evreye-girdi-968227.html": {
 "title_tr": "Barış 2027: Tam Not Ülke, Bölge ve Küresel Anlamda Barış Vizyon Belgesi",
@@ -1258,7 +1342,8 @@
 "Gadi Eisenkot'un başbakanlığa gelmesi"
 ],
 "impact": "Yazar, İsrail'in işgal ve yayılmacılık politikalarının bölgesel çatışmaları kronikleştirdiğini ve kalıcı barış için uluslararası yargı mekanizmalarının etkinleştirilmesi gerektiğini belirtmektedir.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Barış 2027: Tam Not Ülke, Bölge ve Küresel Anlamda Barış Vizyon Belgesi"
 },
 "https://www.ekonomim.com/ekonomi/brent-petrolde-2027-hesabi-arz-fazlasina-takildi-haberi-940421": {
 "title_tr": "Brent petrolde 2027 hesabı arz fazlasına takıldı",
@@ -1270,7 +1355,8 @@
 "Commerzbank beklentisi: Yıl sonuna doğru daha düşük seviyeler"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Brent petrolde 2027 hesabı arz fazlasına takıldı"
 },
 "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1": {
 "title_tr": "Cebelitarık'ın yeni lideri İspanya ile egemenlik müzakerelerini reddediyor",
@@ -1292,7 +1378,8 @@
 "Gümüş fiyatı: ons başına 42,65 dolar"
 ],
 "impact": "Küba'daki jeopolitik gelişmeler piyasada belirsizlik yaratsa da, gerilim tırmanmadığı veya başka yerlere sıçramadığı sürece piyasalar üzerindeki genel etkilerin sınırlı kalması muhtemel.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Altında dikkatler jeopolitik gelişmelerde"
 },
 "https://www.bloomberght.com/piyasanin-yil-sonu-enflasyon-beklentisi-yuzde-29-81-3799124": {
 "title_tr": "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81",
@@ -1308,14 +1395,16 @@
 "2027 Ocak ayı en yüksek aylık enflasyon tahmini: yüzde 4,27"
 ],
 "impact": "",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81"
 },
 "https://www.ekonomim.com/dunya/nyt-mercek-altina-aldi-trumpin-gerekce-gosterdigi-kuba-dronlari-gercekten-tehdit-unsuru-mu-haberi-940414": {
 "title_tr": "NYT mercek altına aldı: Trump'ın gerekçe gösterdiği Küba dronları gerçekten tehdit unsuru mu?",
 "text": "The New York Times'ın uzman analizlerine dayanan incelemesi, Trump yönetiminin Küba saldırılarına gerekçe gösterdiği dronların ABD anakarasına ulaşamayacağını ortaya koydu. Uzmanlar, araçların çoğunun kısa ve orta menzilli keşif sistemleri olduğunu belirterek Washington'un güvenlik tehdidi iddiasını sorguluyor.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "NYT mercek altına aldı: Trump'ın gerekçe gösterdiği Küba dronları gerçekten tehdit unsuru mu?"
 },
 "https://www.ekonomim.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-940416": {
 "title_tr": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
@@ -1324,7 +1413,8 @@
 "Hedef yıl: 2027"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak"
 },
 "https://www.ekonomim.com/sektorler/ambalaj-sanayisi-2027de-avrupadaki-yerini-guclendirmeyi-hedefliyor-haberi-940412": {
 "title_tr": "Ambalaj sanayisi 2027'de Avrupa'daki yerini güçlendirmeyi hedefliyor",
@@ -1334,7 +1424,8 @@
 "Hedef yıl: 2027"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Ambalaj sanayisi 2027'de Avrupa'daki yerini güçlendirmeyi hedefliyor"
 },
 "https://www.cumhuriyet.com.tr/siyaset/selahattin-demirtas-in-2027-mesajinda-ocak-ayi-uyarisi-anlamsiz-oyalamalar-guvensizligi-derinlestiriyor-2568891": {
 "title_tr": "Selahattin Demirtaş'ın 2027 mesajında 'ocak ayı' uyarısı: 'Anlamsız oyalamalar güvensizliği derinleştiriyor'",
@@ -1344,7 +1435,8 @@
 "Kritik dönem: Ocak ayı"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Selahattin Demirtaş'ın 2027 mesajında 'ocak ayı' uyarısı: 'Anlamsız oyalamalar güvensizliği derinleştiriyor'"
 },
 "https://www.dunya.com/finans/emtia/petrolde-yuzde-48i-asan-yukselis-analistlerden-yeni-fiyat-sicramasi-uyarisi-haberi-852510": {
 "title_tr": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı",
@@ -1354,14 +1446,16 @@
 "Yılbaşından bu yana değişim: %48,58 değer kazancı"
 ],
 "impact": "Bölgedeki gerilimin tırmanması halinde petrol fiyatlarında ani ve sert yükselişler bekleniyor.",
-"from": null
+"from": null,
+"head": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı"
 },
 "https://www.ekonomim.com/sehirler/sartlar-zorluyor-ancak-konya-sanayisi-uretmeye-devam-ediyor-haberi-940410": {
 "title_tr": "Şartlar zorluyor ancak Konya Sanayisi üretmeye devam ediyor",
 "text": "Konya Sanayi Odası Başkanı Mustafa Büyükeğen, Aralık Ayı Meclis Toplantısı'nda 2026 yılına ilişkin değerlendirmelerde bulundu ve sanayicilerin yeni yıla dair beklentilerini paylaştı. Mevcut şartların üretimi zorladığını belirten Büyükeğen, tüm zorluklara rağmen Konya'nın üretim ve ihracat kararlılığını koruduğunu vurguladı.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "Şartlar zorluyor ancak Konya Sanayisi üretmeye devam ediyor"
 },
 "https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html": {
 "title_tr": "Sanayi Yatırımlarının Yeni Belirleyicisi Temiz ve Ucuz Elektrik Olacak",
@@ -1376,7 +1470,8 @@
 "impact": "Temiz ve rekabetçi maliyetli elektriğe erişim, sanayi yatırımlarının coğrafi dağılımını ve finansmana erişimi belirleyen ana eksenlerden biri haline gelecek.",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Sanayi Yatırımlarının Yeni Belirleyicisi Temiz ve Ucuz Elektrik Olacak"
 },
 "https://www.ekonomim.com/kose-yazisi/sekerin-tadi-kacsa-da-yatirima-devam-etti-14-magazayi-17-milyon-liraya-susledi/940437": {
 "title_tr": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!",
@@ -1389,7 +1484,8 @@
 ],
 "impact": "Vatandaşın şekere ve tatlıya daha az bütçe ayırması firmanın cirosunu olumsuz etkiledi.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!"
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main": {
 "title_tr": "Borsa Bugün: Treasury Yields Yükseldi, Hisseler Düştü",
@@ -1407,7 +1503,8 @@
 "Esed yönetiminin devrilme tarihi: 8 Aralık 2024"
 ],
 "impact": "Bölgesel gerilimler yeniden inşa yatırımlarını geciktirebiliyor ve ekonomik toparlanmayı olumsuz etkiliyor.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "SETA'dan Suriye'nin Geleceği başlıklı konferans"
 },
 "https://www.aa.com.tr/tr/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi/4174368": {
 "title_tr": "SRC-Kurye Belgesi için Süre 1 Temmuz 2027'ye Uzatıldı",
@@ -1418,7 +1515,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "SRC-Kurye Belgesi için Süre 1 Temmuz 2027'ye Uzatıldı"
 },
 "https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": {
 "title_tr": "Adalet ve Kültür Bakanlıkları Arasında Hükümlüler İçin İş Birliği",
@@ -1432,7 +1530,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Adalet ve Kültür Bakanlıkları Arasında Hükümlüler İçin İş Birliği"
 },
 "https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-vergi-artisina-mudahale-hazirligi-otv-karari-gundemde-haberi-940464": {
 "title_tr": "Bakanlık düğmeye bastı: Akaryakıtta otomatik vergi artışının yapılmaması planlanıyor",
@@ -1479,7 +1578,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ASAL Arastirma'dan 2026 sonu anketi: Siyasi partilerin oy oranlari aciklandi"
 },
 "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521": {
 "title_tr": "ASO Baskani Ardic: 2027 sanayicilerimiz için çok kritik bir yil olacak",
@@ -1497,14 +1597,16 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ABD'nin Kuba'ya saldirisi TBMM gundeminde"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-43430624": {
 "title_tr": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti",
 "text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığına seçilen Muhterem İnce'yi ziyaret ederek yeni görevinde başarılar diledi. Görüşmede kültürel mirasın korunması ve kurumlar arası dayanışmanın önemi vurgulandı.",
 "facts": [],
 "impact": "",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-icin-20-bin-puan-hedefi-dr-nuri-sevgenden-2027-borsa-faiz-ve-kur-tahmini-haberi-940452": {
 "title_tr": "Borsa İstanbul için 20 bin puan hedefi! Dr. Nuri Sevgen'den 2027 borsa, faiz ve kur tahmini",
@@ -1513,7 +1615,8 @@
 "Borsa İstanbul hedefi: 20 bin puan"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Borsa İstanbul için 20 bin puan hedefi! Dr. Nuri Sevgen'den 2027 borsa, faiz ve kur tahmini"
 },
 "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yili-86-milyon-yolcuyla-tamamlayacak-968247.html": {
 "title_tr": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
@@ -1528,7 +1631,8 @@
 "Orta Doğu'daki savaş kaynaklı yolcu kaybı: 5 milyon"
 ],
 "impact": "Orta Doğu'daki savaş ve jeopolitik gerilimler nedeniyle yaşanan uçuş iptalleri ve hava sahası kapanmaları 5 milyon yolcu kaybına yol açarken, kış tarifesinde planlanan uçuş sayılarında düşüşler görülmüştür.",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak"
 },
 "https://www.aa.com.tr/tr/dunya/kktcde-yeni-kabine-ctp-genel-baskani-incirli-tarafindan-cumhurbaskani-erhurmana-sunuldu-/4174396": {
 "title_tr": "KKTC'de yeni kabine CTP Genel Başkanı İncirli tarafından Cumhurbaşkanı Erhürman'a sunuldu",
@@ -1544,7 +1648,8 @@
 "Dışişleri Bakanı: Erkut Şahali"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "KKTC'de yeni kabine CTP Genel Başkanı İncirli tarafından Cumhurbaşkanı Erhürman'a sunuldu"
 },
 "https://www.bloomberght.com/sarj-istasyonlarinda-elektrik-tuketimi-yuzde-80-artti-3799130": {
 "title_tr": "Şarj istasyonlarında elektrik tüketimi sıçradı",
@@ -1560,7 +1665,8 @@
 "DC soket sayısı (Kasım): 22 bin 188"
 ],
 "impact": "Elektrikli araç kullanımındaki ve şarj altyapısındaki hızlı büyüme, şarj istasyonlarında tüketilen elektriğin artmasını sağlarken yenilenebilir enerji entegrasyonunu da hızlandırmıştır.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Şarj istasyonlarında elektrik tüketimi sıçradı"
 },
 "https://www.ekonomim.com/sehirler/mpiosb-baskani-salih-esen-sanayici-2027de-uretimini-korumaya-odaklanacak-haberi-940460": {
 "title_tr": "MPİOSB Başkanı Salih Esen: Sanayici 2027’de üretimini korumaya odaklanacak",
@@ -1570,7 +1676,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "MPİOSB Başkanı Salih Esen: Sanayici 2027’de üretimini korumaya odaklanacak"
 },
 "https://www.cumhuriyet.com.tr/siyaset/devlet-bahceli-den-kibris-mesaji-cozum-iki-devletli-yapida-2568918": {
 "title_tr": "Devlet Bahçeli'den Kıbrıs mesajı: Çözüm iki devletli yapıda",
@@ -1582,7 +1689,8 @@
 "Suriye Ateşkes ve Tam Entegrasyon Anlaşması tarihi: 18 Ocak 2026"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Devlet Bahçeli'den Kıbrıs mesajı: Çözüm iki devletli yapıda"
 },
 "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main": {
 "title_tr": "ABD Hisseleri Treasury Yields Artışıyla Geriledi",
@@ -1606,7 +1714,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Milli Piyango'nun 1 Milyar TL'lik Büyük İkramiyesiyle Neler Satın Alınabilir?"
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": {
 "title_tr": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım",
@@ -1622,7 +1731,8 @@
 "Atık yönetim maliyeti tasarrufu: 88,1 milyon avro"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Bakan Kurum'dan Bu Yıl Çevre Alanında Yürütülen Çalışmalara İlişkin Paylaşım"
 },
 "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Nijerya'daki Havalimanı Yakınlarında Düşen Uçakta Ukraynalı Pilot Yaşamını Yitirdi",
@@ -1647,7 +1757,8 @@
 ],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "EİB 2027'de 20 Milyar Dolar İhracatı Hedefliyor"
 },
 "https://www.trthaber.com/haber/gundem/bakan-kurum-cop31de-dunyaya-ilham-veren-sifir-atik-ile-yeni-bir-asamaya-gectik-968259.html": {
 "title_tr": "Bakan Kurum: COP31'de Dünyaya İlham Veren Sıfır Atık ile Yeni Bir Aşamaya Geçtik",
@@ -1663,7 +1774,8 @@
 "Depozito Yönetim Sistemi yıllık hedef: 25 milyar ambalaj, 30 milyar lira katkı"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Kurum: COP31'de Dünyaya İlham Veren Sıfır Atık ile Yeni Bir Aşamaya Geçtik"
 },
 "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": {
 "title_tr": "e-Ruhsat Uygulaması Konut Üretiminde Süreçleri Hızlandıracak",
@@ -1675,14 +1787,16 @@
 "impact": "Uygulamanın hayata geçmesiyle gayrimenkul ve inşaat sektöründe bürokratik maliyetlerin azalması ve konut üretim süreçlerinin hızlanması bekleniyor.",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "e-Ruhsat Uygulaması Konut Üretiminde Süreçleri Hızlandıracak"
 },
 "https://www.cumhuriyet.com.tr/siyaset/disisleri-nin-kuba-aciklamasi-zayif-bulundu-buyuk-agabeye-seslerini-yukseltemiyorlar-2568907": {
 "title_tr": "Dışişleri Bakanlığı'nın Küba Açıklaması Muhalefet Tarafından Zayıf Bulundu",
 "text": "Dışişleri Bakanlığı'nın ABD'nin Küba'ya yönelik saldırısına ilişkin gecikmeli ve kınama içermeyen açıklaması muhalefet partilerinden tepki topladı. Siyasiler, açıklamada ABD'nin adının anılmamasını ve uluslararası hukukun ihlaline sessiz kalınmasını eleştirdi.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Dışişleri Bakanlığı'nın Küba Açıklaması Muhalefet Tarafından Zayıf Bulundu"
 },
 "https://www.cumhuriyet.com.tr/siyaset/casusluk-davasinda-tahliye-edilen-merdan-yanardag-dan-dikkat-ceken-aciklama-imamoglu-na-gore-19-mart-operasyonlarinda-kilicdaroglu-nun-onayi-var-2568902": {
 "title_tr": "Tahliye Edilen Merdan Yanardağ'dan Çarpıcı Açıklamalar",
@@ -1691,21 +1805,24 @@
 "Tutukluluk süresi: 422 gün"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Tahliye Edilen Merdan Yanardağ'dan Çarpıcı Açıklamalar"
 },
 "https://www.ekonomim.com/sehirler/denibden-ihracatcilara-dijital-urun-pasaportu-egitimi-haberi-940465": {
 "title_tr": "DENİB'den İhracatçılara Dijital Ürün Pasaportu Eğitimi",
 "text": "Denizli İhracatçılar Birliği (DENİB), ihracatçı firmaları Avrupa Birliği'nin yeşil dönüşüm ve dijitalleşme düzenlemeleri hakkında bilgilendirmek amacıyla eğitim programı düzenledi.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "DENİB'den İhracatçılara Dijital Ürün Pasaportu Eğitimi"
 },
 "https://www.aa.com.tr/tr/dunya/suriyenin-kuzeybatisindaki-kamplarda-kis-evlerine-donemeyen-ailelerin-yasam-mucadelesini-agirlastiriyor/4174313": {
 "title_tr": "Suriye'nin kuzeybatısındaki kamplarda kış, evlerine dönemeyen ailelerin yaşam mücadelesini ağırlaştırıyor",
 "text": "Suriye'deki rejim değişikliğinin ardından köyleri tamamen yıkılan ve evlerine dönemeyen aileler kamplarda zorlu kış şartlarıyla mücadele ediyor. Ağır ekonomik koşullar ve yetersiz altyapı, yerinden edilen kişilerin günlük hayatını sürdürmesini güçleştiriyor.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Suriye'nin kuzeybatısındaki kamplarda kış, evlerine dönemeyen ailelerin yaşam mücadelesini ağırlaştırıyor"
 },
 "https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142": {
 "title_tr": "TUSAŞ'tan Bangladeş'e ATAK ihracatı",
@@ -1717,7 +1834,8 @@
 "Miktar: 6 adet"
 ],
 "impact": "Anlaşma, Türkiye'nin savunma sanayindeki küresel konumuna ve yüksek katma değerli ihracatına katkı sağlıyor.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "TUSAŞ'tan Bangladeş'e ATAK ihracatı"
 },
 "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-isci-alimi-sonuclari-2026-8-bin-939-isci-alimi-sonuclari-ne-zaman-aciklanacak-1757785": {
 "title_tr": "Sağlık Bakanlığı işçi alımı sonuçları 2026. 8 bin 939 işçi alımı sonuçları ne zaman açıklanacak?",
@@ -1730,7 +1848,8 @@
 "Kura Çekimi Öngörülen Tarih: Şubat ayı"
 ],
 "impact": "",
-"from": "NTV"
+"from": "NTV",
+"head": "Sağlık Bakanlığı işçi alımı sonuçları 2026. 8 bin 939 işçi alımı sonuçları ne zaman açıklanacak?"
 },
 "https://www.ekonomim.com/sehirler/btsoda-sektorlerin-sozu-projeye-kararlari-butceye-donusecek-haberi-940449": {
 "title_tr": "BTSO'da sektörlerin sözü projeye, kararları bütçeye dönüşecek",
@@ -1740,7 +1859,8 @@
 "Meslek Komitesi Sayısı: 70"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "BTSO'da sektörlerin sözü projeye, kararları bütçeye dönüşecek"
 },
 "https://www.ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458": {
 "title_tr": "Ege Bölgesi Sanayi Odası Başkanı Mustafa Karabağlı’dan sabit vergi çağrısı",
@@ -1750,7 +1870,8 @@
 "Talep edilen sabit vergi oranı: %20"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Ege Bölgesi Sanayi Odası Başkanı Mustafa Karabağlı’dan sabit vergi çağrısı"
 },
 "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed": {
 "title_tr": "Reed: İngiltere'de iş ilanları yapay zeka tarafından yutuluyor",
@@ -1776,7 +1897,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "1 Milyon TL'nin Aylık Getirisi Ne Kadar? Aralık Ayı Mevduat Faizleri"
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-nin-kuba-ya-saldirisi-ucm-ye-tasiniyor-suc-duyurusunda-bulundular-2568913": {
 "title_tr": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!",
@@ -1788,7 +1910,8 @@
 "Suç duyurusunda bulunulan kişiler: Donald John Trump, JD Vance, Pete Hegseth, Marco Rubio, John Ratcliffe, General Dan Caine"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ABD'nin Küba'ya saldırısı UCM'ye taşınıyor: Suç duyurusunda bulundular!"
 },
 "https://www.aa.com.tr/tr/dunya/abdde-2026da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti/4174352": {
 "title_tr": "ABD'de 2026'da Müslümanlar Dahil Bazı Gruplara Yönelik Nefret Suçları En Yüksek Seviyeye Çıktı",
@@ -1802,7 +1925,8 @@
 "Protestan karşıtı nefret suçları: yüzde 21 azaldı"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'de 2026'da Müslümanlar Dahil Bazı Gruplara Yönelik Nefret Suçları En Yüksek Seviyeye Çıktı"
 },
 "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
 "title_tr": "Rusya ve Çin’den ABD’nin Küba’ya saldırılarına kınama",
@@ -1824,7 +1948,8 @@
 "Etkilenen tesis: HENDEX"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Balsu'nun Fındık Kabuğundan Aktif Karbon Üretecek HENDEX Tesisinde Seri Üretim Mart 2027'de Başlayacak"
 },
 "https://www.dunya.com/foto-galeri/ekonomi/altin-ve-gumuste-2027-senaryosu-isvicreli-dev-rakamlari-acikladi-galeri-852536": {
 "title_tr": "Altın ve Gümüşte 2027 Senaryosu! İsviçreli Dev Rakamları Açıkladı",
@@ -1836,7 +1961,8 @@
 "Etkilenen metaller: Altın ve gümüş"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Altın ve Gümüşte 2027 Senaryosu! İsviçreli Dev Rakamları Açıkladı"
 },
 "https://www.ekonomim.com/ekonomi/bankacilikta-kar-tablosu-degisti-kasim-ayinda-guclu-artis-haberi-940492": {
 "title_tr": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
@@ -1872,7 +1998,8 @@
 "facts": [],
 "impact": "Asgari ücretlinin alım gücünün düşmesi ve artan yaşam maliyetleri tüketici harcamalarını baskılayabilir.",
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Asgari ücret cebe girmeden eriyor"
 },
 "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026": {
 "title_tr": "Rekor Benzin Fiyatları, Yapay Zeka ve Enflasyon: Altı Grafikte 2026 ABD Ekonomisi",
@@ -1915,7 +2042,8 @@
 "impact": "Akaryakıtta ÖTV artışından vazgeçilmesi dezenflasyon sürecine katkı sağlayacak.",
 "importance": 6,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Akaryakıtta ÖTV artışı uygulanmayacak"
 },
 "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-1757818": {
 "title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zekanın Sınırları Ele Alınmalı",
@@ -1924,7 +2052,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Cumhurbaşkanı Erdoğan: Yapay Zekanın Sınırları Ele Alınmalı"
 },
 "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1": {
 "title_tr": "ABD, Trump Belirsizliğine Rağmen Private Capital Fundraising Alanında Rekor Pay Aldı",
@@ -1968,7 +2097,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İletişim Başkanı Burhanettin Duran'dan Suriye Mesajı: Terör Örgütlerine Yer Yok"
 },
 "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main": {
 "title_tr": "Jeopolitik Endişeler Nedeniyle Treasury ve Avrupa Tahvil Getirileri Yükseldi",
@@ -2025,7 +2155,8 @@
 "impact": "AB'nin tek taraflı düzenlemelerinin enerji tedarik maliyetlerini artırması ve bazı büyük şirketlerin Avrupa pazarından çekilmesine yol açması bekleniyor.",
 "importance": 7,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Körfez Ülkelerinden AB'ye Enerji Tedarik Güvenliği Uyarısı"
 },
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html": {
 "title_tr": "Cumhurbaşkanı Erdoğan: Türkiye'ye Güçlü Bir Nesil Kazandırdık",
@@ -2036,7 +2167,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Erdoğan: Türkiye'ye Güçlü Bir Nesil Kazandırdık"
 },
 "https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html": {
 "title_tr": "Telefon Numarası Taşıma Sayısı Türkiye Nüfusunun 2,5 Katını Geçti",
@@ -2054,7 +2186,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Telefon Numarası Taşıma Sayısı Türkiye Nüfusunun 2,5 Katını Geçti"
 },
 "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716": {
 "title_tr": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor",
@@ -2065,7 +2198,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Cumhurbaşkanı Erdoğan: Yapay Zeka Kontrolsüz Büyüyor"
 },
 "https://www.cumhuriyet.com.tr/siyaset/chp-genel-baskanligina-aday-olan-salici-dan-yeni-parti-mesaji-birlesme-icin-niyet-var-2568957": {
 "title_tr": "CHP Genel Başkanlığına aday olan Salıcı'dan 'YENİ Parti' mesajı",
@@ -2074,14 +2208,16 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "CHP Genel Başkanlığına aday olan Salıcı'dan 'YENİ Parti' mesajı"
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440": {
 "title_tr": "Cumhurbaşkanı Erdoğan: Türkiye'nin Potansiyelini Küçümseyen Kibir Abidelerine En Güzel Cevabı KAAN'ımızla Verdik",
 "text": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde yaptığı konuşmada yapay zeka kullanımının akademik çalışmalardaki risklerine dikkat çekti. TÜBİTAK'ın geliştirdiği BİLGE sisteminin veri güvenliğini tahkim edeceğini belirten Erdoğan, Türkiye'nin teknolojik alanda önemli bir gelişim kaydettiğini vurguladı.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Cumhurbaşkanı Erdoğan: Türkiye'nin Potansiyelini Küçümseyen Kibir Abidelerine En Güzel Cevabı KAAN'ımızla Verdik"
 },
 "https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html": {
 "title_tr": "Küresel Kömür Talebinde Rekor Beklentisi",
@@ -2099,7 +2235,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Küresel Kömür Talebinde Rekor Beklentisi"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-parti-den-akp-iktidarina-kuba-sessizligi-elestirisi-en-buyuk-milli-guvenlik-sorunu-2569011": {
 "title_tr": "YENİ Parti'den AKP İktisadına 'Küba Sessizliği' Eleştirisi",
@@ -2112,7 +2249,8 @@
 "Tera Fonu borçlanma izni: 1 milyar lira"
 ],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Parti'den AKP İktisadına 'Küba Sessizliği' Eleştirisi"
 },
 "https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html": {
 "title_tr": "Bakan Kacır: 2027'de Bilim ve Teknoloji Yolculuğumuzda Yeni Adımlar Atacağız",
@@ -2127,7 +2265,8 @@
 "Türkiye'nin AR-GE ordusu büyüklüğü: 318 bin kişi"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Kacır: 2027'de Bilim ve Teknoloji Yolculuğumuzda Yeni Adımlar Atacağız"
 },
 "https://www.ekonomim.com/ekonomi/ekonomistler-hesapladi-2026-yili-enflasyonu-kac-olacak-haberi-940517": {
 "title_tr": "Ekonomistler Hesapladı: 2026 Yılı Enflasyonu Kaç Olacak?",
@@ -2142,14 +2281,16 @@
 "importance": 9,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ekonomistler Hesapladı: 2026 Yılı Enflasyonu Kaç Olacak?"
 },
 "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-ilksen-ozalper-i-cezaevinde-ziyaret-etti-2568976": {
 "title_tr": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti",
 "text": "YENİ Parti Genel Başkanı Özgür Özel, Sincan Ceza İnfaz Kurumu'nda tutuklu bulunan Manisa İl Başkanı İlksen Özalper'i ziyaret etti. Yaklaşık iki saat süren görüşmenin ardından Özel herhangi bir açıklama yapmadan ayrıldı.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti"
 },
 "https://www.ekonomim.com/finans/haberler/altin/altin-yatirimcisi-son-3-4-yili-unutsun-gram-altinda-2027-senaryosu-haberi-940508": {
 "title_tr": "Altın Yatırımcısı Son 3-4 Yılı Unutsun! Gram Altında 2027 Senaryosu",
@@ -2162,7 +2303,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Altın Yatırımcısı Son 3-4 Yılı Unutsun! Gram Altında 2027 Senaryosu"
 },
 "https://www.dunya.com/sektorler/emlak/konutta-2027-beklentisi-belli-oldu-faizlerde-dusus-maliyetlerde-artis-haberi-852548": {
 "title_tr": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış",
@@ -2177,7 +2319,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Konutta 2027 beklentisi belli oldu: Faizlerde düşüş, maliyetlerde artış"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-dijital-saglik-altyapimizi-gelistirmeye-devam-ettik-43430794": {
 "title_tr": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik",
@@ -2192,7 +2335,8 @@
 "Organ bağışı yapan vatandaş sayısı: 212 binden fazla"
 ],
 "impact": "",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Memişoğlu: Dijital sağlık altyapımızı geliştirmeye devam ettik"
 },
 "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816": {
 "title_tr": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
@@ -2207,7 +2351,8 @@
 "Tercih tarihleri: 30 Aralık 2026 saat 11.00 - 7 Ocak 2027 saat 23.59"
 ],
 "impact": "",
-"from": "NTV"
+"from": "NTV",
+"head": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?"
 },
 "https://www.trthaber.com/haber/gundem/bakan-kurum-dijital-donusumle-mulkiyet-haklarini-guclendiren-adimlari-bir-yila-sigdirdik-968287.html": {
 "title_tr": "Bakan Kurum: Dijital dönüşümle mülkiyet haklarını güçlendiren adımları bir yıla sığdırdık",
@@ -2219,28 +2364,32 @@
 "Değer Bilgi Merkezi yayım takvimi: 2026 yılında İstanbul'da başladı, 2027'de 81 il geneline yayılacak"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Kurum: Dijital dönüşümle mülkiyet haklarını güçlendiren adımları bir yıla sığdırdık"
 },
 "https://www.ekonomim.com/ekonomi/turkiye-ekonomisinde-2026in-kirilma-noktalari-fon-krizi-piyasalarin-seyrini-degistirdi-haberi-940522": {
 "title_tr": "Türkiye ekonomisinde 2026'nın kırılma noktaları: Fon krizi piyasaların seyrini değiştirdi",
 "text": "Türkiye ekonomisi 2026 yılında enflasyon, faiz, rezervler, borsa ve yatırım fonlarında yaşanan kriz gibi zorlu gelişmelerle sınav verdi. Savaşın etkileri, yabancı yatırımcı çıkışları ve değişen ekonomi politikaları yılın seyrini belirledi.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "Türkiye ekonomisinde 2026'nın kırılma noktaları: Fon krizi piyasaların seyrini değiştirdi"
 },
 "https://www.aa.com.tr/tr/kultur/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor/4174542": {
 "title_tr": "TRT 2 Yeni Yılı İki Özel Konserle Karşılıyor",
 "text": "TRT 2, yılbaşı gecesi ve yeni yılın ilk gününde iki özel konser yayınlayacak. Cumhurbaşkanlığı Senfoni Orkestrası'nın İstanbul yeni yıl konseri ile Viyana Filarmoni Orkestrasının geleneksel yeni yıl konseri izleyiciyle buluşacak.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "TRT 2 Yeni Yılı İki Özel Konserle Karşılıyor"
 },
 "https://www.ekonomim.com/ekonomi/otomotiv-ve-agir-sanayide-teknolojik-gecis-tedarikci-ekosisteminde-degisen-dengeler-haberi-940521": {
 "title_tr": "Otomotiv ve Ağır Sanayide Teknolojik Geçiş: Tedarikçi Ekosisteminde Değişen Dengeler",
 "text": "Elektrikli tahrik sistemleri, dijitalleşme ve düşük karbonlu üretim standartları otomotiv ve ağır sanayi üreticilerinin alt katmanlarını etkilemektedir. Parça ve malzeme sağlayıcıları, değişen talep yapısı ile yatırım gereklilikleri doğrultusunda yeni konumlar aramaktadır.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "Otomotiv ve Ağır Sanayide Teknolojik Geçiş: Tedarikçi Ekosisteminde Değişen Dengeler"
 },
 "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldiri-icin-gerekce-gosterdigi-silahlar-tartisma-konusu-oldu/4174486": {
 "title_tr": "ABD'nin Küba'ya Saldırı İçin Gerekçe Gösterdiği Silahlar Tartışma Konusu Oldu",
@@ -2253,14 +2402,16 @@
 "Şahid-136 savaş başlığı: 50 kilogram"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin Küba'ya Saldırı İçin Gerekçe Gösterdiği Silahlar Tartışma Konusu Oldu"
 },
 "https://www.ekonomim.com/foto-galeri/saglik/surekli-yorgun-hissediyorsaniz-dikkat-demir-eksikligi-bu-belirtilerle-ortaya-cikabiliyor-s1-galeri-940520": {
 "title_tr": "Sürekli Yorgun Hissediyorsanız Dikkat! Demir Eksikliği Bu Belirtilerle Ortaya Çıkabiliyor",
 "text": "Demir eksikliği sürekli yorgunluk, halsizlik, baş dönmesi, nefes darlığı ve saç dökülmesi gibi belirtilerle kendini göstermektedir. Vücudun oksijen taşıma işlevini etkileyen bu durumun nedenleri arasında yetersiz demir alımı, yoğun adet kanaması ve emilim sorunları yer almaktadır.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "Sürekli Yorgun Hissediyorsanız Dikkat! Demir Eksikliği Bu Belirtilerle Ortaya Çıkabiliyor"
 },
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": {
 "title_tr": "İçişleri Bakanlığından yaklaşık 107 bin motokuryeye \"güvenli sürüş\" uyarısı",
@@ -2276,14 +2427,16 @@
 "Ölümlü kaza sayısındaki değişim: yüzde 19,5 azalış"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "İçişleri Bakanlığından yaklaşık 107 bin motokuryeye \"güvenli sürüş\" uyarısı"
 },
 "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518": {
 "title_tr": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
 "text": "Yurt dışına çıkış yasağına rağmen TIR dorsesinin altında gizlenerek Bulgaristan'a geçmek isterken yakalanıp tutuklanan YouTuber Arif Kocabıyık, Antalya'da yargılandığı davada tahliye edildi.",
 "facts": [],
 "impact": "",
-"from": null
+"from": null,
+"head": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi"
 },
 "https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048": {
 "title_tr": "Erdoğan, DSP Genel Başkanı Aksakal'la Görüştü",
@@ -2292,7 +2445,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Erdoğan, DSP Genel Başkanı Aksakal'la Görüştü"
 },
 "https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561": {
 "title_tr": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
@@ -2316,7 +2470,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "NATO boru hattı delindi, jet yakıtı mahalleye yayıldı! 3 kişi hastanelik oldu"
 },
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-mustafa-ciftci-katarli-mevkidasi-ile-gorustu-43430996": {
 "title_tr": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüştü",
@@ -2325,7 +2480,8 @@
 "İmzalanan anlaşmalar: 2027-2028 Ortak Eylem Planı ve Karşılıklı İşbirliği Faaliyetleri Yol Haritası"
 ],
 "impact": "",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüştü"
 },
 "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right": {
 "title_tr": "Avrupa, Çin'in ekonomik tehdidiyle başa çıkmak ve sağa kayışı önlemek için uyum ve cesarete ihtiyaç duyuyor",
@@ -2357,7 +2513,8 @@
 "Seattle konut fiyatları yıllık düşüş: %2,8"
 ],
 "impact": "Konut fiyatlarındaki artışın enflasyonun altında kalmasıyla ABD'de konut fiyatları reel bazda üst üste 17. ayda geriledi.",
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "ABD Konut Fiyat Artışında Yavaşlama"
 },
 "https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530": {
 "title_tr": "Takasbank'ın 2027 Tarifesi Belli Oldu, Hangi Hizmetin Ücreti Ne Kadar?",
@@ -2448,28 +2605,32 @@
 "Temel öncelik: Gümrük Birliği temelinde AB ile inşa edilen rekabetçi üretim ve tedarik zincirlerinin korunması ve yeni nesil teknolojilere yönelik yatırımların kazandırılması"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Bakan Bolat: Temel önceliğimiz AB ile inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır"
 },
 "https://www.cumhuriyet.com.tr/siyaset/kuba-eylemleri-uzerine-abd-den-turkiye-deki-vatandaslarina-uyarilar-dikkat-cekmemeye-calisin-2569035": {
 "title_tr": "'Küba' eylemleri üzerine ABD'den Türkiye'deki vatandaşlarına uyarılar: 'Dikkat çekmemeye çalışın'",
 "text": "ABD'nin Türkiye'deki Diplomatik Temsilciliği, Türkiye'de düzenlenebilecek kalabalık gösteriler ve toplantılar nedeniyle vatandaşları için güvenlik uyarısında bulundu. Açıklamada, barışçıl amaçlı görünen toplantıların bile şiddete dönüşebileceği belirtilerek vatandaşların kalabalıklardan uzak durması ve dikkat çekmemeye özen göstermesi istendi.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "'Küba' eylemleri üzerine ABD'den Türkiye'deki vatandaşlarına uyarılar: 'Dikkat çekmemeye çalışın'"
 },
 "https://www.cumhuriyet.com.tr/siyaset/anne-karnindan-itibaren-kimyasal-tehdidi-yeni-partili-bulent-sik-tan-5-maddelik-cozum-onerisi-2569032": {
 "title_tr": "Anne karnından itibaren 'kimyasal' tehdidi: YENİ Partili Bülent Şık’tan 5 maddelik çözüm önerisi",
 "text": "YENİ Parti Parti Meclisi Üyesi Bülent Şık, UNEP ve WHO'nun yayımladığı rapora dayanarak çocukların anne karnından itibaren hormonal sistem bozucu kimyasallara maruz kaldığını belirtti. Türkiye'de bu konuda yasal mevzuat ve ulusal veri eksikliğine dikkat çeken Şık, kimyasalların kontrolü ve çocuk sağlığının korunması için 5 maddelik çözüm önerisi açıkladı.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Anne karnından itibaren 'kimyasal' tehdidi: YENİ Partili Bülent Şık’tan 5 maddelik çözüm önerisi"
 },
 "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": {
 "title_tr": "Bakan Bolat, AB'nin 'Made in EU' politikası için iş dünyasıyla bir araya geldi",
 "text": "Ticaret Bakanı Ömer Bolat, TOBB, DEİK, TİM, MÜSİAD, TÜSİAD ve diğer iş dünyası temsilcileriyle bir araya gelerek AB'nin Sanayi Hızlandırma Yasası sürecini görüştü. Toplantıda Gümrük Birliği çerçevesindeki tedarik zincirlerinin ve mevcut yatırımların korunmasının önemi vurgulandı. Kamu ve özel sektörün ortak hareket ederek Türkiye'nin haklarını korumak için diplomasiyi sürdüreceği belirtildi.",
 "facts": [],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Bolat, AB'nin 'Made in EU' politikası için iş dünyasıyla bir araya geldi"
 },
 "https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758": {
 "title_tr": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere 10 Milyon Dolarlık Finansman",
@@ -2482,7 +2643,8 @@
 "impact": "Özbekistan'daki KOBİ'lere yönelik finansman desteği, üye ülkeler arasındaki ekonomik entegrasyonu ve sınır ötesi ticareti canlandıracak.",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere 10 Milyon Dolarlık Finansman"
 },
 "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790": {
 "title_tr": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
@@ -2492,7 +2654,8 @@
 "Fon yapısı: Döviz bazlı yatırım fonları"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor"
 },
 "https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html": {
 "title_tr": "Bakan Güler: Ülkemizin füze teknolojilerinde ulaştığı yetkinliğin güzide örneklerinden biridir",
@@ -2503,21 +2666,24 @@
 "Envantere giriş yılı: 2025"
 ],
 "impact": "",
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Güler: Ülkemizin füze teknolojilerinde ulaştığı yetkinliğin güzide örneklerinden biridir"
 },
 "https://www.cumhuriyet.com.tr/siyaset/eski-kktc-basbakani-ustel-in-sikayeti-uzerine-yargic-karsisina-cikti-rauf-denktas-in-danismani-sabahattin-ismail-turkiye-de-tutuklandi-2569019": {
 "title_tr": "Rauf Denktaş'ın danışmanı Sabahattin İsmail Türkiye'de tutuklandı",
 "text": "Eski KKTC Başbakanı Ünal Üstel'in şikayeti üzerine Türkiye'de gözaltına alınan gazeteci Sabahattin İsmail, halkı yanıltıcı bilgiyi alenen yayma suçlamasıyla tutuklanarak Sincan Cezaevi'ne gönderildi. İsmail, söz konusu yazılarını KKTC'de kaleme aldığını ve suçlamaları kabul etmediğini belirtti.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Rauf Denktaş'ın danışmanı Sabahattin İsmail Türkiye'de tutuklandı"
 },
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745": {
 "title_tr": "İletişim Başkanı Duran: Türkiye, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye devam edecek",
 "text": "İletişim Başkanı Burhanettin Duran, SETA'nın düzenlediği konferansta Türkiye'nin Suriye'nin toprak bütünlüğünü ve egemenliğini desteklemeyi sürdüreceğini vurguladı. Küresel belirsizlikler ve artan çatışma risklerine dikkat çeken Duran, Türkiye'nin bölgesel istikrar ve güvenlik inisiyatifleri aldığını belirtti. Açıklama, bölgesel güvenlik ve Suriye'nin yeniden inşası açısından önem taşıyor.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "İletişim Başkanı Duran: Türkiye, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye devam edecek"
 },
 "https://www.ekonomim.com/sirketler/rieter-uretim-merkezini-cine-kaydiriyor-almanyada-istihdam-daralacak-haberi-940535": {
 "title_tr": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak",
@@ -2529,7 +2695,8 @@
 "Tamamlanma hedefi: 2028'in ilk yarısı"
 ],
 "impact": "",
-"from": null
+"from": null,
+"head": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
 "title_tr": "Borsa Günü Yükselişle Kapattı",
@@ -2558,7 +2725,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi"
 },
 "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1": {
 "title_tr": "Milyarder Trader Chris Rokos Bu Yıl Kendisine 132 Milyon Sterlin Ödedi",
@@ -2588,7 +2756,8 @@
 "impact": "Borsa günü yükselisle tamamlarken teknoloji, turizm ve insaat sektörleri yükseldi, ulastirma, spor ve sigorta hisseleri düstü.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Piyasa özeti: 29 Aralik 2026 Borsa, Döviz, Altin ve Kripto piyasalarindaki son durum"
 },
 "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": {
 "title_tr": "Çin, ilk yapay zeka yasa taslağını yasama gündemine aldı",
@@ -2597,14 +2766,16 @@
 "Yasa taslağı kapsamı: 6 bölüm ve 81 maddecik"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Çin, ilk yapay zeka yasa taslağını yasama gündemine aldı"
 },
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883": {
 "title_tr": "Dünya Spor Zirvesi sona erdi",
 "text": "Dubai Spor Konseyi tarafından düzenlenen Dünya Spor Zirvesi, farklı branşlardan katılımcıların yer aldığı oturumlarla sona erdi. Zirvede sporun geleceği, teknolojisi, ekonomisi ve yayıncılığı ele alındı. Bu organizasyon, küresel spor endüstrisindeki paydaşların bir araya gelerek sektörün gelişim imkanlarını değerlendirmesi açısından önem taşıdı.",
 "facts": [],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "Dünya Spor Zirvesi sona erdi"
 },
 "https://www.hurriyet.com.tr/gundem/bakanliktan-bebegin-agzina-emzik-bantlandigi-iddiasina-sorusturma-43431088": {
 "title_tr": "Bakanlıktan bebeğin ağzına emzik bantlandığı iddiasına soruşturma",
@@ -2612,7 +2783,8 @@
 "facts": [],
 "impact": "",
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Bakanlıktan bebeğin ağzına emzik bantlandığı iddiasına soruşturma"
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": {
 "title_tr": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
@@ -2621,7 +2793,8 @@
 "İran enflasyon tahmini / seviyesi: %301"
 ],
 "impact": "",
-"from": "AA"
+"from": "AA",
+"head": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu"
 },
 "https://www.ekonomim.com/ekonomi/emekli-zamminda-beklenen-rakamlar-degisebilir-ali-tezel-hem-tutar-hem-tarih-verdi-dag-fare-doguracak-haberi-940540": {
 "title_tr": "Emekli zammında beklenen rakamlar değişebilir! Ali Tezel hem tutar hem tarih verdi: Dağ fare doğuracak!",
@@ -2631,14 +2804,16 @@
 ],
 "impact": "",
 "from": null,
-"tries": 2
+"tries": 2,
+"head": "Emekli zammında beklenen rakamlar değişebilir! Ali Tezel hem tutar hem tarih verdi: Dağ fare doğuracak!"
 },
 "https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-o-goruntuler-ortaya-cikti-2569059": {
 "title_tr": "ABD, Küba'ya saldırdı: O görüntüler ortaya çıktı",
 "text": "ABD ordusunun Havana'ya düzenlediği saldırının güvenlik kamerası görüntüleri ortaya çıktı. Saldırıda EMI Granma tersanesine yakın bir bölge ve 4 depo binası hedef alındı.",
 "facts": [],
 "impact": "",
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "ABD, Küba'ya saldırdı: O görüntüler ortaya çıktı"
 },
 "https://www.hurriyet.com.tr/gundem/istanbul-altin-rafinerisi-asye-yonelik-davada-yargilama-basladi-43431066": {
 "title_tr": "12,5 milyon dolarlık kamu zararı iddiası | İstanbul Altın Rafinerisi AŞ'ye yönelik davada yargılama başladı",
@@ -2651,7 +2826,8 @@
 "Diğer 41 şüpheli için talep edilen hapis cezası: 11 yıldan 36 yıla kadar"
 ],
 "impact": "",
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "12,5 milyon dolarlık kamu zararı iddiası | İstanbul Altın Rafinerisi AŞ'ye yönelik davada yargılama başladı"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-muradiyede-ilkbaharda-kalici-konutlarimizin-yapimina-baslayacagiz-43431147": {
 "title_tr": "Bakan Çiftçi: Muradiye'de ilkbaharda kalıcı konutların yapımına başlayacağız",
@@ -2667,7 +2843,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Çiftçi: Muradiye'de ilkbaharda kalıcı konutların yapımına başlayacağız"
 },
 "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
 "title_tr": "Siber Güvenlik Hisseleri Alphabet'in Yapay Zeka İhlaliyle Yükseldi",
@@ -2688,7 +2865,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi"
 },
 "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183": {
 "title_tr": "Nissan, ABD'de 197 bin aracini geri cagiriyor",
@@ -2701,7 +2879,8 @@
 "impact": "Olayin sirketin hisseleri uzerinde sinirli bir baski yaratmasi muhtemeldir.",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Nissan, ABD'de 197 bin aracini geri cagiriyor"
 },
 "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD Doğumlu 11 Yaşındaki Çocuk Moğolistan'ın En Üst Düzey Budist Lideri Oldu",
@@ -2754,7 +2933,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'de Önde Gelen Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti-43431151": {
 "title_tr": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını Ziyaret Etti",
@@ -2763,7 +2943,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını Ziyaret Etti"
 },
 "https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548": {
 "title_tr": "55 yıllık sanayi şirketi Normsan Basınçlı Döküm için konkordato kararı",
@@ -2777,7 +2958,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "55 yıllık sanayi şirketi Normsan Basınçlı Döküm için konkordato kararı"
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
 "title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
@@ -2794,7 +2976,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-gunaydin-dan-muradiye-cagrisi-esnafin-borclari-ertelensin-2569081": {
 "title_tr": "YENİ Partili Günaydın'dan Muradiye'de Deprem Sonrası Borçların Ertelenmesi Çağrısı",
@@ -2807,7 +2990,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Partili Günaydın'dan Muradiye'de Deprem Sonrası Borçların Ertelenmesi Çağrısı"
 },
 "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1": {
 "title_tr": "Yapay zekâ odaklı büyük anlaşmalar küresel M&A hacmini 5 trilyon doların üzerine çıkardı",
@@ -2832,7 +3016,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Nissan Yazılım Hatası Nedeniyle ABD'de 196 Binden Fazla Aracı Geri Çağırıyor"
 },
 "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": {
 "title_tr": "Amazon hisseleri alışılmadık bir seyir izliyor",
@@ -2861,7 +3046,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Türk şirketlerinin siparişleri milyar doları aştı: ABD iki ürüne 8 milyar dolar harcıyor"
 },
 "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
 "title_tr": "Görüş: Kredi Kartı Faizlerine Üst Sınır Getirilmeli mi?",
@@ -2906,7 +3092,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Bakan Kurum’dan Yarısı Bizden paylaşımı"
 },
 "https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-vanda-deprem-konutlari-2027-eylulde-teslim-edilecek-1757846": {
 "title_tr": "İçişleri Bakanı Çiftçi: Van'da Deprem Konutları 2027 Eylül'de Teslim Edilecek",
@@ -2922,7 +3109,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "İçişleri Bakanı Çiftçi: Van'da Deprem Konutları 2027 Eylül'de Teslim Edilecek"
 },
 "https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591": {
 "title_tr": "Avrupa Borsaları, Fransa Hariç Yükselişle Kapandı",
@@ -2932,7 +3120,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Avrupa Borsaları, Fransa Hariç Yükselişle Kapandı"
 },
 "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
 "title_tr": "Bu Yıl Yine Santa Claus Rally Yaşanmazsa Ne Olur? Yatırımcılar 2027 İçin Neden Panik Yapmamalı?",
@@ -2950,7 +3139,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "MHP Lideri Bahçeli'den Kıbrıs Sorununa İlişkin Açıklama"
 },
 "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1": {
 "title_tr": "Demokratların Trump'ın Küba Hamlesini Hızla Durdurmak İçin Sınırlı Seçeneği Var",
@@ -2974,7 +3164,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle"
 },
 "https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
 "title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
@@ -3017,7 +3208,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti"
 },
 "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179": {
 "title_tr": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
@@ -3034,7 +3226,8 @@
 "impact": "Piyasa fiyatlarındaki değişimler ve ihracat alternatifinin bulunmaması nedeniyle akaryakıt üreticilerine uygulanan telafi mekanizmasının değiştirilmesi gerekiyor.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde"
 },
 "https://www.hurriyet.com.tr/gundem/iran-lideri-hamaneyden-abdnin-kuba-saldirisina-tepki-43431187": {
 "title_tr": "İran lideri Hamaney’den ABD’nin Küba saldırısına tepki",
@@ -3043,7 +3236,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İran lideri Hamaney’den ABD’nin Küba saldırısına tepki"
 },
 "https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160": {
 "title_tr": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu",
@@ -3060,7 +3254,8 @@
 "impact": "Jeopolitik koşulların istikrarlı hale gelmesiyle petrol fiyatlarının ve jet yakıtı maliyetlerinin düşmesi havacılık sektörü açısından daha olumlu bir tablo ortaya çıkarabilir.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu"
 },
 "https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992": {
 "title_tr": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı",
@@ -3069,7 +3264,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı"
 },
 "https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html": {
 "title_tr": "Kamu Konutlarının 2027 Aylık Kira Bedelleri Belirlendi",
@@ -3087,7 +3283,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Kamu Konutlarının 2027 Aylık Kira Bedelleri Belirlendi"
 },
 "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
 "title_tr": "Teknoloji Şirketi CEO'ları Demokratların Yapay Zeka Güvenliği Duruşmasında İfade Verecek",
@@ -3125,7 +3322,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "NATO Boru Hattı Delindi, Üç Kişi Hastaneye Kaldırıldı"
 },
 "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories": {
 "title_tr": "Net-zero ekonomi? 2026 sonunda GDP büyüme göstermeyebilir ancak aldanmayın",
@@ -3152,7 +3350,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı"
 },
 "https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184": {
 "title_tr": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor",
@@ -3165,7 +3364,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor"
 },
 "https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181": {
 "title_tr": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
@@ -3177,7 +3377,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor"
 },
 "https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180": {
 "title_tr": "İran: ABD, Küba'ya itibar için saldırdı",
@@ -3186,7 +3387,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İran: ABD, Küba'ya itibar için saldırdı"
 },
 "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170": {
 "title_tr": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor",
@@ -3200,7 +3402,8 @@
 "impact": "ABD'nin petrol yaptırımları ve ablukası altındaki İran petrol ihracatını artırmak ve finansman sağlamak için yeni adımlar atıyor.",
 "importance": 4,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor"
 },
 "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163": {
 "title_tr": "Hürmüz Boğazı'nda gerilim dinmiyor",
@@ -3212,7 +3415,8 @@
 "impact": "Hürmüz Boğazı'ndaki mayın ve mühimmat olayları bölgedeki jeopolitik riskleri ve petrol sevkiyatı endişelerini artırıyor.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Hürmüz Boğazı'nda gerilim dinmiyor"
 },
 "https://www.bloomberght.com/bakan-bolat-tan-is-orgutleri-ile-made-in-eu-mesaisi-3799162": {
 "title_tr": "Bakan Bolat'tan iş örgütleri ile Made in EU mesaisi",
@@ -3224,7 +3428,8 @@
 "impact": "Türkiye ve AB sanayileri arasındaki tedarik ve değer zinciri bütünleşmesinin korunması için kamu ve özel sektör ortak hareket ediyor.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Bakan Bolat'tan iş örgütleri ile Made in EU mesaisi"
 },
 "https://www.bloomberght.com/2027-de-kuresel-politika-ve-diplomasinin-fay-hatlari-neler-olacak-3799156": {
 "title_tr": "2027'de Küresel Politika ve Diplometrinin Fay Hatları Neler Olacak?",
@@ -3239,7 +3444,8 @@
 "impact": "Made in EU yasası ve ticari düzenlemeler otomotiv, çelik ve enerji teknolojileri başta olmak üzere yatırım kararlarını ve Türk sanayiinin rekabet gücünü etkileyecek.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "2027'de Küresel Politika ve Diplometrinin Fay Hatları Neler Olacak?"
 },
 "https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
 "title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
@@ -3249,7 +3455,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-3uncu-kurucusu-olmustur-43431205": {
 "title_tr": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının 3’üncü kurucusu olmuştur",
@@ -3258,7 +3465,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Tekin: Cumhurbaşkanımız imam hatip okullarının 3’üncü kurucusu olmuştur"
 },
 "https://www.bloomberght.com/2026-nin-servetini-en-cok-artiran-milyarderleri-3799127": {
 "title_tr": "2026'nın servetini en çok artıran milyarderleri",
@@ -3276,7 +3484,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "2026'nın servetini en çok artıran milyarderleri"
 },
 "https://www.ekonomim.com/kuresel-ekonomi/putin-kripto-varliklarda-vergi-kesintisi-duzenlemesini-imzaladi-haberi-940507": {
 "title_tr": "Putin'den kripto yatırımcılarını ilgilendiren vergi kararı",
@@ -3290,7 +3499,8 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Putin'den kripto yatırımcılarını ilgilendiren vergi kararı"
 },
 "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554": {
 "title_tr": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu",
@@ -3300,7 +3510,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu"
 },
 "https://www.bloomberght.com/amb-nin-bulten-saglayicisi-cleverreach-e-siber-saldiri-3799185": {
 "title_tr": "AMB'nin bülten saglayicisi CleverReach'e siber saldiri",
@@ -3311,7 +3522,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "AMB'nin bülten saglayicisi CleverReach'e siber saldiri"
 },
 "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD'den Küba'ya Askeri Saldırı",
@@ -3339,7 +3551,8 @@
 "impact": "İtalya'nın projeden çekilmesi, Avrupa'nın yapay zeka altyapı hamleleri ve ilgili şirketler üzerinde baskı yarattı.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İtalya, AB Destekli Yapay Zeka Veri Merkezi Yarışından Çekiliyor"
 },
 "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
 "title_tr": "Anthropic, Casus Yazılım Suçlamalarının Ardından Gizli Claude Dolandırıcılık Testini Devre Dışı Bıraktı",
@@ -3360,7 +3573,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Engin Altay'dan Özgür Özel'e Tepki"
 },
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": {
 "title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu: KAAN gururumuz olarak semalarda yerini aldı",
@@ -3378,7 +3592,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "AK Parti Genel Başkan Yardımcısı Zorlu: KAAN gururumuz olarak semalarda yerini aldı"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-kacir-turkiye-milli-teknoloji-hamlesi-ile-yukselisini-surduruyor-43431215": {
 "title_tr": "Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor",
@@ -3389,7 +3604,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor"
 },
 "https://www.trthaber.com/haber/gundem/bakan-tekin-mamak-anadolu-imam-hatip-lisesinin-50-yil-donumu-programinda-konustu-968341.html": {
 "title_tr": "Bakan Tekin Mamak Anadolu İmam Hatip Lisesinin 50. yıl dönümü programında konuştu",
@@ -3401,7 +3617,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Tekin Mamak Anadolu İmam Hatip Lisesinin 50. yıl dönümü programında konuştu"
 },
 "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories": {
 "title_tr": "Dow ve S&P 500, Nisan 2025'ten bu yana ilk 'death cross' sinyaline hazırlanıyor",
@@ -3433,7 +3650,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı"
 },
 "https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560": {
 "title_tr": "SPK'dan altı yatırım fonu için tasfiye kararı",
@@ -3446,7 +3664,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK'dan altı yatırım fonu için tasfiye kararı"
 },
 "https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559": {
 "title_tr": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
@@ -3460,7 +3679,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558": {
 "title_tr": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
@@ -3473,7 +3693,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi"
 },
 "https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595": {
 "title_tr": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
@@ -3488,7 +3709,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay"
 },
 "https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190": {
 "title_tr": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
@@ -3502,7 +3724,8 @@
 "impact": "Borsada işlem gören şirketlerin pay sahipliği şeffaflığı artacak ve serbest fonlar için BIST 100 hisselerinde portföy esnekliği sağlanacak.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi"
 },
 "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD'nin Küba'ya Yönelik Saldırısı BM Güvenlik Konseyi'nde Tartışıldı",
@@ -3527,7 +3750,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi"
 },
 "https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191": {
 "title_tr": "Nvidia, 2026'da Yapay Zeka Şirketlerine Yatırımlarını Arttırdı",
@@ -3545,7 +3769,8 @@
 "impact": "Nvidia hisselerinde yaşanan yaklaşık yüzde 40'lık değer kaybı, şirketin yapay zeka alanındaki yoğun yatırım faaliyetleri ve yönetimle ilgili belirsizliklerin piyasadaki etkisini gösteriyor.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Nvidia, 2026'da Yapay Zeka Şirketlerine Yatırımlarını Arttırdı"
 },
 "https://www.ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572": {
 "title_tr": "Ya söylenenler ezber ya bu veriler boş!",
@@ -3555,7 +3780,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ya söylenenler ezber ya bu veriler boş!"
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
 "title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
@@ -3567,7 +3793,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda"
 },
 "https://www.dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571": {
 "title_tr": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı",
@@ -3580,7 +3807,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı"
 },
 "https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
 "title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
@@ -3590,7 +3818,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Sanayicinin 2027 beklentisi üretim gücünü korumak"
 },
 "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
 "title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
@@ -3603,7 +3832,8 @@
 "importance": 6,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 2,
+"head": "2027'de tahvil alımları daha aktif kullanılacak"
 },
 "https://www.ekonomim.com/ekonomi/norvec-teslimatlari-ile-ihracat-rekor-kiriyor-ama-gemi-ve-yat-sektorunde-karamsarlik-hakim-haberi-940567": {
 "title_tr": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim",
@@ -3616,7 +3846,8 @@
 "impact": "Yeni kontrat imzalanamamasının 2027 ve sonrası ihracatı olumsuz etkilemesi bekleniyor.",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim"
 },
 "https://www.ekonomim.com/kose-yazisi/belirsizlik-ve-yikicilik-golgesinde-2027/940578": {
 "title_tr": "Belirsizlik ve yıkıcılık gölgesinde 2027",
@@ -3626,7 +3857,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Belirsizlik ve yıkıcılık gölgesinde 2027"
 },
 "https://www.ekonomim.com/kose-yazisi/2027-vizeli-dunya/940576": {
 "title_tr": "2027: Vizeli dünya",
@@ -3636,7 +3868,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027: Vizeli dünya"
 },
 "https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
 "title_tr": "Üreten unsurlarımız kan ağlıyor",
@@ -3646,7 +3879,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Üreten unsurlarımız kan ağlıyor"
 },
 "https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
 "title_tr": "Yorumsuz ama yoruma açık",
@@ -3656,7 +3890,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "“Yorumsuz” ama yoruma açık…"
 },
 "https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
 "title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
@@ -3670,7 +3905,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı"
 },
 "https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
 "title_tr": "ABD'nin politik agorafobisi",
@@ -3680,7 +3916,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "ABD’nin politik agorafobisi"
 },
 "https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
 "title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
@@ -3697,7 +3934,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi"
 },
 "https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
 "title_tr": "Kim bu yapay zekâ?",
@@ -3707,7 +3945,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Kim bu yapay zekâ?"
 },
 "https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
 "title_tr": "Verimsiz 2026'dan Alınan Dersler, Verimli 2027'ye Vesile Olur Mu?",
@@ -3717,7 +3956,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "“Verimsiz 2026”dan alınan dersler, “Verimli 2027”ye vesile olur mu?"
 },
 "https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
 "title_tr": "2026'da Dünya ve Türkiye Ekonomisine Damga Vuran 10 Gelişme, 2027'ye Devreden Sorunlar",
@@ -3727,7 +3967,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2026 ‘da Dünya ve Türkiye ekonomisine damga vuran 10 gelişme, 2027’ye devreden sorunlar"
 },
 "https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
 "title_tr": "Hedeflerle Gerçekler Arasında 2026: Sabır Testinden Geçen Ekonomi",
@@ -3737,7 +3978,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Hedeflerle gerçekler arasında 2026: Sabır testinden geçen ekonomi"
 },
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan Gri Bursa'ya: Bu Şehir Nereye Gidiyor?",
@@ -3747,7 +3989,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Yeşil Bursa’dan gri Bursa’ya: Bu şehir nereye gidiyor?"
 },
 "https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
 "title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
@@ -3757,7 +4000,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?"
 },
 "https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
 "title_tr": "Avrupa'nın 2027 bekleyişi",
@@ -3767,7 +4011,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Avrupa’nın 2027 bekleyişi"
 },
 "https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -3777,7 +4022,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027’de rekabet gücümüzü nasıl koruyacağız?"
 },
 "https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
 "title_tr": "2027'ye devreden kalkınma",
@@ -3787,7 +4033,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027’ye devreden kalkınma"
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
 "title_tr": "Şirketlerin 2027 Sınavı",
@@ -3804,7 +4051,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"head": "Şirketlerin 2027 sınavı"
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -3822,7 +4070,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 2,
+"head": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi"
 },
 "https://www.ekonomim.com/kose-yazisi/pop-youtuber-sabahattin-hoca-bu-manasiz-karga-fikrasini-kime-anlatti/940584": {
 "title_tr": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
@@ -3832,7 +4081,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?"
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main": {
 "title_tr": "ABD Hisseleri Yüksek Treasury Yields ve Düşük İşlem Hacmi Ortasında Düştü",
@@ -3857,7 +4107,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Sağlık Bakanlığı'na 29 bin personel alınacak"
 },
 "https://www.ekonomim.com/kose-yazisi/abdde-kurduklari-falai-16-milyar-dolari-buldu-selcuk-yasar-odulu-aldi/940582": {
 "title_tr": "ABD'de kurdukları Fal.ai 16 milyar doları buldu, Selçuk Yaşar Ödülü aldı",
@@ -3869,7 +4120,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "ABD’de kurdukları ‘Fal.ai’ 16 milyar doları buldu, ‘Selçuk Yaşar Ödülü’ aldı"
 },
 "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
 "title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
@@ -3881,7 +4133,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?"
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
 "title_tr": "Türkiye nire, Küba nire?",
@@ -3891,7 +4144,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Türkiye nire, Küba nire?"
 },
 "https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
 "title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
@@ -3903,7 +4157,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Geçen yılın kazananları bu yıl ne yaptı?"
 },
 "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132": {
 "title_tr": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
@@ -3912,7 +4167,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
 },
 "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Küba'da ABD saldırılarının ardından endişe ve korku hakim",
@@ -3955,7 +4211,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi"
 },
 "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589": {
 "title_tr": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
@@ -3965,7 +4222,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor"
 },
 "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
 "title_tr": "Trump'ın Küba Saldırısı Çin'in Tayvan Planları İçin Ne Anlama Gelebilir?",
@@ -3993,7 +4251,8 @@
 "impact": "SPK düzenlemeleri ve fon tasfiyeleri, ilgili yatırım fonları ve aracı kurumlar nezdinde likidite ve portföy dengelerini doğrudan etkiliyor.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "SPK: 131 Fonun 97'sinde Tasfiye Tamamlandı"
 },
 "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852569": {
 "title_tr": "Borsa Istanbul günü yükselişle tamamladı",
@@ -4025,7 +4284,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Askeri yardımlarda 2027 limiti 3,5 milyar lira oldu"
 },
 "https://www.bloomberght.com/spk-den-yatirim-fonlarinda-seffaflik-ve-yatirimciyi-koruma-vurgusu-3799192": {
 "title_tr": "SPK'den yatırım fonlarında şeffaflık ve yatırımcıyı koruma vurgusu",
@@ -4043,7 +4303,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "SPK'den yatırım fonlarında şeffaflık ve yatırımcıyı koruma vurgusu"
 },
 "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139": {
 "title_tr": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
@@ -4058,7 +4319,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor"
 },
 "https://www.cumhuriyet.com.tr/yazarlar/oztin-akguc/kaygilar-beklentiler-2569137": {
 "title_tr": "Kaygılar ve Beklentiler",
@@ -4067,7 +4329,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Kaygılar, beklentiler"
 },
 "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main": {
 "title_tr": "Altın Sakin Seyrediyor; Piyasa ABD'nin Küba Saldırısına Tepkisiz Görünüyor",
@@ -4094,7 +4357,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İşte iş kazalarının bilançosu"
 },
 "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
 "title_tr": "Çin Borsası 2022'den Bu Yana En Kötü Yılına Doğru Gidiyor: 2027'de Ne Beklenmeli?",
@@ -4130,7 +4394,8 @@
 "impact": "Özel sağlık sigortası şirketlerinin koruyucu teminat ve pilot çalışmalar yoluyla hasar maliyetlerini optimize etmesi beklenmektedir.",
 "importance": 0,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "RSV’de özel sağlık sigortasında nelere dikkat edilmeli"
 },
 "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1": {
 "title_tr": "Trump Bağlantılı Yatırımcısı Olan Kanadalı Madencilik Şirketi Küba'da Faaliyetleri Yeniden Başlatmak İstiyor",
@@ -4158,7 +4423,8 @@
 "impact": "Sermaye piyasalarında şeffaflığın artması, sistemik risklerin sınırlandırılması ve fon işlemlerinde teminat yapısının güçlenmesi beklenmektedir.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "SPK Yatırım Fonları Düzenlemelerinin Ayrıntılarını Açıkladı"
 },
 "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main": {
 "title_tr": "Nikkei Çip Hisselerinin Baskısıyla %0,2 Geriledi",
@@ -4178,7 +4444,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'de Bomba İhbarı Yapılan Yolcu Uçağı New York'taki Havalimanına İndi"
 },
 "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Dünyanın Sonu mu? Uzmanların Yapay Zeka ve Nükleer Tehdit Endişeleri",
@@ -4211,7 +4478,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Gümrük Müşavirliği Asgari Ücret Tarifesinde Değişiklik"
 },
 "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html": {
 "title_tr": "SPK: Tasfiye Sürecindeki 131 Fondan 97'sinin Tasfiyesi Tamamlandı",
@@ -4229,7 +4497,8 @@
 "impact": "SPK düzenlemeleri ve fon tasfiyeleri piyasa şeffaflığını ve güvenilirliğini artırmayı hedeflerken, serbest fonların BIST 100 muafiyeti sektörel dengeyi etkilemektedir.",
 "importance": 7,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı"
 },
 "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main": {
 "title_tr": "Bu Analist İran Savaşının Petrol Üzerindeki Etkisini Doğru Tahmin Etti. Sırada Ne Olduğunu Düşünüyor",
@@ -4322,7 +4591,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Erdoğan'dan Hal Yasası İçin Hızlandırma Talimatı ve Emekli Zammı Açıklaması"
 },
 "https://www.hurriyet.com.tr/gundem/dunya-alarm-veriyor-nijeryada-119-cocuk-oldu-abd-kontrolu-kaybetti-turkiyede-ise-vakalar-binleri-asti-43422547": {
 "title_tr": "Nijerya ve ABD'de Kızamık Salgını Yayılırken Türkiye'de Vakalar Artıyor",
@@ -4338,7 +4608,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Nijerya ve ABD'de Kızamık Salgını Yayılırken Türkiye'de Vakalar Artıyor"
 },
 "https://www.ekonomim.com/ekonomi/izinsiz-drone-ucurmanin-cezasi-139-bin-liraya-cikiyor-haberi-940596": {
 "title_tr": "İzinsiz Drone Uçurmanın Cezası 138 Bin Liraya Yükseliyor",
@@ -4363,7 +4634,8 @@
 "impact": "Dolar, faiz artırımı beklentileriyle 22 ayın en yüksek seviyesine yakın seyrediyor.",
 "importance": 8,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Dolar 22 Ayın Zirvesine Yakın Seyrediyor, Yatırımcılar Fed Tutanaklarına Odaklandı"
 },
 "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-30-aralik-2026-dolar-euro-fiyatlari-haberi-940597": {
 "title_tr": "Dolar ve Euro Fiyatları Ne Kadar? (30 Aralık 2026)",
@@ -4373,7 +4645,8 @@
 "importance": 2,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Dolar ve Euro Fiyatları Ne Kadar? (30 Aralık 2026)"
 },
 "https://www.ekonomim.com/ekonomi/2027de-muhasebe-ucretleri-ne-kadar-olacak-yuzde-50-indirim-detayi-iste-yeni-tarife-haberi-940607": {
 "title_tr": "2027 Muhasebe Ücretleri ve Yeni Tarife Belli Oldu",
@@ -4385,7 +4658,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"head": "2027 Muhasebe Ücretleri ve Yeni Tarife Belli Oldu"
 },
 "https://www.ekonomim.com/sektorler/teknoloji/bir-yilda-8-odul-18-bin-dolar-gelir-odullu-yazarin-sirri-yapay-zeka-mi-ortaligi-karistiran-iddia-haberi-940606": {
 "title_tr": "Ödüllü Yazar Kailum Graves'in Yapay Zeka Kullandığı İddiası Tartışma Yarattı",
@@ -4398,7 +4672,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Ödüllü Yazar Kailum Graves'in Yapay Zeka Kullandığı İddiası Tartışma Yarattı"
 },
 "https://www.ekonomim.com/foto-galeri/ekonomi/2027-emekli-zammi-ne-kadar-olacak-en-dusuk-emekli-maasi-icin-yeni-hesap-galeri-940603": {
 "title_tr": "2027 Emekli Zammı İçin Yeni Hesaplamalar",
@@ -4407,7 +4682,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": null
+"from": null,
+"head": "2027 Emekli Zammı İçin Yeni Hesaplamalar"
 },
 "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607": {
 "title_tr": "Akaryakıt Fiyatlarında Son Durum (30 Aralık 2026)",
@@ -4416,7 +4692,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Akaryakıt Fiyatlarında Son Durum (30 Aralık 2026)"
 },
 "https://www.youtube.com/watch?v=Pgg4FwLMy5E": {
 "title_tr": "Ekonominin Gündemi Ekonomi Masası'nda",
@@ -4435,7 +4712,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Petrol Fiyatlarında Stok Baskısı: Jeopolitik Gerilim Düşüşü Durduramadı"
 },
 "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601": {
 "title_tr": "Altın Yatırımcısına Tarih Verildi: Fiyatlarda Yükseliş Ne Zaman Başlayacak?",
@@ -4466,7 +4744,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "KPSS 2026/3 Tercih Kılavuzu: Sağlık Bakanlığı Personel Alımı Başlıyor"
 },
 "https://www.ekonomim.com/emtia/aluminyumda-sert-dusus-fiyatlar-18-ayin-dibini-gordu-haberi-940616": {
 "title_tr": "Alüminyumda Sert Düşüş: Fiyatlar 18 Ayın Dibini Gördü",
@@ -4519,7 +4798,8 @@
 "impact": "Petrol fiyatları ABD stoklarındaki artış ve arz fazlası beklentileriyle geriledi.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Petrolde Hürmüz'deki Gerilime Rağmen ABD Stokları Öne Çıktı"
 },
 "https://www.bloomberght.com/dolar-2024ten-bu-yana-en-iyi-yilina-hazirlaniyor-3799201": {
 "title_tr": "Dolar 2024'ten Bu Yana En İyi Yılına Hazırlanıyor",
@@ -4532,7 +4812,8 @@
 "impact": "Güçlü ABD ekonomisi ve şahin Fed duruşu dolara olan talebi ve yükselişini destekledi.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Dolar 2024'ten Bu Yana En İyi Yılına Hazırlanıyor"
 },
 "https://www.hurriyet.com.tr/gundem/erdogan-yapay-zekanin-sinirlari-ele-alinmali-43431316": {
 "title_tr": "Erdoğan: Yapay Zekânın Sınırları Ele Alınmalı",
@@ -4544,7 +4825,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Erdoğan: Yapay Zekânın Sınırları Ele Alınmalı"
 },
 "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1": {
 "title_tr": "Trump Küba Ekonomisini Tahrip Ediyor ve ABD'ye Daha Bağımlı Hale Getiriyor",
@@ -4568,7 +4850,8 @@
 "impact": "Teknoloji hisselerindeki satışlar S&P 500 Endeksi'nde düşüş sinyali oluştururken, ABD tahvil getirileri yükseldi ve altının ons fiyatı hafif artış kaydetti.",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Küresel piyasalarda siber saldırı endişeleri ve yapay zeka düzenleme beklentileri"
 },
 "https://www.bloomberght.com/trump-tan-kuba-silahlarinin-iran-iran-kaynakli-oldugu-iddiasi-3799200": {
 "title_tr": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası",
@@ -4579,7 +4862,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası"
 },
 "https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206": {
 "title_tr": "Enerji verimliliğine ilişkin para cezaları artırıldı",
@@ -4592,7 +4876,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Enerji verimliliğine ilişkin para cezaları artırıldı"
 },
 "https://www.dunya.com/ekonomi/140-kapiyi-vizesiz-aciyor-arjantin-altin-pasaport-bedelini-500-bin-dolara-cikardi-haberi-852613": {
 "title_tr": "Arjantin yatırım yoluyla vatandaşlık programı bedelini yükseltti",
@@ -4606,7 +4891,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Arjantin yatırım yoluyla vatandaşlık programı bedelini yükseltti"
 },
 "https://www.ekonomim.com/ekonomi/borsada-kayip-donemi-bitiyor-mu-mehmet-ascioglu-2027-beklentilerini-paylasti-haberi-940619": {
 "title_tr": "Borsada kayip donemi bitiyor mu? Mehmet Ascioglu 2027 beklentilerini paylasti",
@@ -4618,7 +4904,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Borsada kayip donemi bitiyor mu? Mehmet Ascioglu 2027 beklentilerini paylasti"
 },
 "https://www.ekonomim.com/foto-galeri/ekonomi/ocak-2027de-memur-maasina-da-seyyanen-zam-ve-refah-payi-gelecek-mi-uzmani-yanit-verdi-galeri-940621": {
 "title_tr": "Ocak 2027'de memur maasina da seyyanen zam ve refah payi gelecek mi? Uzmani yanit verdi",
@@ -4629,7 +4916,8 @@
 "impact": "Milyonlarca calisani yakindan ilgilendiriyor.",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Ocak 2027'de memur maasina da seyyanen zam ve refah payi gelecek mi? Uzmani yanit verdi"
 },
 "https://www.ekonomim.com/finans/haberler/dolar-kuresel-piyasalara-damga-vurdu-11-yilin-rekoruna-kosuyor-haberi-940615": {
 "title_tr": "Dolar kuresel piyasalara damga vurdu: 11 yilin rekoruna kosuyor",
@@ -4641,7 +4929,8 @@
 "impact": "Euro deger kaybederken Japon yenindeki zayiflik Tokyo yonetiminin olasi doviz mudahalesini gundeme tasidi.",
 "importance": 7,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Dolar kuresel piyasalara damga vurdu: 11 yilin rekoruna kosuyor"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/yapay-zeka-hisselerinde-ruzgar-tersine-dondu-en-buyuk-kayip-nvidiada-haberi-940611": {
 "title_tr": "Yapay zeka hisselerinde ruzgar tersine dondu: En buyuk kayip Nvidia'da",
@@ -4652,7 +4941,8 @@
 "impact": "Yapay zeka hisselerinde sert dusus dalgasi yasandi.",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Yapay zeka hisselerinde ruzgar tersine dondu: En buyuk kayip Nvidia'da"
 },
 "https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207": {
 "title_tr": "Altında gözler Fed tutanaklarında",
@@ -4665,7 +4955,8 @@
 "impact": "Altın fiyatları ABD'nin Küba'ya yönelik hava saldırılarının enflasyonist etkilerine ilişkin endişeler ve yükselen Treasury yield seviyeleri nedeniyle baskı altında kalmaya devam etmektedir.",
 "importance": 8,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Altında gözler Fed tutanaklarında"
 },
 "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201": {
 "title_tr": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
@@ -4674,7 +4965,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı"
 },
 "https://www.ekonomim.com/ekonomi/issizlik-orani-kasim-ayinda-35-yilin-zirvesine-cikti-haberi-940648": {
 "title_tr": "İşsizlik Oranı Kasım Ayında 3,5 Yılın Zirvesine Çıktı",
@@ -4706,7 +4998,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İthal Elektronik Eşyalar İçin Euro Cinsinden Bandrol Bedeli Değişmedi"
 },
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321": {
 "title_tr": "Borsa Güne Yükselişle Başladı",
@@ -4722,7 +5015,8 @@
 "impact": "Borsa İstanbul güne alıcılı bir seyirle başladı.",
 "importance": 6,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Borsa Güne Yükselişle Başladı"
 },
 "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Artemis III Uzay Görevi İçin Hazırlıklar Sürüyor",
@@ -4753,7 +5047,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Hizmet Üretici Fiyat Endeksi kasımda aylık yüzde 0,18 azaldı, yıllık yüzde 35,11 arttı"
 },
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html": {
 "title_tr": "Ticaret Bakanlığı'na 245 personel alınacak",
@@ -4768,7 +5063,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Ticaret Bakanlığı'na 245 personel alınacak"
 },
 "https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281": {
 "title_tr": "Akredite olmadan helal uygunluk hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
@@ -4779,7 +5075,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Akredite olmadan helal uygunluk hizmeti veren kuruluşlara uygulanacak cezalar artırıldı"
 },
 "https://www.bloomberght.com/yendeki-ani-yukselis-mudahale-beklentisini-artirdi-3799209": {
 "title_tr": "Yendeki ani yükseliş müdahale beklentisini artırdı",
@@ -4792,7 +5089,8 @@
 "impact": "Yendeki hareketlilik ve artan müdahale endişeleri döviz piyasalarında volatiliteyi artırıyor.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Yendeki ani yükseliş müdahale beklentisini artırdı"
 },
 "https://www.dunya.com/kose-yazisi/kuresel-ticarette-kalici-olmanin-yolu-limanlardan-geciyor/852579": {
 "title_tr": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
@@ -4802,7 +5100,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor"
 },
 "https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
 "title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
@@ -4812,7 +5111,8 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de"
 },
 "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
 "title_tr": "TÜRKPATENT uzman yardımcısı alacak",
@@ -4821,7 +5121,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "TÜRKPATENT uzman yardımcısı alacak"
 },
 "https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html": {
 "title_tr": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi",
@@ -4839,7 +5140,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi"
 },
 "https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216": {
 "title_tr": "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
@@ -4855,7 +5157,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Sivil havacılıkta 2027 yılı idari para cezalarında artış"
 },
 "https://www.ekonomim.com/ekonomi/2027de-asgari-ucrete-ara-zam-gelecek-mi-isverenin-1000-dolar-hesabi-haberi-940633": {
 "title_tr": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı",
@@ -4868,7 +5171,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı"
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
 "title_tr": "Türkiye-AB ticaretinde yeni dönem",
@@ -4883,7 +5187,8 @@
 "impact": "Firmaların uluslararası ticaretteki rekabet gücünün artması, ihracat süreçlerinin öngörülebilir hale gelmesi ve gümrük işlemlerinde zaman ve maliyet avantajı elde edilmesi bekleniyor.",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Türkiye-AB ticaretinde yeni dönem"
 },
 "https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631": {
 "title_tr": "Brent petrolün varili 88,50 dolardan işlem görüyor",
@@ -4894,7 +5199,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Brent petrolün varili 88,50 dolardan işlem görüyor"
 },
 "https://www.ekonomim.com/dunya/petrol-ablukasi-askeri-saldiri-ekonomik-cokus-kubayi-simdi-ne-bekliyor-haberi-940637": {
 "title_tr": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?",
@@ -4905,7 +5211,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?"
 },
 "https://www.trthaber.com/haber/ekonomi/serbest-muhasebecilikte-2027-tarifesi-belli-oldu-968402.html": {
 "title_tr": "Serbest muhasebecilikte 2027 tarifesi belli oldu",
@@ -4919,7 +5226,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Serbest muhasebecilikte 2027 tarifesi belli oldu"
 },
 "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-30-aralik-2026-doviz-fiyatlari-pkh2-3799213": {
 "title_tr": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları",
@@ -4937,7 +5245,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları"
 },
 "https://www.ntv.com.tr/turkiye/bakan-gurlekten-diploma-aciklamasi-imamoglunun-cezaevine-basvurusu-yok-1757960": {
 "title_tr": "Bakan Gürlekten Diploma Açıklaması",
@@ -4951,7 +5260,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Bakan Gürlekten Diploma Açıklaması"
 },
 "https://www.haberturk.com/ozel-icerikler/abdurrahman-yildirim-1018/3938865-2027de-kriz-nerede-firsat-nerede": {
 "title_tr": "2027de Kriz Nerede, Fırsat Nerede?",
@@ -4960,7 +5270,8 @@
 "impact": "Yazara göre yüksek reel faiz ve güçlü dolar altının önünde engel oluşturmaya devam edebilir.",
 "importance": 0,
 "scale": 2,
-"from": "Habertürk"
+"from": "Habertürk",
+"head": "2027’de kriz nerede, fırsat nerede?"
 },
 "https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671": {
 "title_tr": "DEİK Başkanı Olpaktan \"Made in EU\" Mesajı",
@@ -4978,7 +5289,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Erdoğan, uluslararası zirvelere ev sahipliği yaptı"
 },
 "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235": {
 "title_tr": "Türk-İş Açlık Sınırı 39 bin 801 TL'ye Yükseldi",
@@ -4992,7 +5304,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi"
 },
 "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-kpss-saglik-bakanligi-personel-alimi-tercihleri-basladi-1757889": {
 "title_tr": "Sağlık Bakanlığı 29 bin 61 Sözleşmeli Personel Alımı İçin Tercihler Başladı",
@@ -5007,7 +5320,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Sağlık Bakanlığı 29 bin 61 Sözleşmeli Personel Alımı İçin Tercihler Başladı"
 },
 "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
 "title_tr": "Fed Tutanakları Beklenirken Treasury Yields Yükseldi",
@@ -5037,7 +5351,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Çiftçi: Yılbaşı Tedbirleri Kapsamında 310 Bini Aşkın Personel Görev Yapacak"
 },
 "https://www.bloomberght.com/muteahhitler-2027-ye-temkinli-iyimserlikle-bakiyor-3799243": {
 "title_tr": "Müteahhitler 2027 için temkinli iyimser",
@@ -5051,7 +5366,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Müteahhitler 2027 için temkinli iyimser"
 },
 "https://www.aa.com.tr/tr/spor/fia-baskani-ben-sulayem-cumhurbaskani-erdogana-verdigi-formula-1-sozunu-tuttu/4175478": {
 "title_tr": "FIA Başkanı Ben Sulayem, Cumhurbaşkanı Erdoğan'a verdiği Formula 1 sözünü tuttu",
@@ -5060,7 +5376,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "FIA Başkanı Ben Sulayem, Cumhurbaşkanı Erdoğan'a verdiği Formula 1 sözünü tuttu"
 },
 "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates": {
 "title_tr": "Yapay zeka patlaması sayesinde Japonya ve Güney Kore borsaları 2026'da yükseldi",
@@ -5095,7 +5412,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "NTV"
+"from": "NTV",
+"head": "Bahçeli'den Küresel Barış Komisyonu teklifi"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yandas-nagehan-alci-mhp-li-isimden-aldigi-secim-tarihi-kulisini-paylasti-bir-kenara-yaz-dedi-2569220": {
 "title_tr": "MHP'li isimden seçim tarihi kulisi",
@@ -5109,7 +5427,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Yandaş Nagehan Alçı, MHP'li isimden aldığı 'seçim tarihi' kulisini paylaştı: 'Bir kenara yaz dedi'"
 },
 "https://www.cumhuriyet.com.tr/siyaset/erdogan-dan-partisine-2027-ve-burokrasi-uyarisi-bazi-seyler-olusmadan-tedbir-almaliyiz-2569215": {
 "title_tr": "Erdoğan'dan partisine 2027 ve bürokrasi uyarısı",
@@ -5120,7 +5439,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Erdoğan'dan partisine 2027 ve bürokrasi uyarısı"
 },
 "https://www.dunya.com/sirketler/aselsandan-yil-bitmeden-dev-imza-274-milyon-dolarlik-anlasma-haberi-852625": {
 "title_tr": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma",
@@ -5151,7 +5471,8 @@
 "impact": "Açıklanacak enflasyon verileri, TCMB faiz kararları ve emekli maaşı düzenlemeleri iç piyasanın yönünü belirleyecek.",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Türkiye'nin 2027 Ekonomi Ajandasında Dezenflasyon ve Ticaret Diplomasisi Öne Çıkacak"
 },
 "https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-yazilimi-natoda-operasyonel-kullanima-sunuldu/4175481": {
 "title_tr": "HAVELSAN'ın Yazılımı NATO'da Operasyonel Kullanıma Sunuldu",
@@ -5165,7 +5486,8 @@
 "impact": "HAVELSAN'ın mühendislik birikiminin uluslararası ölçekte kullanılmasını sağlayan önemli bir savunma sanayi gelişmesidir.",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "HAVELSAN'ın Yazılımı NATO'da Operasyonel Kullanıma Sunuldu"
 },
 "https://www.trthaber.com/haber/gundem/turkiye-2026da-diplomasinin-merkezlerinden-oldu-968418.html": {
 "title_tr": "Türkiye 2026'da Diplomasinin Merkezlerinden Biri Oldu",
@@ -5174,7 +5496,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Türkiye 2026'da Diplomasinin Merkezlerinden Biri Oldu"
 },
 "https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": {
 "title_tr": "ABD Ekonomisi 2027'ye Girerken Büyümesini Sürdürse de Enflasyon Baskısı Devam Ediyor",
@@ -5192,7 +5515,8 @@
 "impact": "Yapay zeka yatırımları ve enerji fiyatlarındaki seyir piyasalarda volatiliteye ve Fed'in para politikası kararlarına doğrudan etki ediyor.",
 "importance": 8,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD Ekonomisi 2027'ye Girerken Büyümesini Sürdürse de Enflasyon Baskısı Devam Ediyor"
 },
 "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": {
 "title_tr": "Yapay Zeka Patlaması Beş Teknoloji Devini S&P 500'ün Kalanından Daha Fazla Harcama Yapmaya Yöneltiyor",
@@ -5218,7 +5542,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Milli Savunma Bakanlığı Duyurdu: S-400'ler Ülkemizden Ayrıldı"
 },
 "https://www.dunya.com/foto-galeri/ekonomi/2-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852634": {
 "title_tr": "2 Milyon TL'nin Aylık Getirisi Ne Kadar? Aralık Ayı Mevduat Faizleri",
@@ -5233,7 +5558,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "2 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri"
 },
 "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
 "title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
@@ -5257,7 +5583,8 @@
 "importance": 1,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Hırvatistan'da bankalara ve marketlere siber saldırı düzenlendi"
 },
 "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
 "title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
@@ -5270,7 +5597,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Motorine indirim geliyor: Litre fiyatı 90 TL’nin altına inecek"
 },
 "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
 "title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
@@ -5280,7 +5608,8 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "MSB: S-400'ler ülkemizden ayrıldı"
 },
 "https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -5290,7 +5619,8 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?"
 },
 "https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
 "title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
@@ -5301,7 +5631,8 @@
 "impact": "Jeopolitik risklerin azalması fiyatları aşağı çekebilir, yeni gerilimler ise petrolü yeniden sert yükselişe taşıyabilir.",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"head": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları"
 },
 "https://www.ekonomim.com/ekonomi/mtvye-yuzde-278-zam-geliyor-2027-emekli-maaslarina-yapilacak-zam-da-etkili-oldu-haberi-940678": {
 "title_tr": "MTV'ye Yüzde 27,8 Zam Geliyor",
@@ -5312,7 +5643,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": null
+"from": null,
+"head": "MTV'ye Yüzde 27,8 Zam Geliyor"
 },
 "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-enerji-arzi-ve-ticaret-risklerini-artiriyor/4175438": {
 "title_tr": "ABD'nin Küba'ya Saldırısı Enerji Arzı ve Ticaret Risklerini Artırıyor",
@@ -5324,7 +5656,8 @@
 "impact": "Gerilimin deniz ticaret rotalarına sıçraması durumunda fiyatlar genel düzeyinde yukarı yönlü risklerin belirginleşebileceği değerlendiriliyor.",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin Küba'ya Saldırısı Enerji Arzı ve Ticaret Risklerini Artırıyor"
 },
 "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main": {
 "title_tr": "Stock Futures, Fed Tutanakları Beklenirken Yatay Seyrediyor",
@@ -5342,7 +5675,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Etiyopya Dışişleri Bakanı'ndan Sudan Ordusuna Eleştiri"
 },
 "https://www.sozcu.com.tr/akin-gurlek-imamoglu-nun-diplomasina-iliskin-konustu-p394863": {
 "title_tr": "Adalet Bakanı Akın Gürlek'ten İmamoğlu'nun Diploması ve Soruşturmalara Dair Açıklamalar",
@@ -5354,7 +5688,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Adalet Bakanı Akın Gürlek'ten İmamoğlu'nun Diploması ve Soruşturmalara Dair Açıklamalar"
 },
 "https://www.trthaber.com/haber/gundem/bakan-isikhan-issizlik-43-aydir-tek-hanede-968440.html": {
 "title_tr": "Bakan Işıkhan: İşsizlik Oranı Kasım Ayında Yüzde 9,3 Olarak Gerçekleşti",
@@ -5371,7 +5706,8 @@
 "impact": "İşsizlik oranının tek haneli seyrini koruması iç piyasa istikrarı açısından takip ediliyor.",
 "importance": 8,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Işıkhan: İşsizlik Oranı Kasım Ayında Yüzde 9,3 Olarak Gerçekleşti"
 },
 "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593": {
 "title_tr": "Fransa'da Ulusal Meclis'in internet sitesine siber saldırı düzenlendi",
@@ -5380,7 +5716,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Fransa'da Ulusal Meclis'in internet sitesine siber saldırı düzenlendi"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820": {
 "title_tr": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi",
@@ -5392,7 +5729,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi"
 },
 "https://www.aa.com.tr/tr/kultur/trtnin-yilbasina-ozel-programlari-belli-oldu/4175556": {
 "title_tr": "TRT'nin yılbaşına özel yayın programı açıklandı",
@@ -5401,7 +5739,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "TRT'nin yılbaşına özel yayın programı açıklandı"
 },
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513": {
 "title_tr": "Alevilik ve Bektaşilik Ansiklopedisi'nin yazım süreci ve maddeleri kamuoyuna açıklandı",
@@ -5414,7 +5753,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Alevilik ve Bektaşilik Ansiklopedisi'nin yazım süreci ve maddeleri kamuoyuna açıklandı"
 },
 "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html": {
 "title_tr": "2027 Yılı İçin En Cesur Bitcoin Tahminleri Açıklandı",
@@ -5443,7 +5783,8 @@
 "impact": "Yapay zeka ve yarı iletken sektöründe kapasite artırma yarışını hızlandırdı.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Güney Koreli Çip Devinden 7 Milyar Dolarlık Yatırım Hamlesi"
 },
 "https://www.dunya.com/ekonomi/insaat-sektorunde-2027-beklentisi-gozler-konut-kredilerinde-haberi-852650": {
 "title_tr": "İnşaat Sektörünün 2027 Beklentisi: Gözler Konut Kredilerinde",
@@ -5471,7 +5812,8 @@
 "impact": "Kıta genelindeki siyasi istikrarsızlıklar ve güvenlik krizleri ekonomik faaliyetleri olumsuz etkiledi.",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Afrika'da 2026 Yılına Seçimler, Çatışmalar ve Bölgesel İttifaklar Damga Vurdu"
 },
 "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main": {
 "title_tr": "Borsa Gündemi: Fed Tutanakları Öncesi Nasdaq Futures Hafif Artıda",
@@ -5504,7 +5846,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Dikkat çeken seçim kulisi: MHP'nin gündemindeki tarih belli oldu"
 },
 "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-aylin-nazliaka-bakanligin-2026-karnesini-acikladi-sifira-sifir-elde-var-sifir-2569266": {
 "title_tr": "YENİ Parti'den Aile Bakanlığı'nın 2026 Karnesine Eleştiri",
@@ -5521,7 +5864,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Partili Aylin Nazlıaka, Aile Bakanlığı'nın 2026 karnesini açıkladı: 'Sıfıra sıfır, elde var sıfır'"
 },
 "https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262": {
 "title_tr": "MHP'den Esenyurt Belediye Başkanı Ahmet Özer'in Görevden Uzaklaştırma Süresinin Uzatılmasına Tepki",
@@ -5532,7 +5876,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "MHP'den Esenyurt Belediye Başkanı Ahmet Özer'in Görevden Uzaklaştırma Süresinin Uzatılmasına Tepki"
 },
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-yatirimcinin-hukuki-guvenirligi-acisindan-bir-kanun-paketi-hazirlamayi-dusunuyoruz/4175661": {
 "title_tr": "Adalet Bakanı Gürlek: Yatırımcının Hukuki Güvenirliği İçin Kanun Paketi Hazırlanıyor",
@@ -5544,7 +5889,8 @@
 "impact": "İş dünyasında hukuki güvenceyi artırmaya yönelik yeni yasal düzenleme sinyali verildi.",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Adalet Bakanı Gürlek: Yatırımcının Hukuki Güvenirliği İçin Kanun Paketi Hazırlanıyor"
 },
 "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main": {
 "title_tr": "Bitcoin Moğolunu Nasıl Kaybetti?",
@@ -5565,7 +5911,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "YENİ Parti Genel Başkanı Özgür Özel Buca Cezaevi Ziyareti Sonrası Açıklamalarda Bulundu"
 },
 "https://www.bloomberght.com/erdemir-2027-de-ihracatta-yeni-pazarlara-odaklanacak-3799246": {
 "title_tr": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak",
@@ -5583,7 +5930,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak"
 },
 "https://www.aa.com.tr/tr/analiz/libya-irak-ve-suriye-de-istikrar-arayislari-ve-turkiyenin-oncu-rolu/4175682": {
 "title_tr": "Libya, Irak ve Suriye'de istikrar arayışları ve Türkiye'nin öncü rolü",
@@ -5592,7 +5940,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Libya, Irak ve Suriye'de istikrar arayışları ve Türkiye'nin öncü rolü"
 },
 "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1": {
 "title_tr": "En büyük hedge fonlar fon toplama yılında büyüme kaydetti",
@@ -5610,7 +5959,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'li analiste göre Trump, Çin'in Tayvan'a olası saldırısında ABD müdahalesini reddediyor"
 },
 "https://www.aa.com.tr/tr/spor/israilli-futbol-taraftarlari-arap-milletvekilini-ve-filistinlileri-hedef-aldi/4175650": {
 "title_tr": "İsrailli futbol taraftarlarından Arap milletvekiline ve Filistinlilere yönelik kışkırtıcı eylemler",
@@ -5619,7 +5969,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "İsrailli futbol taraftarlarından Arap milletvekiline ve Filistinlilere yönelik kışkırtıcı eylemler"
 },
 "https://www.hurriyet.com.tr/gundem/ak-partili-yaymandan-terorsuz-turkiye-aciklamasi-2027de-milletimizin-yuregini-ferahlatacak-adimlarin-olacak-43431860": {
 "title_tr": "AK Partili Yayman'dan Terörsüz Türkiye ve 2027 adımları açıklaması",
@@ -5631,7 +5982,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "AK Partili Yayman'dan Terörsüz Türkiye ve 2027 adımları açıklaması"
 },
 "https://www.aa.com.tr/tr/dunya/baede-dubai-tel-aviv-seferini-yapan-ucagi-kacirmaya-tesebbusle-suclanan-pilot-terorden-yargilanacak/4175624": {
 "title_tr": "BAE'de Dubai-Tel Aviv seferindeki uçağı kaçırmaya teşebbüs eden pilot terör suçlamasıyla yargılanacak",
@@ -5644,7 +5996,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "BAE'de Dubai-Tel Aviv seferindeki uçağı kaçırmaya teşebbüs eden pilot terör suçlamasıyla yargılanacak"
 },
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-alevi-inanci-terorsuz-turkiye-surecinin-en-buyuk-dayanaklarindan/4175623": {
 "title_tr": "Cumhurbaşkanı Yardımcısı Yılmaz: Alevi inancı Terörsüz Türkiye sürecinin en büyük dayanaklarından",
@@ -5653,7 +6006,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Cumhurbaşkanı Yardımcısı Yılmaz: Alevi inancı Terörsüz Türkiye sürecinin en büyük dayanaklarından"
 },
 "https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": {
 "title_tr": "ABD'li Demokratlardan İsrail'in Alıkoyduğu Filistin Asıllı ABD Vatandaşının Serbest Bırakılması Çağrısı",
@@ -5665,7 +6019,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'li Demokratlardan İsrail'in Alıkoyduğu Filistin Asıllı ABD Vatandaşının Serbest Bırakılması Çağrısı"
 },
 "https://www.trthaber.com/haber/ekonomi/italya-turkiyturkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisie-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html": {
 "title_tr": "İtalya-Türkiye Ticaretinde 2027 İçin 30,7 Milyar Dolar Beklentisi",
@@ -5683,7 +6038,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "İtalya-Türkiye Ticaretinde 2027 İçin 30,7 Milyar Dolar Beklentisi"
 },
 "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596": {
 "title_tr": "ABD Yeni Uzay Stratejisinde Rakip Güçlerin Yörüngesel Tehditlerine Misilleme Hakkını Vurguladı",
@@ -5695,7 +6051,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD Yeni Uzay Stratejisinde Rakip Güçlerin Yörüngesel Tehditlerine Misilleme Hakkını Vurguladı"
 },
 "https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710": {
 "title_tr": "İAOSB Başkanı Cenk Karace: Üretimin, İstihdamın ve İhracatın Korunması Enflasyonla Mücadele Kadar Önemli",
@@ -5705,7 +6062,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "İAOSB Başkanı Cenk Karace: “Üretimin, istihdamın ve ihracatın korunması enflasyonla mücadele kadar önemli”"
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": {
 "title_tr": "Türkiye ile Ukrayna Ticaretinde Yeni Dönem",
@@ -5723,7 +6081,8 @@
 "impact": "İki ülke arasındaki ticaret hacminin artması ve taşımacılığın kotasızlaşması ilgili sektörleri olumlu etkileyecektir.",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Türkiye ile Ukrayna ticaretinde yeni dönem"
 },
 "https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
 "title_tr": "Yanıltıcı Reklam ve Haksız Ticari Uygulamalara 309 Milyon TL Cezası",
@@ -5753,7 +6112,8 @@
 "impact": "Turizm sektöründeki istihdam büyümesi hizmet sektörünün dinamizmini koruduğunu gösteriyor.",
 "importance": 4,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Türkiye'de doğrudan turizm amaçlı istihdam 5 yılda yüzde 51,5 arttı"
 },
 "https://www.aa.com.tr/tr/analiz/abdnin-kuba-saldirisi-ve-kuresel-duzlemde-stratejik-hedefler/4175658": {
 "title_tr": "ABD'nin Küba'ya Yönelik Askeri Müdahalesi ve Stratejik Hedefleri",
@@ -5766,7 +6126,8 @@
 "impact": "Jeopolitik risk algısını artırarak bölgesel piyasalarda belirsizlik yaratabilir.",
 "importance": 7,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD'nin Küba'ya Yönelik Askeri Müdahalesi ve Stratejik Hedefleri"
 },
 "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories": {
 "title_tr": "Fed Tahmin Edilenden Daha Erken Faiz Artırımlarını Tamamlayabilir",
@@ -5789,7 +6150,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "İmamoğlu çıkar amaçlı suç örgütü davasında 36 sanığın tutukluluğuna devam kararı"
 },
 "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main": {
 "title_tr": "Sumitomo Mitsui, Hindistan'ın Yes Bank'ının Kontrolünü Alacak",
@@ -5812,7 +6174,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "MÜSİAD'dan AB'ye \"Made with Europe\" Çağrısı"
 },
 "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1": {
 "title_tr": "ABD borç krizinin mali reformu zorlamanın tek yolu olabileceği uyarısı",
@@ -5838,7 +6201,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Çiftçi: Vatandaşımızı eylül ayı itibarıyla evlerine kavuşturacağız"
 },
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": {
 "title_tr": "İsrail basını: ABD, Tel Aviv ve Şam yönetimlerine iletişim kanalı kurulması için baskı uyguluyor",
@@ -5847,7 +6211,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "İsrail basını: ABD, Tel Aviv ve Şam yönetimlerine iletişim kanalı kurulması için baskı uyguluyor"
 },
 "https://www.bloomberght.com/stellantis-abd-deki-batarya-girisimindeki-hissesini-samsung-sdi-ya-satiyor-3799248": {
 "title_tr": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
@@ -5861,7 +6226,8 @@
 "impact": "Stellantis hisseleri bu yıl yaklaşık yüzde 70 değer kaybetti.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor"
 },
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-2027de-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak/4175688": {
 "title_tr": "Ticaret Bakanı Bolat: 2027'de Emekliler Başta Olmak Üzere Toplumsal Kesimler Rahatlatılacak",
@@ -5879,7 +6245,8 @@
 "impact": "Bütçe imkanlarının genişlemesi ve finansman desteklerinin artırılması, iç piyasada canlanma beklentilerini desteklerken ihracatçı sektörlere olumlu yansıyacak.",
 "importance": 6,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Ticaret Bakanı Bolat: 2027'de başta emekliler olmak üzere toplumsal kesimler rahatlatılacak"
 },
 "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Almanya'da Bina Çökmesi Sonucu Sekiz Kişi Hayatını Kaybetti, Soruşturma Sürüyor",
@@ -5900,7 +6267,8 @@
 "impact": "Mükellefler ve mali müşavirler için beyanname süreçlerinde dijital entegrasyon ve işlem kolaylığı sağlayacak.",
 "importance": 2,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Gelir ve Kurum Geçici Vergi Beyannameleri 1 Ocak'tan İtibaren e-Beyan Üzerinden Alınacak"
 },
 "https://www.ekonomim.com/ekonomi/bakan-bolattan-emekliler-icin-dikkat-ceken-mesaj-onumuzdeki-haftaya-isaret-etti-haberi-940717": {
 "title_tr": "Bakan Bolat'tan Emekliler İçin Önümüzdeki Hafta İşareti",
@@ -5910,7 +6278,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Bakan Bolat'tan emekliler için dikkat çeken mesaj: Önümüzdeki haftaya işaret etti"
 },
 "https://www.sozcu.com.tr/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-p394963": {
 "title_tr": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı",
@@ -5919,7 +6288,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı"
 },
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftci-vandaki-depremlerden-sonra-bolgeye-190-milyon-lira-yardim-aktarildi-43432111": {
 "title_tr": "İçişleri Bakanı Çiftçi: Van'daki depremlerden sonra bölgeye 190 milyon lira yardım aktarıldı",
@@ -5935,7 +6305,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İçişleri Bakanı Çiftçi: Van'daki depremlerden sonra bölgeye 190 milyon lira yardım aktarıldı"
 },
 "https://www.cumhuriyet.com.tr/siyaset/secim-anketlerinde-dikkat-ceken-6-aylik-tablo-yeni-parti-zirvede-butlan-chp-sinde-sert-dusus-2569307": {
 "title_tr": "Seçim anketlerinde dikkat çeken 6 aylık tablo: YENİ Parti zirvede, CHP'de sert düşüş",
@@ -5953,7 +6324,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Seçim anketlerinde dikkat çeken 6 aylık tablo: YENİ Parti zirvede, butlan CHP'sinde sert düşüş"
 },
 "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950": {
 "title_tr": "CHP ile YENİ Parti arasındaki 'bozuk tohum' polemiği büyüyor",
@@ -5962,7 +6334,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "CHP ile YENİ Parti arasındaki 'bozuk tohum' polemiği büyüyor: Özgür Özel'e çok sert yanıt..."
 },
 "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories": {
 "title_tr": "Vergi Zararı Satışlarından Etkilenen ve Cazip Görünen 6 Hisse",
@@ -5980,7 +6353,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın Yeni Yılını Kutladı"
 },
 "https://www.sozcu.com.tr/chp-li-meclis-uyesi-avukat-engin-yagcilar-yeniden-tutuklandi-p394943": {
 "title_tr": "CHP'li Meclis Üyesi Avukat Engin Yağcılar Yeniden Tutuklandı",
@@ -5989,7 +6363,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "CHP'li meclis üyesi Avukat Engin Yağcılar yeniden tutuklandı"
 },
 "https://www.aa.com.tr/tr/dunya/belcika-savunma-bakani-ulkesinin-natonun-yuzde-2lik-savunma-harcamasi-hedefine-ulastigini-duyurdu/4175782": {
 "title_tr": "Belçika Savunma Bakanı Ülkesinin NATO'nun Yüzde 2'lik Savunma Harcaması Hedefine Ulaştığını Duyurdu",
@@ -6005,7 +6380,8 @@
 "impact": "Savunma harcamalarındaki gecikmeler ve siyasi belirsizlik Belçika'nın bütçe koşullarını zorlamaktadır.",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Belçika Savunma Bakanı Ülkesinin NATO'nun Yüzde 2'lik Savunma Harcaması Hedefine Ulaştığını Duyurdu"
 },
 "https://www.aa.com.tr/tr/dunya/belcikada-basbakan-de-weverin-erken-secimi-onleme-girisimi-sonucsuz-kaldi-/4175844": {
 "title_tr": "Belçika'da Başbakan De Wever'in erken seçimi önleme girişimi sonuçsuz kaldı",
@@ -6018,7 +6394,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Belçika'da Başbakan De Wever'in erken seçimi önleme girişimi sonuçsuz kaldı"
 },
 "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi/4175835": {
 "title_tr": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
@@ -6030,7 +6407,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi"
 },
 "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-haberi-940740": {
 "title_tr": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
@@ -6085,7 +6463,8 @@
 "impact": "Finans piyasaları bir ölçüde sakinleşti ve tahvil getiri makası daraldı.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "AMB/Kocher: Tahvil tedirginliğinin çözümü için araçlar var"
 },
 "https://www.ekonomim.com/kuresel-ekonomi/euro-bolgesinde-sirket-kredileri-dort-yilin-zirvesine-cikti-haberi-940724": {
 "title_tr": "Euro Bölgesi'nde şirket kredileri dört yılın zirvesine çıktı",
@@ -6137,7 +6516,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Yalvaç'taki YENİ Parti Binası İçin Hukuki Süreç Başlatılıyor"
 },
 "https://www.bloomberght.com/2027-de-yurt-icinde-paranin-seyrini-neler-etkileyecek-3799256": {
 "title_tr": "2027 Yılında Yurt İçinde Paranın Seyrini Etkileyecek Unsurlar",
@@ -6155,7 +6535,8 @@
 "impact": "Dezenflasyon sürecinin ivme kazanması ve faiz indirim döngüsünün başlamasıyla sermayenin önce sabit faizli tahvillere, ardından hisse senetlerine yönelmesi bekleniyor.",
 "importance": 4,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "2027'de yurt içinde 'paranın' seyrini neler etkileyecek?"
 },
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyinde-toprak-ihlallerini-surduruyor-/4175935": {
 "title_tr": "İsrail ordusu Suriye'nin güneyindeki ihlallerini sürdürüyor",
@@ -6169,7 +6550,8 @@
 "impact": "Bölgesel risk algısını artırarak jeopolitik endişeleri beslemektedir.",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "İsrail ordusu Suriye'nin güneyindeki ihlallerini sürdürüyor"
 },
 "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255": {
 "title_tr": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
@@ -6187,7 +6569,8 @@
 "impact": "Toptan elektrik piyasasında tavan fiyatları yukarı çekerken, barajlı hidroelektrik santralleri ve depolama yatırımları için arbitraj gelirlerini artırma potansiyeli taşımaktadır.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı"
 },
 "https://www.cumhuriyet.com.tr/siyaset/musavat-dervisoglu-ndan-secim-tarihi-cikisi-erken-baskin-ya-da-zamaninda-2569318": {
 "title_tr": "Müsavat Dervişoğlu'ndan erken seçim ve anayasa açıklamaları",
@@ -6198,7 +6581,8 @@
 "impact": "Siyasi belirsizlik algısını artırarak iç politika gündemini şekillendirmektedir.",
 "importance": 4,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "Müsavat Dervişoğlu'ndan erken seçim ve anayasa açıklamaları"
 },
 "https://www.aa.com.tr/tr/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir/4175910": {
 "title_tr": "İsviçre, ABD ile Küba arasında diplomatik arabuluculuğa hazır",
@@ -6209,7 +6593,8 @@
 "impact": "Karayipler bölgesindeki jeopolitik riskleri ve diplomatik gerilimi tırmandırmaktadır.",
 "importance": 6,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "İsviçre, ABD ile Küba arasında diplomatik arabuluculuğa hazır"
 },
 "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-cumhurbaskani-erdoganin-2026-temaslarini-paylasti-43432313": {
 "title_tr": "İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 temaslarını paylaştı",
@@ -6218,7 +6603,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 temaslarını paylaştı"
 },
 "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1": {
 "title_tr": "Teknoloji yatırımcıları spor takımı satın almalarında rekor yıla imza attı",
@@ -6254,7 +6640,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Rutte, NATO için Rusya'nın her zaman bir adım önünde olmanın hayati önem taşıdığını belirtti"
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-putin-ile-gorusmesinin-ardindan-yeni-esir-takasi-yapilacagini-duyurdu/4175979": {
 "title_tr": "ABD Başkanı Trump, Putin ile Görüşmesinin Ardından Yeni Esir Takası Yapılacağını Duyurdu",
@@ -6266,7 +6653,8 @@
 "impact": "Rusya ile Ukrayna arasındaki savaşın seyrine ve jeopolitik risk algısına olumlu yansıyabilir.",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "ABD Başkanı Trump, Putin ile Görüşmesinin Ardından Yeni Esir Takası Yapılacağını Duyurdu"
 },
 "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html": {
 "title_tr": "Bakan Kurum: İLBANK ile 28,2 Milyar Lira Yatırım Gerçekleştirdik",
@@ -6282,7 +6670,8 @@
 "impact": "Yerel yönetimler ve altyapı projeleriyle bağlantılı inşaat ve kamu sektörü üzerinde hareketlilik yaratabilir.",
 "importance": 2,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Bakan Kurum: İLBANK ile 28,2 milyar lira yatırım gerçekleştirdik"
 },
 "https://www.bloomberght.com/microsoft-ai-ceosundan-2027-icin-15-urkutucu-ongoru-3799254": {
 "title_tr": "Microsoft AI CEO'sundan 2027 Yılı İçin Yapay Zeka Öngörüleri",
@@ -6300,7 +6689,8 @@
 "impact": "Teknoloji sektöründe yapay zeka yatırımları, iş gücü piyasası düzenlemeleri ve siber güvenlik harcamaları üzerinde yönlendirici olması bekleniyor.",
 "importance": 5,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-kurum-2026da-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk-43432378": {
 "title_tr": "Bakan Kurum: 2026'da 2 milyon metrekareden fazla alanı fidanla buluşturduk",
@@ -6315,7 +6705,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Kurum: 2026'da 2 milyon metrekareden fazla alanı fidanla buluşturduk"
 },
 "https://www.aa.com.tr/tr/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya/4176016": {
 "title_tr": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
@@ -6328,7 +6719,8 @@
 "impact": "Saldırı dalgası ve artan riskler Fransa'daki kamu, özel, sağlık ve bankacılık kurumlarının operasyonlarını zora sokmaktadır.",
 "importance": 5,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya"
 },
 "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258": {
 "title_tr": "Çin'den 3. çeyrekte cari fazla",
@@ -6344,7 +6736,8 @@
 "impact": "Güçlü cari fazla verisi Çin ekonomisinin dış ticaret performansını ve yuanın desteklenmesini olumlu etkilemektedir.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Çin'den 3. çeyrekte cari fazla"
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-depremzedelerle-bir-araya-geldi-968490.html": {
 "title_tr": "İçişleri Bakanı Çiftçi depremzedelerle bir araya geldi",
@@ -6353,7 +6746,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "İçişleri Bakanı Çiftçi depremzedelerle bir araya geldi"
 },
 "https://www.sozcu.com.tr/bakan-fidan-arap-birligi-genel-sekreteri-ile-gorustu-p394997": {
 "title_tr": "Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü",
@@ -6418,7 +6812,8 @@
 "impact": "BIST 100 günü %0,36 yükselişle tamamladı.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Piyasalarda Günün Özeti: 30 Aralık 2026 BIST 100 ve Döviz Fiyatları"
 },
 "https://www.hurriyet.com.tr/gundem/devlet-bahceliden-mizgin-turk-icin-taziye-mesaji-43432421": {
 "title_tr": "Devlet Bahçeli’den Mizgin Türk için Taziye Mesajı",
@@ -6427,7 +6822,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Devlet Bahçeli’den Mizgin Türk için Taziye Mesajı"
 },
 "https://www.sozcu.com.tr/cumhurbaskani-erdogan-ve-bahceli-den-ahmet-turk-e-bassagligi-mesaji-p395010": {
 "title_tr": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
@@ -6436,7 +6832,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu"
 },
 "https://www.bloomberght.com/kia-abd-de-93-bin-aracini-geri-cagiriyor-3799264": {
 "title_tr": "Kia, ABD'de 93 bin aracını geri çağırıyor",
@@ -6448,7 +6845,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Kia, ABD'de 93 bin aracını geri çağırıyor"
 },
 "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmazdan-2026-yilina-iliskin-paylasim-43432432": {
 "title_tr": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 2026 yılına ilişkin paylaşım",
@@ -6457,7 +6855,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 2026 yılına ilişkin paylaşım"
 },
 "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main": {
 "title_tr": "ABD Ham Petrol Stoklarında Büyük Haftalık Artış Kaydedildi",
@@ -6478,7 +6877,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Özgür Özel, Tunç Soyer'i evinde ziyaret etti"
 },
 "https://www.dunya.com/ekonomi/bddkdan-bankacilikta-limit-guncellemesi-kredi-ve-degerleme-esikleri-yukseldi-haberi-852691": {
 "title_tr": "BDDK'dan bankacılıkta limit güncellemesi: Kredi ve değerleme eşikleri yükseldi",
@@ -6491,7 +6891,8 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "BDDK'dan bankacılıkta limit güncellemesi: Kredi ve değerleme eşikleri yükseldi"
 },
 "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266": {
 "title_tr": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
@@ -6500,7 +6901,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Küresel bankalar siber güvenlik önlemlerini artırıyor"
 },
 "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
 "title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü — Grafiklerle 2026",
@@ -6523,7 +6925,8 @@
 "impact": "Akaryakıt fiyatlarındaki artış ve arz sıkıntısı, Rusya Merkez Bankası'nın enflasyonla mücadelesini zorlaştırarak faiz artışı beklentilerini artırıyor.",
 "importance": 6,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı"
 },
 "https://www.sozcu.com.tr/2027-secimleri-icin-ezber-bozan-senaryo-unlu-siyaset-bilimci-o-ihtimale-dikkat-cekti-p395005": {
 "title_tr": "Seçimler için ezber bozan senaryo: Ünlü siyaset bilimci o ihtimale dikkat çekti",
@@ -6532,7 +6935,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Seçimler için ezber bozan senaryo: Ünlü siyaset bilimci o ihtimale dikkat çekti"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-fed-tutanaklari-oncesi-karisik-acildi-haberi-940762": {
 "title_tr": "New York borsası Fed tutanakları öncesi karışık açıldı",
@@ -6542,7 +6946,8 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "New York borsası Fed tutanakları öncesi karışık açıldı"
 },
 "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html": {
 "title_tr": "Trump Küba'da rejim değişikliği için Venezuela'nın petrolünü nasıl kullanıyor?",
@@ -6580,7 +6985,8 @@
 "impact": "",
 "importance": 6,
 "scale": 2,
-"from": "Cumhuriyet"
+"from": "Cumhuriyet",
+"head": "MHP'li Yıldız'dan yeni Ahmet Özer açıklaması: 'Kayyum uygulamasında kamu yararı kalmadığı izahtan varestedir’"
 },
 "https://www.dunya.com/finans/borsa/avrupa-borsalari-yukselisle-kapandi-haberi-852692": {
 "title_tr": "Avrupa Borsaları Yükselişle Kapandı",
@@ -6590,7 +6996,8 @@
 "importance": 6,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 2,
+"head": "Avrupa Borsaları Yükselişle Kapandı"
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-muradiyede-devletin-sefkatli-eli-ile-milletimizin-engin-merhametinin-bulusmasina-sahitlik-ettik-43432428": {
 "title_tr": "Bakan Çiftçi'den Van Muradiye Depremzedelerine Ziyaret",
@@ -6599,7 +7006,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": "Hürriyet"
+"from": "Hürriyet",
+"head": "Bakan Çiftçi': Muradiye'de devletin şefkatli eli ile milletimizin engin merhametinin buluşmasına şahitlik ettik"
 },
 "https://www.bloomberght.com/iran-hasar-goren-havalimanlarinin-yeniden-acildigini-duyurdu-3799267": {
 "title_tr": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
@@ -6613,7 +7021,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu"
 },
 "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085": {
 "title_tr": "Kia, gosterge paneli arizasi nedeniyle ABD'de yaklasik 93 bin aracini geri cagiriyor",
@@ -6626,7 +7035,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Kia, gosterge paneli arizasi nedeniyle ABD'de yaklasik 93 bin aracini geri cagiriyor"
 },
 "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261": {
 "title_tr": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
@@ -6644,7 +7054,8 @@
 "ANSSI"
 ],
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta"
 },
 "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html": {
 "title_tr": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
@@ -6659,7 +7070,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı"
 },
 "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": {
 "title_tr": "Yemen Dışişleri Bakanından uluslararası topluma Taiz kuşatmasının kaldırılması için acil adım atma çağrısı",
@@ -6670,7 +7082,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Yemen Dışişleri Bakanından uluslararası topluma Taiz kuşatmasının kaldırılması için acil adım atma çağrısı"
 },
 "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275": {
 "title_tr": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
@@ -6681,7 +7094,8 @@
 "impact": "",
 "importance": 3,
 "scale": 2,
-"from": "Bloomberg HT"
+"from": "Bloomberg HT",
+"head": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası"
 },
 "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-940774": {
 "title_tr": "Avrupa borsaları günü yükselişle kapattı",
@@ -6713,7 +7127,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": "Sözcü"
+"from": "Sözcü",
+"head": "Bakanlık duyurdu: Evlilik kredisi desteği artırıldı"
 },
 "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories": {
 "title_tr": "VIX, Ekim ayından bu yana en düşük seviyesinde ve bu durum yeni yılda hisse senedi piyasaları için sorun yaratabilir",
@@ -6797,7 +7212,8 @@
 "ONEE"
 ],
 "scale": 2,
-"from": "Borsa Gündem"
+"from": "Borsa Gündem",
+"head": "KONTR’de 8,3 Milyar TL’lik Bilanço Farkı: TMSF Yönetimi İncelemeyi Derinleştiriyor"
 },
 "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Köpekbalığı Saldırısı Kurtulanlarının Grubu Bite Club",
@@ -6825,7 +7241,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Milyarlarca liralık projelere imza atmıştı: 36 yıllık inşaat şirketi konkordato talep etti"
 },
 "https://www.borsagundem.com.tr/karel-elektronikten-42-milyar-tllik-tahsisli-sermaye-artirimi": {
 "title_tr": "Karel Elektronik'ten 4,2 Milyar TL'lik Tahsisli Sermaye Artırımı",
@@ -6851,7 +7268,8 @@
 "KAREL"
 ],
 "scale": 2,
-"from": "Borsa Gündem"
+"from": "Borsa Gündem",
+"head": "Karel Elektronik’ten 4,2 Milyar TL’lik Tahsisli Sermaye Artırımı"
 },
 "https://www.borsagundem.com.tr/thy-airbus-ile-35-ucaklik-siparis-planinda-degisiklige-gitti": {
 "title_tr": "THY, Airbus ile 35 Uçaklık Sipariş Planında Değişikliğe Gitti",
@@ -6867,7 +7285,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "Borsa Gündem"
+"from": "Borsa Gündem",
+"head": "THY, Airbus ile 35 Uçaklık Sipariş Planında Değişikliğe Gitti"
 },
 "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories": {
 "title_tr": "2026 Yılının En Çok Okunan Dollar Signs Köşe Yazıları",
@@ -6919,7 +7338,8 @@
 "MASFN"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Masfen Enerji'den 540,3 milyon TL'lik GES satış anlaşması"
 },
 "https://www.dunya.com/sirketler/dijital-medyada-450-milyon-tllik-satin-alma-mackolik-myneti-bunyesine-katiyor-haberi-852673": {
 "title_tr": "Dijital medyada 450 milyon TL'lik satın alma: Mackolik, Mynet'i bünyesine katıyor",
@@ -6940,7 +7360,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Dijital medyada 450 milyon TL'lik satın alma: Mackolik, Mynet'i bünyesine katıyor"
 },
 "https://www.foreks.com/haber/detay/6b354bba40c5af52fdc49418/PICNEWS/tr/snapchat-abd-de-34-eyalet-ile-uzlasti-350-milyon-dolar-ceza-odeyecek-30-12-26/": {
 "title_tr": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek",
@@ -6967,7 +7388,8 @@
 ],
 "codes": [],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek"
 },
 "https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765": {
 "title_tr": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti",
@@ -6985,7 +7407,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 1,
+"head": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti"
 },
 "https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
 "title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasına karşı dava açtı",
@@ -7009,7 +7432,8 @@
 "KRPLS"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Koroplast, 30,2 milyon TL'lik rekabet cezasına karşı dava açtı"
 },
 "https://www.foreks.com/haber/detay/6b35252d8e9c854476983449/PICNEWS/tr/gozde-girisim-penta-nin-yuzde-20-sini-22-milyon-dolara-satiyor-30-12-26/": {
 "title_tr": "Gözde Girişim, Penta'nın yüzde 20'sini 22 milyon dolara satıyor",
@@ -7042,7 +7466,8 @@
 "PENTA"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Gözde Girişim, Penta'nın yüzde 20'sini 22 milyon dolara satıyor"
 },
 "https://www.foreks.com/haber/detay/6b350b7540c5af52fdc4906e/PICNEWS/tr/elite-naturel-kapasite-artisi-icin-3-8-milyon-dolarlik-yatirim-kredisi-kullandi-30-12-26/": {
 "title_tr": "Elite Naturel, kapasite artışı için 3,8 milyon dolarlık yatırım kredisi kullandı",
@@ -7067,7 +7492,8 @@
 "ELITE"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Elite Naturel, kapasite artışı için 3,8 milyon dolarlık yatırım kredisi kullandı"
 },
 "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": {
 "title_tr": "Oracle, OpenAI çipleri için Broadcom'dan 15.7 milyar dolara kadar finansman sağlıyor",
@@ -7124,7 +7550,8 @@
 ],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Tesla'nın kapı kolları başını ağrıtıyor: 3,7 milyon araç mercek altında"
 },
 "https://www.foreks.com/haber/detay/6b348b8f8e9c854476982f41/PICNEWS/tr/turk-enerji-sirketi-karpowership-in-ilk-enerji-gemisi-venezuela-ya-ulasti-200-mw-lik-anlasma-30-12-26/": {
 "title_tr": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı",
@@ -7146,7 +7573,8 @@
 "PDVSA"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı: 200 MW'lık anlaşma"
 },
 "https://www.foreks.com/haber/detay/6b3488748e9c854476982f2a/PICNEWS/tr/altinay-savunma-dan-16-5-milyon-dolarlik-yeni-sozlesme-30-12-26/": {
 "title_tr": "Altınay Savunma'dan 16.5 milyon dolarlık yeni sözleşme",
@@ -7169,7 +7597,8 @@
 "ALTNY"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Altınay Savunma'dan 16,5 milyon dolarlık yeni sözleşme"
 },
 "https://www.foreks.com/haber/detay/6b3486058e9c854476982f20/PICNEWS/tr/johnson-johnson-dan-5-5-milyar-dolarlik-kanser-davalari-anlasmasi-30-12-26/": {
 "title_tr": "Johnson & Johnson'dan 5,5 Milyar Dolarlık Kanser Davaları Anlaşması",
@@ -7191,7 +7620,8 @@
 ],
 "codes": [],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Johnson & Johnson'dan 5,5 milyar dolarlık kanser davaları anlaşması"
 },
 "https://www.foreks.com/haber/detay/6b35591d8e9c854476983675/PICNEWS/tr/wall-street-in-2027-rotasi-sp-500-de-9-bin-puan-beklentisi-nasdaq-ta-yapay-zeka-sinavi-30-12-26/": {
 "title_tr": "Wall Street'in 2027 Rotası: S&P 500'de 9 Bin Puan Beklentisi, Nasdaq'ta Yapay Zeka Sınavı",
@@ -7212,7 +7642,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Wall Street'in 2027 rotası: S&P 500'de 9 bin puan beklentisi, Nasdaq'ta yapay zeka sınavı"
 },
 "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html": {
 "title_tr": "Google, Gemini Hack Olayının Material Olduğunu Açıkladı, Gerekçesini Belirtmedi",
@@ -7248,7 +7679,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Fast food sektöründe iflas dalgası! Dev zincirler el değiştiriyor"
 },
 "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
 "title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
@@ -7261,7 +7693,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Sanayicinin \"antibiyotik\" uyarısına Mehmet Şimşek ne yanıt verdi? Vahap Munyar anlattı"
 },
 "https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
 "title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
@@ -7284,7 +7717,8 @@
 "PAPIL"
 ],
 "scale": 2,
-"from": "Borsa Gündem"
+"from": "Borsa Gündem",
+"head": "PAPİLON Savunma Payları Yakın İzleme Pazarı’na Alındı"
 },
 "https://www.foreks.com/haber/detay/6b3528d840c5af52fdc4924e/PICNEWS/tr/musk-in-yapay-zeka-sirketi-grok-u-egitmek-icin-claude-u-gizlice-kullanmis-30-12-26/": {
 "title_tr": "Musk'ın Yapay Zeka Şirketi Grok'u Eğitmek İçin Claude'u Gizlice Kullandığı Ortaya Çıktı",
@@ -7301,7 +7735,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Musk'ın yapay zeka şirketi Grok'u eğitmek için Claude'u gizlice kullanmış"
 },
 "https://www.foreks.com/haber/detay/6b3526848e9c85447698345c/PICNEWS/tr/kristal-kola-su-ve-maden-suyu-uretimini-sonlandiriyor-30-12-26/": {
 "title_tr": "Kristal Kola, Su ve Maden Suyu Üretimini Sonlandırıyor",
@@ -7328,7 +7763,8 @@
 "KRSTL"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Kristal Kola, su ve maden suyu üretimini sonlandırıyor"
 },
 "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061": {
 "title_tr": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
@@ -7343,7 +7779,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti"
 },
 "https://www.ekonomim.com/ekonomi/spot-bitcoin-etflerinde-bir-ilk-yatirimcilar-milyarlarca-dolar-cekti-haberi-940755": {
 "title_tr": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
@@ -7358,7 +7795,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 3
+"tries": 3,
+"head": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti"
 },
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
 "title_tr": "Borsa güne 11.503,99 puandan başladı",
@@ -7381,7 +7819,8 @@
 "FOMC"
 ],
 "scale": 2,
-"from": "TRT Haber"
+"from": "TRT Haber",
+"head": "Borsa güne 11.503,99 puandan başladı"
 },
 "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
 "title_tr": "Fed Yetkilileri Daha Fazla Faiz Artışı Öngörüyor ve Tutanaklara Göre Bazıları Daha Büyük Adımlara Açık",
@@ -7422,7 +7861,8 @@
 "KLKIM"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Kalekim, Irak'taki 12 milyon dolarlık hisse devir işlemini tamamladı"
 },
 "https://www.foreks.com/haber/detay/6b35154a8e9c8544769832df/PICNEWS/tr/kirac-galvaniz-450-milyon-tl-harcanan-yeni-tesisin-insaatini-tamamladi-30-12-26/": {
 "title_tr": "Kıraç Galvaniz, 450 Milyon TL Harcanan Yeni Tesisin İnşaatını Tamamladı",
@@ -7446,7 +7886,8 @@
 "TCKRC"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Kıraç Galvaniz, 450 milyon TL harcanan yeni tesisin inşaatını tamamladı"
 },
 "https://www.foreks.com/haber/detay/6b35150b8e9c8544769832de/PICNEWS/tr/europower-in-istiraki-1-66-milyar-tl-lik-teias-ihalesinde-ilk-sirada-yer-aldi-30-12-26/": {
 "title_tr": "Europower'ın İştiraki 1,66 Milyar TL'lik TEİAŞ İhalesinde İlk Sırada Yer Aldı",
@@ -7472,7 +7913,8 @@
 "GESAN"
 ],
 "scale": 2,
-"from": "Foreks"
+"from": "Foreks",
+"head": "Europower'ın iştiraki 1,66 milyar TL'lik TEİAŞ ihalesinde ilk sırada yer aldı"
 },
 "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Nijeryalı şarkıcı Seyi Vibez konserine gelmeyince çıkan olaylarda üç kişi öldü",
@@ -7521,6 +7963,7 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": "AA"
+"from": "AA",
+"head": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor"
 }
 }

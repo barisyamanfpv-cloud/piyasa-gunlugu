@@ -144,6 +144,35 @@ class Sirket(unittest.TestCase):
         self.assertEqual(groups("Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
                                 "Samsung SDI, Stellantis'in ABD'deki batarya yatırımını 811,9 milyon dolara devralıyor"), 1)
 
+    def test_yalniz_ayni_olay_eslesir(self):
+        """30 Aralık 2026 başlıkları: konusu yakın ama ayrı haberler eşleşince özet yanlış haberden yazılıyordu."""
+        def same(a, b, category="ekonomi", hours=0):
+            return topla.same_event(self.item(a), {**self.item(b), "date": NOW - timedelta(hours=hours)}, category)
+        for a, b, category in [
+                ("Avrupa borsaları yükselişle kapandı", "Borsa günü yükselişle tamamladı", "ekonomi"),
+                ("New York borsası günü düşüşle kapattı", "New York borsası düşüşle açıldı", "sirket"),
+                ("Restaurant bankruptcies hit record high in 2026", "Record-high gas prices, AI and inflation: the 2026 US economy in six charts", "dunya"),
+                ("Türkiye-İtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi", "Türkiye'nin 2027 ekonomi ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak", "ekonomi"),
+                ("Türkiye ile Ukrayna ticaretinde yeni dönem", "Türkiye-AB ticaretinde yeni dönem", "ekonomi"),
+                ("Küresel piyasalarda gözler Fed'in toplantı tutanaklarına çevrildi", "Altında gözler Fed tutanaklarında", "ekonomi"),
+                ("Ticaret Bakanlığı'na 245 personel alınacak", "Sağlık Bakanlığı'na 29 bin 51 personel alınacak", "ekonomi"),
+                ("SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi", "SPK'dan altı yatırım fonu için tasfiye kararı", "sirket"),
+                ("Peker GYO’dan DIGH Maslak ile Birleşme İşlemine SPK Onayı", "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı", "sirket"),
+                ("Özgür Özel, Tunç Soyer'i evinde ziyaret etti", "Özgür Özel, İlksen Özalper'i cezaevinde ziyaret etti", "siyaset")]:
+            self.assertFalse(same(a, b, category) or same(b, a, category), (a, b))
+        for a, b, category in [
+                ("Avrupa borsaları yükselişle kapandı", "Avrupa borsaları günü yükselişle kapattı", "sirket"),
+                ("Türkiye-İtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi", "Türkiye ile İtalya ticaret hacminin 30 milyar doları aşması bekleniyor", "ekonomi"),
+                ("Fed tutanaklarında faiz artışı sinyali: Enflasyon riskleri öne çıktı", "Fed tutanakları: Neredeyse tüm üyelerden ilave faiz artışı sinyali", "ekonomi"),
+                ("TÜRK-İŞ açıkladı: Açlık ve yoksulluk sınırı belli oldu", "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi", "ekonomi"),
+                ("MÜSİAD'dan \"Made with Europe\" çağrısı", "MÜSİAD'dan Avrupa'ya kritik öneri: 'Made in EU' yerine 'Made with Europe'", "ekonomi"),
+                ("Cuba’s president says he will not ‘kneel before the empire’ after US strikes", "Cuba 'will not kneel before the empire', President Díaz-Canel says", "dunya"),
+                ("Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü", "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü", "siyaset")]:
+            self.assertTrue(same(a, b, category) and same(b, a, category), (a, b))
+        close = "Avrupa borsaları yükselişle kapandı"
+        self.assertTrue(same(close, close, "sirket", 2))
+        self.assertFalse(same(close, close, "sirket", 24))  # dünkü kapanış
+
     def test_dil_kaynaga_gore(self):
         got = topla.rank([self.item("Oracle signs $15bn deal", "CNBC"), self.item("Koroplast dava açtı")], "sirket", NOW)
         self.assertEqual({n["source"]: n["lang"] for n in got}, {"CNBC": "en", "Foreks": "tr"})
