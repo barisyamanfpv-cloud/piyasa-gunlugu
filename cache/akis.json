@@ -1,4 +1,28 @@
 {
+"https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646": {
+"title": "Borsa günü yükselişle kapattı",
+"link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
+"source": "Ekonomim",
+"date": "2026-12-30T15:34:00+00:00",
+"desc": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
+"img": "https://img.ekonomim.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/29/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-dpuw_cover.jpg"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-fed-tutanaklari-oncesi-karisik-acildi-haberi-940762": {
+"title": "New York borsası Fed tutanakları öncesi karışık açıldı",
+"link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-fed-tutanaklari-oncesi-karisik-acildi-haberi-940762",
+"source": "Ekonomim",
+"date": "2026-12-30T15:34:00+00:00",
+"desc": "New York borsası, Fed'in para politikasına ilişkin ipuçları verecek toplantı tutanakları öncesinde karışık seyirle açılırken, teknoloji hisselerinde toparlanma görüldü.",
+"img": "https://img.ekonomim.com/rcman/Cw320h180q90gc/storage/files/images/2026/11/05/new-york-borsasi-demokratlarin-ara-secimlerdeki-zaferinin-ardindan-yukselisle-kapandi-hv5x_cover.jpg"
+},
+"https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
+"title": "Sanayicinin \"antibiyotik\" uyarısına Mehmet Şimşek ne yanıt verdi? Vahap Munyar anlattı",
+"link": "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761",
+"source": "Ekonomim",
+"date": "2026-12-30T15:22:00+00:00",
+"desc": "Vahap Munyar, rekabet gücü kaybı ve finansman sorunlarıyla mücadele eden sanayicilerin Hazine ve Maliye Bakanı Mehmet Şimşek'e ilettiği mesajları, zirvede yaşanan dikkat çekici diyaloğu ve iş dünyasının ekonomi yönetiminden beklentilerini anlattı.",
+"img": "https://img.ekonomim.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/30/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-mob1_cover.jpg"
+},
 "https://www.ekonomim.com/saglik/ilac-sirketleri-klinik-deneylerde-yapay-zeka-yatirimlarini-artirmaya-hazirlaniyor-haberi-940760": {
 "title": "İlaç şirketleri klinik deneylerde yapay zeka yatırımlarını artırmaya hazırlanıyor",
 "link": "https://www.ekonomim.com/saglik/ilac-sirketleri-klinik-deneylerde-yapay-zeka-yatirimlarini-artirmaya-hazirlaniyor-haberi-940760",
@@ -134,6 +158,22 @@
 "date": "2026-12-30T11:00:00+00:00",
 "desc": "Ticaret Bakanı Ömer Bolat, ‘‘Bütçedeki deprem harcamalarının payı minimuma indiği için bu yıl başta emekliler olmak üzere toplumsal kesimler rahatlatılacak. Önümüzdeki hafta gelişmeleri hep birlikte takip edeceğiz’’ dedi.",
 "img": "https://img.ekonomim.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/16/bakan-bolattan-2-milyar-euroluk-finansman-aciklamasi-ihracatci-firmalara-uzun-vadeli-kaynak-1oha_cover.jpg"
+},
+"https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682": {
+"title": "Borsa günü yükselişle tamamladı",
+"link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682",
+"source": "Dünya",
+"date": "2026-12-30T15:31:00+00:00",
+"desc": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
+"img": "https://image.dunya.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/30/b1-auc6_cover.jpg"
+},
+"https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681": {
+"title": "New York borsası karışık seyirle açıldı",
+"link": "https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681",
+"source": "Dünya",
+"date": "2026-12-30T15:18:00+00:00",
+"desc": "New York borsası, jeopolitik belirsizlikler ve yapay zeka sektörüne ilişkin endişeler gündemdeki yerini korurken ABD Merkez Bankasının (Fed) bugün yayımlanacak toplantı tutanakları öncesinde güne karışık seyirle başladı.",
+"img": "https://image.dunya.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/30/bb1-pus9_cover.jpg"
 },
 "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680": {
 "title": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
@@ -390,14 +430,6 @@
 "date": "2026-12-30T07:15:00+00:00",
 "desc": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
 "img": "https://image.dunya.com/rcman/Cw320h180q90gc/storage/files/images/2026/09/02/brent-gzya_cover.jpg"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646": {
-"title": "Borsa günün ilk yarısında pozitif seyretti",
-"link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
-"source": "Ekonomim",
-"date": "2026-12-30T10:22:00+00:00",
-"desc": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,49 değer kazanarak 11.532,33 puana yükseldi.",
-"img": "https://img.ekonomim.com/rcman/Cw320h180q90gc/storage/files/images/2026/12/29/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-dpuw_cover.jpg"
 },
 "https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710": {
 "title": "İAOSB Başkanı Cenk Karace: “Üretimin, istihdamın ve ihracatın korunması enflasyonla mücadele kadar önemli”",

@@ -1,41 +1,4 @@
 {
-"https://www.bloomberght.com/akkuyu-ngs-de-ilk-elektrik-mart-ta-3799051": {
-"title_tr": "Akkuyu NGS'de ilk elektrik Mart'ta",
-"text": "Akkuyu NGS'de Yıl Sonu Değerlendirme Toplantısı düzenlenerek birinci güç ünitesinde nükleer yakıt işlemleri başlatıldı. Yetkililer, mart sonu ile nisan başında şebekeye ilk elektriğin verilmesinin hedeflendiğini bildirdi.",
-"facts": [
-"İlk elektriğin şebekeye verilme tarihi: Mart sonu ile nisan başı",
-"Fiziksel başlatma aşaması ve nükleer yakıt işlemlerinin başlangıç tarihi: Bugün"
-],
-"impact": "Proje, pandemi, depremler ve yaptırım baskılarına rağmen fiziksel başlatma aşamasına geçti.",
-"from": "Bloomberg HT"
-},
-"https://www.cumhuriyet.com.tr/siyaset/bahceli-nin-danismani-cicek-kendisi-de-cok-iyi-biliyor-mansur-yavas-cumhurbaskani-adayi-olamaz-2568638": {
-"title_tr": "Bahçeli'nin danışmanı Çiçek: 'Kendisi de çok iyi biliyor, Mansur Yavaş Cumhurbaşkanı adayı olamaz'",
-"text": "MHP lideri Devlet Bahçeli'nin basın danışmanı Yıldıray Çiçek, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'ın cumhurbaşkanı adayı olamayacağını belirtti. Çiçek, Yavaş'ın görev dönemini eleştirerek siyasetten çekileceğini ve yaşamını İngiltere'de sürdüreceğini öne sürdü.",
-"facts": [],
-"impact": "",
-"from": "Cumhuriyet"
-},
-"https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html": {
-"title_tr": "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
-"text": "Rekabet Kurumu Başkanı Birol Küle, dijital piyasalarda ve yapay zeka alanında rekabeti korumak için yürütülen soruşturma ve tedbirleri değerlendirdi. Kurumun Google, META, Mastercard ve Visa gibi dev şirketlere yönelik geçici tedbir ve taahhüt süreçlerini yürüttüğü, ayrıca yapay zekayı denetimlerde aktif olarak kullandığı belirtildi.",
-"facts": [
-"Google Play soruşturmaları: 30 Haziran'da tamamlandı",
-"Google Play taahhüt süresi: 6 yıl",
-"Google Play taahhütlerinin devreye giriş tarihi: 31 Aralık",
-"Google hakkında yürütülen aktif soruşturma sayısı: 6",
-"Devam eden sektör incelemesi sayısı: 13"
-],
-"impact": "",
-"from": "TRT Haber"
-},
-"https://www.cumhuriyet.com.tr/siyaset/kuba-abd-yonetimiyle-gorusme-yurutuldugu-iddialarini-yalanladi-abd-kongresi-ndeki-itirazlara-dikkat-cekti-2568769": {
-"title_tr": "Küba, ABD yönetimiyle görüşme yürütüldüğü iddialarını yalanladı: ABD Kongresi'ndeki itirazlara dikkat çekti",
-"text": "Küba’nın BM Daimi Temsilcisi Ernesto Soberon Guzman, ABD'nin ülkesine yönelik askeri saldırısını şiddetle kınayarak Washington ile diplomatik ilişkilerin kesildiğini duyurdu. ABD ile herhangi bir görüşme yapıldığını reddeden Guzman, konuyu BM Güvenlik Konseyi ve Genel Kurulu'na taşıdıklarını açıkladı.",
-"facts": [],
-"impact": "",
-"from": "Cumhuriyet"
-},
 "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main": {
 "title_tr": "Cuba Strike, Chip Bill Send Nasdaq Lower",
 "text": "ABD'nin Küba'daki drone ve füze programına yönelik askeri saldırı düzenlemesinin ardından hisse senetleri geriledi. Bu jeopolitik gelişme ve çip yasa tasarısı Nasdaq endeksinde düşüşe neden oldu.",
@@ -6830,7 +6793,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
 "title_tr": "Kritik mahkeme kararı kriptonun en popüler işlemlerinden birini durdurdu",
@@ -7077,5 +7040,58 @@
 "importance": 5,
 "scale": 2,
 "from": "Bloomberg HT"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-kurum-2026da-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk-43432378": {
+"title_tr": "Bakan Kurum: 2026'da 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılında 14 şehirde 2 milyon metrekareden fazla alanın fidanlarla buluşturulduğunu açıkladı. Bakanlık, karbon yutak alanlarının uluslararası standartlarda belgelendirilmesi için Global Carbon Council'e ilk resmi başvuruyu gerçekleştirdi. Bu girişim, kamu öncülüğündeki ağaçlandırma çalışmalarının uluslararası karbon piyasalarıyla entegrasyonu açısından önem taşıyor.",
+"facts": [
+"2026 yılında fidan dikilen alan: 2 milyon metrekareden fazla",
+"2021'den bu yana toplam karbon yutak alan büyüklüğü: 11 milyon metrekareyi aştı",
+"Pilot başvuru tarihi: 30 Kasım 2026",
+"Başvuru yapılan program: Global Carbon Council (GCC)",
+"Ankara'daki Ay Yıldız Müşterek Karargah Yerleşkesi ağaçlandırma hedefi: 1 milyon metrekare (şu ana kadar 800 bin metrekare)"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.aa.com.tr/tr/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya/4176016": {
+"title_tr": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
+"text": "Fransız yetkililer, ülkenin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu belirterek yapay zekanın bu saldırıları sanayileştirdiğine dikkat çekti. Devlet kurumlarının bilgi sistemlerini güvenceye almak için siber güvenlik bütçesi artırılırken, Ocak 2027'den itibaren bakanlıklar için yeni öncelikler belirleneceği duyuruldu. Son dönemde sağlık, bankacılık ve kamu kurumlarını hedef alan saldırılar artış gösterdi.",
+"facts": [
+"Siber güvenlik önlemleri için harcanan tutar: 130 milyon avro",
+"Yeni siber güvenlik yasasının yürürlük tarihi: 23 Aralık",
+"Bakanlıklar için siber güvenlik önceliklerinin belirleneceği tarih: Ocak 2027"
+],
+"impact": "Saldırı dalgası ve artan riskler Fransa'daki kamu, özel, sağlık ve bankacılık kurumlarının operasyonlarını zora sokmaktadır.",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258": {
+"title_tr": "Çin'den 3. çeyrekte cari fazla",
+"text": "Çin Devlet Döviz Takas İdaresi'nin açıkladığı verilere göre, ülkenin cari işlemler dengesi 2026 yılı üçüncü çeyreğinde güçlü bir artı bakiye kaydetti. İhracat ivmesinin artması cari fazladaki büyümenin ana sürücüsü oldu. İlk iki çeyrekte de pozitif gelen rakamlar dış ticaretteki güçlü seyrin sürdüğünü gösterdi.",
+"facts": [
+"3. çeyrek cari denge: 284,4 milyar dolar fazla",
+"3. çeyrek mal ticareti dengesi: 355,1 milyar dolar fazla",
+"3. çeyrek hizmet ticareti dengesi: 63,9 milyar dolar açık",
+"3. çeyrek yatırımlar dengesi: 13,5 milyar dolar açık",
+"3. çeyrek cari transferler dengesi: 6,7 milyar dolar fazla",
+"Temmuz ihracat artışı: Yıllık bazda yüzde 23,9"
+],
+"impact": "Güçlü cari fazla verisi Çin ekonomisinin dış ticaret performansını ve yuanın desteklenmesini olumlu etkilemektedir.",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-depremzedelerle-bir-araya-geldi-968490.html": {
+"title_tr": "İçişleri Bakanı Çiftçi depremzedelerle bir araya geldi",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Van'da depremden etkilenen bölgelerde incelemelerde bulunarak vatandaşlarla bir araya geldi ve taleplerini dinledi. Ziyaret sırasında yetkililerden yürütülen çalışmalar hakkında bilgi alındı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "TRT Haber"
 }
 }
