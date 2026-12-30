@@ -6289,7 +6289,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
 "title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
@@ -6313,7 +6313,7 @@
 "importance": 1,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
 "title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
@@ -6326,7 +6326,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
 "title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
@@ -6336,7 +6336,7 @@
 "importance": 7,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -6346,7 +6346,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 2
+"tries": 3
 },
 "https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
 "title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
@@ -6760,7 +6760,8 @@
 "impact": "",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": {
 "title_tr": "Türkiye ile Ukrayna Ticaretinde Yeni Dönem",
@@ -6822,5 +6823,148 @@
 "importance": 7,
 "scale": 2,
 "from": "AA"
+},
+"https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories": {
+"title_tr": "Fed Tahmin Edilenden Daha Erken Faiz Artırımlarını Tamamlayabilir",
+"text": "Stratejist Tom Lee, Federal Reserve'ün parasal sıkılaştırmayı gevşetmeye başlamadan önce 2027 yılında nötr konuma geleceğini öngörüyor. Bu durum, piyasaların beklediğinden daha erken bir dovish pivot ihtimalini gündeme getiriyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-36-sanigin-tutukluluguna-devam-karari-968456.html": {
+"title_tr": "İmamoğlu Çıkar Amaçlı Suç Örgütü Davasında 36 Sanığın Tutukluluğunun Devamına Karar Verildi",
+"text": "İstanbul 33. Ağır Ceza Mahkemesi, Ekrem İmamoğlu'nun da aralarında bulunduğu 36 sanığın tutukluluk halinin devamına hükmetti. Bir sanık adli kontrol şartıyla tahliye edilirken, davanın duruşması 4 Ocak 2027'ye ertelendi.",
+"facts": [
+"Menkul kamu zararı yaklaşık: 160 milyar lira ve 24 milyon dolar",
+"Gayrimenkul kamu zararı: 95 taşınmaz",
+"Tutuklu sanık sayısı: 36",
+"Duruşma tarihi: 4 Ocak 2027"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main": {
+"title_tr": "Sumitomo Mitsui, Hindistan'ın Yes Bank'ının Kontrolünü Alacak",
+"text": "Sumitomo Mitsui Banking Corp., Hindistan'daki şubelerini Hintli kredi kuruluşu ile birleştirerek ve 5,7 milyar dolara kadar sermaye enjekte ederek Yes Bank'ın kontrolünü ele almayı planlıyor.",
+"facts": [
+"Sermaye enjeksiyonu: 5,7 milyar dolara kadar"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745": {
+"title_tr": "MÜSİAD'dan AB'ye \"Made with Europe\" Çağrısı",
+"text": "MÜSİAD Genel Başkanı Burhan Özdemir, AB'nin sanayi politikalarında Türkiye'nin dışlanmasının hem Türk hem de Avrupa sanayisine zarar vereceğini belirtti. Avrupa'nın üretim hedeflerinde Türkiye ile birlikte hareket etmesi gerektiğini vurguladı.",
+"facts": [
+"AB GSYH içinde imalat sanayi payı 2024: yüzde 14,3",
+"AB imalat sanayi GSYH payı hedefi 2035: en az yüzde 20"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1": {
+"title_tr": "ABD borç krizinin mali reformu zorlamanın tek yolu olabileceği uyarısı",
+"text": "Giden Cumhuriyetçi Senatör Ron Johnson, artan bütçe açığı nedeniyle Kongre'nin harekete geçmesi gerektiğini belirtti. Yazara göre bu durum, mali reformları zorlamanın tek yolu olabilir.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": {
+"title_tr": "Bakan Çiftçi: Vatandaşımızı eylül ayı itibarıyla evlerine kavuşturacağız",
+"text": "Van'da meydana gelen depremlerin ardından yürütülen iyileştirme ve barınma çalışmaları hakkında açıklama yapan yetkililer, 1 Eylül itibarıyla evlerin hak sahiplerine teslim edilmesinin planlandığını bildirdi. Açıklamada depremzedelere yönelik 2,5 milyon lira tutarında Evini Yapana Yardım desteği sağlanacağı ifade edildi.",
+"facts": [
+"Afet bölgesi toplam yardım tutarı: 190 milyon lira",
+"AFAD yardımı: 100 milyon lira",
+"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı yardımı: 50 milyon lira",
+"Aile ve Sosyal Hizmetler Bakanlığı yardımı: 40 milyon lira",
+"Evini Yapana Yardım desteği: 2,5 milyon lira",
+"Evini Yapana Yardım ödemesiz dönem: 2 yıl",
+"Evini Yapana Yardım vade: 18 yıl sıfır faizli eşit taksit"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": {
+"title_tr": "İsrail basını: ABD, Tel Aviv ve Şam yönetimlerine iletişim kanalı kurulması için baskı uyguluyor",
+"text": "ABD yönetimi, İsrail ve Suriye'nin Lübnan-İsrail benzeri resmi ve doğrudan bir iletişim kanalı kurması için baskı yapıyor. Şam yönetimi ise olası müzakereler için işgalin sonlandırılması ve Dürzi gruplara destek gibi konularda somut adımlar atılmasını bekliyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bloomberght.com/stellantis-abd-deki-batarya-girisimindeki-hissesini-samsung-sdi-ya-satiyor-3799248": {
+"title_tr": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
+"text": "Stellantis, StarPlus Energy'deki yüzde 49'luk hissesini 812 milyon dolara Samsung SDI'ya devredeceğini açıkladı. Anlaşmanın 2027'de tamamlanması beklenirken, Samsung SDI tesisin tek sahibi konumuna gelecektir.",
+"facts": [
+"Hisse devir oranı: Yüzde 49",
+"Devir bedeli: 812 milyon dolar",
+"İşlemin tamamlanma hedefi: 2027",
+"StarPlus Energy ilk yatırım planı: 6,3 milyar doları aşkın"
+],
+"impact": "Stellantis hisseleri bu yıl yaklaşık yüzde 70 değer kaybetti.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-2027de-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak/4175688": {
+"title_tr": "Ticaret Bakanı Bolat: 2027'de Emekliler Başta Olmak Üzere Toplumsal Kesimler Rahatlatılacak",
+"text": "Ticaret Bakanı Ömer Bolat, Türkiye ekonomisinin son 24 yılda kesintisiz büyüdüğünü ve ihracatın güçlü seyrini sürdürdüğünü belirtti. Bütçedeki deprem harcamalarının payının azalmasıyla birlikte yeni yılda emekliler başta olmak üzere toplumsal kesimlerin refahını artıracak adımlar atılacağını duyurdu. Ayrıca ihracatçılara yönelik finansman destekleri ve piyasayı canlandıracak yeni tedbirlerin yakında hayata geçirileceğini açıkladı.",
+"facts": [
+"Milli gelir: 1 trilyon 762 milyar dolar",
+"Ortalama büyüme oranı (9 ay): %2,6",
+"Üçüncü çeyrek büyüme oranı: %3",
+"İstihdam: 32,5 milyon kişi",
+"İşsizlik oranı: 42 aydır tek hanede",
+"2027-2029 dönemi büyüme hedefi: %4,2",
+"Deprem harcamaları toplamı: Yaklaşık 5,4 trilyon lira (105 milyar dolar)",
+"Cari işlemler açığının milli gelire oranı (2026 3. çeyrek): %2,2"
+],
+"impact": "Bütçe imkanlarının genişlemesi ve finansman desteklerinin artırılması, iç piyasada canlanma beklentilerini desteklerken ihracatçı sektörlere olumlu yansıyacak.",
+"importance": 6,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Almanya'da Bina Çökmesi Sonucu Sekiz Kişi Hayatını Kaybetti, Soruşturma Sürüyor",
+"text": "Almanya'nın Leverkusen kentinde bir binanın çökmesi sonucu yedi yaşında bir çocuk dahil sekiz kişi yaşamını yitirdi. Alman polisi, patlamaya bir bin sakininin neden olup olmadığını araştırıyor. Arama kurtarma çalışmalarının tamamlanmasının ardından yetkililer olayla ilgili dijital materyalleri incelemeye aldı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "BBC"
+},
+"https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727": {
+"title_tr": "Gelir ve Kurum Geçici Vergi Beyannameleri 1 Ocak'tan İtibaren e-Beyan Üzerinden Alınacak",
+"text": "Gelir İdaresi Başkanlığı, mükelleflere daha kaliteli ve hızlı hizmet sunmak amacıyla Elektronik Beyanname Uygulaması'nı yenileyerek e-Beyan sistemini başlattı. Ekim-Aralık 2026 dönemi ve sonrasına ait gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren bu sistem üzerinden verilecek. Mükellefler Dijital Vergi Dairesi veya entegre muhasebe programları aracılığıyla sisteme erişebilecek.",
+"facts": [
+"Uygulama başlangıç tarihi: 1 Ocak",
+"Vergilendirme dönemi: Ekim-Aralık 2026 ve takip eden dönemler"
+],
+"impact": "Mükellefler ve mali müşavirler için beyanname süreçlerinde dijital entegrasyon ve işlem kolaylığı sağlayacak.",
+"importance": 2,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/bakan-bolattan-emekliler-icin-dikkat-ceken-mesaj-onumuzdeki-haftaya-isaret-etti-haberi-940717": {
+"title_tr": "Bakan Bolat'tan Emekliler İçin Önümüzdeki Hafta İşareti",
+"text": "Ticaret Bakanı Ömer Bolat, bütçedeki deprem harcamalarının payının minimuma düşmesiyle birlikte bu yıl emekliler ve diğer toplumsal kesimlerin finansal olarak rahatlatılacağını belirtti. Bakan Bolat, bu konuda yeni gelişmelerin önümüzdeki hafta takip edileceğini ifade etti.",
+"facts": [],
+"impact": "Emekliler ve toplumsal kesimlere yönelik olası mali destek paketleri ilgili tüketim ve perakende sektörlerinde hareketlilik getirebilir.",
+"importance": 5,
+"scale": 2,
+"from": null
 }
 }
