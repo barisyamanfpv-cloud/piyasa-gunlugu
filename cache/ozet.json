@@ -5426,7 +5426,8 @@
 "impact": "",
 "importance": 2,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/2027de-muhasebe-ucretleri-ne-kadar-olacak-yuzde-50-indirim-detayi-iste-yeni-tarife-haberi-940607": {
 "title_tr": "2027 Muhasebe Ücretleri ve Yeni Tarife Belli Oldu",
@@ -5487,7 +5488,8 @@
 "impact": "Piyasalar resmi stok verilerine odaklandı.",
 "importance": 4,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601": {
 "title_tr": "Altın Yatırımcısına Tarih Verildi: Fiyatlarda Yükseliş Ne Zaman Başlayacak?",
@@ -5504,5 +5506,227 @@
 "importance": 5,
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889": {
+"title_tr": "KPSS 2026/3 Tercih Kılavuzu: Sağlık Bakanlığı Personel Alımı Başlıyor",
+"text": "Sağlık Bakanlığı'nın merkez ve taşra teşkilatında istihdam edilmek üzere 29 bin 61 sözleşmeli personel alımı için tercih süreci bugün başlıyor. Adaylar tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM'nin internet sitesi üzerinden gerçekleştirebilecek.",
+"facts": [
+"Toplam kadro: 29 bin 61 sözleşmeli personel",
+"Lisans mezunu kontenjanı: 16.857",
+"Ön lisans mezunu kontenjanı: 9.582",
+"Ortaöğretim mezunlopu kontenjanı: 2.622",
+"Tercih son tarihi: 7 Ocak 2027"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "NTV"
+},
+"https://www.ekonomim.com/emtia/aluminyumda-sert-dusus-fiyatlar-18-ayin-dibini-gordu-haberi-940616": {
+"title_tr": "Alüminyumda Sert Düşüş: Fiyatlar 18 Ayın Dibini Gördü",
+"text": "Endonezya'daki arz artışı ve Orta Doğu'daki üretim toparlanmasının piyasayı arz fazlasına taşıyacağı beklentisi alüminyum fiyatlarını baskıladı. Londra Metal Borsası'nda ton başına 2 bin 515 dolara gerileyen alüminyum, Haziran 2025'ten bu yana en düşük seviyesini gördü.",
+"facts": [
+"Alüminyum LME fiyatı: Ton başına 2 bin 515 dolar",
+"Günlük değişim: Yüzde 1,4'e varan düşüş",
+"Yıllık performans: Yüzde 15'in üzerinde düşüş yolu",
+"Bakır günlük değişim: Yüzde 1,2 düşüş sonrasında dengelendi"
+],
+"impact": "Alüminyum ve diğer endüstriyel metaller, arz artışı beklentileri ve yapay zeka düzenleme riskleriyle baskı altında kaldı.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war": {
+"title_tr": "Yapay Zeka Büyümesi, Yükselen Faizler ve 2027 Yılında İngiltere Ekonomisini Şekillendiren Beş Grafik",
+"text": "İngiltere ekonomisi Orta Doğu'daki çatışma ve enerji şokuna direnç gösterse de, hanehalklarının yaşam maliyeti baskısıyla 2027'de büyümenin yavaşlaması bekleniyor. Yapay zeka yatırımları büyümenin yaklaşık beşte birine katkı sağlarken, enflasyon ve artan faiz oranları risk oluşturmaya devam ediyor.",
+"facts": [
+"OECD büyüme tahmini 2026: Yüzde 1,6",
+"OECD büyüme tahmini 2027: Yüzde 1,2",
+"Enerji faturası artışı: Ocak başından itibaren yüzde 26",
+"Bank of England manşet enflasyon zirve tahmini 2027: Yüzde 4 civarı",
+"Mevcut faiz oranı: Yüzde 4",
+"Piyasa faiz artış beklentisi 2027: İki çeyrek puan artışla yüzde 4,5",
+"Savunma harcaması hedefi: GSYH'nin yüzde 2,7'sinden yüzde 3'e çıkış",
+"Savunma ek maliyeti: 11 milyar sterlin"
+],
+"impact": "Artan enflasyon ve faiz oranları ile yavaşlayan büyüme, İngiltere'de hanehalkı harcamalarını, gayrimenkul piyasasını ve kamu maliyesini baskı altında tutuyor.",
+"importance": 8,
+"scale": 2,
+"from": "Guardian"
+},
+"https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1": {
+"title_tr": "Çin'in Kaçak Nvidia Çip Ticareti Yapay Zeka Endüstrisiyle Nasıl Kesişiyor?",
+"text": "Kaçak Nvidia çipi satan şirketlerin yasal teknoloji işletmelerini nasıl inşa ettiğini inceleyen kurumsal bağlar ele alınıyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204": {
+"title_tr": "Petrolde Hürmüz'deki Gerilime Rağmen ABD Stokları Öne Çıktı",
+"text": "Orta Doğu'daki gemi saldırılarına ve Hürmüz Boğazı'ndaki risklere rağmen ABD stoklarındaki artış petrol fiyatlarının gerilemesine neden oldu. Piyasalar siyasi söylemler ile gerçek arz kesintileri arasındaki farkı fiyatlarken, analistler önümüzdeki yıllarda küresel bir arz fazlası oluşmasını bekliyor.",
+"facts": [
+"Brent petrol: 89 doların altı",
+"WTI ham petrolü: 78 dolar civarı"
+],
+"impact": "Petrol fiyatları ABD stoklarındaki artış ve arz fazlası beklentileriyle geriledi.",
+"importance": 6,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/dolar-2024ten-bu-yana-en-iyi-yilina-hazirlaniyor-3799201": {
+"title_tr": "Dolar 2024'ten Bu Yana En İyi Yılına Hazırlanıyor",
+"text": "Fed'in şahin politikaları, ABD ekonomisinin güçlü büyümesi ve artan jeopolitik riskler doların 2024'ten bu yana en iyi yıllık performansını sergilemesini sağladı. Bloomberg Dolar Spot Endeksi yıllık kazancını yüzde 5'in üzerine taşıma yolunda ilerlerken, piyasalar 2027'de iki faiz artırımı fiyatlıyor.",
+"facts": [
+"Bloomberg Dolar Spot Endeksi yıllık kazancı: %5'in üzerinde",
+"Piyasaların 2027 beklentisi: İki faiz artırımı",
+"Serbest fonların net pozisyon süresi: 41 hafta"
+],
+"impact": "Güçlü ABD ekonomisi ve şahin Fed duruşu dolara olan talebi ve yükselişini destekledi.",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.hurriyet.com.tr/gundem/erdogan-yapay-zekanin-sinirlari-ele-alinmali-43431316": {
+"title_tr": "Erdoğan: Yapay Zekânın Sınırları Ele Alınmalı",
+"text": "Beştepe'de düzenlenen TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuşan Cumhurbaşkanı Erdoğan, yapay zekânın dönüştürücü etkilerine dikkat çekerek akademik alanda etik ve hukuki çerçevenin önemini vurguladı. Ayrıca TÜBİTAK tarafından geliştirilen yerli yapay zekâ modeli 'Bilge'nin kullanıma sunulduğunu belirtti.",
+"facts": [
+"Ödüllendirilen biliminsanı sayısı: 57",
+"Türk yapay zekâsı Bilge'nin kullanıma sunuluş tarihi: 11 Aralık"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1": {
+"title_tr": "Trump Küba Ekonomisini Tahrip Ediyor ve ABD'ye Daha Bağımlı Hale Getiriyor",
+"text": "Washington yönetimi, Havana'nın diğer ülkelerle olan bağlarını koparmaya çalışırken adayı kendi yörüngesine daha sıkı bir şekilde çekiyor. Bu durum Küba ekonomisini olumsuz etkilerken ülkeyi ABD'ye daha bağımlı kılıyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/kuresel-piyasalarda-siber-saldiri-endiseleri-3799202": {
+"title_tr": "Küresel piyasalarda siber saldırı endişeleri ve yapay zeka düzenleme beklentileri",
+"text": "ABD borsaları, yapay zeka sektörüne yönelik siber güvenlik endişeleri ve sıkı düzenleme beklentileri nedeniyle geriledi. Google'ın Gemini kodlarının çalınması teknoloji hisselerinde sert satışlara yol açarken, Avrupa borsaları uzun bir yükseliş serisi kaydetti.",
+"facts": [
+"10 yıllık Treasury yield: Yüzde 5'in üzerinde",
+"Fed faiz artırma ihtimali (ocak ayı): Yaklaşık yüzde 90",
+"S&P 500 Endeksi: 50 günlük hareketli ortalaması 200 günlük hareketli ortalamanın altına inerek ölüm kesişimi oluşturdu",
+"Altının ons fiyatı: 3.550 dolar civarında",
+"Gemini 4 Hydrogen ve Gemini 4 Carbon: Kodları ele geçirilen modeller"
+],
+"impact": "Teknoloji hisselerindeki satışlar S&P 500 Endeksi'nde düşüş sinyali oluştururken, ABD tahvil getirileri yükseldi ve altının ons fiyatı hafif artış kaydetti.",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/trump-tan-kuba-silahlarinin-iran-iran-kaynakli-oldugu-iddiasi-3799200": {
+"title_tr": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası",
+"text": "ABD Başkanı Trump, Küba'daki askeri hedeflere yönelik saldırıların ardından hedef alınan silah sistemlerinin İran'dan gelmiş olabileceğini belirtti. Latin Amerika liderlerinin katıldığı toplantıda Trump, özgür bir Küba istediklerini vurgularken liderlerin çoğundan destek gördü.",
+"facts": [
+"Hedef alınan silah sistemleri: İran'dan gelmiş olabilir"
+],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206": {
+"title_tr": "Enerji verimliliğine ilişkin para cezaları artırıldı",
+"text": "Enerji Verimliliği Kanunu kapsamında uygulanan idari para cezaları 2026 yılı için belirlenen yeniden değerleme oranına göre güncellendi. Yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek.",
+"facts": [
+"Yeniden değerleme oranı: Yüzde 27,83",
+"İdari para cezaları: 20 bin 588 lira ile 2 milyon 73 bin 207 lira arasında",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.dunya.com/ekonomi/140-kapiyi-vizesiz-aciyor-arjantin-altin-pasaport-bedelini-500-bin-dolara-cikardi-haberi-852613": {
+"title_tr": "Arjantin yatırım yoluyla vatandaşlık programı bedelini yükseltti",
+"text": "Arjantin, yabancı yatırımcıları çekmek amacıyla yürüttüğü yatırım yoluyla vatandaşlık programının asgari yatırım tutarını artırdı. Program kapsamında başvuru sahiplerine alternatif seçenekler sunulurken yasal ikamet şartı getirildi.",
+"facts": [
+"Asgari yatırım tutarı: 500 bin dolara yükseldi (önceki 350 bin dolar)",
+"Alternatif devlet tahvili alımı: 1 milyon dolar",
+"Vizesiz seyahat imkânı: 140'tan fazla destinasyon"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/borsada-kayip-donemi-bitiyor-mu-mehmet-ascioglu-2027-beklentilerini-paylasti-haberi-940619": {
+"title_tr": "Borsada kayip donemi bitiyor mu? Mehmet Ascioglu 2027 beklentilerini paylasti",
+"text": "Yazara gore Borsa Istanbul'da zorlu bir yil geride kalirken, sirketlerin yuzde 75'i yatırımcısına kaybettirdi. Jeopolitik gerilimler ve korumacilik egilimleri ele alinarak 2027 yili portfoy stratejileri degerlendirildi.",
+"facts": [
+"Sirketlerin yuzde 75'i yatirimcisina kaybettirdi",
+"Yazar: Mehmet Ascioglu"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/ocak-2027de-memur-maasina-da-seyyanen-zam-ve-refah-payi-gelecek-mi-uzmani-yanit-verdi-galeri-940621": {
+"title_tr": "Ocak 2027'de memur maasina da seyyanen zam ve refah payi gelecek mi? Uzmani yanit verdi",
+"text": "Milyonlarca memurun 2027 Ocak maas zammi beklenirken, bes aylik enflasyon farki yuzde 7,45 oldu. Aralik verisiyle kesin rakam belli olacak ve seyyanen zam ile refah payi ihtimali SGK uzmani Isa Karakas tarafindan degerlendirildi.",
+"facts": [
+"Bes aylik enflasyon farki: %7,45"
+],
+"impact": "Milyonlarca calisani yakindan ilgilendiriyor.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/dolar-kuresel-piyasalara-damga-vurdu-11-yilin-rekoruna-kosuyor-haberi-940615": {
+"title_tr": "Dolar kuresel piyasalara damga vurdu: 11 yilin rekoruna kosuyor",
+"text": "ABD dolari, Fed tutanaklari oncesinde yuksek seviyelerini koruyor. Dolar endeksi 2026'yi yuzde 9 yukselisle tamamlarken 2015'ten bu yana en guclu yillik performansina imza atiyor.",
+"facts": [
+"Dolar endeksi yillik yukselis: %9",
+"Performans donemi: 2015'ten bu yana en guclu"
+],
+"impact": "Euro deger kaybederken Japon yenindeki zayiflik Tokyo yonetiminin olasi doviz mudahalesini gundeme tasidi.",
+"importance": 7,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/borsa/yapay-zeka-hisselerinde-ruzgar-tersine-dondu-en-buyuk-kayip-nvidiada-haberi-940611": {
+"title_tr": "Yapay zeka hisselerinde ruzgar tersine dondu: En buyuk kayip Nvidia'da",
+"text": "2026'da tarihi zirvelere ulasan yapay zeka sirketlerinin piyasa degerleri, yilin son doneminde sert bir dusus dalgasi yasadi. Bu gerilemeden en fazla Nvidia etkilendi.",
+"facts": [
+"Etkilenen sirket: Nvidia"
+],
+"impact": "Yapay zeka hisselerinde sert dusus dalgasi yasandi.",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207": {
+"title_tr": "Altında gözler Fed tutanaklarında",
+"text": "ABD'nin Küba'ya yönelik saldırıları ve artan enflasyon endişeleri tahvil getirilerini yukarı çekerken altın kayıplarını koruyarak dördüncü aylık düşüşüne doğru ilerlemektedir. Piyasalar gelecek ay bir faiz artışı ihtimalini yaklaşık yüzde 85 olarak fiyatlarken, yatırımcılar Fed'in aralık ayı politika toplantısı tutanaklarına odaklanmıştır.",
+"facts": [
+"Altın son iki işlem gününde yüzde 2,6 değer kaybetti",
+"Altının bu yılki düşüşü: Yaklaşık yüzde 18",
+"Gelecek ay faiz artışı ihtimali: Yaklaşık yüzde 85"
+],
+"impact": "Altın fiyatları ABD'nin Küba'ya yönelik hava saldırılarının enflasyonist etkilerine ilişkin endişeler ve yükselen Treasury yield seviyeleri nedeniyle baskı altında kalmaya devam etmektedir.",
+"importance": 8,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201": {
+"title_tr": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
+"text": "Rusya ve Çin'in desteğiyle toplanan BMGK acil oturumunda ABD'nin Küba'ya yönelik askeri saldırısı kınandı ve uluslararası hukukun ihlali olduğu vurgulandı. Küba Dışişleri Bakanı Bruno Rodriguez Washington ile diplomatik ilişkilerin kesildiğini bildirdi. ABD Başkanı Donald Trump ise saldırının Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla düzenlendiğini duyurdu.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"scale": 2,
+"from": "AA"
 }
 }

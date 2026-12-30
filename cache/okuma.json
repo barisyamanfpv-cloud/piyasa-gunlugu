@@ -1,7 +1,11 @@
 {
-"www.bloomberght.com": {
+"www.aa.com.tr": {
 "hata": null,
 "ok": 1
+},
+"www.bloomberght.com": {
+"hata": null,
+"ok": 7
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -15,16 +19,12 @@
 "hata": null,
 "ok": 1
 },
-"www.sozcu.com.tr": {
+"www.ntv.com.tr": {
 "hata": null,
 "ok": 1
 },
-"www.trthaber.com": {
+"www.theguardian.com": {
 "hata": null,
 "ok": 1
-},
-"www.youtube.com": {
-"hata": "metin bulunamadı",
-"ok": 0
 }
 }
