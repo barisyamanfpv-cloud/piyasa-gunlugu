@@ -1,8 +1,16 @@
 {
 "day": "2026-12-30",
-"morning": false,
+"morning": true,
 "count": 0,
-"list": [],
+"list": [
+{
+"id": "2026-12-30T05:12:51+00:00",
+"time": "2026-12-30T05:12:51+00:00",
+"title": "Günün öne çıkanları",
+"body": "• Çin Borsası 2022'den Bu Yana En Kötü Yılına Doğru Gidiyor: 2027'de Ne Beklenmeli?\n• Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde\n• İran lideri Hamaney’den ABD’nin Küba saldırısına tepki",
+"link": ""
+}
+],
 "sent": [
 {
 "time": "2026-12-29T06:39:44+00:00",
@@ -93,6 +101,54 @@
 "konut",
 "piyas",
 "yavaş"
+]
+},
+{
+"time": "2026-12-30T05:12:51+00:00",
+"link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+"words": [
+"2022",
+"2027",
+"china",
+"expec",
+"for",
+"heade",
+"here",
+"its",
+"marke",
+"since",
+"stock",
+"what",
+"worst",
+"year"
+]
+},
+{
+"time": "2026-12-30T05:12:51+00:00",
+"link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
+"words": [
+"doğal",
+"gelir",
+"geris",
+"hedef",
+"nın",
+"petro",
+"rusya"
+]
+},
+{
+"time": "2026-12-30T05:12:51+00:00",
+"link": "https://www.hurriyet.com.tr/gundem/iran-lideri-hamaneyden-abdnin-kuba-saldirisina-tepki-43431187",
+"words": [
+"abd",
+"den",
+"haman",
+"küba",
+"lider",
+"nin",
+"ran",
+"saldı",
+"tepki"
 ]
 }
 ],

@@ -5363,5 +5363,146 @@
 "importance": 4,
 "scale": 2,
 "from": "BBC"
+},
+"https://www.sozcu.com.tr/cumhurbaskani-erdogan-talimati-verdi-bu-meseleyi-bir-an-once-cozun-p394781": {
+"title_tr": "Erdoğan'dan Hal Yasası İçin Hızlandırma Talimatı ve Emekli Zammı Açıklaması",
+"text": "AK Parti MYK toplantısında Hal Yasası hazırlıkları ve emekli maaşı iyileştirmeleri ele alındı. Cumhurbaşkanı Erdoğan, tedarik zincirini kısaltmayı amaçlayan yasa çalışmalarının Meclis'e sunulmasını isterken, emekli zammı takviminin yeni yılın ilk haftasında netleşmesi bekleniyor.",
+"facts": [
+"Üretici birliklerinin pazar payı hedefi: %20-30",
+"Hollanda üretici birlikleri pazar payı: %90",
+"Fransa üretici birlikleri pazar payı: %70",
+"Türkiye mevcut üretici birlikleri pazar payı: %1"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.hurriyet.com.tr/gundem/dunya-alarm-veriyor-nijeryada-119-cocuk-oldu-abd-kontrolu-kaybetti-turkiyede-ise-vakalar-binleri-asti-43422547": {
+"title_tr": "Nijerya ve ABD'de Kızamık Salgını Yayılırken Türkiye'de Vakalar Artıyor",
+"text": "Nijerya ve ABD'de kızamık vakaları ve buna bağlı can kayıpları artış gösterirken, Türkiye'de de aşı oranlarının düşmesiyle birlikte vakalar yükseldi. Uzmanlar, toplumsal bağışıklık eşiği olan %95 oranının altına gerilmesinin zatürre ve beyin iltihabı gibi ciddi sağlık riskleri yarattığı konusunda uyardı.",
+"facts": [
+"Nijerya şüpheli kızamık vakası: 11 bin 506",
+"Nijerya can kaybı: 119",
+"ABD can kaybı: En az 22",
+"Türkiye kızamık aşısı ilk doz oranı: %92",
+"İstanbul kızamık aşısı ilk doz oranı: %88",
+"Toplumsal bağışıklık eşiği: %95"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.ekonomim.com/ekonomi/izinsiz-drone-ucurmanin-cezasi-139-bin-liraya-cikiyor-haberi-940596": {
+"title_tr": "İzinsiz Drone Uçurmanın Cezası 138 Bin Liraya Yükseliyor",
+"text": "Sivil Havacılık Genel Müdürlüğü, Türk Sivil Havacılık Kanunu kapsamındaki idari para cezalarının 1 Ocak 2027'den itibaren %27,83 oranında artırılacağını duyurdu. Yeni düzenlemeyle izinsiz drone uçuranlar ve kayıt yükümlülüğüne uymayanlar için cezalar artırıldı.",
+"facts": [
+"Yeniden değerleme oranı artışı: %27,83",
+"İzinsiz drone uçurma cezası: 138 bin 529 lira",
+"Kayıt yükümlülüğünü yerine getirmeme cezası: 115 bin 440 lira",
+"Gerçeğe aykırı beyan cezası: 230 bin 882 lira"
+],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.dunya.com/finans/dolar/dolar-22-ayin-zirvesine-yakin-gozler-fed-tutanaklarinda-haberi-852606": {
+"title_tr": "Dolar 22 Ayın Zirvesine Yakın Seyrediyor, Yatırımcılar Fed Tutanaklarına Odaklandı",
+"text": "Dolar, Fed'in faiz artırımlarını sürdüreceği beklentisiyle 22 ayın en yüksek seviyesine yakın işlem görürken on yılı aşkın sürenin en büyük yıllık kazancına yöneldi. Küresel piyasalarda yatırımcılar bugün açıklanacak Fed toplantı tutanaklarını bekliyor.",
+"facts": [
+"Dolar seviyesi: 22 ayın zirvesine yakın"
+],
+"impact": "Dolar, faiz artırımı beklentileriyle 22 ayın en yüksek seviyesine yakın seyrediyor.",
+"importance": 8,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-30-aralik-2026-dolar-euro-fiyatlari-haberi-940597": {
+"title_tr": "Dolar ve Euro Fiyatları Ne Kadar? (30 Aralık 2026)",
+"text": "Yatırımcılar ve vatandaşlar iç ve dış piyasayı takip etmek amacıyla güncel döviz kurunu araştırıyor. 30 Aralık 2026 Çarşamba günü itibarıyla dolar ve Euro fiyatlarındaki son durum merak ediliyor.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/ekonomi/2027de-muhasebe-ucretleri-ne-kadar-olacak-yuzde-50-indirim-detayi-iste-yeni-tarife-haberi-940607": {
+"title_tr": "2027 Muhasebe Ücretleri ve Yeni Tarife Belli Oldu",
+"text": "Muhasebeci ve mali müşavirlerin 2027 yılı asgari ücret tarifesi Resmî Gazete'de yayımlandı. Defter tutma ve şirket kuruluşu gibi kalemlerde yeni ücretler belirlenirken, belirli mükellefler için ilk iki yıl yüzde 50 indirim uygulanacak.",
+"facts": [
+"Düzenleme: 2027 yılı asgari ücret tarifesi Resmî Gazete'de duyuruldu",
+"İndirim: Belirli mükellefler için ilk iki yıl boyunca yüzde 50 indirim"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/sektorler/teknoloji/bir-yilda-8-odul-18-bin-dolar-gelir-odullu-yazarin-sirri-yapay-zeka-mi-ortaligi-karistiran-iddia-haberi-940606": {
+"title_tr": "Ödüllü Yazar Kailum Graves'in Yapay Zeka Kullandığı İddiası Tartışma Yarattı",
+"text": "Avustralyalı yazar Kailum Graves, 2026'da kazandığı ödüllerin ardından eserlerinde üretken yapay zeka kullanmakla suçlandı. Graves iddiaları reddetse de, tespit araçlarının sonuçları ve yayıncı incelemeleri edebiyat dünyasında tartışmalara yol açtı.",
+"facts": [
+"Ödül sayısı: Bir yılda en az sekiz ödül",
+"Gelir: 18 bin dolar gelir",
+"Adaylıklar: Altı ödüle aday gösterildi"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/2027-emekli-zammi-ne-kadar-olacak-en-dusuk-emekli-maasi-icin-yeni-hesap-galeri-940603": {
+"title_tr": "2027 Emekli Zammı İçin Yeni Hesaplamalar",
+"text": "2027 emekli zammı için aralık ayı enflasyon verisi bekleniyor. SSK ve Bağ-Kur emeklilerinin maaş artışı bu veriyle netleşecek olup, prim günü ve yaş kriterlerini içeren yeni bir düzenleme de gündemde yer alıyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607": {
+"title_tr": "Akaryakıt Fiyatlarında Son Durum (30 Aralık 2026)",
+"text": "Döviz kuru, petrol fiyatları ve vergi zamları akaryakıt fiyatlarını etkilemeye devam ediyor. Vatandaşlar benzin, motorin ve LPG fiyatlarındaki güncel rakamları takip ediyor.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": null
+},
+"https://www.youtube.com/watch?v=Pgg4FwLMy5E": {
+"title_tr": "Ekonominin Gündemi Ekonomi Masası'nda",
+"text": "Ekonomi Masası programı, hafta içi her gün Ekonomi Gazetesi YouTube kanalında canlı olarak yayınlanıyor. Programda günün ekonomi gündemi değerlendiriliyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": null
+},
+"https://www.dunya.com/enerji/petrol-fiyatlarinda-stok-baskisi-jeopolitik-gerilim-dususu-durduramadi-haberi-852605": {
+"title_tr": "Petrol Fiyatlarında Stok Baskısı: Jeopolitik Gerilim Düşüşü Durduramadı",
+"text": "ABD ham petrol stoklarında artış sinyali veren veriler petrol fiyatlarında gerilemeye neden oldu. Suudi Arabistan enerji tesislerine saldırılar ve ABD'nin Küba'ya askeri müdahalesi fiyatlara sınırlı destek sağlarken, piyasalar resmi stok verilerini bekliyor.",
+"facts": [],
+"impact": "Piyasalar resmi stok verilerine odaklandı.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601": {
+"title_tr": "Altın Yatırımcısına Tarih Verildi: Fiyatlarda Yükseliş Ne Zaman Başlayacak?",
+"text": "Gram altın önceki kapanışa göre yüzde 0,7 yükselişle 6 bin 7 liradan işlem görüyor. ABD'nin Küba'ya saldırısına misilleme gelmemesi ve dolar endeksindeki yükselişin hız kesmesi altını desteklerken, Fed'in faiz artırımlarına devam edeceği beklentisi yükselişi sınırlandırıyor.",
+"facts": [
+"Gram altın günlük değişim: %1,03 azalış, önceki kapanış 5 bin 966 lira",
+"Gram altın güncel fiyat: %0,7 yükseliş, 6 bin 7 lira",
+"Çeyrek altın fiyatı: 9 bin 958 lira",
+"Cumhuriyet altını fiyatı: 39 bin 837 lira",
+"Ons altın fiyatı: %0,6 artış, 3 bin 615 dolar",
+"Veri gündemi: ABD Dallas Fed hizmet aktivite endeksi"
+],
+"impact": "ABD'nin Küba'ya yönelik saldırısına misilleme gelmemesi piyasalarda rahatlama sağladı ve altın fiyatlarını destekledi.",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
 }
 }
