@@ -1,77 +1,4 @@
 {
-"https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177": {
-"title_tr": "Borsa günü düşüşle kapattı",
-"text": "BIST 100 endeksi küresel piyasalardaki negatif seyre paralel olarak düşüşle kapanırken, ABD ile Çin arasındaki ticari gerilim endişeleri ve ABD'nin Küba'ya saldırısı satış baskısını artırdı. Piyasalar jeopolitik riskler ve artan risk algısıyla hareket ediyor.",
-"facts": [
-"BIST 100 endeksi değişim: 30,17 puan azalış",
-"Toplam işlem hacmi: 96,5 milyar lira",
-"Bankacılık endeksi değişim: yüzde 0,65 düşüş",
-"Holding endeksi değişim: yüzde 2,04 düşüş",
-"En çok kazandıran sektör: yüzde 6,73 ile spor",
-"En fazla kaybettiren sektör: yüzde 2,05 ile menkul kıymet yatırım ortaklığı",
-"BIST 100 destek seviyeleri: 10.900 ve 10.800 puan",
-"BIST 100 direnç seviyeleri: 11.100 ve 11.200 puan"
-],
-"impact": "ABD'nin Küba'ya saldırı düzenlemesi ve ABD ile Çin arasında ticari gerilimlerin artabileceğine yönelik endişeler küresel piyasalarda yılın son haftasına negatif başlanmasına ve satış baskısının artmasına neden oldu.",
-"from": "AA"
-},
-"https://www.cumhuriyet.com.tr/siyaset/abd-li-senator-sanders-tan-abd-nin-kuba-saldirisina-tepki-trump-in-savaslarina-artik-finansman-saglanmasin-2568774": {
-"title_tr": "ABD'li Senatör Sanders'tan ABD'nin Küba saldırısına tepki: 'Trump'ın savaşlarına artık finansman sağlanmasın'",
-"text": "Vermont Senatörü Bernie Sanders, ABD ordusunun Küba'ya yönelik saldırılarını eleştirerek halkın önceliğinin savaşlar olmadığını vurguladı. 3 Ocak 2027'de göreve başlayacak yeni Kongrenin bu savaşlara kaynak sağlamaması gerektiğini belirtti.",
-"facts": [
-"Görev başlama tarihi: 3 Ocak 2027",
-"Etkilenen ülke: Küba",
-"İlgili siyasetçi: Bernie Sanders",
-"Hedef kurum: Yeni Kongre"
-],
-"impact": "",
-"from": "Cumhuriyet"
-},
-"https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307": {
-"title_tr": "Alaattin Aktaş'tan 2027 dolar tahmini: Merkez Bankası buna izin vermeyecektir",
-"text": "Alaattin Aktaş, 2027 yılı için dolar kurunun izleyebileceği seyri, Merkez Bankası'nın faiz indirimlerine ne zaman başlayabileceğini ve dövize yönelimi engellemek amacıyla gündeme gelebilecek stopaj düzenlemesini değerlendirdi. Bu değerlendirmeler, yatırımcıların geleceğe yönelik kur ve para politikası beklentilerini şekillendirmesi açısından önem taşıyor.",
-"facts": [],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.sozcu.com.tr/cumhurbaskani-erdogan-saglik-alaninda-24-senede-devrim-yaptik-p394346": {
-"title_tr": "Cumhurbaşkanı Erdoğan: \"Sağlık alanında 24 senede devrim yaptık\"",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, 600 adet ambulans ve UMKE aracının hizmete alım töreninde yaptığı konuşmada, son 24 yılda sağlık altyapısında büyük bir dönüşüm gerçekleştirildiğini belirtti. Sağlık yatırımlarının artarak devam edeceğini ve 2027 yılında Gökbey helikopter ambulansların göreve başlayacağını duyurdu.",
-"facts": [
-"Ambulans başına düşen nüfus: 180 binden 13.000'lere indi",
-"Taşınan vaka sayısı: 382 binden 7 milyon 358 bin kişiye yükseldi",
-"Sağlık turizmi (2026): 196 ülkeden toplam 3 milyon başvuru",
-"Hava ambulansı sayısı: 17",
-"Deniz ambulansı sayısı: 6",
-"Gökbey helikopter ambulansların göreve başlama tarihi: 2027"
-],
-"impact": "",
-"from": "Sözcü"
-},
-"https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955": {
-"title_tr": "TCMB'den \"Yapay Zeka Yatırımları Türkiye'nin Küresel İhracattaki Payını Nasıl Etkiliyor?\" analizi",
-"text": "TCMB tarafından yayımlanan analizde, yapay zeka ile ilişkili ürünlerin küresel ticaretteki payının hızla arttığı ve bu durumun ihracat yapısı bu ürünleri içeren ülkeleri olumlu etkilediği belirtildi. Türkiye gibi bu alanda geride kalan ülkelerin küresel ihracattaki payının ise gerilediği vurgulandı.",
-"facts": [
-"Dünya mal ihracatı artış oranı (Temmuz 2025-Haziran 2026): yüzde 11,6",
-"Yapay zeka ile ilişkili ürünlerin dış satım artış oranı (Temmuz 2025-Haziran 2026): yüzde 47,2",
-"Yapay zeka ile ilişkili ürünlerin dünya mal ihracatındaki payı (2023): yüzde 7,6",
-"Yapay zeka ile ilişkili ürünlerin dünya mal ihracatındaki payı (Haziran 2026): yüzde 13,7",
-"Türkiye'nin yapay zeka ile ilişkili ürünlerin dünya ihracatından aldığı pay: yüzde 0,03",
-"Türkiye'nin dünya mal ihracatındaki payı (2024): yüzde 1,096",
-"Türkiye'nin dünya mal ihracatındaki payı (Haziran 2026): yüzde 1,004",
-"Toplam pay düşüşü: yüzde 0,092 yüzde puan (0,049 puanı yapay zeka ürünlerinden kaynaklı)"
-],
-"impact": "Küresel ihracat artışının yapay zeka ürünlerinden kaynaklanması ve Türkiye'nin bu alanda geride kalması, ülkenin küresel dış satımdaki payını olumsuz etkiledi.",
-"from": "AA"
-},
-"https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html": {
-"title_tr": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
-"text": "İçişleri Bakanı Mustafa Çiftçi ve Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, turizm hedefleri ve güvenlik hassasiyetleri doğrultusunda Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını ele aldı. Gerçekleştirilen toplantıda kurumlar arasındaki koordinasyonun güçlendirilmesi ve Türkiye'nin küresel rekabet gücünün artırılması hedeflendi.",
-"facts": [],
-"impact": "",
-"from": "TRT Haber"
-},
 "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html": {
 "title_tr": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
 "text": "Sermaye Piyasası Kurulu (SPK), tasfiye kararı alınan yatırım fonlarında yatırımcılara yapılan ödemelerin devam ettiğini ve toplamda 199,5 milyar TL'ye ulaşıldığını açıkladı. Açıklamada bazı fonlar için tasfiye sürecinde nihai aşamaya geçildiği ve ödeme takvimleri duyuruldu.",
@@ -6761,7 +6688,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": {
 "title_tr": "Türkiye ile Ukrayna Ticaretinde Yeni Dönem",
@@ -6965,6 +6892,139 @@
 "impact": "Emekliler ve toplumsal kesimlere yönelik olası mali destek paketleri ilgili tüketim ve perakende sektörlerinde hareketlilik getirebilir.",
 "importance": 5,
 "scale": 2,
+"from": null,
+"tries": 1
+},
+"https://www.sozcu.com.tr/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-p394963": {
+"title_tr": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı",
+"text": "İçişleri Bakanlığı, üç aylar ve ramazan dönemi boyunca gösterişli programlar yerine dar gelirli vatandaşlara ve şehit ailelerine yönelik hane ziyaretlerinin ve sosyal yardımların artırılmasını istedi. Yardımların recep ve şaban aylarından başlayarak yıl geneline yayılması ve ramazan ayında tüm sürece entegre edilmesi hedefleniyor. Ayrıca camiler, meydanlar ve alışveriş merkezleri gibi toplu alanlarda güvenlik ve trafik tedbirlerinin eksiksiz alınması talep edildi.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftci-vandaki-depremlerden-sonra-bolgeye-190-milyon-lira-yardim-aktarildi-43432111": {
+"title_tr": "İçişleri Bakanı Çiftçi: Van'daki depremlerden sonra bölgeye 190 milyon lira yardım aktarıldı",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Van'da meydana gelen depremlerin ardından can kaybı yaşanmadığını, bölgeye toplam 190 milyon lira yardım aktarıldığını açıkladı. Hasar tespit çalışmalarının tamamlandığını belirten Çiftçi, 1336 bağımsız bölümün orta veya ağır hasarlı olduğunu ve 'Evini Yapana Yardım' kapsamında hak sahiplerine eylül ayında evlerinin teslim edilmesinin planlandığını bildirdi. Ayrıca barınma ve beslenme ihtiyaçları için konteyner, ahır çadır ve düzenli gıda desteğinin sağlandığı ifade edildi.",
+"facts": [
+"Aktarılan toplam yardım: 190 milyon lira",
+"AFAD yardımı: 100 milyon lira",
+"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı yardımı: 50 milyon lira",
+"Aile ve Sosyal Hizmetler Bakanlığı yardımı: 40 milyon lira",
+"Orta veya ağır hasarlı bağımsız bölüm: 1336",
+"Evini Yapana Yardım tutarı: 2,5 milyon lira"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.cumhuriyet.com.tr/siyaset/secim-anketlerinde-dikkat-ceken-6-aylik-tablo-yeni-parti-zirvede-butlan-chp-sinde-sert-dusus-2569307": {
+"title_tr": "Seçim anketlerinde dikkat çeken 6 aylık tablo: YENİ Parti zirvede, CHP'de sert düşüş",
+"text": "Gündemar Araştırma'nın haziran-kasım dönemine ilişkin anket sonuçlarına göre, Özgür Özel liderliğinde kurulan YENİ Parti son araştırmaların çoğunda ilk sırada yer aldı. Mutlak butlan kararının ardından Kemal Kılıçdaroğlu yönetimine geçen CHP'nin oy oranında ise aylar bazında sert bir düşüş yaşandı. Kasım ayında yapılan son ankette YENİ Parti yüzde 33 ile zirvedeki yerini korurken, AKP yüzde 26,97 oy oranıyla ikinci sırada yer aldı.",
+"facts": [
+"Haziran 2026 AKP oy oranı: %31,20",
+"Haziran 2026 CHP oy oranı: %27,89",
+"Temmuz 2026 YENİ Parti oy oranı: %38,58",
+"Temmuz 2026 AKP oy oranı: %27,43",
+"Temmuz 2026 CHP oy oranı: %2,94",
+"Kasım 2026 YENİ Parti oy oranı: %33",
+"Kasım 2026 AKP oy oranı: %26,97",
+"Kasım 2026 DEM Parti oy oranı: %8,63"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": "Cumhuriyet"
+},
+"https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950": {
+"title_tr": "CHP ile YENİ Parti arasındaki 'bozuk tohum' polemiği büyüyor",
+"text": "CHP Grup Başkanı Faik Öztrak, YENİ Parti Genel Başkanı Özgür Özel'in partisine yönelik 'bozuk tohum' ifadelerine çok sert tepki gösterdi. Öztrak, Özel'in CHP'yi sırtından atılması gereken bir bagaj olarak gördüğünü ve partiyi bitirme misyonu taşıdığını savundu. Ayrıca Öztrak, milletvekillerinden alınan aidat paralarının iadesi konusunda bazı milletvekillerinin ödemeleri yaptığını, diğerleriyle müzakerelerin sürdüğünü belirtti.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories": {
+"title_tr": "Vergi Zararı Satışlarından Etkilenen ve Cazip Görünen 6 Hisse",
+"text": "Ocak ayı, yatırımcıların kaliteli hisse senetlerinde sağlıklı indirimler yakalaması için uygun bir dönem olabilir. Vergi zararı satışları nedeniyle baskı altında kalan bazı hisseler cazip fırsatlar sunmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
 "from": null
+},
+"https://www.aa.com.tr/tr/dunya/rusya-devlet-baskani-putin-cumhurbaskani-erdoganin-yeni-yilini-kutladi/4175878": {
+"title_tr": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın Yeni Yılını Kutladı",
+"text": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan dahil birçok ülkenin liderine yeni yıl ve Noel dolayısıyla tebrik mesajı gönderdi. Kremlin açıklamasında mesajların içeriğine ilişkin detay paylaşılmadı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "AA"
+},
+"https://www.sozcu.com.tr/chp-li-meclis-uyesi-avukat-engin-yagcilar-yeniden-tutuklandi-p394943": {
+"title_tr": "CHP'li Meclis Üyesi Avukat Engin Yağcılar Yeniden Tutuklandı",
+"text": "Edirne'de rüşvet almaya teşebbüs suçlamasıyla yargılanan CHP'li belediye meclis üyesi Engin Yağcılar, tahliyesine yapılan itiraz üzerine mahkeme kararıyla yeniden tutuklandı. Sanık kaçma şüphesinin olmadığını savunurken, mahkeme kuvvetli suç şüphesini dikkate alarak tutuklama kararını onayladı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.aa.com.tr/tr/dunya/belcika-savunma-bakani-ulkesinin-natonun-yuzde-2lik-savunma-harcamasi-hedefine-ulastigini-duyurdu/4175782": {
+"title_tr": "Belçika Savunma Bakanı Ülkesinin NATO'nun Yüzde 2'lik Savunma Harcaması Hedefine Ulaştığını Duyurdu",
+"text": "Belçika, 2025 ve 2026 yıllarında GSYH'sinin yüzde 2'sini savunmaya ayırarak NATO hedefine ulaştı. Ancak koalisyon hükümetinin dağılması ve yeni yatırımlardaki gecikmeler nedeniyle müttefikler arasında eleştiriler devam ediyor.",
+"facts": [
+"Belçika GSYH: 669 milyar avro",
+"Savunma harcamaları GSYH oranı: %2",
+"Toplam savunma harcaması: 13,4 milyar avro",
+"Doğrudan savunma harcamaları: 10,7 milyar avro",
+"Emekli asker maaşları: 2,7 milyar avro",
+"NATO 2035 hedefi: Doğrudan %3,5, toplam %5"
+],
+"impact": "Savunma harcamalarındaki gecikmeler ve siyasi belirsizlik Belçika'nın bütçe koşullarını zorlamaktadır.",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/dunya/belcikada-basbakan-de-weverin-erken-secimi-onleme-girisimi-sonucsuz-kaldi-/4175844": {
+"title_tr": "Belçika'da Başbakan De Wever'in erken seçimi önleme girişimi sonuçsuz kaldı",
+"text": "Belçika'da eski koalisyon ortaklarının hükümeti yeniden kurma ve 10 milyar avroluk tasarruf içeren yeni bütçe teklifi, Vooruit partisinin reddetmesiyle sonuçsuz kaldı. Gelişmeler ülkedeki siyasi belirsizliği artırırken parlamentonun feshedilmesi ve erken seçim ihtimalini güçlendiriyor.",
+"facts": [
+"Federal bütçe tasarruf hedefi: 10 milyar avro",
+"KDV en yüksek oranı: yüzde 21'den yüzde 22'ye çıkarılması gündemi",
+"Etkilenen ülke: Belçika"
+],
+"impact": "",
+"importance": 6,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi/4175835": {
+"title_tr": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
+"text": "Hazine ve Maliye Bakanlığı, Piyasa Yapıcılığı Sözleşmesi gereğince yapılan başvurular sonucunda 2027 yılı Ocak-Aralık döneminde piyasa yapıcı olarak faaliyet gösterecek bankaları açıkladı.",
+"facts": [
+"Faaliyet dönemi: Ocak-Aralık 2027",
+"Piyasa yapıcı bankalar: Akbank, Denizbank, HSBC Bank, QNB Bank, Ziraat Bankası, Türk Ekonomi Bankası, Garanti Bankası, Halk Bankası, İş Bankası, Vakıflar Bankası, Yapı ve Kredi Bankası"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-haberi-940740": {
+"title_tr": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
+"text": "Hazine ve Maliye Bakanlığı, Piyasa Yapıcılığı Sözleşmesi gereğince yapılan başvurular sonucunda 2027 yılı Ocak-Aralık döneminde piyasa yapıcı olarak faaliyet gösterecek bankaları açıkladı.",
+"facts": [
+"Faaliyet dönemi: Ocak-Aralık 2027",
+"Piyasa yapıcı bankalar: Akbank, Denizbank, HSBC Bank, QNB Bank, Ziraat Bankası, Türk Ekonomi Bankası, Garanti Bankası, Halk Bankası, İş Bankası, Vakıflar Bankası, Yapı ve Kredi Bankası"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "AA"
 }
 }
