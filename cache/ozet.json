@@ -1,37 +1,4 @@
 {
-"https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main": {
-"title_tr": "Garip bir 2026'da Gold çoğunlukla safe haven'dan ziyade bir hisse senedi gibi işlem gördü",
-"text": "Değerli metal, Eylül ayından bu yana genellikle S&P 500 ile birlikte değer kaybetti. Sıra dışı geçen 2026 yılında Gold, geleneksel safe haven özelliğinden ziyade bir hisse senedi gibi işlem gördü.",
-"facts": [
-"Varlık: Gold",
-"Endeks: S&P 500"
-],
-"impact": "Değerli metal Eylül ayından bu yana S&P 500 ile birlikte genellikle düştü.",
-"from": null
-},
-"https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Trump, Yapay Zeka Çipi İhracatına Sıkı Sınırlar Getiren Tasarıyı İmzalamayacağını Açıkladı",
-"text": "ABD Başkanı Donald Trump, yapay zeka çipi ihracatını kısıtlayan ve Kongre'den geçen tasarıyı imzalamayacağını, ancak tasarının yürürlüğe girmesine izin vereceğini duyurdu. Çin ile ilişkileri zedeleyeceği ve tarım ihracatına zarar vereceği belirtilen karar, küresel çip tedarik zinciri ve ASML gibi dev şirketler üzerinde endişe yarattı.",
-"facts": [
-"Export Controls Modernization Act: Kongre'den oybirliğiyle geçti",
-"Etkilenen şirket: ASML (Avrupa'nın en değerli şirketi)"
-],
-"impact": "ABD'nin çip kısıtlamaları ve tasarı kararı, Asya piyasaları ve ABD hisse senedi endekslerinin vadeli kontratlarında gerilemeye yol açtı.",
-"from": "BBC"
-},
-"https://www.bloomberght.com/bitcoin-fiyati-50-bin-dolarda-tutunamadi-3799067": {
-"title_tr": "Bitcoin Fiyatı 50 Bin Dolarda Tutunamadı",
-"text": "Bitcoin fiyatı, artan jeopolitik riskler ve piyasadaki kırılgan görünüm nedeniyle 50,000 doların altına geriledi. Yıl başından bu yana yaklaşık yüzde 45 değer kaybeden kripto para, spot Bitcoin ETF'lerinden gerçekleşen 7 milyar dolardan fazla para çıkışının baskısı altında kalmaya devam ediyor.",
-"facts": [
-"Bitcoin fiyatı: 47,600 dolar bandı (Pazar günü 50,000 dolar üzerindeydi)",
-"Bitcoin'in günlük değer kaybı: %4",
-"Bitcoin'in dip seviyesi: 41,000 doların altı (son üç yılın en düşüğü)",
-"Yıl başından bu yana kayıp: Yaklaşık %45",
-"Spot Bitcoin ETF'lerinden para çıkışı (2026): 7 milyar dolardan fazla"
-],
-"impact": "Jeopolitik riskler ve çip kısıtlamaları, kripto piyasasında ve özellikle Ethereum ağının kripto parası Ether başta olmak üzere genelinde aşağı yönlü baskı yarattı.",
-"from": "Bloomberg HT"
-},
 "https://www.ntv.com.tr/turkiye/disislerinden-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuk-vurgusu-1757670": {
 "title_tr": "Dışişleri'nden ABD'nin Küba Saldırısı Sonrası Uluslararası Hukuk Vurgusu",
 "text": "Türkiye Dışişleri Bakanlığı, TBMM Başkanı Numan Kurtulmuş ve AK Parti Sözcüsü Ömer Çelik, ABD'nin Küba'ya yönelik askeri saldırısını kınayarak uluslararası hukuk ve diyalog çağrısında bulundu. Yetkililer, bölgesel istikrarın ve devletlerin egemen eşitliğinin korunmasının önemine dikkat çekti.",
@@ -6978,7 +6945,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266": {
 "title_tr": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
@@ -7029,7 +6996,7 @@
 "importance": 4,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html": {
 "title_tr": "Trump Küba'da rejim değişikliği için Venezuela'nın petrolünü nasıl kullanıyor?",
@@ -7077,7 +7044,7 @@
 "importance": 6,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-muradiyede-devletin-sefkatli-eli-ile-milletimizin-engin-merhametinin-bulusmasina-sahitlik-ettik-43432428": {
 "title_tr": "Bakan Çiftçi'den Van Muradiye Depremzedelerine Ziyaret",
@@ -7122,6 +7089,43 @@
 ],
 "impact": "",
 "importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html": {
+"title_tr": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+"text": "BDDK, güncel ekonomik koşullarla uyumlu hale getirmek amacıyla bazı yönetmeliklerde yer alan parasal sınırları ve oranları 1 Ocak 2027'den itibaren geçerli olmak üzere güncelledi. Gayrimenkul değerleme raporu zorunluluğu, kredi tahsis aşamasındaki denetim raporları ve derecelendirme notu zorunluluklarına ilişkin risk tutarı eşikleri yükseltildi.",
+"facts": [
+"Gayrimenkul değerleme raporu zorunluluk eşiği: 10 milyon liradan 30 milyon liraya yükseltildi",
+"Üçüncü değerleme raporu zorunluluğu fark eşik oranı: %10'dan %20'ye çıkarıldı",
+"Bağımsız denetim raporu talep edilmesine esas toplam risk tutarı eşiği: 200 milyon liradan 600 milyon liraya yükseltildi",
+"Kredi derecelendirme notu alma zorunluluğuna esas toplam risk tutarı eşiği: 750 milyon liradan 2 milyar liraya çıkarıldı",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 5,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": {
+"title_tr": "Yemen Dışişleri Bakanından uluslararası topluma Taiz kuşatmasının kaldırılması için acil adım atma çağrısı",
+"text": "Yemen Dışişleri Bakanı Efrah ez-Zube, Husilerin Taiz kentine uyguladığı kuşatmanın kaldırılması ve sivillere yönelik saldırılardan sorumlu liderlere yaptırım uygulanması için uluslararası topluma acil çağrıda bulundu. Kentteki bir yerleşim bölgesine düzenlenen balistik füze saldırısında ölü ve yaralı sayısının 42'ye yükseldiği bildirildi.",
+"facts": [
+"Taiz Vadi el-Kadı Mahallesi'ne düzenlenen balistik füze saldırısında toplam ölü ve yaralı sayısı: 42"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275": {
+"title_tr": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
+"text": "SpaceX mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı öne sürüldü. Anthropic'in şikayeti ve erişim kısıtlamalarına rağmen projelerin sürdürüldüğü, ayrıca SpaceX'in bu ay çalışanlarının büyük bölümüne OpenAI modellerini de yasakladığı belirtildi.",
+"facts": [
+"Etkilenen şirketler: SpaceX, Anthropic, OpenAI"
+],
+"impact": "",
+"importance": 3,
 "scale": 2,
 "from": "Bloomberg HT"
 }
