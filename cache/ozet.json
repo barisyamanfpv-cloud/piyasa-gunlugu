@@ -5342,5 +5342,26 @@
 "importance": 3,
 "scale": 2,
 "from": "BBC"
+},
+"https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
+"title_tr": "Doların Yene Karşı Yükselişi Bu Yıl Sınırlı Kaldı",
+"text": "SMBC Nikko Securities'e göre, yaz aylarında gerçekleştirilen ABD-Japonya ortak yen alım müdahalesi, yıl sonuna kadar doların yen karşısındaki kazançlarını sınırladı. Bu müdahale döviz piyasasındaki hareketleri baskıladı.",
+"facts": [],
+"impact": "Doların yen karşısındaki yükselişi müdahale nedeniyle sınırlı kaldı.",
+"importance": 5,
+"scale": 2,
+"from": null
+},
+"https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "'Seçim Hilesi Yap ve Öl': Nijerya'nın Tartışmalı Seçim Kampanyası",
+"text": "Nijerya'da yaklaşan genel seçimler öncesinde sosyal medyada yayılan \"rig and die\" sloganı, seçim şiddetini tetikleyebileceği endişeleriyle eleştiriliyor. Muhalefet destekçileri bu ifadeyi oyları korumak için bir uyarı olarak savunurken, uzmanlar ve görevli gençler olası şiddet olaylarından endişe duyuyor.",
+"facts": [
+"Seçim tarihi: Ocak",
+"Görev yapacak NYSC üyesi sayısı: 400.000"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "BBC"
 }
 }
