@@ -1,8 +1,15 @@
 {
 "day": "2026-12-30",
 "morning": true,
-"count": 2,
+"count": 3,
 "list": [
+{
+"id": "2026-12-30T10:00:31+00:00",
+"time": "2026-12-30T10:00:31+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "DEİK Başkanı Olpak'tan \"Made in EU\" mesajı: Türkiye kapsam dışında kalırsa farklı adımlar gündeme gelebilir\nDEİK Başkanı Nail Olpak, Avrupa Birliğinin Made in EU politikası ve Sanayi Hızlandırma Yasası sürecinde Türkiye'nin Gümrük Birliği haklarının korunması…",
+"link": "https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671"
+},
 {
 "id": "2026-12-30T09:04:41+00:00",
 "time": "2026-12-30T09:04:41+00:00",
@@ -16,13 +23,6 @@
 "title": "Önemli gelişme · 4 kaynakta",
 "body": "Enerji verimliliğine ilişkin idari para cezaları artırıldı\nEnerji Verimliliği Kanunu kapsamında uygulanan idari para cezaları 2026 yılı için belirlenen yeniden değerleme oranına göre güncellendi. Yeni düzenleme 1 Ocak…",
 "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html"
-},
-{
-"id": "2026-12-30T05:12:51+00:00",
-"time": "2026-12-30T05:12:51+00:00",
-"title": "Günün öne çıkanları",
-"body": "• Çin Borsası 2022'den Bu Yana En Kötü Yılına Doğru Gidiyor: 2027'de Ne Beklenmeli?\n• Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde\n• İran lideri Hamaney’den ABD’nin Küba saldırısına tepki",
-"link": ""
 }
 ],
 "sent": [
@@ -190,6 +190,27 @@
 "sınır",
 "türk",
 "yükse"
+]
+},
+{
+"time": "2026-12-30T10:00:31+00:00",
+"link": "https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671",
+"topic": null,
+"words": [
+"adıml",
+"başka",
+"dei",
+"dışın",
+"farkl",
+"geleb",
+"günde",
+"kalır",
+"kapsa",
+"made",
+"mesaj",
+"olpak",
+"tan",
+"türki"
 ]
 }
 ],

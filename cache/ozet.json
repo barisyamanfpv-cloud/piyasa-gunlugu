@@ -5858,7 +5858,7 @@
 "importance": 0,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
 "title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
@@ -5868,7 +5868,7 @@
 "importance": 3,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
 "title_tr": "TÜRKPATENT uzman yardımcısı alacak",
@@ -5924,7 +5924,7 @@
 "importance": 5,
 "scale": 2,
 "from": null,
-"tries": 1
+"tries": 2
 },
 "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
 "title_tr": "Türkiye-AB ticaretinde yeni dönem",
@@ -6288,7 +6288,8 @@
 "impact": "Yatırımcılar için TL mevduat getirileri alternatif getiri arayışında belirleyici olmaya devam ediyor.",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
 "title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
@@ -6311,7 +6312,8 @@
 "impact": "",
 "importance": 1,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
 "title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
@@ -6323,7 +6325,8 @@
 "impact": "",
 "importance": 5,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
 "title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
@@ -6332,7 +6335,8 @@
 "impact": "",
 "importance": 7,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
@@ -6341,7 +6345,8 @@
 "impact": "",
 "importance": 0,
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
 "title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
@@ -6374,6 +6379,153 @@
 ],
 "impact": "Gerilimin deniz ticaret rotalarına sıçraması durumunda fiyatlar genel düzeyinde yukarı yönlü risklerin belirginleşebileceği değerlendiriliyor.",
 "importance": 7,
+"scale": 2,
+"from": "AA"
+},
+"https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main": {
+"title_tr": "Stock Futures, Fed Tutanakları Beklenirken Yatay Seyrediyor",
+"text": "ABD stock futures piyasası, Çarşamba günü yayımlanacak olan Fed'in aralık ayı politika toplantısı tutanakları öncesinde yatay bir seyir izliyor. Uzun vadeli Treasury yield değerlerinde ise yukarı yönlü bir hareket gözlemleniyor.",
+"facts": [],
+"impact": "Piyasalar Fed tutanaklarından gelecek sinyalleri bekliyor.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.aa.com.tr/tr/dunya/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi/4175472": {
+"title_tr": "Etiyopya Dışişleri Bakanı'ndan Sudan Ordusuna Eleştiri",
+"text": "Etiyopya Dışişleri Bakanı Timothewos, Sudan ordusunun tutumunun iki ülkeyi karşı karşıya getirebileceğini belirtti ve diyalog çağrısı yaptı. Sudan yönetimi ise Etiyopya'yı silahlı gruplara destek vermekle suçlarken, Etiyopya bu iddiaları reddetti.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "AA"
+},
+"https://www.sozcu.com.tr/akin-gurlek-imamoglu-nun-diplomasina-iliskin-konustu-p394863": {
+"title_tr": "Adalet Bakanı Akın Gürlek'ten İmamoğlu'nun Diploması ve Soruşturmalara Dair Açıklamalar",
+"text": "Adalet Bakanı Akın Gürlek, tutuklu Ekrem İmamoğlu'nun Belçika'daki bir üniversiteden aldığı iddia edilen diplomaya ilişkin soruşturmanın sürdüğünü belirtti. Gürlek ayrıca kişisel verilerin korunması ve devam eden yargı süreçleri hakkında değerlendirmelerde bulundu.",
+"facts": [
+"TOEFL: 79 puan",
+"Kredi: 144 kredi, 36 kredi"
+],
+"impact": "",
+"importance": 4,
+"scale": 2,
+"from": "Sözcü"
+},
+"https://www.trthaber.com/haber/gundem/bakan-isikhan-issizlik-43-aydir-tek-hanede-968440.html": {
+"title_tr": "Bakan Işıkhan: İşsizlik Oranı Kasım Ayında Yüzde 9,3 Olarak Gerçekleşti",
+"text": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, kasım ayı iş gücü istatistiklerini paylaşarak işsizlik oranının 43 aydır tek haneli seyrini sürdürdüğünü bildirdi. İstihdam sayısının artış kaydettiğini belirten Işıkhan, istihdamı artırıcı politikaların kararlılıkla sürdürüleceğini ifade etti.",
+"facts": [
+"İşsizlik oranı: %9,3",
+"İstihdam sayısı artışı: 84 bin kişi",
+"Toplam istihdam: 32 milyon 689 bin",
+"İstihdam oranı: %48,6, artış 0,1 puan",
+"İş gücü artışı: 444 bin kişi",
+"Toplam iş gücü: 36 milyon 41 bin",
+"İş gücüne katılma oranı: %53,6, artış 0,7 puan"
+],
+"impact": "İşsizlik oranının tek haneli seyrini koruması iç piyasa istikrarı açısından takip ediliyor.",
+"importance": 8,
+"scale": 2,
+"from": "TRT Haber"
+},
+"https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593": {
+"title_tr": "Fransa'da Ulusal Meclis'in internet sitesine siber saldırı düzenlendi",
+"text": "Fransa Ulusal Meclisi'nin internet sitesi ve yasama seçimleri portalı eş zamanlı siber saldırıya uğradı ve geçici olarak erişime kapatıldı. Bu gelişme, ülkedeki kamu kuruluşlarına yönelik artan hibrit saldırı endişelerini ve veri güvenliği risklerini artırıyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "AA"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820": {
+"title_tr": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi",
+"text": "Türk Dil Kurumu ve Ankara Üniversitesi iş birliğiyle yürütülen halk oylaması sonucunda 2026 yılının kelimesi \"gerçeklik\" seçildi. Çalışma, yapay zekâ çağında doğru bilgiye ve hakikate duyulan artan ihtiyacı vurguluyor.",
+"facts": [
+"Halk oylamasına katılım: 317 bini aşkın oy",
+"Değerlendirilen aday kelimeler: Erdem, gerçeklik, güven, merhamet, umut"
+],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "Hürriyet"
+},
+"https://www.aa.com.tr/tr/kultur/trtnin-yilbasina-ozel-programlari-belli-oldu/4175556": {
+"title_tr": "TRT'nin yılbaşına özel yayın programı açıklandı",
+"text": "TRT kanalları ve radyoları yılbaşına özel olarak çeşitli konser, yarışma ve arşiv programlarını izleyicilerle buluşturacak. Yayın akışı kültürel ve eğlence amaçlı içeriklerden oluşuyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513": {
+"title_tr": "Alevilik ve Bektaşilik Ansiklopedisi'nin yazım süreci ve maddeleri kamuoyuna açıklandı",
+"text": "Kültür ve Turizm Bakanlığı öncülüğünde hazırlanan Alevilik ve Bektaşilik Ansiklopedisi'nin tanıtımı yapılarak yazarlara dağıtılan madde süreçleri açıklandı. Eser, sosyal bilimler alanında kapsamlı bir başvuru kaynağı olmayı hedefliyor.",
+"facts": [
+"Kamuoyunun istifadesine sunulan madde sayısı: 200",
+"Yazar sayısı: 500'ün üzerinde",
+"Katılımcı ülke sayısı: 14"
+],
+"impact": "",
+"importance": 1,
+"scale": 2,
+"from": "AA"
+},
+"https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html": {
+"title_tr": "2027 Yılı İçin En Cesur Bitcoin Tahminleri Açıklandı",
+"text": "2026 yılı kripto para piyasaları için sert bir fiyat düşüşü ve büyük zorluklarla geçerken, uzmanlar 2027 için daha temkinli bir toparlanma süreci bekliyor. Sektör temsilcileri enflasyon, parasal sıkılaşma ve kuantum teknolojisi risklerine dikkat çekerek yeni yıl için fiyat tahminlerini güncelledi.",
+"facts": [
+"2026 başı Bitcoin fiyatı: $87,562",
+"2026 sonu Bitcoin fiyatı: $48,799",
+"Binance hırsızlık tutarı: $6 milyar",
+"Sid Powell (Maple Finance CEO) 2027 tahmini: Tepe $150,000, yıl sonu $120,000",
+"Sid Powell önceki 2026 tahmini: $175,000",
+"Geoff Kendrick (Standard Chartered) 2027 tahmini: $100,000 (önceki $200,000)"
+],
+"impact": "Piyasalarda risk iştahının yapay zeka hisselerine kayması ve parasal sıkılaşma Bitcoin üzerinde baskı yarattı.",
+"importance": 5,
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.bloomberght.com/guney-koreli-cip-devinden-7-milyar-dolarlik-hamle-3799244": {
+"title_tr": "Güney Koreli Çip Devinden 7 Milyar Dolarlık Yatırım Hamlesi",
+"text": "SK Hynix, yapay zeka altyapı yatırımlarının hızlanmasıyla birlikte ASML Holding'den yaklaşık 7 milyar dolar değerinde litografi ekipmanı satın almak için iki yıllık anlaşma imzaladı. ABD'nin Çin özelindeki ihracat kısıtlamaları ve Match Yasası ise sektörde tedirginlik yaratmaya devam ediyor.",
+"facts": [
+"SK Hynix ASML anlaşma tutarı: Yaklaşık $7 milyar",
+"Anlaşma süresi: 2 yıl",
+"Önceki anlaşma tutarı (Mart): $8 milyar"
+],
+"impact": "Yapay zeka ve yarı iletken sektöründe kapasite artırma yarışını hızlandırdı.",
+"importance": 5,
+"scale": 2,
+"from": "Bloomberg HT"
+},
+"https://www.dunya.com/ekonomi/insaat-sektorunde-2027-beklentisi-gozler-konut-kredilerinde-haberi-852650": {
+"title_tr": "İnşaat Sektörünün 2027 Beklentisi: Gözler Konut Kredilerinde",
+"text": "İMSİAD Başkanı Şeref Demir, 2026 yılının yüksek maliyetler ve finansmana erişim sorunları nedeniyle inşaat sektörü için zor geçtiğini belirtti. Sektör temsilcileri, 2027'de finansman maliyetlerinin gerilemesini ve konut kredilerinde avantaj sağlanmasını bekliyor.",
+"facts": [
+"İnşaat maliyet endeksi artışı (Ekim 2026 yıllık): %31,91",
+"Ocak-ekim dönemi konut satışları değişim: -%9,2",
+"Ocak-ekim dönemi ipotekli satışlar değişim: +%21",
+"Türkiye'de konut sahipliği oranı: %57"
+],
+"impact": "Finansman koşullarının iyileşmesi durumunda konut satışlarında hızlı bir artış bekleniyor.",
+"importance": 5,
+"scale": 2,
+"from": "AA"
+},
+"https://www.aa.com.tr/tr/dunya/afrikada-2026ya-secimler-catismalar-ve-bolgesel-ittifaklar-damga-vurdu/4175442": {
+"title_tr": "Afrika'da 2026 Yılına Seçimler, Çatışmalar ve Bölgesel İttifaklar Damga Vurdu",
+"text": "2026 yılında Afrika genelinde düzenlenen seçimler bazı ülkelerde iktidar değişimine yol açarken, Sudan ve Kongo Demokratik Cumhuriyeti'nde çatışmalar devam etti. Sahel Devletleri Konfederasyonu kurumsal yapısını güçlendirirken kıtada ekonomik ve jeopolitik gelişmeler öne çıktı.",
+"facts": [
+"Cibuti Cumhurbaşkanlığı seçimi oy oranı (İsmail Ömer Guelleh): %97,81",
+"Benin Cumhurbaşkanlığı seçimi oy oranı (Romuald Wadagni): %94",
+"Zambiya Cumhurbaşkanlığı seçimi oy oranı (Hakainde Hichilema): Yaklaşık %60",
+"Gambiya Cumhurbaşkanlığı seçimi oy oranları (Adama Barrow %39,3, Ousainou Darboe %34,5)"
+],
+"impact": "Kıta genelindeki siyasi istikrarsızlıklar ve güvenlik krizleri ekonomik faaliyetleri olumsuz etkiledi.",
+"importance": 4,
 "scale": 2,
 "from": "AA"
 }
