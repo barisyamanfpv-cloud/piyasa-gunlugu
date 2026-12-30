@@ -2508,24 +2508,6 @@
 "from": null,
 "head": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak"
 },
-"https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
-"title_tr": "Borsa Günü Yükselişle Kapattı",
-"text": "BIST 100 endeksi önceki kapanışa göre artış kaydederken, işlem hacmi 12 Kasım'dan bu yana en yüksek seviyeye ulaştı. Analistler, jeopolitik risk algısındaki hafiflemenin etkili olduğunu belirterek yarın yurt içinde işsizlik oranı ve yurt dışında FOMC toplantı tutanaklarının takip edileceğini kaydetti.",
-"facts": [
-"BIST 100 artış: 432,58 puan",
-"Toplam işlem hacmi: 138,3 milyar lira",
-"Bankacılık endeksi değişim: Yüzde 2,84",
-"Holding endeksi değişim: Yüzde 2,87",
-"En çok kazandıran sektör: Yüzde 5,66 ile turizm",
-"Tek kaybettiren sektör: Yüzde 0,13 ile menkul kıymet yatırım ortaklığı",
-"Direnç seviyeleri: 11.600 ve 11.700 puan",
-"Destek seviyeleri: 11.400 ve 11.300 puan"
-],
-"impact": "BIST 100 endeksi yıl başından bu yana sağladığı getiri pozitife geçti.",
-"importance": 6,
-"scale": 2,
-"from": "AA"
-},
 "https://www.hurriyet.com.tr/gundem/bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi-43431095": {
 "title_tr": "Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi",
 "text": "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile bakanlıkta bir araya gelerek güvenlik alanındaki ortak çalışmaları değerlendirdi. Görüşme sonucunda 2027-2028 Ortak Eylem Planı ile Karşılıklı İş Birliği Faaliyetleri Yol Haritası imzalandı.",
@@ -3834,7 +3816,7 @@
 "scale": 2,
 "from": null,
 "head": "Şirketlerin 2027 sınavı",
-"tries": 1
+"tries": 2
 },
 "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597": {
 "title_tr": "SPK'dan fon tasfiyelerine iliskin yeni aciklama: 131 fondan 97'si tasfiye edildi",
@@ -5033,19 +5015,6 @@
 "scale": 2,
 "from": "AA",
 "head": "FIA Başkanı Ben Sulayem, Cumhurbaşkanı Erdoğan'a verdiği Formula 1 sözünü tuttu"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/borsada-yilbasi-duzenlemesi-takas-tarihleri-belli-oldu-haberi-940665": {
-"title_tr": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
-"text": "Resmi tatil takvimi nedeniyle Borsa İstanbul'da takas işlemlerinin tarihlerinde düzenlemeye gidildi. Pay piyasaları ve VİOP'ta yılbaşı tatili dolayısıyla takas ve fiziki teslimat tarihlerinde kaymalar yaşanacak.",
-"facts": [
-"Pay piyasaları 31 Aralık 2026 işlem takası: 4 Ocak Pazartesi günü gerçekleştirilecek",
-"Pay piyasaları yarınki işlem takası: 5 Ocak Salı günü gerçekleştirilecek",
-"VİOP 31 Aralık 2026 vade sonu T+2 fiziki teslimat işlemleri: 5 Ocak 2027 tarihinde yapılacak"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "TRT Haber"
 },
 "https://www.ntv.com.tr/turkiye/bahceliden-kuresel-baris-komisyonu-teklifi-turkiye-abd-rusya-cin-ve-ab-yer-almali-1757949": {
 "title_tr": "Bahçeli'den Küresel Barış Komisyonu teklifi",
@@ -6441,15 +6410,6 @@
 "from": "Bloomberg HT",
 "head": "Küresel bankalar siber güvenlik önlemlerini artırıyor"
 },
-"https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
-"title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü — Grafiklerle 2026",
-"text": "Yazıya göre 2026 yılında İran'daki savaş tahvilleri, altını ve para birimlerini alt üst ederken, yatırımcılar yapay zeka balonu konusunda endişe yaşadı. Yılın öne çıkan gelişmeleri grafiklerle derlendi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null
-},
 "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265": {
 "title_tr": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
 "text": "Ukrayna'nın petrol rafinerilerine düzenlediği saldırılar Rusya'da akaryakıt fiyatlarını ve arzını olumsuz etkiledi. Yaşanan arz sıkıntısı hükümetin ve Rusya Merkez Bankası'nın enflasyonla mücadelesini zorlaştırırken, bankanın politika faizini artırmasına yol açabilecek riskler barındırıyor.",
@@ -6859,7 +6819,7 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"tries": 2,
+"tries": 3,
 "head": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti"
 },
 "https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
@@ -7222,23 +7182,6 @@
 "from": "TRT Haber",
 "head": "Borsa güne 11.503,99 puandan başladı"
 },
-"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
-"title_tr": "Fed Yetkilileri Daha Fazla Faiz Artışı Öngörüyor ve Tutanaklara Göre Bazıları Daha Büyük Adımlara Açık",
-"text": "Fed'in son toplantı tutanakları, yetkililerin enflasyonun kalıcılığından endişe duyduğunu ve ek faiz artışlarının gerekebileceğini ortaya koydu. Birkaç yetkili daha agresif adımları savunurken, piyasalar gelecek toplantılarda yeni faiz artışı ihtimalini fiyatlıyor.",
-"facts": [
-"Federal funds rate: 4%-4.25% aralığına yükseldi",
-"Neutral rate tahmini: %3,4 (Eylül tahmininden 0,2 puan, bir yıl öncesinden 0,4 puan yüksek)",
-"Enflasyon hedefi: %2 (yaklaşık altı yıldır bu oranın üzerinde seyrediyor)",
-"Gelecek toplantı tarihleri: 26-27 Ocak"
-],
-"impact": "Piyasalar jeopolitik riskler ile sıkılaşmacı Fed arasında karışık bir seyir izlerken, Treasury yields dalgalanma gösteriyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC"
-},
 "https://www.foreks.com/haber/detay/6b3526d38e9c854476983467/PICNEWS/tr/kalekim-irak-taki-12-milyon-dolarlik-hisse-devir-islemini-tamamladi-30-12-26/": {
 "title_tr": "Kalekim, Irak'taki 12 Milyon Dolarlık Hisse Devir İşlemini Tamamladı",
 "text": "Kalekim, Irak'taki operasyonel yapılanması çerçevesinde LLC Qalaat Al-Inshaa şirketindeki yüzde 51'lik payını 12 milyon dolara devretti. İştirak oranı yüzde 49'a gerileyen şirket, tam konsolidasyon kapsamını korurken Duhok fabrikası için gümrük vergisi muafiyeti lisansını ocak sonuna almayı bekliyor.",
@@ -7472,7 +7415,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock"
+"head": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+"tries": 1
 },
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html": {
 "title_tr": "Bakan Gürlek: İmamoğlu'nun Belçika'da eğitim almak için cezaevi idaresine başvurusu yok",
@@ -7527,21 +7471,6 @@
 "scale": 2,
 "from": "TRT Haber",
 "head": "Türkiye'nin OSB sayısı 376'ya ulaştı"
-},
-"https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main": {
-"title_tr": "Gold Futures Lose Ground As U.S. Dollar Gains",
-"text": "ABD dolarının 21 ayın en yüksek seviyesine çıkmasıyla altın vadeli işlemleri değer kaybetti. Piyasalar, faiz oranlarının geleceğine ilişkin ipuçları bulmak için Fed'in aralık ayı toplantı tutanaklarını bekliyor.",
-"facts": [
-"Dolar endeksi: 21 ayın en yüksek seviyesi"
-],
-"impact": "Doların güçlenmesi altın vadeli işlemlerinde aşağı yönlü baskı yarattı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Gold Futures Lose Ground As U.S. Dollar Gains"
 },
 "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html": {
 "title_tr": "Gelir ve kurum geçici vergisinde e-Beyan dönemi başlıyor",
@@ -8054,7 +7983,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "New York borsası günü düşüşle kapattı"
+"head": "New York borsası günü düşüşle kapattı",
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
 "title_tr": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon TL ceza kesildi",
@@ -8177,7 +8107,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi"
+"head": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
+"tries": 1
 },
 "https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
 "title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
@@ -8193,7 +8124,8 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti"
+"head": "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
+"tries": 1
 },
 "https://www.borsagundem.com.tr/avrupa-borsalari-yukselisle-kapandi-37": {
 "title_tr": "Avrupa borsaları yükselişle kapandı",
@@ -8235,5 +8167,90 @@
 "scale": 2,
 "from": "Borsa Gündem",
 "head": "Avrupa borsaları yükselişle kapandı"
+},
+"https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main": {
+"title_tr": "Gold Futures Doların Güçlenmesiyle Düşüşle Kapandı",
+"text": "ABD dolarının üst üste üçüncü seans değer kazanmasının ardından altın vadeli işlemleri geriledi. Bu hareket piyasalarda doların güçlenmesinin kıymetli madenler üzerindeki baskısını yansıttı.",
+"facts": [],
+"impact": "Doların değer kazanması altın vadeli işlemlerinde aşağı yönlü baskı yarattı.",
+"importance": 3,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gold Futures Settle Lower as Dollar Gains"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
+"title_tr": "Borsa günü yükselişle kapattı",
+"text": "BIST 100 endeksi önceki kapanışa göre 432,58 puan artışla tamamlarken toplam işlem hacmi 138,3 milyar lira oldu. Bankacılık ve holding endeksleri değer kazanırken, analistler direnç ve destek seviyelerine dikkat çekti.",
+"facts": [
+"BIST 100 artış: 432,58 puan",
+"Toplam işlem hacmi: 138,3 milyar lira",
+"Bankacılık endeksi değişim: %2,84",
+"Holding endeksi değişim: %2,87",
+"Turizm sektörü değişim: %5,66",
+"Menkul kıymet yatırım ortaklığı değişim: %-%0,13",
+"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
+"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
+],
+"impact": "Borsa İstanbul'da BIST 100 endeksi yükseliş kaydederken işlem hacmi 12 Kasım'dan bu yana en yüksek seviyeye ulaştı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"FOMC"
+],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Borsa günü yükselişle kapattı"
+},
+"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
+"title_tr": "Fed yetkilileri daha fazla faiz artışı sinyali verdi",
+"text": "Fed tutanakları yetkililerin enflasyonun kalıcılığından endişe duyduğunu ve ek faiz artışlarının gerekebileceğini gösterdi. Bazı yetkililer daha agresif adımlara açık olurken, nötr faiz oranı tahmini yukarı revize edildi.",
+"facts": [
+"Federal funds rate aralığı: %4-%4,25",
+"Dot plot öngörüsü: 2027'de en az iki ek artış",
+"Nötr faiz oranı tahmini: %3,4",
+"Nötr oran artışı: Eylül tahminine göre 0,2 yüzde puan, bir yıl öncesine göre 0,4 yüzde puan",
+"Enflasyon hedefi: %2"
+],
+"impact": "Fed tutanaklarının ardından piyasalarda temkinli bir seyir izlenirken, yatırımcılar 26-27 Ocak FOMC toplantısında çeyrek puanlık yeni bir faiz artışı ihtimalini fiyatlıyor.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsada-yilbasi-duzenlemesi-takas-tarihleri-belli-oldu-haberi-940665": {
+"title_tr": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
+"text": "Borsa İstanbul'da yılbaşı tatili nedeniyle pay piyasalarında takas takvimi değişti. Bugün gerçekleştirilen işlemlerin takası 4 Ocak'ta, yarınki işlemlerin takası ise 5 Ocak'ta gerçekleştirilecek.",
+"facts": [
+"Bugünkü işlemlerin takas tarihi: 4 Ocak",
+"Yarınki işlemlerin takas tarihi: 5 Ocak"
+],
+"impact": "",
+"importance": 2,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu"
+},
+"https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
+"title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü: 2026 grafiklerle",
+"text": "Yazı, 2026 yılında yaşanan petrol şokları, yapay zeka endişeleri ve kripto çöküşünü grafiklerle ele alıyor. İran'daki savaş tahvilleri, altını ve para birimlerini alt üst ederken, yatırımcılar yapay zeka patlaması konusunda gerginleşti.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil shocks, AI jitters and a crypto crash — 2026 in charts"
 }
 }
