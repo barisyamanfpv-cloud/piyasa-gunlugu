@@ -5284,5 +5284,63 @@
 "importance": 7,
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main": {
+"title_tr": "Bu Analist İran Savaşının Petrol Üzerindeki Etkisini Doğru Tahmin Etti. Sırada Ne Olduğunu Düşünüyor",
+"text": "Bir analist İran savaşının petrol fiyatları üzerindeki etkisini başarılı şekilde öngördü ve geleceğe yönelik değerlendirmelerde bulundu. Ham petrol Hürmüz Boğazı'ndan geçmeye devam ederken gelecek yıl arz fazlası bekleniyor. Bu durum piyasadaki arz ve talep dengesi açısından yakından izleniyor.",
+"facts": [
+"Gelecek yıl için: arz fazlası öngörülüyor"
+],
+"impact": "Ham petrol akışının sürmesi ve arz fazlası beklentisi piyasalarda takip ediliyor.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main": {
+"title_tr": "Asya Borsaları Fed Tutanakları Beklenirken Düşük İşlem Hacmiyle Karışık Seyretti",
+"text": "Asya hisse senetleri, tatil nedeniyle düşük hacimli geçen çarşamba seansında karışık bir seyir izledi. Yatırımcılar, Federal Reserve'ün bir sonraki adımlarına dair ipuçları bulmak için en son toplantı tutanaklarını bekledi.",
+"facts": [],
+"impact": "Fed toplantı tutanakları öncesi Asya hisselerinde karışık seyir görüldü.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main": {
+"title_tr": "Arz Toparlanması Diplomasi Tıkanıklığını Dengelerken Petrol Düştü",
+"text": "Asya'da petrol fiyatları, trader'ların Tahran'ın ABD'nin doğrudan görüşme teklifini reddetmesini önemsememesiyle geriledi. Arzın toparlanması süreci diplomatik tıkanıklığın etkisini dengeledi.",
+"facts": [],
+"impact": "Tahran'ın teklifi reddetmesine rağmen arz toparlanmasıyla petrol fiyatları düştü.",
+"importance": 4,
+"scale": 2,
+"from": null
+},
+"https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": {
+"title_tr": "Asya Bankalarındaki Siber Saldırılar 20 Milyon Dolar Yetkisiz Transfere Yol Açtı. 2027'de Ne Değişebilir",
+"text": "Singapur, Hindistan, Tayvan ve Endonezya'daki bankalarda gerçekleşen dört siber olayda müşteri hesaplarından yaklaşık 20 milyon dolar yetkisiz transfer yapıldı. Uzmanlar 2027 yılında bankacılık işlemlerinde daha sıkı transfer limitleri ve ani hizmet askıya alma işlemlerinin görülebileceğini belirtiyor. Sektördeki yapay zeka destekli saldırı artışları bankaları güvenlik önlemlerini artırmaya zorluyor.",
+"facts": [
+"Toplam yetkisiz transfer tutarı: yaklaşık $20 million",
+"Maybank Singapur olayı: S$227,000 ($175,000), 138 müşteri hesabı",
+"Bank of Maharashtra olayı: yaklaşık $10 million",
+"Bank Jambi olayı: yaklaşık $8.6 million, 6,600'den fazla müşteri hesabı",
+"Bank SinoPac olayı: yaklaşık $1.27 million, 418 müşteri",
+"Access Bank olayı: yaklaşık $1 million, 4 müşteri hesabı"
+],
+"impact": "Bankaların ek güvenlik önlemleri alması ve bazı transfer limitleri ile hizmetleri kısıtlaması bankacılık işlemlerini yavaşlatabilir.",
+"importance": 5,
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Google, Noel sırasındaki siber saldırıda yapay zeka kodlarının çalındığını açıkladı",
+"text": "Google, Noel döneminde yaşanan bir siber güvenlik ihlalinde en gelişmiş yapay zeka modelleri olan Gemini 4 Hydrogen ve Gemini 4 Carbon'un kodlarının çalındığını duyurdu. Şirket, FBI ile birlikte olayı araştırdıklarını ve müşteri verilerine yetkisiz erişim olmadığını belirtti. Bu olay, büyük bir yapay zeka şirketinden kod çalındığının kamuoyuna açıklanan ilk saldırı olarak değerlendiriliyor.",
+"facts": [
+"Çalınan modeller: Gemini 4 Hydrogen ve Gemini 4 Carbon",
+"İhlal tarihi: 24 ve 25 Aralık Noel dönemi",
+"Soruşturmayı yürüten kurum: Federal Bureau of Investigation (FBI)"
+],
+"impact": "",
+"importance": 3,
+"scale": 2,
+"from": "BBC"
 }
 }
