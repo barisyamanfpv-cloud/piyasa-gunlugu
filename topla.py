@@ -16,6 +16,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import bildirim
+import hisse
 import ozet
 import manset
 import resim
@@ -26,12 +27,13 @@ OUT = ROOT / "site" / "data" / "news.js"
 CACHE = ROOT / "cache" / "ceviri.json"
 FEED_CACHE = ROOT / "cache" / "akis.json"
 SHORT_FEEDS = {"Dünya", "Ekonomim"}  # akışı yalnızca son 5-10 saati tutan siteler
+REMEMBERED = SHORT_FEEDS | {"Foreks", "Borsa Gündem"}  # akıştan düşen haberi hatırlanan siteler
 STANDALONE = ROOT / "piyasa-gunlugu.html"
 
 MAX_AGE_HOURS = 36
 LEADS, OTHERS = 3, 20  # "Öne çıkanlar" ve "Diğer haberler" sayısı; site/app.js ile aynı olmalı
 PER_CATEGORY = LEADS + OTHERS
-EXTRA = {"ekonomi": 20}  # "daha göster" düğmesinin arkasındaki haber sayısı
+EXTRA = {"ekonomi": 20, "sirket": 20}  # "daha göster" düğmesinin arkasındaki haber sayısı
 # MyMemory anonim kullanımda günde yaklaşık 5.000 karaktere izin veriyor.
 DAILY_CHAR_BUDGET = 4500
 
@@ -55,6 +57,10 @@ FEEDS = [
     ("ekonomi", "Ekonomim", "https://www.ekonomim.com/export/rss", "ekonomi_tr"),
     ("ekonomi", "Dünya", "https://www.dunya.com/rss", "ekonomi_tr"),
     ("ekonomi", "Dünya", "https://www.dunya.com/export/rss", "ekonomi_tr"),
+    ("sirket", "Foreks", "https://www.foreks.com/rss", None),
+    ("sirket", "Borsa Gündem", "https://www.borsagundem.com.tr/rss", None),
+    ("sirket", "CNBC", "https://www.cnbc.com/id/19854910/device/rss/rss.html", None),
+    ("sirket", "Financial Times", "https://www.ft.com/companies?format=rss", None),
     ("siyaset", "Cumhuriyet", "https://www.cumhuriyet.com.tr/rss/siyaset", None),
     ("siyaset", "AA", "https://www.aa.com.tr/tr/rss/default?cat=guncel", "siyaset_tr"),
     ("siyaset", "TRT Haber", "https://www.trthaber.com/gundem_articles.rss", "siyaset_tr"),
@@ -63,6 +69,10 @@ FEEDS = [
     ("siyaset", "Sözcü", "https://www.sozcu.com.tr/feeds-rss-category-gundem", "siyaset_tr"),
 ]
 
+# Borsada izlenen ve bilinen Türk şirketleri
+LISTED = (
+    r"aselsan|turkcell|türk telekom|thy\b|türk hava yolları|pegasus|tüpraş|erdemir|şişecam|arçelik|vestel|ford otosan|tofaş|migros|petkim|"
+    r"sabancı|akbank|yapı kredi|halkbank|vakıfbank|karpowership|trendyol|hepsiburada|baykar|tusaş|roketsan|havelsan|togg\b")
 # Kelime başı eşleşmesi: "faiz" -> "faizleri" de yakalanır.
 KEYWORDS = {
     "piyasa_en": r"fed\b|federal reserve|ecb|central bank|interest rate|rate (?:cut|hike)|inflation|cpi\b|gdp|jobs?\b|unemployment|"
@@ -74,6 +84,10 @@ KEYWORDS = {
     "siyaset_tr": r"cumhurbaşkan|erdoğan|bakan|meclis|tbmm|milletvekil|ak parti|chp|mhp|dem parti|iyi parti|özel\b|bahçeli|"
                   r"seçim|parti|anayasa|kabine|hükümet|muhalefet|diplomas|büyükelçi|nato|dışişleri|fidan\b|zirve|siyas|"
                   r"belediye başkan|kanun|yasa\b|imamoğlu|yargı|suriye|abd\b|avrupa birliği",
+    # Yalnızca sıralamada kullanılır: tutar, el değiştirme ve sonuç bildiren haber öne geçer.
+    "sirket": r"milyar|milyon|billion|bn\b|satın al|devral|devret|devredi|devir|birleşme|halka arz|sermaye artır|temettü|bilanço|sözleşme|ihale|"
+              r"anlaşma|konkordato|iflas|tmsf|spk|geri alım|tesis|borsa günü|deal\b|stake|merger|takeover|acqui|[iı]po\b|earnings|profit|"
+              r"shares?\b|stocks?\b|mn\b|sipariş|pay devri|" + LISTED,
 }
 # Başlığı aşağı çeken kalıplar: kişisel finans, magazin, hizmet haberi.
 NOISE_RE = re.compile(
@@ -89,10 +103,47 @@ REVIEW_CAP = 3
 GENERIC = set("trump marke stock share price inves rates rate year years more first world bank banks finan economy econo "
               "again could will than about here these their into they have been most 2025 2026 2027 globa busin talk "
               "strik struc attac kille missi troop milit leade presi minis offic gover peopl repor warns calls deal talks plan plans".split())
+# Şirket haberlerinde olayı ayırt etmeyen kökler: "X'ten 5 milyon dolarlık sözleşme" ile "Y'den 9 milyon dolarlık sözleşme" ayrı olaydır.
+COMMON = set("milyo milya dolar lira euro sözle anlaş yatır hisse hisle satış satın şirke dolara dan den tan ten nin nın nun nün lik lık luk lük "
+             "deki daki abd bin yıl geri yapay zeka 2026 2027 milli billi share stock deal pay agree chief ceo year".split())
+# Farklı borsaların kapanış haberleri aynı olay sayılmaz.
+PLACES = {"avrup", "york", "wall", "asya", "japon", "nasda"}
 KEYWORD_RE = {k: re.compile(r"(?<!\w)(?:" + v + ")", re.I) for k, v in KEYWORDS.items()}
 # Başlığında bu kelimeler geçmese de sitenin kendi ekonomi ve finans bölümündeki haber alınır.
 SECTION_RE = re.compile(r"^https://www\.(?:dunya|ekonomim)\.com/(?:ekonomi|finans|emtia|kuresel-ekonomi)/")
-CATEGORY_KEYWORDS = {"dunya": "piyasa_en", "ekonomi": "ekonomi_tr", "siyaset": "siyaset_tr"}
+CATEGORY_KEYWORDS = {"dunya": "piyasa_en", "ekonomi": "ekonomi_tr", "siyaset": "siyaset_tr", "sirket": "sirket"}
+ENGLISH = {f[1] for f in FEEDS if f[0] == "dunya"}  # İngilizce yayımlayan kaynaklar
+
+# --- Şirket ve borsa haberi ayrımı ---
+# "BIST" ve "NVIDIA" Türkçe küçük harfe çevrilince "bıst", "nvıdıa" olur; bu yüzden burada ı ile i aynı sayılır.
+def plain(s):
+    return s.replace("İ", "i").lower().replace("ı", "i")
+
+
+NAMES = LISTED + (
+    r"|tesla|apple\b|microsoft|nvidia|alphabet|google|amazon|openai|anthropic|spacex|samsung|tsmc|intel\b|oracle|boeing|airbus|stellantis|"
+    r"volkswagen|toyota|kia\b|hyundai|byd\b|alibaba|johnson & johnson|snap(?:chat)?\b|coinbase|netflix|uber\b")
+COMPANY_RE = re.compile(plain(
+    r"(?<!\w)(?:borsa(?:\b|sı|lar|da|nın)|bist\b|hisse|temettü|bilanço|halka arz|sermaye artır|bedelsiz|geri alım program|hedef fiyat|"
+    r"model portföy|wall street|nasdaq|s&p 500|viop|spk\b|kap['’]|yakın izleme|tahsisli|holding|a\.ş|şirketi(?:\b|n)|satın al(?:ma|dı|ıyor|acak)|"
+    r"devral|devir işlem|birleşme işlem|konkordato|iflas|tmsf|geri çağır|ihalesin|iştirak|rekabet ceza|sipariş|gyo\b|" + NAMES + ")"))
+# Aynı şirketin ya da borsa kapanışının ikinci haberi listede geriye düşer.
+SUBJECT_RE = re.compile(plain(r"(?<!\w)(?:" + NAMES + r"|(?:borsa|bist 100) gün)"))
+# "Masfen Enerji'den", "Panora GYO," gibi adlar; başlığın aslında aranır.
+COMPANY_NAME_RE = re.compile(
+    r"[A-ZÇĞİÖŞÜ][\w&.-]+ (?:Enerji|Savunma|Teknoloji|Elektronik|Girişim|Galvaniz|Gıda|Çimento|Sigorta|Otomotiv|Kimya|Tekstil|Çelik|İlaç|"
+    r"Lojistik|Havacılık|Madencilik|Kola|Naturel|Motor|Makina|Kağıt|Cam)(?:['’,]|$)")
+COMPANY_SECTION_RE = re.compile(r"^https://www\.(?:dunya|ekonomim)\.com/(?:sirketler|finans/(?:haberler/)?borsa)/")
+OTHER_SECTION_RE = re.compile(r"^https://www\.(?:dunya|ekonomim)\.com/(?:spor|gundem|saglik|dunya|sehirler|advertorial|foto-galeri|video-galeri)/")
+# Şirket veya borsa kelimesi geçse de haber olmayanlar: hazır listeler, anket, sponsorluk, genel öngörü; oda ve borsa birlikleri.
+NOT_COMPANY_RE = re.compile(plain(
+    r"en çok (?:alım satım|işlem yapan|yükselen)|bekleyen lot|para girişi|arz sonrası getiri|gün sonu not|tahmini anketi|sponsor|spor kulüb|ev sahipliği|"
+    r"oda(?: ve |-)borsa|ticaret borsa|\d{4} (?:tahmin|perspektif)|öngörü|['’][ae] göre|nedir\b|ne zaman|advertorial"))
+COMPANY_EN_RE = re.compile(
+    r"\b(?:deal|dealmaking|stake|shares?|stocks?|profits?|earnings|revenue|ipo|merger|takeover|acqui\w+|buyout|buyback|ceo|chief|boss|"
+    r"settles?|settlement|lawsuit|hedge funds?|investment banks?|banks?|investors?|tech giants?|groups?|layoffs?|job cuts|payout|private equity|"
+    r"bankruptc\w+|chips?|startup|owner|sales|factory|plant)\b|[$£€]\d", re.I)
+NOT_COMPANY_EN_RE = re.compile(r"^firstft|year in a word|simple ways|house prices|/investingclub/|bitcoin|terroris", re.I)
 
 STOPWORDS = set(
     "the a an of to in on for and or as at by with from is are was be after over amid says said how why what new its his her "
@@ -167,6 +218,21 @@ def short_desc(s, title):
     return s if len(s) <= 500 else s[:500].rsplit(" ", 1)[0] + "…"
 
 
+def company(title, link, source):
+    """Haber bir şirketle ya da borsayla mı ilgili?"""
+    if source in ENGLISH:
+        return bool(source == "CNBC" or COMPANY_EN_RE.search(title)) and not NOT_COMPANY_EN_RE.search(title + " " + link)
+    t = plain(title)
+    if NOT_COMPANY_RE.search(t) or OTHER_SECTION_RE.search(link):
+        return False
+    return bool(COMPANY_RE.search(t) or COMPANY_NAME_RE.search(title) or COMPANY_SECTION_RE.search(link))
+
+
+def subjects(title):
+    """Başlıkta adı geçen bilinen şirketler; "borsa günü/güne" haberleri de tek konu sayılır."""
+    return {re.sub(r"^bist 100", "borsa", m).removesuffix("chat") for m in SUBJECT_RE.findall(plain(title))}
+
+
 def load_feed(feed, now):
     category, source, url, filt = feed
     try:
@@ -182,7 +248,9 @@ def load_feed(feed, now):
             continue
         if "/kose-yazisi/" in link or "/yazarlar/" in link:  # köşe yazıları ayrı bölümde
             continue
-        if filt and not KEYWORD_RE[filt].search(fold(title, category)) and not SECTION_RE.search(link):
+        if category == "sirket" and not company(title, link, source):
+            continue
+        if filt and not KEYWORD_RE[filt].search(fold(title, category)) and not SECTION_RE.search(link) and not company(title, link, source):
             continue
         out.append({"title": title, "link": link, "source": source, "date": min(date, now),
                     "desc": short_desc(r.get("desc", ""), title), "img": r["img"]})
@@ -208,7 +276,7 @@ def remember(items, now):
             seen[link]["img"] = seen[link]["img"] or it["img"]
         elif now - date <= timedelta(hours=MAX_AGE_HOURS):
             out.append({**it, "date": date})
-    kept = {it["link"]: {**it, "date": it["date"].isoformat()} for it in out if it["source"] in SHORT_FEEDS}
+    kept = {it["link"]: {**it, "date": it["date"].isoformat()} for it in out if it["source"] in REMEMBERED}
     FEED_CACHE.parent.mkdir(exist_ok=True)
     FEED_CACHE.write_text(json.dumps(kept, ensure_ascii=False, indent=0), "utf-8")
     return out
@@ -217,7 +285,8 @@ def remember(items, now):
 def tokens(title, category):
     words = re.findall(r"\w+", fold(title, category))
     # İlk 5 harf, Türkçe ekleri kabaca eler.
-    return {w[:5] for w in words if len(w) > 2 and w not in STOPWORDS}
+    found = {w[:5] for w in words if len(w) > 2 and w not in STOPWORDS}
+    return found - COMMON if category == "sirket" else found
 
 
 def cluster(items, category):
@@ -227,12 +296,40 @@ def cluster(items, category):
         tk = tokens(it["title"], category)
         for g in groups:
             common = len(tk & g["tokens"])
-            if common >= 3 and common / max(1, min(len(tk), len(g["tokens"]))) >= 0.5:
+            if category == "sirket" and tk & PLACES != g["tokens"] & PLACES:
+                continue
+            share = common / max(1, min(len(tk), len(g["tokens"])))
+            # Şirket başlığında genel kelimeler sayılmadığı için iki ortak kelime de yeter, ama başlığın çoğu olmalı.
+            if (common >= 3 and share >= 0.5) or (category == "sirket" and common == 2 and share > 0.6):
                 g["items"].append(it)
                 break
         else:
             groups.append({"tokens": tk, "items": [it]})
     return groups
+
+
+def separate(pools):
+    """Şirket ve borsa haberlerini kendi bölümüne taşır; aynı olay iki bölümde birden çıkmaz."""
+    out = {**pools, "dunya": [], "ekonomi": [], "sirket": []}
+    english = [it for it in pools["sirket"] if it["source"] in ENGLISH]
+    fresh = {id(it) for it in english}
+    for g in cluster(pools["dunya"] + english, "dunya"):
+        world = {it["source"] for it in g["items"] if id(it) not in fresh}
+        # En az üç kaynağın yazdığı olay dünya gündemidir, orada kalır.
+        out["sirket" if len(world) < 3 and any(id(it) in fresh for it in g["items"]) else "dunya"] += g["items"]
+    for g in cluster(pools["ekonomi"] + [it for it in pools["sirket"] if it["source"] not in ENGLISH], "sirket"):
+        mine = sum(company(it["title"], it["link"], it["source"]) for it in g["items"])
+        out["sirket" if 2 * mine >= len(g["items"]) else "ekonomi"] += g["items"]
+    for k in ("dunya", "sirket"):  # aynı haber iki akışta da olabilir
+        out[k] = list({it["link"]: it for it in out[k]}.values())
+    return out
+
+
+def move_companies(news):
+    """Başlığından anlaşılmayan şirket haberini özet sırasında yapay zekâ ayırır; o da yeni bölüme geçer."""
+    moved = [n for n in news["ekonomi"] if (n.get("summary") or {}).get("area") == "şirket"]
+    news["ekonomi"] = [n for n in news["ekonomi"] if n not in moved]
+    news["sirket"] += moved
 
 
 def rank(items, category, now):
@@ -269,7 +366,7 @@ def rank(items, category, now):
             "link": lead["link"],
             "source": lead["source"],
             "date": lead["date"].isoformat(timespec="seconds"),
-            "lang": "en" if category == "dunya" else "tr",
+            "lang": "en" if category == "dunya" or lead["source"] in ENGLISH else "tr",
             "desc": lead["desc"],
             "img": next((i["img"] for i in g["items"] if i["img"]), ""),
             "others": [{"source": s, "link": i["link"]} for s, i in by_source.items() if s != lead["source"]],
@@ -283,10 +380,15 @@ def rank(items, category, now):
         })
     # Aynı konunun her yeni haberinde sıcaklık puanı yarılanır, liste tek konuya boğulmaz.
     picked, used = [], {}
+    named = {}  # şirket bölümünde: şirket -> kaç haberi seçildi
+    def repeat(x):
+        return 2 * max((named.get(s, 0) for s in subjects(x["title"])), default=0) if category == "sirket" else 0
     while result and len(picked) < PER_CATEGORY + EXTRA.get(category, 0):
-        best = max(result, key=lambda x: x["score"] + x["heat"] * 0.5 ** used.get(x["topic"], 0))
+        best = max(result, key=lambda x: x["score"] + x["heat"] * 0.5 ** used.get(x["topic"], 0) - repeat(x))
         result.remove(best)
-        best["score"] = round(best["score"] + best.pop("heat") * 0.5 ** used.get(best["topic"], 0), 2)
+        best["score"] = round(best["score"] + best.pop("heat") * 0.5 ** used.get(best["topic"], 0) - repeat(best), 2)
+        for s in subjects(best["title"]):
+            named[s] = named.get(s, 0) + 1
         topic = best["topic"]
         used[topic] = used.get(topic, 0) + 1
         picked.append(best)
@@ -308,6 +410,8 @@ def arrange(items, category, now):
         return min(given, cap) + 0.5 * min(len(n["others"]), 3) + (1.5 + 0.5 * front if front else 0) - age / 12
 
     def alike(a, b):
+        if category == "sirket" and subjects(a["title"]) & subjects(b["title"]):
+            return True
         return (a.get("topic") and a["topic"] == b.get("topic")) or len(tokens(a["title"], category) & tokens(b["title"], category)) >= 2
 
     leads, rest = [], list(items)
@@ -389,7 +493,7 @@ def main():
     now = datetime.now(timezone.utc)
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(lambda f: load_feed(f, now), FEEDS))
-    pools, failed = {"dunya": [], "ekonomi": [], "siyaset": []}, []
+    pools, failed = {"dunya": [], "ekonomi": [], "siyaset": [], "sirket": []}, []
     for (category, source, url, _), items, err in results:
         print(f"{category:8} {source:16} {'HATA ' + err if err else len(items)}")
         if err:
@@ -398,8 +502,10 @@ def main():
             pools[category].extend(items)
     if not any(pools.values()):
         sys.exit("Hiç haber alınamadı, önceki veri korunuyor.")
-    pools["ekonomi"] = remember(pools["ekonomi"], now)
+    pools["ekonomi"] = remember(pools["ekonomi"] + [it for it in pools["sirket"] if it["source"] not in ENGLISH], now)
+    pools["sirket"] = [it for it in pools["sirket"] if it["source"] in ENGLISH]
     failed += manset.mark(pools["ekonomi"], fetch)
+    pools = separate(pools)
     news = {k: rank(v, k, now) for k, v in pools.items()}
     resim.fill([n for lst in news.values() for n in lst])
     news["yazarlar"], failed_columns = yazarlar.collect(fetch, parse_feed, now)
@@ -408,18 +514,20 @@ def main():
     if summary_warn:
         print("ÖZET:", summary_warn)
     # Özetle birlikte başlığı çevrilmeyenler için yedek çeviri.
-    warn = translate([n for n in news["dunya"] if "title_tr" not in n])
+    english = [n for k in pools for n in news[k] if n["lang"] == "en"]
+    warn = translate([n for n in english if "title_tr" not in n])
     if warn:
         print("ÇEVİRİ:", warn)
     for n in news["yazarlar"]:
         n.pop("_body", None)
-    for n in news["dunya"]:
+    for n in english:
         original = f"{n['title']} {n['desc']}"
         n["title_tr"] = ozet.fix_strike(n.get("title_tr"), original) or n["title"]
         if "summary" in n:
             s = n["summary"]
             n["summary"] = {**s, "text": ozet.fix_strike(s["text"], original), "impact": ozet.fix_strike(s["impact"], original),
                             "facts": [ozet.fix_strike(f, original) for f in s["facts"]]}
+    move_companies(news)
     for category in pools:
         news[category] = arrange(news[category], category, now)
     note = bildirim.decide(news, now)
@@ -429,6 +537,8 @@ def main():
         for n in lst:
             for k in ("recent", "recent_topic", "topic", "manset"):
                 n.pop(k, None)
+            (n.get("summary") or {}).pop("area", None)
+    hisse.attach(news, hisse.refresh(fetch, ozet.allowed, now))
     data = {"updated": now.isoformat(timespec="seconds"), "failed": sorted(set(failed)), "translation_warning": warn,
             "summary_warning": summary_warn, "news": news}
     OUT.parent.mkdir(parents=True, exist_ok=True)

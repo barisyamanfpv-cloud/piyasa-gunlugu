@@ -91,6 +91,12 @@ class Karar(unittest.TestCase):
         for t in ("Borsa günü rekorla kapattı", "Hürmüz Boğazı ticari geçişe kapandı"):
             self.assertIsNotNone(bildirim.important(news(t, 3), []), t)
 
+    def test_sirket_haberi_ancak_piyasayi_sarsarsa_bildirilir(self):
+        for title in ("Kia, ABD'de 93 bin aracını geri çağırıyor", "New York borsası karışık açıldı"):
+            self.assertIsNone(bildirim.important({**news(title, 5, "sirket")}, []), title)
+        self.assertIsNotNone(bildirim.important(news("Borsa İstanbul'da devre kesici çalıştı", 3, "sirket"), []))
+        self.assertEqual(bildirim.SECTIONS, ("dunya", "ekonomi", "siyaset"))  # sabah özeti üç başlık kalır
+
     def test_siyasette_demec_degil_olay(self):
         for t in ("Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi", "TBMM Başkanı'ndan ABD'nin saldırısına ilişkin açıklama",
                   "Senatörden saldırıya tepki"):

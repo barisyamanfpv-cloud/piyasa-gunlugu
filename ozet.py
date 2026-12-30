@@ -17,6 +17,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
+import hisse
+
 CACHE = Path(__file__).resolve().parent / "cache" / "ozet.json"
 UA = "Mozilla/5.0 (personal RSS reader)"
 # Bilerek sabit: en hafif model. Pahalı bir modele ayarla geçilemesin.
@@ -54,6 +56,9 @@ Her haber veya köşe yazısı ("tur" alanı) için:
   "sektör": Yalnızca bir sektör.
   "şirket": Yalnızca bir şirket veya kişi.
   "yok": Ziyaret, kabul, kutlama, taziye, anma, din, kültür, spor, doğa olayı, asayiş, yerel hizmet, konut teslimi, kişisel finans, insan hikâyesi.
+- sirketler: Metinde adı geçen ve haberin doğrudan ilgilendirdiği, borsada işlem gören şirketler (en fazla 5): ad ve biliyorsan hisse kodu
+  (ör. THYAO, AAPL; bilmiyorsan boş metin). Yalnızca görüş bildiren aracı kurum ve bankaları, haberin kaynağını ve borsada işlem görmeyen
+  şirketleri yazma. Metinde adı geçmeyen şirket ekleme. Yoksa boş liste.
 - onem: Haberin Türkiye'deki bir yatırım danışmanı için önemi, 0-10 arası tam sayı. Listedeki diğer haberlere göre değil, bu ölçeğe göre:
   10: Fed veya TCMB beklenmedik faiz kararı aldı. Büyük bir savaş başladı.
   9: Enflasyon beklentiden belirgin saptı. Türkiye'nin kredi notu değişti. Erken seçim kararı alındı.
@@ -96,11 +101,13 @@ SCHEMA = {
             "kritik": {"type": "ARRAY", "items": {"type": "STRING"}},
             "etki": {"type": "STRING"},
             "alan": {"type": "STRING", "enum": ["piyasa", "ekonomi", "siyaset", "sektör", "şirket", "yok"]},
+            "sirketler": {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["ad", "kod"],
+                                                     "properties": {"ad": {"type": "STRING"}, "kod": {"type": "STRING"}}}},
             "onem": {"type": "INTEGER"},
         },
-        "required": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "onem"],
+        "required": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "sirketler", "onem"],
         # Önem en son yazılsın: model önce haberi özetler ve alanını seçer.
-        "propertyOrdering": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "onem"],
+        "propertyOrdering": ["id", "baslik_tr", "ozet", "kritik", "etki", "alan", "sirketler", "onem"],
     },
 }
 
@@ -135,6 +142,11 @@ def robots_for(host):
         rp.disallow_all = True
         rp.error = f"robots.txt {type(e).__name__}"
     return rp
+
+
+def allowed(url):
+    robots = robots_for(urllib.parse.urlsplit(url).netloc)
+    return robots.allow_all or robots.can_fetch(UA, url)
 
 
 def extract(page):
@@ -266,6 +278,11 @@ def check(result, source_text):
         "facts": keep([clean(k) for k in result["kritik"]][:8]),
         "impact": "" if FILLER_RE.search(result["etki"]) else " ".join(keep([clean(result["etki"])])),
         "importance": importance(result.get("onem"), result.get("alan")),
+        "area": result.get("alan"),
+        # Hisse kodu bu aşamada yalnızca öneridir; hisse.py resmî listelerle doğrular. Metinde adı geçmeyen şirket alınmaz.
+        "companies": [[ad, clean(c.get("kod") or "")] for c in (result.get("sirketler") or [])[:5]
+                      if (ad := clean(c.get("ad") or "")) and hisse.fold(ad).split()[0] in hisse.fold(source_text)],
+        "codes": hisse.codes(source_text),
         "scale": SCALE,
     }, dropped
 

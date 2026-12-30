@@ -37,6 +37,15 @@ class RakamDenetimi(unittest.TestCase):
         self.assertEqual(len(s["facts"]), 1)
 
 
+class Sirketler(unittest.TestCase):
+    def test_metinde_gecmeyen_sirket_alinmaz(self):
+        r = {"baslik_tr": "B", "ozet": "Ö.", "kritik": [], "etki": ""}
+        s, _ = ozet.check({**r, "sirketler": [{"ad": "Gözde Girişim", "kod": "GOZDE"}, {"ad": "Aselsan", "kod": "ASELS"}, {"ad": "", "kod": "X"}, {"ad": "Penta"}]},
+                          "Gözde Girişim (GOZDE), Penta'yı sattı.")
+        self.assertEqual((s["companies"], s["codes"]), ([["Gözde Girişim", "GOZDE"], ["Penta", ""]], ["GOZDE"]))
+        self.assertEqual(ozet.check(r, "Metin")[0]["companies"], [])
+
+
 class Metin(unittest.TestCase):
     def test_kesilen_bolumdeki_rakam_korunur(self):
         t = ozet.shorten("Dolgu cümlesi. " * 600 + "Şirket kârı 3,2 milyar lira oldu. Hava güzeldi.")

@@ -42,7 +42,7 @@ DATA = ("tr_cpi", "tr_cpi_m", "tr_ppi", "tr_rate", "tr_gdp", "tr_ca", "us_cpi", 
 MONTHS = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 # Bir haberin "önemli" sayılması için son 3 saatte kaç ayrı kaynakta çıkması gerektiği.
-NEEDED = {"dunya": 3, "ekonomi": 3, "siyaset": 4}
+NEEDED = {"dunya": 3, "ekonomi": 3, "siyaset": 4, "sirket": 3}
 # İngilizce kaynaklar aynı olaya çok farklı başlık atar; orada ortak konu kelimesi de sayılır ("Cuba" gibi).
 NEEDED_TOPIC = 4
 # Siyaset haberi yalnızca piyasayı ilgilendirebilecek bir olaysa bildirilir; tepki ve demeçler sayılmaz.
@@ -53,7 +53,7 @@ REACTION = re.compile(r"tepki|kına|taziye|ilişkin açıklama|değerlendir|\bme
 OFFICIAL = {"Fed": re.compile(r"FOMC statement", re.I), "ECB": re.compile(r"^monetary policy decisions?", re.I)}
 # Her gün tekrarlanan haberler: gün sonu kapanışı, altın fiyatı gibi.
 ROUTINE = re.compile(
-    r"güne .*(?:başla|yüksel|düş)|günü .*(?:kapat|tamamla|bitir)|(?:borsa|bist|piyasa).*(?:kapanış|kapandı|açılış)|"
+    r"güne .*(?:başla|yüksel|düş)|günü .*(?:kapat|tamamla|bitir)|(?:borsa|bist|piyasa).*(?:kapanış|kapandı|açılış|açıldı)|"
     r"(?:altın|döviz|dolar|euro|akaryakıt|benzin|motorin)\w* "
     r"(?:fiyat|kur)|ne kadar|kaç (?:tl|lira)|son durum|\bişte\b|hava durumu|stocks? (?:close|open|end)|stock futures|live updates", re.I)
 # Bu kelimeler geçiyorsa olay sıradan sayılmaz.
@@ -85,13 +85,15 @@ def same_story(a, b):
 def important(news, sent):
     """Son saatlerde en çok kaynakta çıkan, daha önce bildirilmemiş haber."""
     found = []
-    for section in SECTIONS:
+    for section in (*SECTIONS, "sirket"):
         for n in news.get(section, []):
             official = n["source"] in OFFICIAL and OFFICIAL[n["source"]].search(n["title"])
             extra = max(n.get("recent", 0) - NEEDED[section], n.get("recent_topic", 0) - NEEDED_TOPIC)
             if not official and (extra < 0 or (ROUTINE.search(n["title"]) and not STRONG.search(n["title"]))):
                 continue
             if section == "siyaset" and (not POLITICS.search(n["title"]) or REACTION.search(n["title"])):
+                continue
+            if section == "sirket" and not STRONG.search(n["title"]):  # tek şirketin olağan haberi bildirilmez
                 continue
             links = {n["link"], *(o["link"] for o in n["others"])}
             topic = n.get("topic")

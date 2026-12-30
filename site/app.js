@@ -178,7 +178,19 @@ function translatable(n, c) {
   return { body, btn, info };
 }
 
-// Sıra: başlık, özet, kaynak ve saat, düğmeler.
+// Haberde adı geçen borsa şirketleri; kodlar toplama sırasında resmî listelerle doğrulanır (hisse.py).
+function stockNodes(n) {
+  if (!n.stocks || !n.stocks.length) return [];
+  const ul = el("ul", "stocks");
+  n.stocks.forEach(s => {
+    const li = el("li");
+    li.append(el("b", "", s.code), " " + s.name + (s.market === "Borsa İstanbul" ? "" : " · " + s.market));
+    ul.append(li);
+  });
+  return [el("h4", "", n.stocks.length > 1 ? "İlgili hisseler" : "İlgili hisse"), ul];
+}
+
+// Sıra: başlık, özet, ilgili hisseler, kaynak ve saat, düğmeler.
 function story(n, withTitle) {
   const a = el("article", "story");
   if (withTitle) a.append(el("h3", "", n.title_tr || n.title));
@@ -196,8 +208,8 @@ function story(n, withTitle) {
   if (english) {
     const t = translatable(n, c);
     actions.append(t.btn);
-    a.append(t.body, meta, actions, t.info);
-  } else a.append(...contentNodes(c, n.author), meta, actions);
+    a.append(t.body, ...stockNodes(n), meta, actions, t.info);
+  } else a.append(...contentNodes(c, n.author), ...stockNodes(n), meta, actions);
   if (n.others.length) {
     const o = el("div", "others", "Diğer kaynaklar:");
     n.others.forEach(x => o.append(link(x.link, x.source)));

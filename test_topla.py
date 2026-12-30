@@ -51,10 +51,10 @@ class Siralama(unittest.TestCase):
             self.assertEqual(part, sorted(part, key=lambda n: n["date"], reverse=True))
         self.assertEqual(len(got), 43)
 
-    def test_yalniz_ekonomide_fazla_haber_var(self):
+    def test_ekonomi_ve_sirkette_fazla_haber_var(self):
         words = [f"{a}{b}{a}" for a in "abcdefgh" for b in "klmnprst"]
         pool = [{"title": f"{w} {w[::-1]}x", "link": w, "source": "AA", "date": NOW, "desc": "", "img": ""} for w in words]
-        self.assertEqual([len(topla.rank(pool, c, NOW)) for c in ("dunya", "ekonomi", "siyaset")], [23, 43, 23])
+        self.assertEqual([len(topla.rank(pool, c, NOW)) for c in ("dunya", "ekonomi", "siyaset", "sirket")], [23, 43, 23, 43])
 
     def test_derleme_ve_gorus_one_cikmaz(self):
         reviews = ["Record-high gas prices, AI and inflation: the 2026 US economy in six charts", "8 charts that defined the year in global markets",
@@ -82,7 +82,76 @@ class Sayfa(unittest.TestCase):
         nav, main = page[page.index("<nav"):page.index("</nav>")], page[page.index("<main>"):]
         tabs = lambda part: re.findall(r'data-tab="(\w+)"', part)
         self.assertEqual(tabs(nav), ["haber", "yazarlar", "piyasa", "veri", "takvim", "ulke"])
-        self.assertEqual(tabs(main), ["dunya", "ekonomi", "siyaset"])
+        self.assertEqual(tabs(main), ["dunya", "ekonomi", "siyaset", "sirket"])
+
+
+class Sirket(unittest.TestCase):
+    """Başlıklar 30 Aralık 2026 akışlarından."""
+    def item(self, title, source="Foreks", link="", hours=1):
+        return {"title": title, "link": link or "https://x.test/" + title + source, "source": source, "date": NOW - timedelta(hours=hours), "desc": "", "img": ""}
+
+    def test_sirket_ve_borsa_haberi_taninir(self):
+        for t in ("ASELSAN'dan 274 milyon dolarlık dev anlaşma: Güdümlü mühimmat tedarik edecek", "Borsa günü yükselişle tamamladı",
+                  "Karel Elektronik’ten 4,2 Milyar TL’lik Tahsisli Sermaye Artırımı", "Peker GYO’dan DIGH Maslak ile Birleşme İşlemine SPK Onayı",
+                  "Masfen Enerji'den 540,3 milyon TL'lik GES satış anlaşması", "Gözde Girişim, Penta'nın yüzde 20'sini 22 milyon dolara satıyor",
+                  "THY, Airbus ile 35 Uçaklık Sipariş Planında Değişikliğe Gitti", "New York borsası karışık seyirle açıldı",
+                  "BIST 100 rekor kırdı", "NVIDIA ÇİN İÇİN YENİ ÇİP ÜRETECEK",
+                  "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı", "QNB Invest Tofaş için \"endeksin üzerinde getiri\" tavsiyesini korudu"):
+            self.assertTrue(topla.company(t, "https://x.test/a", "Foreks"), t)
+        self.assertTrue(topla.company("Dijital medyada yeni dönem", "https://www.dunya.com/sirketler/a", "Dünya"))
+        self.assertTrue(topla.company("Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal", "https://www.ft.com/content/a", "Financial Times"))
+
+    def test_listeler_ve_genel_haberler_alinmaz(self):
+        for t in ("Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar", "HSBC'nin en çok alım satım yaptığı hisseler",
+                  "Günün en çok yükselen ve düşen hisseleri", "ForInvest Haber borsa kapanış tahmini anketi sonuçlandı",
+                  "Oda ve borsaların Yüksek Disiplin Kuruluna ilişkin yönetmelik değişti", "TOBB ve oda-borsa seçimlerinde yeni düzenleme",
+                  "Turkcell, Trabzonspor'un stadyum ve forma sponsoru oldu", "Hizmet üretici fiyatları kasımda aylık geriledi",
+                  "Bedelli askerlik ücreti ne kadar olacak? Gözler 4 Ocak'ta", "Altın fiyatları bir ayın dibinden toparlandı, gözler Fed tutanaklarında",
+                  "İşsizlik oranı kasımda yüzde 9,3'e yükseldi", "Bitcoin yükselişte, ancak Fed beklentileri kazançları sınırlıyor",
+                  "Hazine, 2027 yılı için piyasa yapıcı bankaları belirledi", "Türkiye Enerji Bakanlığı açıkladı"):
+            self.assertFalse(topla.company(t, "https://x.test/a", "Foreks"), t)
+        self.assertFalse(topla.company("Real Madrid hisselerini satıyor", "https://www.dunya.com/spor/a", "Dünya"))
+        for t in ("FirstFT: 2028 campaign impact of Trump’s Cuba strikes", "UK house prices fell this year for first time since 2023, says Nationwide",
+                  "UAE to try Flydubai co-pilot for terrorism", "Germany blames Russia for foiled arson attack on key defence supplier"):
+            self.assertFalse(topla.company(t, "https://www.ft.com/content/a", "Financial Times"), t)
+
+    def test_ayni_olay_iki_bolumde_cikmaz(self):
+        snap, oil = "Snap agrees to pay $500 million in child safety settlement", "Oil jumps after tanker attack near Hormuz strait"
+        got = topla.separate({"siyaset": [],
+            "dunya": [self.item("Snap agrees to pay up to $500m in child safety settlement", "BBC"), self.item("Fed holds rates", "WSJ"),
+                      *(self.item(oil, s) for s in ("BBC", "WSJ", "Guardian"))],
+            "ekonomi": [self.item("Aselsan'dan 274 milyon dolarlık sözleşme", "Bloomberg HT"), self.item("İşsizlik yükseldi", "AA"),
+                        self.item("Aselsan 274 milyon dolarlık sözleşme imzaladı", "Foreks")],
+            "sirket": [self.item(snap, "CNBC"), self.item(oil, "CNBC")]})
+        titles = {k: sorted(i["source"] for i in v) for k, v in got.items()}
+        # Üç kaynağın yazdığı olay dünya gündeminde kalır.
+        self.assertEqual(titles, {"siyaset": [], "dunya": ["BBC", "CNBC", "Guardian", "WSJ", "WSJ"], "ekonomi": ["AA"], "sirket": ["BBC", "Bloomberg HT", "CNBC", "Foreks"]})
+
+    def test_ayni_sirketin_ikinci_haberi_geriye_duser(self):
+        self.assertEqual(topla.subjects("Snapchat uzlaştı") & topla.subjects("Snap agrees to pay"), {"snap"})
+        self.assertEqual(topla.subjects("BIST 100 günü artıda tamamladı"), topla.subjects("Borsa güne yükselişle başladı"))
+        pool = [self.item("Tesla hisseleri 3 milyar dolar geriledi"), self.item("Tesla Berlin'de yeni fabrika kuruyor"), self.item("Koroplast rekabet cezasına dava açtı")]
+        self.assertEqual([n["title"][:5] for n in topla.rank(pool, "sirket", NOW)], ["Tesla", "Korop", "Tesla"])
+
+    def test_benzer_cumleli_ayri_olaylar_birlesmez(self):
+        def groups(*titles):
+            return len(topla.cluster([self.item(t) for t in titles], "sirket"))
+        self.assertEqual(groups("ASELSAN'dan 274 milyon dolarlık sözleşme", "Altınay Savunma'dan 16,5 milyon dolarlık yeni sözleşme"), 2)
+        self.assertEqual(groups("Borsa günü yükselişle kapattı", "Avrupa borsaları günü yükselişle kapattı", "New York borsası günü yükselişle kapattı"), 3)
+        self.assertEqual(groups("THY, Airbus ile 35 Uçaklık Sipariş Planında Değişikliğe Gitti", "Icelandair'den Airbus'a 4 ek uçak siparişi"), 2)
+        self.assertEqual(groups("Borsa günü yükselişle kapattı", "Altın günü düşüşle kapattı"), 2)
+        self.assertEqual(groups("ASELSAN'dan 274 milyon dolarlık dev anlaşma", "Aselsan'dan 274 milyon dolarlık sözleşme"), 1)
+        self.assertEqual(groups("Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
+                                "Samsung SDI, Stellantis'in ABD'deki batarya yatırımını 811,9 milyon dolara devralıyor"), 1)
+
+    def test_dil_kaynaga_gore(self):
+        got = topla.rank([self.item("Oracle signs $15bn deal", "CNBC"), self.item("Koroplast dava açtı")], "sirket", NOW)
+        self.assertEqual({n["source"]: n["lang"] for n in got}, {"CNBC": "en", "Foreks": "tr"})
+
+    def test_yapay_zekanin_sirket_dedigi_haber_tasinir(self):
+        news = {"ekonomi": [{"title": "a", "summary": {"area": "şirket"}}, {"title": "b", "summary": {"area": "ekonomi"}}, {"title": "c"}], "sirket": []}
+        topla.move_companies(news)
+        self.assertEqual([[n["title"] for n in news[k]] for k in ("ekonomi", "sirket")], [["b", "c"], ["a"]])
 
 
 class Akis(unittest.TestCase):
