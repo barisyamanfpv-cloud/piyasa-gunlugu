@@ -79,6 +79,43 @@ class Ozetleme(unittest.TestCase):
             ozet.summarize({"dunya": [item(i) for i in range(6)]})
             self.assertEqual(u.call_count, 2)
 
+    def test_harfsiz_ozet_yeniden_yazdirilir(self):
+        plain = "Gozde Girisim, portfoyundeki Penta Teknoloji paylarinin yuzde 20'sini satmak uzere sozlesme imzaladi ve islem sonrasi payi dusecek."
+        good = "Gözde Girişim, portföyündeki Penta Teknoloji paylarının bir bölümünü satmak üzere sözleşme imzaladı ve işlem sonrası payı düşecek."
+        self.assertTrue(ozet.no_turkish_letters({"text": plain}))
+        self.assertTrue(ozet.no_turkish_letters({"text": "BIST 100 endeksi günü yükselisle tamamlarken döviz kurlarinda sinirli artislar görüldü, altin geriledi."}))
+        self.assertFalse(ozet.no_turkish_letters({"text": good}) or ozet.no_turkish_letters({"text": "Kisa ozet"}))
+
+        def reply(fixed_after):
+            def f(req, timeout):
+                prompts.append(json.loads(req.data)["contents"][0]["parts"][0]["text"])
+                out = [{"id": 0, "baslik_tr": "B", "ozet": good if len(prompts) > fixed_after else plain.replace("20'sini", "bir kismini"), "kritik": [], "etki": "", "onem": 3}]
+                return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
+            return f
+
+        with mock.patch.object(ozet, "article_text", lambda it, robots: ("Metin", "AA")):
+            prompts, news = [], {"sirket": [item(1)]}
+            with mock.patch("urllib.request.urlopen", side_effect=reply(1)):
+                ozet.summarize(news)  # aynı çalışmada bir kez daha, uyarıyla sorulur
+            self.assertEqual((news["sirket"][0]["summary"]["text"], len(prompts)), (good, 2))
+            self.assertEqual(["ÖNEMLİ" in p for p in prompts], [False, True])
+            self.assertNotIn("rewrites", news["sirket"][0]["summary"])
+            prompts = []
+            with mock.patch("urllib.request.urlopen", side_effect=reply(99)):
+                for _ in range(6):
+                    ozet.summarize({"sirket": [item(2)]})
+            self.assertEqual(len(prompts), 1 + ozet.REWRITES)  # düzelmiyorsa istek harcamayı bırakır
+
+    def test_harfsiz_ozet_metin_okunamazsa_kalir(self):
+        old = {"title_tr": "B", "text": "Sirket yeni tesis yatirimi icin finansman sagladi ve uretim kapasitesini gelecek yil iki katina cikarmayi planliyor.",
+               "facts": [], "impact": "", "from": "Foreks", "scale": ozet.SCALE}
+        ozet.CACHE.write_text(json.dumps({item(1)["link"]: old}), "utf-8")
+        with mock.patch("urllib.request.urlopen") as u, mock.patch.object(ozet, "article_text", lambda it, robots: ("", None)):
+            for _ in range(5):
+                news = {"sirket": [item(1)]}
+                ozet.summarize(news)
+        self.assertEqual((u.call_count, news["sirket"][0]["summary"]["text"]), (0, old["text"]))
+
     def test_onem_ozetle_birlikte_gelir(self):
         news = {"dunya": [item(1)], "yazarlar": [{**item(2), "author": "Yazar"}]}
         old = {"title_tr": "Eski", "text": "Eski özet", "facts": [], "impact": "", "from": "AA"}
