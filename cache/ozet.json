@@ -1,63 +1,4 @@
 {
-"https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049": {
-"title_tr": "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı",
-"text": "İçişleri Bakanı Mustafa Çiftçi, 2026 yılı sonunda 10 yıllık geçerlilik süresi dolacak milyonlarca kimlik kartının yenilenmesi gerektiği konusunda vatandaşları uyardı. Süresi dolan kartların resmi işlemlerde kullanılamayacağını belirten Bakan, yenileme işlemlerinin zamanında yapılması gerektiğini vurguladı.",
-"facts": [
-"Önümüzdeki yıl süresi sona erecek kimlik kartı sayısı: 8 milyon 655 bin 712",
-"Kimlik kartı geçerlilik süresi: 10 yıl",
-"Randevu kanalları: randevu.nvi.gov.tr, e-Devlet, ALO 199 Çağrı Merkezi",
-"Ödeme kanalları: Dijital Vergi Dairesi, anlaşmalı bankalar, PTT şubeleri, vergi daireleri",
-"Mesai saati uzatımı: Tüm nüfus müdürlüklerinde hafta içi mesai süresi birer saat uzatıldı ve yıl sonuna kadar devam edecek"
-],
-"impact": "",
-"from": "Hürriyet"
-},
-"https://www.dunya.com/kose-yazisi/is-gelirinde-makas-yeniden-beyaz-yakali-lehine/852349": {
-"title_tr": "İş gelirinde makas yeniden beyaz yakalı lehine",
-"text": "Yazara göre 2021-2023 döneminde asgari ücret artışlarıyla daralan gelir makası, son iki yılda yüksek öğrenimliler lehine tekrar açıldı. Bu durum iş gelirlerindeki dengelerin yeniden değiştiğini gösteriyor.",
-"facts": [
-"Dönem: 2021-2023",
-"Kritik gelişme: Yüksek asgari ücret artışları üniversite mezunları ile diğer kesimler arasındaki gelir makasını daralttı",
-"Kritik gelişme: Son iki yılda makas yeniden yüksek öğrenimliler lehine açıldı"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.dunya.com/kose-yazisi/calisan-icin-dusuk-isveren-icin-yuksek-maliyetli-bir-asgari-ucret/852360": {
-"title_tr": "Çalışan için düşük, işveren için yüksek maliyetli bir asgari ücret",
-"text": "Yazara göre 2027 yılında asgari ücretlinin eline geçecek net ücret netleşirken, işverene maliyeti de Çalışma ve Sosyal Güvenlik Bakanlığı verileri üzerinden değerlendiriliyor. Bu tablo çalışan için düşük, işveren için yüksek bir maliyet yapısına işaret ediyor.",
-"facts": [
-"Yıl: 2027",
-"Net asgari ücret: 36.521 TL",
-"Kaynak: Çalışma ve Sosyal Güvenlik Bakanlığı"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.dunya.com/kose-yazisi/piyasa-tatil-modunda-umutlar-yeni-yilda/852351": {
-"title_tr": "Piyasa tatil modunda, umutlar yeni yılda",
-"text": "Yazara göre küresel piyasalar Noel ve yılbaşı tatillerinin etkisiyle düşük işlem hacmi ve sınırlı fiyat hareketleriyle 2026'nın son haftasına giriyor. Yatırımcılar bu dönemde yılı tamamlamaya odaklanmış durumda.",
-"facts": [
-"Dönem: 2026'nın son haftası",
-"Piyasa durumu: Noel ve yılbaşı tatilleri nedeniyle düşük işlem hacmi ve sınırlı fiyat hareketleri"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
-"https://www.dunya.com/kose-yazisi/tesvik-belgelerinizi-usulunce-ve-zamaninda-kapattiniz-mi/852357": {
-"title_tr": "Teşvik belgelerinizi usulünce ve zamanında kapattınız mı?",
-"text": "Yazar, yatırım teşvik belgesini zamanında kapatmayan ve tamamlama vizesini yaptırmayanları gümrük müdürlükleri gibi iki ayrı kurumdan gelecek yazılar konusunda uyarıyor. Belge süreçlerinin usulüne uygun ve zamanında tamamlanması önem taşıyor.",
-"facts": [
-"Kritik durum: Yatırım teşvik belgesinin zamanında kapatılmaması ve tamamlama vizesinin yaptırılmaması",
-"İlgili kurumlar: Gümrük müdürlükleri dahil iki ayrı kurum"
-],
-"impact": "",
-"from": null,
-"tries": 3
-},
 "https://www.dunya.com/kose-yazisi/sanayici-asgari-ucret-artis-orani-genele-yansimaz/852359": {
 "title_tr": "Sanayici: Asgari ücret artış oranı, genele yansımaz",
 "text": "Yazara göre sanayi şehirlerindeki üreticiler yüksek maliyetlerden dert yanarken, asgari ücret artış oranının genele yansımayacağını belirtiyor. Sanayide ortalama ücretin 50 bin lira civarında olduğu, 100 bin liranın üzerinde maaş alanların da bulunduğu ifade ediliyor.",
@@ -6889,7 +6830,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.borsagundem.com.tr/karel-elektronikten-42-milyar-tllik-tahsisli-sermaye-artirimi": {
 "title_tr": "Karel Elektronik'ten 4,2 Milyar TL'lik Tahsisli Sermaye Artırımı",
@@ -7003,7 +6945,8 @@
 ],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.foreks.com/haber/detay/6b354bba40c5af52fdc49418/PICNEWS/tr/snapchat-abd-de-34-eyalet-ile-uzlasti-350-milyon-dolar-ceza-odeyecek-30-12-26/": {
 "title_tr": "Snapchat ABD'de 34 eyalet ile uzlaştı, 350 milyon dolar ceza ödeyecek",
@@ -7042,7 +6985,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.foreks.com/haber/detay/6b35260f40c5af52fdc49230/PICNEWS/tr/koroplast-30-2-milyon-tl-lik-rekabet-cezasina-karsi-dava-acti-30-12-26/": {
 "title_tr": "Koroplast, 30,2 milyon TL'lik rekabet cezasina karsi dava acti",
@@ -7168,7 +7112,8 @@
 "NHTSA"
 ],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.foreks.com/haber/detay/6b348b8f8e9c854476982f41/PICNEWS/tr/turk-enerji-sirketi-karpowership-in-ilk-enerji-gemisi-venezuela-ya-ulasti-200-mw-lik-anlasma-30-12-26/": {
 "title_tr": "Türk enerji şirketi Karpowership'in ilk enerji gemisi Venezuela'ya ulaştı",
@@ -7291,7 +7236,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
 "title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
@@ -7303,7 +7249,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
 "title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
@@ -7399,7 +7346,8 @@
 "companies": [],
 "codes": [],
 "scale": 2,
-"from": null
+"from": null,
+"tries": 1
 },
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
 "title_tr": "Borsa güne 11.503,99 puandan başladı",
@@ -7423,5 +7371,112 @@
 ],
 "scale": 2,
 "from": "TRT Haber"
+},
+"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
+"title_tr": "Fed Yetkilileri Daha Fazla Faiz Artışı Öngörüyor ve Tutanaklara Göre Bazıları Daha Büyük Adımlara Açık",
+"text": "Fed'in son toplantı tutanakları, yetkililerin enflasyonun kalıcılığından endişe duyduğunu ve ek faiz artışlarının gerekebileceğini ortaya koydu. Birkaç yetkili daha agresif adımları savunurken, piyasalar gelecek toplantılarda yeni faiz artışı ihtimalini fiyatlıyor.",
+"facts": [
+"Federal funds rate: 4%-4.25% aralığına yükseldi",
+"Neutral rate tahmini: %3,4 (Eylül tahmininden 0,2 puan, bir yıl öncesinden 0,4 puan yüksek)",
+"Enflasyon hedefi: %2 (yaklaşık altı yıldır bu oranın üzerinde seyrediyor)",
+"Gelecek toplantı tarihleri: 26-27 Ocak"
+],
+"impact": "Piyasalar jeopolitik riskler ile sıkılaşmacı Fed arasında karışık bir seyir izlerken, Treasury yields dalgalanma gösteriyor.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC"
+},
+"https://www.foreks.com/haber/detay/6b3526d38e9c854476983467/PICNEWS/tr/kalekim-irak-taki-12-milyon-dolarlik-hisse-devir-islemini-tamamladi-30-12-26/": {
+"title_tr": "Kalekim, Irak'taki 12 Milyon Dolarlık Hisse Devir İşlemini Tamamladı",
+"text": "Kalekim, Irak'taki operasyonel yapılanması çerçevesinde LLC Qalaat Al-Inshaa şirketindeki yüzde 51'lik payını 12 milyon dolara devretti. İştirak oranı yüzde 49'a gerileyen şirket, tam konsolidasyon kapsamını korurken Duhok fabrikası için gümrük vergisi muafiyeti lisansını ocak sonuna almayı bekliyor.",
+"facts": [
+"İşlem tutarı: 12 milyon dolar",
+"Devredilen pay: Yüzde 51",
+"Kalan iştirak oranı: Yüzde 49",
+"Lisans onay beklentisi: Ocak 2027 sonu"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Kalekim",
+"KLKIM"
+]
+],
+"codes": [
+"KLKIM"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b35154a8e9c8544769832df/PICNEWS/tr/kirac-galvaniz-450-milyon-tl-harcanan-yeni-tesisin-insaatini-tamamladi-30-12-26/": {
+"title_tr": "Kıraç Galvaniz, 450 Milyon TL Harcanan Yeni Tesisin İnşaatını Tamamladı",
+"text": "Kıraç Galvaniz, Bursa'da enerji ve savunma sanayi alanındaki üretim altyapısını güçlendirmek amacıyla planladığı yeni tesisin inşaatını tamamladı. Yaklaşık 450 milyon TL harcanan yatırımda sonraki aşamada makine ve ekipman tedariki ile kurulum faaliyetleri yürütülecek.",
+"facts": [
+"Yatırım tutarı: Yaklaşık 450 milyon TL",
+"Arsa alanı: 16.122 metrekare",
+"Kapalı alan: 31.332,70 metrekare",
+"Lokasyon: Bursa, Nilüfer, Başköy Mahallesi"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Kıraç Galvaniz",
+"TCKRC"
+]
+],
+"codes": [
+"TCKRC"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.foreks.com/haber/detay/6b35150b8e9c8544769832de/PICNEWS/tr/europower-in-istiraki-1-66-milyar-tl-lik-teias-ihalesinde-ilk-sirada-yer-aldi-30-12-26/": {
+"title_tr": "Europower'ın İştiraki 1,66 Milyar TL'lik TEİAŞ İhalesinde İlk Sırada Yer Aldı",
+"text": "Europower Enerji ve Girişim Elektrik ortaklığındaki Euroes Teknoloji, TEİAŞ'ın trafo merkezi yapım ihalesinde en avantajlı teklifi vererek birinci oldu. Projede kullanılacak çeşitli elektrik ekipmanları ve güç transformatörleri Europower Enerji ve bağlı ortaklığı tarafından üretilecek.",
+"facts": [
+"İhale konusu: 400 kV Sarıhöyük-Havza Trafo Merkezi Yapımı"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Europower Enerji",
+"EUPWR"
+],
+[
+"Girişim Elektrik",
+"GESAN"
+]
+],
+"codes": [
+"EUPWR",
+"GESAN"
+],
+"scale": 2,
+"from": "Foreks"
+},
+"https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Nijeryalı şarkıcı Seyi Vibez konserine gelmeyince çıkan olaylarda üç kişi öldü",
+"text": "Nijerya'nın Lagos şehrinde konserine gelmeyen şarkıcı Seyi Vibez nedeniyle hayranlarının çıkardığı olaylarda üç kişi hayatını kaybetti, beş kişi yaralandı. Polis şarkıcıyı arananlar listesine ekledi.",
+"facts": [
+"Bilet fiyatı: en az 35,000 naira ($25; £20)",
+"Ölü sayısı: 3",
+"Yaralı sayısı: 5"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC"
 }
 }
