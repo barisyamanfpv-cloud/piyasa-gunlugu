@@ -516,12 +516,18 @@ function dataBoard(m) {
 
 // --- Ülkeler ---
 
-function countryDetail(c, m) {
-  const box = el("div", "country"), lines = [], from = Date.now() - 10.2 * 365.25 * DAY;
+// Enflasyon ve politika faizi, son 10 yıl; küredeki borsa özeti de kullanır (ozet.js).
+function countryChart(c) {
+  const lines = [], from = Date.now() - 10.2 * 365.25 * DAY;
   const all = c.rate ? points(c.rate) : [], inside = all.filter(p => p[0] >= from), before = all.filter(p => p[0] < from).pop();
   if (c.cpi && c.cpi.t) lines.push({ name: "Enflasyon", points: points(c.cpi).filter(p => p[0] >= from), kind: "line" });
   if (all.length) lines.push({ name: "Politika faizi", points: (before ? [[from, before[1]], ...inside] : inside).concat([[Date.now(), all[all.length - 1][1]]]), kind: "step" });
-  if (lines.length) box.append(chart(lines, { unit: "%", dec: 2, freq: "ay", label: c.name + ": enflasyon ve politika faizi, 10 yıl" }));
+  return lines.length ? chart(lines, { unit: "%", dec: 2, freq: "ay", label: c.name + ": enflasyon ve politika faizi, 10 yıl" }) : "";
+}
+
+function countryDetail(c, m) {
+  const box = el("div", "country");
+  box.append(countryChart(c));
   const facts = el("dl"), year = String(new Date(m.updated).getUTCFullYear()), next = String(Number(year) + 1);
   const fact = (k, v, small) => { if (!v) return; const d = el("div"); d.append(el("dt", "", k)); const dd = el("dd", "", v); if (small) dd.append(el("small", "", small)); d.append(dd); facts.append(d); };
   const pct = v => valued(v, "%", 1), outlook = (n, unit) => c[n] && c[n][year] !== undefined ? [unit ? num(c[n][year], 0) + unit : pct(c[n][year]), next + " tahmini: " + (c[n][next] === undefined ? "–" : unit ? num(c[n][next], 0) + unit : pct(c[n][next]))] : [];
@@ -540,7 +546,7 @@ function countryDetail(c, m) {
 }
 
 function countriesBoard(m) {
-  const year = String(new Date(m.updated).getUTCFullYear()), list = m.world ? m.world.countries : [];
+  const year = String(new Date(m.updated).getUTCFullYear()), list = m.world ? m.world.countries.filter(c => !c.globe) : [];
   const growth = c => c.gdp ? cell(valued(c.gdp.last, "%", 1)) : c.growth && c.growth[year] !== undefined ? cell(valued(c.growth[year], "%", 1) + "*") : cell("–");
   const signed = v => { const td = cell(v === null || v === undefined ? "–" : valued(v, "%", 1)); if (v) td.className += v < 0 ? " down" : " up"; return td; };
   const cols = title => [{ head: title, cell: c => flagged(label(c.name), c.id) },

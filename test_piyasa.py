@@ -302,16 +302,33 @@ class Bayrak(unittest.TestCase):
         self.assertLessEqual(set(ids.values()), set(p.COUNTRIES))
 
 
+class EuroFaizi(unittest.TestCase):
+    def test_euro_ulkelerinin_faizi_ecbden_gelir(self):
+        def c(id, rate, cpi=None):
+            return {"id": id, "rate": {"last": rate, "date": "2026-09-16"}, **({"cpi": {"last": cpi, "date": "2026-11-01"}} if cpi else {})}
+        ecb = {"last": 2.75, "date": "2026-12-23", "prev": 2.5, "checked": "2026-12-29", "t": [1], "v": [2.75]}
+        got = [c("DE", 2.5, 2.61), c("XM", 2.5, 3.7), c("FR", 2.5), c("PL", 3.75, 3.25)]
+        p.freshen(got, {"ea_rate": ecb})
+        self.assertEqual([x["rate"]["last"] for x in got], [2.75, 2.75, 2.75, 3.75])
+        self.assertEqual([x["real"] for x in got], [0.1, -1.0, None, 0.5])  # reel faiz taze faizle hesaplanır (2,75 - 3,7 = -0,95)
+
+    def test_kure_ulkeleri_tabloda_yer_almaz(self):
+        self.assertFalse(set(p.GLOBE) & set(p.COUNTRIES))
+        self.assertIn("filter(c => !c.globe)", (Path(__file__).parent / "site" / "veri.js").read_text(encoding="utf-8"))
+
+
 class Dunya(unittest.TestCase):
     """Dünya teması: küredeki borsalar ve sayfanın yayın ayarı."""
     site = Path(__file__).parent / "site"
 
     def test_kuredeki_her_borsanin_verisi_ve_bayragi_var(self):
         block = re.search(r"const CITIES = \[(.*?)\];", (self.site / "borsa.js").read_text(encoding="utf-8"), re.S)[1]
-        cities = re.findall(r'\["([A-Z]{2})", (-?[\d.]+), (-?[\d.]+), ([^\]]+)\]', block)
+        cities = re.findall(r'\["([A-Z]{2})", "([^"]+)", (-?[\d.]+), (-?[\d.]+), ([^\]]+)\]', block)
         self.assertEqual(len(cities), 19)
         known = {i for items in p.INDICES.values() for i, _ in items}
-        for area, lat, lon, ids in cities:
+        names = {**p.COUNTRIES, **p.GLOBE}
+        for area, name, lat, lon, ids in cities:
+            self.assertEqual(name, names[area][1])  # özet penceresi ülke verisini bu listeden bulur
             self.assertTrue((self.site / "bayrak" / f"{area.lower()}.svg").is_file(), area)
             self.assertTrue(abs(float(lat)) < 66 and abs(float(lon)) <= 180, area)
             self.assertLessEqual(set(re.findall(r'"([^"]+)"', ids)), known, area)

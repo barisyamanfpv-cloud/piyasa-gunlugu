@@ -110,8 +110,8 @@ void main() {
 }`;
 
   const TURN = 360 / 170e3;           // derece/ms: bir tur 170 saniye
-  let canvas, gl, at = {}, ready = false, running = false, frame = 0, last = 0, drawn = 0, dirty = true;
-  let lon = 34, tilt = 0, zoom = 0, held = 0, failed = false, view = null, speed = 0, scale = 0, slow = 0;
+  let canvas, gl, at = {}, ready = false, running = false, frame = 0, last = 0, drawn = 0, calm = 0, dirty = true;
+  let lon = 34, tilt = 0, zoom = 0, held = 0, pinned = false, flight = null, room = [0, 0], inset = [0, 0], failed = false, view = null, speed = 0, scale = 0, slow = 0;
   const still = matchMedia("(prefers-reduced-motion: reduce)");
   const api = { sources: { day: "doku/day.jpg", night: "doku/night.jpg", clouds: "doku/cloud.jpg" }, frames: 0 };
 
@@ -161,7 +161,7 @@ void main() {
     const wide = w > h, r = wide ? Math.min(w * .345, h * .5) : w * .45, top = wide ? 70 : 104;
     // Sayfanın üstünde yarım küre. Avrupa öne gelince hafifçe eğilir; sık borsalar birbirinden ayrılır.
     const a = { x: w * .5, y: top + r, r, lat: -10 + 13 * Math.exp(-((wrap(lon - 14) / 38) ** 2)) };
-    const b = { x: w * .5, y: (h + 56) / 2, r: Math.min(w * .47, (h - 56) * .47), lat: 14 }; // tam ekran
+    const W = w - inset[0], H = h - 56 - inset[1], b = { x: inset[0] + W / 2, y: 56 + H / 2, r: Math.min(W, H) * .47, lat: 14 }; // tam ekran; pencere varsa yanında
     const k = zoom * zoom * (3 - 2 * zoom), mix = n => a[n] + (b[n] - a[n]) * k;
     return { x: mix("x"), y: mix("y"), r: mix("r"), lat: mix("lat") + tilt };
   };
@@ -190,21 +190,31 @@ void main() {
     const dt = Math.min(100, t - last);
     if (dt < (held === Infinity ? 15 : 30) || !ready) return; // elle çevrilirken 60 kareye çıkar
     last = t;
-    const goal = still.matches || scrollY > api.hold || t < held ? 0 : 1;
+    const goal = still.matches || scrollY > api.hold || pinned || t < held ? 0 : 1;
     speed += (goal - speed) * Math.min(1, dt / 700);
     if (Math.abs(goal - speed) < .01) speed = goal;
     // Büyük Okyanus'un boş tarafında iki kat hızlı döner.
     const empty = Math.max(0, 1 - Math.abs(wrap(lon + 165)) / 30);
     if (speed) { lon = wrap(lon - TURN * dt * speed * (1 + empty)); dirty = true; }
+    if (flight) { // seçilen şehir öne döner
+      const k = still.matches ? 1 : Math.min(1, (t - flight.t) / 1100), s = k * k * (3 - 2 * k);
+      lon = wrap(flight.lon + flight.dlon * s); tilt = flight.tilt + flight.dtilt * s; dirty = true;
+      if (k === 1) flight = null;
+    }
+    [0, 1].forEach(i => { // pencere açılınca küre kalan boşluğa kayar
+      const gap = room[i] - inset[i];
+      if (gap) { inset[i] = still.matches || Math.abs(gap) < .5 ? room[i] : inset[i] + gap * Math.min(1, dt / 160); dirty = true; }
+    });
     const want = api.full ? 1 : 0;
     if (zoom !== want) { zoom = still.matches ? want : Math.max(0, Math.min(1, zoom + (want ? 1 : -1) * dt / 900)); if (!want) tilt *= .9; if (!zoom) tilt = 0; dirty = true; }
     if (Date.now() - drawn > 6e4) dirty = true; // dururken de ışık dakikada bir tazelenir
-    if (!dirty) { // küre dursa da etiketler yerine otursun
-      if (api.onframe && Date.now() - drawn < 1800) api.onframe();
+    if (!dirty) { // küre dursa da etiketler yerine otursun; yavaş cihazda da en az 45 çizim sürer
+      if (api.onframe && (calm < 45 || Date.now() - drawn < 1800)) { calm++; api.onframe(); }
       return;
     }
     dirty = false;
     drawn = Date.now();
+    calm = 0;
     draw(drawn);
     if (speed === 1) slow = dt > 45 ? slow + 1 : Math.max(0, slow - 1);
     if (slow > 25 && scale > 1) { scale = Math.max(1, scale * .8); slow = 0; } // cihaz yetişemiyorsa çözünürlük düşer
@@ -217,7 +227,7 @@ void main() {
   };
   // Küre tutulunca hemen durur, imleçle birlikte gelir; bırakıldıktan REST kadar sonra yeniden döner.
   const REST = 4000;
-  api.grab = () => { held = Infinity; speed = 0; };
+  api.grab = () => { held = Infinity; speed = 0; flight = null; };
   api.drag = (dx, dy) => {
     const p = view ? view.p : { r: 400, lat: 0 }, step = 1 / (1.275 * p.r) / RAD; // ortadaki noktanın imleçle aynı hızda gitmesi için
     lon = wrap(lon - dx * step / Math.max(.35, Math.cos((api.full ? p.lat : 45) * RAD)));
@@ -225,6 +235,14 @@ void main() {
     dirty = true;
   };
   api.release = () => { held = performance.now() + REST; };
+  // Şehri öne getirir ve özet açık kaldıkça dönmez; kapanınca bırakılmış gibi sayılır.
+  api.focus = (lat, lng) => {
+    pinned = true;
+    speed = 0;
+    flight = { t: performance.now(), lon, tilt, dlon: wrap(lng - lon), dtilt: Math.max(-40, Math.min(44, lat * .8)) - 14 - tilt };
+  };
+  api.unfocus = () => { pinned = false; flight = null; api.release(); };
+  api.room = (left, bottom) => { room = [left, bottom]; };
   api.settle = () => { zoom = api.full ? 1 : 0; tilt = 0; dirty = true; };
   api.full = false;
   api.hold = 120;

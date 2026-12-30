@@ -37,33 +37,39 @@
 
   // Dünya simgesi: sayfa çekilir, yalnızca küre ve borsalar kalır. Aynı düğme veya Esc sayfayı geri getirir; seçili tema değişmez.
   function show(on) {
-    if (on) back = scrollY;
+    if (on) back = scrollY; else Ozet.close();
     globe = on;
     apply();
     scrollTo(0, on ? 0 : back);
   }
   icon.addEventListener("click", () => show(!globe));
-  addEventListener("keydown", e => { if (e.key === "Escape" && globe) show(false); });
+  addEventListener("keydown", e => { if (e.key === "Escape" && globe && !Ozet.close()) show(false); });
 
   // Küre fareyle veya parmakla tutulup çevrilir. Bırakıldıktan 4 saniye sonra kendi dönüşüne devam eder.
   let hand = null;
   header.addEventListener("pointerdown", e => {
     if (hand || e.button || !root.dataset.tema || e.target.closest("button, input, a")) return;
-    hand = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    hand = { id: e.pointerId, x: e.clientX, y: e.clientY, far: 0 };
     header.setPointerCapture(e.pointerId);
     header.classList.add("tutuyor");
     Dunya.grab();
   });
   header.addEventListener("pointermove", e => {
-    if (!hand || e.pointerId !== hand.id) return;
+    if (!hand) { header.classList.toggle("ustunde", globe && Boolean(Borsa.at(e.clientX, e.clientY))); return; }
+    if (e.pointerId !== hand.id) return;
+    hand.far += Math.abs(e.clientX - hand.x) + Math.abs(e.clientY - hand.y);
     Dunya.drag(e.clientX - hand.x, e.clientY - hand.y);
     hand.x = e.clientX; hand.y = e.clientY;
   });
   ["pointerup", "pointercancel", "lostpointercapture"].forEach(n => header.addEventListener(n, e => {
     if (!hand || e.pointerId !== hand.id) return;
+    const still = n === "pointerup" && hand.far < 8;
     hand = null;
     header.classList.remove("tutuyor");
     Dunya.release();
+    // Sürüklemeden dokunulduysa oradaki borsanın özeti açılır (ozet.js).
+    const city = still && globe && Borsa.at(e.clientX, e.clientY);
+    if (city) Ozet.open(city);
   }));
 
   setInterval(() => { if (root.dataset.tema && !document.hidden) daylight(); }, 30e3);

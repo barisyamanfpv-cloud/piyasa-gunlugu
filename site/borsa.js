@@ -1,39 +1,41 @@
 "use strict";
 // Borsalar kürede kendi şehirlerinde durur; küre döndükçe değerleriyle öne gelir, arkaya geçince kaybolur.
 // Değerler Piyasalar sayfasındaki tabloyla aynı veriden okunur. Sıra önceliktir: yer kalmazsa sondakinin yalnızca noktası görünür.
-(() => {
-  const CITIES = [["TR", 41.1, 29, "XU100.IS"], ["US", 40.71, -74.01, "SP500", "NASDAQCOM", "DJIA"], ["DE", 50.11, 8.68, "^GDAXI"], ["GB", 51.51, -0.1, "^FTSE"], ["JP", 35.68, 139.78, "^N225"],
-    ["CN", 31.23, 121.47, "000001.SS"], ["HK", 22.28, 114.16, "^HSI"], ["IN", 19.06, 72.86, "^NSEI"], ["FR", 48.87, 2.34, "^FCHI"], ["KR", 37.52, 126.93, "^KS11"], ["BR", -23.55, -46.63, "^BVSP"],
-    ["ZA", -26.1, 28.06, "^J203.JO"], ["AU", -33.86, 151.21, "^AXJO"], ["IT", 45.46, 9.18, "FTSEMIB.MI"], ["ES", 40.42, -3.69, "^IBEX"], ["PL", 52.23, 21.02, "WIG20.WA"], ["MX", 19.43, -99.17, "^MXX"],
-    ["TW", 25.03, 121.56, "^TWII"], ["ID", -6.22, 106.81, "^JKSE"]];
-  const header = document.querySelector("header"), box = document.getElementById("borsalar");
+const Borsa = (() => {
+  const CITIES = [["TR", "Türkiye", 41.1, 29, "XU100.IS"], ["US", "ABD", 40.71, -74.01, "SP500", "NASDAQCOM", "DJIA"], ["DE", "Almanya", 50.11, 8.68, "^GDAXI"], ["GB", "İngiltere", 51.51, -0.1, "^FTSE"], ["JP", "Japonya", 35.68, 139.78, "^N225"],
+    ["CN", "Çin", 31.23, 121.47, "000001.SS"], ["HK", "Hong Kong", 22.28, 114.16, "^HSI"], ["IN", "Hindistan", 19.06, 72.86, "^NSEI"], ["FR", "Fransa", 48.87, 2.34, "^FCHI"], ["KR", "Güney Kore", 37.52, 126.93, "^KS11"], ["BR", "Brezilya", -23.55, -46.63, "^BVSP"],
+    ["ZA", "Güney Afrika", -26.1, 28.06, "^J203.JO"], ["AU", "Avustralya", -33.86, 151.21, "^AXJO"], ["IT", "İtalya", 45.46, 9.18, "FTSEMIB.MI"], ["ES", "İspanya", 40.42, -3.69, "^IBEX"], ["PL", "Polonya", 52.23, 21.02, "WIG20.WA"], ["MX", "Meksika", 19.43, -99.17, "^MXX"],
+    ["TW", "Tayvan", 25.03, 121.56, "^TWII"], ["ID", "Endonezya", -6.22, 106.81, "^JKSE"]];
+  const header = document.querySelector("header"), box = document.getElementById("borsalar"), panel = document.getElementById("ozet");
   const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
-  let retry = 0, list = [], seen = "", walls = [], area = null;
+  let chosen = null, retry = 0, list = [], seen = "", walls = [], area = null;
 
   function build() {
     const rows = new Map((MARKETS.indices || []).flatMap(g => g.rows.map(r => [r.id, r])));
     seen = MARKETS.updated;
     svg.replaceChildren();
     box.replaceChildren(svg);
-    list = CITIES.map(([id, lat, lon, ...ids]) => {
+    list = CITIES.map(([id, name, lat, lon, ...ids]) => {
       const own = ids.map(i => rows.get(i)).filter(r => r && r.d !== null && r.d !== undefined);
       if (!own.length) return null;
       const line = document.createElementNS(NS, "line"), dot = el("i", own[0].d < 0 ? "down" : "up"), tag = el("div", "tag");
       own.forEach((r, i) => {
-        const name = el("span", "", r.name.replace(/ \(.*\)| Bileşik/g, ""));
-        if (!i) name.prepend(flag(id)); else name.className = "more";
-        tag.append(name, el("b", "", num(r.last, r.last >= 1000 ? 0 : r.dec)), el("span", r.d < 0 ? "down" : r.d > 0 ? "up" : "", valued(r.d, "%", 2)));
+        const what = el("span", "", r.name.replace(/ \(.*\)| Bileşik/g, ""));
+        if (!i) what.prepend(flag(id)); else what.className = "more";
+        tag.append(what, el("b", "", num(r.last, r.last >= 1000 ? 0 : r.dec)), el("span", r.d < 0 ? "down" : r.d > 0 ? "up" : "", valued(r.d, "%", 2)));
       });
       svg.append(line);
       box.append(dot, tag);
-      return { lat, lon, line, dot, tag, w: tag.offsetWidth, h: tag.offsetHeight, spot: null, ox: 0, oy: 0, shown: false, since: 0 };
+      return { id, name, ids, lat, lon, line, dot, tag, w: tag.offsetWidth, h: tag.offsetHeight, spot: null, ox: 0, oy: 0, shown: false, since: 0 };
     }).filter(Boolean);
+    mark();
   }
+  const mark = () => list.forEach(c => { c.tag.classList.toggle("secili", c.id === chosen); c.dot.classList.toggle("secili", c.id === chosen); });
 
   // Başlıktaki yazı ve düğmelerin üstüne etiket gelmez.
   function measure() {
     const h = header.getBoundingClientRect(), top = h.top;
-    walls = [...header.querySelectorAll("h1, #date, #status, #tools, #gun")].map(x => x.getBoundingClientRect()).filter(r => r.width).map(r => [r.left - 8, r.top - top - 6, r.right + 8, r.bottom - top + 6]);
+    walls = [...header.querySelectorAll("h1, #date, #status, #tools, #gun"), panel].map(x => x.getBoundingClientRect()).filter(r => r.width).map(r => [r.left - 8, r.top - top - 6, r.right + 8, r.bottom - top + 6]);
     area = [8, 58, h.width - 8, h.height - 8];
   }
 
@@ -111,7 +113,7 @@
     });
     // Kenara yakın şehirde yalnızca nokta durur, değeri biraz daha öne gelince yazılır.
     list.forEach(c => { c.near = c.front && c.z > (c.near ? .44 : .48); if (!c.near) { c.shown = false; c.spot = null; } });
-    const front = list.filter(c => c.near);
+    const front = list.filter(c => c.near).sort((a, b) => (b.id === chosen) - (a.id === chosen)); // seçilen borsanın yeri önce ayrılır
     if (turn++ % 10 === 0) arrange(front);
     // Etiket yeni yerine kayarak gider; çakışma o anki yerine göre bakılır.
     front.forEach(c => { if (c.shown && c.spot) { c.ox += (c.spot[0] - c.ox) * .16; c.oy += (c.spot[1] - c.oy) * .16; } });
@@ -136,11 +138,23 @@
   }
 
   addEventListener("resize", () => requestAnimationFrame(measure));
-  new ResizeObserver(measure).observe(document.getElementById("gun"));
+  const watch = new ResizeObserver(measure);
+  watch.observe(document.getElementById("gun"));
+  watch.observe(panel);
   addEventListener("scroll", () => { box.style.opacity = Math.max(0, 1 - scrollY / 50); }, { passive: true });
 
   measure();
   Dunya.onframe = frame;
   addEventListener("piyasa", Dunya.touch); // küre dururken veri gelirse etiketler yine çizilir
   Dunya.touch();
+
+  // Verilen noktadaki borsa: önce görünen etiketler, sonra yakındaki noktalar (parmak için geniş pay).
+  function at(x, y) {
+    const top = y - header.getBoundingClientRect().top;
+    const tag = list.find(c => { const r = c.near && c.shown && rect(c, [c.ox, c.oy]); return r && x > r[0] - 3 && x < r[2] + 3 && top > r[1] - 4 && top < r[3] + 4; });
+    const near = c => Math.hypot(c.x - x, c.y - top), dot = list.filter(c => c.front && near(c) < 18).sort((a, b) => near(a) - near(b))[0];
+    return tag || dot || null;
+  }
+  const select = id => { chosen = id; mark(); Dunya.touch(); };
+  return { at, select };
 })();

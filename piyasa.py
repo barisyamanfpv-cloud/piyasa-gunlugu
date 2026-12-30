@@ -555,6 +555,9 @@ COUNTRIES = {
     "MY": ("MYS", "Malezya", 0), "PH": ("PHL", "Filipinler", 0), "BR": ("BRA", "Brezilya", 0), "MX": ("MEX", "Meksika", 0), "CL": ("CHL", "Şili", 0),
     "CO": ("COL", "Kolombiya", 0), "PE": ("PER", "Peru", 0), "AR": ("ARG", "Arjantin", 0), "PL": ("POL", "Polonya", 0), "HU": ("HUN", "Macaristan", 0),
     "CZ": ("CZE", "Çekya", 0), "RO": ("ROU", "Romanya", 0), "ZA": ("ZAF", "Güney Afrika", 0), "SA": ("SAU", "Suudi Arabistan", 0), "RU": ("RUS", "Rusya", 0)}
+# Yalnızca küredeki borsa özetinde görünür (globe); Ülkeler tablosunda yer almaz.
+GLOBE = {"FR": ("FRA", "Fransa", 1), "IT": ("ITA", "İtalya", 1), "ES": ("ESP", "İspanya", 1), "HK": ("HKG", "Hong Kong", 1), "TW": ("TWN", "Tayvan", 1)}
+EURO = ("DE", "FR", "IT", "ES")  # politika faizi ECB'nin
 IMF = {"growth": "NGDP_RPCH", "ca": "BCA_NGDPD", "debt": "GGXWDG_NGDP", "budget": "GGXCNL_NGDP", "jobless": "LUR", "income": "NGDPDPC"}
 ELSEWHERE = {"gb": ("GB", "İngiltere", "GBR"), "jp": ("JP", "Japonya", "JPN"), "cn": ("CN", "Çin", "CHN"), "in": ("IN", "Hindistan", "IND"), "kr": ("KR", "Güney Kore", "KOR")}
 
@@ -564,26 +567,26 @@ LATE_RATES = {"IN": [(date(2026, 12, 4), 6.0)]}
 
 
 def world(pool):
-    start = date.today().year - 11
+    start, every = date.today().year - 11, {**COUNTRIES, **GLOBE}
     cpi, rate, gdp = pool.submit(k.bis, "WS_LONG_CPI", "M", f"{start}-01", "771"), pool.submit(k.bis, "WS_CBPOL", "D", f"{start}-01-01"), pool.submit(
-        k.oecd, "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,1.1", f"Q..{'+'.join(c[0] for c in COUNTRIES.values())}.S1..B1GQ......GY.", f"{start}-Q1")
+        k.oecd, "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,1.1", f"Q..{'+'.join(c[0] for c in every.values() if c[0] not in ('HKG', 'TWN'))}.S1..B1GQ......GY.", f"{start}-Q1")
     outlook = {n: pool.submit(k.imf, code) for n, code in IMF.items()}
     cpi, rate, gdp, outlook = cpi.result(), rate.result(), gdp.result(), {n: f.result() for n, f in outlook.items()}
     for code, known in LATE_RATES.items():
         if rate.get(code):
             rate[code] = rate[code] + [x for x in known if x[0] > rate[code][-1][0]]
     year, out = date.today().year, []
-    for code, (iso, name, developed) in COUNTRIES.items():
-        c = {"id": code, "name": name, "developed": bool(developed)}
+    for code, (iso, name, developed) in every.items():
+        c = {"id": code, "name": name, "developed": bool(developed), **({"globe": True} if code in GLOBE else {})}
         if cpi.get(code):
             c["cpi"] = {"last": round(cpi[code][-1][1], 2), "date": cpi[code][-1][0].isoformat(), **packed(cpi[code], 3700)}
-        r = rate.get("XM" if code == "DE" else code)
+        r = rate.get("XM" if code in EURO else code)
         if r and (date.today() - r[-1][0]).days < 120:
             s = steps(r)
             c["rate"] = {"last": s[-1][1], "date": s[-1][0].isoformat(), "prev": s[-2][1] if len(s) > 1 else None,
                          "checked": r[-1][0].isoformat(), **days_of(s), "v": [v for _, v in s]}
         if gdp.get(iso) and (date.today() - gdp[iso][-1][0]).days < 300:
-            c["gdp"] = {"last": round(gdp[iso][-1][1], 1), "date": gdp[iso][-1][0].isoformat()}
+            c["gdp"] = {"last": round(gdp[iso][-1][1], 1), "date": gdp[iso][-1][0].isoformat(), "prev": round(gdp[iso][-2][1], 1) if len(gdp[iso]) > 1 else None}
         for n, data in outlook.items():
             v = data.get("EURO" if code == "XM" else iso) or {}
             c[n] = {str(y): round(v[str(y)], 1) for y in (year - 1, year, year + 1) if str(y) in v}
@@ -605,12 +608,17 @@ LINKED = {"TR": ("tr_cpi", "tr_rate", "tr_gdp"), "US": ("us_cpi", "us_rate", Non
 
 
 def freshen(countries, items):
-    """Türkiye, ABD ve Euro Bölgesi kartları kendi kaynağının daha taze verisini gösterir; reel faiz en son hesaplanır."""
+    """Türkiye, ABD ve Euro Bölgesi kartları kendi kaynağının daha taze verisini gösterir; reel faiz en son hesaplanır.
+    BIS birkaç gün geriden geldiği için euro ülkelerinin faizi doğrudan ECB'den alınır."""
     for c in countries:
         for n, id in zip(("cpi", "rate", "gdp"), LINKED.get(c["id"], ())):
             i = items.get(id)
             if i and (n == "rate" or not c.get(n) or i["date"] >= c[n]["date"]):
                 c[n] = {"last": i["last"], "date": i["date"], "prev": i["prev"], **({"checked": i["checked"]} if n == "rate" else {}), **({"t": i["t"], "v": i["v"]} if n != "gdp" else {})}
+    ecb = next((c.get("rate") for c in countries if c["id"] == "XM"), None)
+    for c in countries:
+        if c["id"] in EURO and ecb:
+            c["rate"] = ecb
         c["real"] = round(c["rate"]["last"] - c["cpi"]["last"], 1) if c.get("rate") and c.get("cpi") else None
 
 

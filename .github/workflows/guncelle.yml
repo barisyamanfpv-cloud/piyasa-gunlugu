@@ -57,7 +57,7 @@ jobs:
       - name: Sürüm numarası ekle
         run: |
           sed -i -E "s/\"(style\.css|[a-z]+\.js)\"/\"\1?v=$GITHUB_SHA\"/" site/index.html
-          test "$(grep -c "?v=$GITHUB_SHA" site/index.html)" = 7
+          test "$(grep -c "?v=$GITHUB_SHA" site/index.html)" = 8
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
