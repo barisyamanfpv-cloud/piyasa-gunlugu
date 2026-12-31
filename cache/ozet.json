@@ -1,143 +1,4 @@
 {
-"https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820": {
-"title_tr": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi",
-"text": "Türk Dil Kurumu ve Ankara Üniversitesi iş birliğiyle yürütülen halk oylaması sonucunda 2026 yılının kelimesi \"gerçeklik\" seçildi. Çalışma, yapay zekâ çağında doğru bilgiye ve hakikate duyulan artan ihtiyacı vurguluyor.",
-"facts": [
-"Halk oylamasına katılım: 317 bini aşkın oy",
-"Değerlendirilen aday kelimeler: Erdem, gerçeklik, güven, merhamet, umut"
-],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": "Hürriyet",
-"head": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi"
-},
-"https://www.aa.com.tr/tr/kultur/trtnin-yilbasina-ozel-programlari-belli-oldu/4175556": {
-"title_tr": "TRT'nin yılbaşına özel yayın programı açıklandı",
-"text": "TRT kanalları ve radyoları yılbaşına özel olarak çeşitli konser, yarışma ve arşiv programlarını izleyicilerle buluşturacak. Yayın akışı kültürel ve eğlence amaçlı içeriklerden oluşuyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": "AA",
-"head": "TRT'nin yılbaşına özel yayın programı açıklandı"
-},
-"https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513": {
-"title_tr": "Alevilik ve Bektaşilik Ansiklopedisi'nin yazım süreci ve maddeleri kamuoyuna açıklandı",
-"text": "Kültür ve Turizm Bakanlığı öncülüğünde hazırlanan Alevilik ve Bektaşilik Ansiklopedisi'nin tanıtımı yapılarak yazarlara dağıtılan madde süreçleri açıklandı. Eser, sosyal bilimler alanında kapsamlı bir başvuru kaynağı olmayı hedefliyor.",
-"facts": [
-"Kamuoyunun istifadesine sunulan madde sayısı: 200",
-"Yazar sayısı: 500'ün üzerinde",
-"Katılımcı ülke sayısı: 14"
-],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "AA",
-"head": "Alevilik ve Bektaşilik Ansiklopedisi'nin yazım süreci ve maddeleri kamuoyuna açıklandı"
-},
-"https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html": {
-"title_tr": "2027 Yılı İçin En Cesur Bitcoin Tahminleri Açıklandı",
-"text": "2026 yılı kripto para piyasaları için sert bir fiyat düşüşü ve büyük zorluklarla geçerken, uzmanlar 2027 için daha temkinli bir toparlanma süreci bekliyor. Sektör temsilcileri enflasyon, parasal sıkılaşma ve kuantum teknolojisi risklerine dikkat çekerek yeni yıl için fiyat tahminlerini güncelledi.",
-"facts": [
-"2026 başı Bitcoin fiyatı: $87,562",
-"2026 sonu Bitcoin fiyatı: $48,799",
-"Binance hırsızlık tutarı: $6 milyar",
-"Sid Powell (Maple Finance CEO) 2027 tahmini: Tepe $150,000, yıl sonu $120,000",
-"Sid Powell önceki 2026 tahmini: $175,000",
-"Geoff Kendrick (Standard Chartered) 2027 tahmini: $100,000 (önceki $200,000)"
-],
-"impact": "Piyasalarda risk iştahının yapay zeka hisselerine kayması ve parasal sıkılaşma Bitcoin üzerinde baskı yarattı.",
-"importance": 5,
-"scale": 2,
-"from": "CNBC"
-},
-"https://www.bloomberght.com/guney-koreli-cip-devinden-7-milyar-dolarlik-hamle-3799244": {
-"title_tr": "Güney Koreli Çip Devinden 7 Milyar Dolarlık Yatırım Hamlesi",
-"text": "SK Hynix, yapay zeka altyapı yatırımlarının hızlanmasıyla birlikte ASML Holding'den yaklaşık 7 milyar dolar değerinde litografi ekipmanı satın almak için iki yıllık anlaşma imzaladı. ABD'nin Çin özelindeki ihracat kısıtlamaları ve Match Yasası ise sektörde tedirginlik yaratmaya devam ediyor.",
-"facts": [
-"SK Hynix ASML anlaşma tutarı: Yaklaşık $7 milyar",
-"Anlaşma süresi: 2 yıl",
-"Önceki anlaşma tutarı (Mart): $8 milyar"
-],
-"impact": "Yapay zeka ve yarı iletken sektöründe kapasite artırma yarışını hızlandırdı.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Güney Koreli Çip Devinden 7 Milyar Dolarlık Yatırım Hamlesi"
-},
-"https://www.dunya.com/ekonomi/insaat-sektorunde-2027-beklentisi-gozler-konut-kredilerinde-haberi-852650": {
-"title_tr": "İnşaat Sektörünün 2027 Beklentisi: Gözler Konut Kredilerinde",
-"text": "İMSİAD Başkanı Şeref Demir, 2026 yılının yüksek maliyetler ve finansmana erişim sorunları nedeniyle inşaat sektörü için zor geçtiğini belirtti. Sektör temsilcileri, 2027'de finansman maliyetlerinin gerilemesini ve konut kredilerinde avantaj sağlanmasını bekliyor.",
-"facts": [
-"İnşaat maliyet endeksi artışı (Ekim 2026 yıllık): %31,91",
-"Ocak-ekim dönemi konut satışları değişim: -%9,2",
-"Ocak-ekim dönemi ipotekli satışlar değişim: +%21",
-"Türkiye'de konut sahipliği oranı: %57"
-],
-"impact": "Finansman koşullarının iyileşmesi durumunda konut satışlarında hızlı bir artış bekleniyor.",
-"importance": 5,
-"scale": 2,
-"from": "AA"
-},
-"https://www.aa.com.tr/tr/dunya/afrikada-2026ya-secimler-catismalar-ve-bolgesel-ittifaklar-damga-vurdu/4175442": {
-"title_tr": "Afrika'da 2026 Yılına Seçimler, Çatışmalar ve Bölgesel İttifaklar Damga Vurdu",
-"text": "2026 yılında Afrika genelinde düzenlenen seçimler bazı ülkelerde iktidar değişimine yol açarken, Sudan ve Kongo Demokratik Cumhuriyeti'nde çatışmalar devam etti. Sahel Devletleri Konfederasyonu kurumsal yapısını güçlendirirken kıtada ekonomik ve jeopolitik gelişmeler öne çıktı.",
-"facts": [
-"Cibuti Cumhurbaşkanlığı seçimi oy oranı (İsmail Ömer Guelleh): %97,81",
-"Benin Cumhurbaşkanlığı seçimi oy oranı (Romuald Wadagni): %94",
-"Zambiya Cumhurbaşkanlığı seçimi oy oranı (Hakainde Hichilema): Yaklaşık %60",
-"Gambiya Cumhurbaşkanlığı seçimi oy oranları (Adama Barrow %39,3, Ousainou Darboe %34,5)"
-],
-"impact": "Kıta genelindeki siyasi istikrarsızlıklar ve güvenlik krizleri ekonomik faaliyetleri olumsuz etkiledi.",
-"importance": 4,
-"scale": 2,
-"from": "AA",
-"head": "Afrika'da 2026 Yılına Seçimler, Çatışmalar ve Bölgesel İttifaklar Damga Vurdu"
-},
-"https://www.ekonomim.com/ekonomi/turkiyenin-sanayi-haritasi-genisliyor-osb-sayisi-376ya-cikti-haberi-940703": {
-"title_tr": "Türkiye'nin Sanayi Altyapısı Genişliyor: Organize Sanayi Bölgesi Sayısı 376'ya Ulaştı",
-"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın açıklamasına göre Ankara ve Çorum'da kurulan yeni OSB'lerle birlikte ülkedeki toplam Organize Sanayi Bölgesi sayısı 376'ya yükseldi. Bu yatırımlarla sanayi alanlarının büyütülmesi, üretim ve istihdamın artırılması hedefleniyor.",
-"facts": [
-"OSB sayısı: 376"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "AA"
-},
-"https://www.sozcu.com.tr/dikkat-ceken-secim-kulisi-mhp-nin-gundemindeki-tarih-belli-oldu-p394924": {
-"title_tr": "Kulislere Göre MHP'nin Gündemindeki Erken Seçim Tarihi 2028",
-"text": "Erken seçim tartışmaları devam ederken kulis bilgilerine göre MHP, en yüksek olasılık olarak 2028 yılını değerlendiriyor. Parti kaynakları, 16 Nisan 2028 (ilk tur) ve 30 Nisan 2028 (ikinci tur) tarihlerini öne çıkarırken Mart ayı seçeneklerini de masada tutuyor.",
-"facts": [
-"Olası seçim tarihi birinci tur: 16 Nisan 2028",
-"Olası seçim tarihi ikinci tur: 30 Nisan 2028",
-"Alternatif olası seçim tarihleri: 5 Mart, 12 Mart, 19 Mart ve 26 Mart 2028"
-],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": "Sözcü",
-"head": "Dikkat çeken seçim kulisi: MHP'nin gündemindeki tarih belli oldu"
-},
-"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-aylin-nazliaka-bakanligin-2026-karnesini-acikladi-sifira-sifir-elde-var-sifir-2569266": {
-"title_tr": "YENİ Parti'den Aile Bakanlığı'nın 2026 Karnesine Eleştiri",
-"text": "YENİ Parti Genel Başkan Yardımcısı Aylin Nazlıaka, Aile ve Sosyal Hizmetler Bakanlığı'nın 2026 karnesinin başarısız olduğunu savunarak sosyal yardımların azaldığını ve yoksulluğun kalıcı hale geldiğini belirtti. Yazara göre bakanlık bütçesi ve sosyal yardım ödenekleri yetersiz kalırken, faiz giderlerinin bütçeye oranı dikkat çekiyor.",
-"facts": [
-"Bakanlığın 2027 merkezi bütçe payı: Yüzde 2,48",
-"Bakanlığın 2027 bütçesi: 677,3 milyar lira",
-"Sosyal yardım alan hane sayısı (2023): Yaklaşık 5 milyon",
-"Sosyal yardım alan hane sayısı (2025): 4 milyon",
-"2025 elektrik desteği hedefi: 4 milyon 100 bin hane",
-"2025 elektrik desteği gerçekleşeni: 2 milyon 371 bin hane",
-"2026 elektrik desteği hedefi: 2 milyon 441 bin hane"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "YENİ Partili Aylin Nazlıaka, Aile Bakanlığı'nın 2026 karnesini açıkladı: 'Sıfıra sıfır, elde var sıfır'"
-},
 "https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262": {
 "title_tr": "MHP'den Esenyurt Belediye Başkanı Ahmet Özer'in Görevden Uzaklaştırma Süresinin Uzatılmasına Tepki",
 "text": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı Ahmet Özer'in görevden uzaklaştırma süresini iki ay daha uzattı. MHP Hukuk ve Seçim İşlerinden Sorumlu Genel Başkan Yardımcısı Feti Yıldız karara tepki göstererek, yargılamanın sonuçlanmasını veya Özer'in derhal görevine dönmesini istedi.",
@@ -8717,22 +8578,6 @@
 "from": "Foreks",
 "head": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı"
 },
-"https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
-"title_tr": "Petrol fiyatlarının yükselmesiyle ABD Hazine tahvili faizleri arttı",
-"text": "Başkan Trump'ın İran'a yönelik yeni saldırıları değerlendirdiği haberiyle Brent crude futures yükseldi. Bu gelişmenin ardından U.S. Treasury yields keskin bir şekilde artış gösterdi. Piyasalarda jeopolitik risk algısı güçlendi.",
-"facts": [
-"Brent crude futures: Yükseldi",
-"U.S. Treasury yields: Keskin şekilde arttı"
-],
-"impact": "Jeopolitik risklerin artmasıyla tahvil faizlerinde yükseliş görüldü.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Treasury Yields Rise as Oil Climbs"
-},
 "https://www.bloomberght.com/kurumlarin-istirak-hissesi-satislarina-vergi-avantaji-3799305": {
 "title_tr": "Kurumların iştirak hissesi satışlarına vergi avantajı",
 "text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile kurumların iştirak hissesi ve bazı varlıkların satışından elde ettikleri kazançlara uygulanan yüzde 50 oranındaki kurumlar vergisi istisnası sıfıra düşürüldü. Yapılan bu düzenlemeyle söz konusu satış kazançlarının tamamı genel hükümler çerçevesinde vergilendirilecek. Daha önce bu oran yüzde 75'ten yüzde 50'ye indirilmişti.",
@@ -9115,19 +8960,6 @@
 "scale": 2,
 "from": "Hürriyet",
 "head": "Bakan Çiftçi, yılbaşında görevli personele telsizden seslendi"
-},
-"https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main": {
-"title_tr": "Trump Petrol ve Bakır Yükselişiyle Piyasaları Hareketlendiriyor",
-"text": "Yılın son gününde ABD hisse senetleri gerilerken piyasalardaki asıl hareket emtia tarafında görüldü. Başkan Trump, petrol ve bakır fiyatlarında yaşanan büyük hareketlere yön veriyor.",
-"facts": [],
-"impact": "U.S. stocks slipped on the last day of the year while commodities experienced significant moves driven by President Trump.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Trump Drives Markets With Oil and Copper Jump"
 },
 "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279": {
 "title_tr": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
@@ -10449,8 +10281,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 Yılı Yemek Bedeli İstisnası KDV Dahil 418 TL olarak açıklandı: Pluxee ile Çalışan Başına Yılda 116.500 TL İşverenin Cebinde Kalacak",
-"tries": 2,
-"tried": 1798744797
+"tries": 3,
+"tried": 1798750490
 },
 "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html": {
 "title_tr": "Kişisel yapay zeka ajanlarına verilerinize veya paranıza erişim vermeden önce bilmeniz gerekenler",
@@ -10518,8 +10350,8 @@
 "scale": 2,
 "from": null,
 "head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
-"tries": 2,
-"tried": 1798744797
+"tries": 3,
+"tried": 1798750490
 },
 "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories": {
 "title_tr": "Borsa 2027 yılına girerken nasıl dönüştü",
@@ -10652,8 +10484,8 @@
 "scale": 2,
 "from": null,
 "head": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?",
-"tries": 1,
-"tried": 1798744797
+"tries": 2,
+"tried": 1798750490
 },
 "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386": {
 "title_tr": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
@@ -10874,7 +10706,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+"head": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+"tries": 1,
+"tried": 1798750490
 },
 "https://www.aa.com.tr/tr/dunya/abd-ulkedeki-ukraynalilar-icin-gecici-koruma-statusunu-nisana-kadar-uzatti/4177443": {
 "title_tr": "ABD, ülkedeki Ukraynalılar için geçici koruma statüsünü nisana kadar uzattı",
@@ -10968,6 +10802,225 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?"
+"head": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
+"tries": 1,
+"tried": 1798750490
+},
+"https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492": {
+"title_tr": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+"text": "AK Parti TBMM Grup Başkanı Abdullah Güler, TÜİK'in pazartesi günü açıklayacağı enflasyon farkının ardından emeklilere yönelik ek zammın netleşeceğini belirtti. Hükümetin bütçe imkânları ölçüsünde emekliler arasında adaleti sağlayacak bir çalışmayı yürüttüğünü ifade eden Güler, kademeli emekliliğin ise şu an gündemlerinde olmadığını bildirdi.",
+"facts": [
+"TÜİK enflasyon farkı açıklama tarihi: Pazartesi günü",
+"Kademeli emeklilik durumu: Gündemde yok"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama"
+},
+"https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories": {
+"title_tr": "Nvidia’nın hisseleri 2022'den bu yana en kötü yılını yaşıyor — analistler neden 2027'de büyük bir dönüş bekliyor",
+"text": "Çip üreticisi Nvidia, rekabet endişeleri ve ulusal güvenlik skandalı nedeniyle 2022'den bu yana en kötü yılını geçiriyor. Buna rağmen analistler, şirketin son hamleleriyle birlikte 2027 yılında güçlü bir toparlanma gerçekleştireceğini öngörüyor.",
+"facts": [],
+"impact": "Nvidia'nın son hamleleri yatırımcılara iyimserlik aşıladı ve 2027 için toparlanma beklentilerini güçlendirdi.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Nvidia",
+"NVDA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback"
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdoganin-2026-yili-mesaisi-9-ulkeye-11-ziyaret-90-ikili-gorusme-968693.html": {
+"title_tr": "Cumhurbaşkanı Erdoğan'ın 2026 yılı mesaisi: 9 ülkeye 11 ziyaret, 90 ikili görüşme",
+"text": "İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 yılındaki yoğun diplomatik ve yurt içi faaliyetlerine ilişkin verileri paylaştı. Buna göre Erdoğan yıl boyunca 9 ülkeye 11 ziyaret gerçekleştirirken, çok sayıda uluslararası zirveye katıldı ve ikili görüşmeler yaptı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Erdoğan'ın 2026 yılı mesaisi: 9 ülkeye 11 ziyaret, 90 ikili görüşme"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ciftci-icisleri-bakanligi-su-anda-tum-unsurlariyla-beraber-gorev-basinda-43433805": {
+"title_tr": "Bakan Çiftçi: İçişleri Bakanlığı şu anda tüm unsurlarıyla beraber görev başında",
+"text": "İçişleri Bakanı Mustafa Çiftçi, 2027 yılına girerken ülke genelinde alınan güvenlik tedbirlerine ilişkin açıklamalarda bulundu. Bakanlık bünyesindeki 700 bin personelin ve 310 bin görevlinin sahada teyakkuz halinde olduğunu belirtti.",
+"facts": [
+"Görev yapacak toplam personel sayısı: 310 bin",
+"Toplam İçişleri Bakanlığı personeli: 700 bin"
+],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"GAMER"
+],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Bakan Çiftçi: İçişleri Bakanlığı şu anda tüm unsurlarıyla beraber görev başında"
+},
+"https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445": {
+"title_tr": "Aile ve Sosyal Hizmetler Bakanı Göktaş: Yeni doğan bebeklerimizin yarınlar için umut olduğu bir dünya diliyoruz",
+"text": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, yıl sonunda Darülaceze sakinlerini ziyaret ederek yeni yıllarını kutladı. Ziyaretler kapsamında kreş seferberliği ve sosyal politikalar hakkında değerlendirmelerde bulundu.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Aile ve Sosyal Hizmetler Bakanı Göktaş: Yeni doğan bebeklerimizin yarınlar için umut olduğu bir dünya diliyoruz"
+},
+"https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html": {
+"title_tr": "Yollara çıkan Togg sayısı 150 bini aştı",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 adet Togg üretildiğini açıkladı. Açıklanan verilere göre yollara çıkan toplam Togg sayısı 150 bin 52'ye ulaştı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Togg",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Yollara çıkan Togg sayısı 150 bini aştı"
+},
+"https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html": {
+"title_tr": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
+"text": "Resmi Gazete'de yayımlanan tebliğe göre 2027 yılında uygulanacak patent, marka ve tasarım tescil ücretleri yeniden belirlendi. e-Devlet üzerinden yapılan patent ve faydalı model başvuru ücreti 102 lira oldu.",
+"facts": [
+"e-Devlet patent ve faydalı model başvuru ücreti: 102 lira",
+"Coğrafi işaret ve geleneksel ürün adı başvuru ücreti: 27 lira",
+"Tasarım tescil başvuru ücreti: 412,33 lira",
+"Yürürlük yılı: 2027"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi"
+},
+"https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1": {
+"title_tr": "ABD'nin yeni bakır tarifesi sonrası bakır fiyatları yükseldi",
+"text": "Beyaz Saray'ın rafine bakır ithalatına yüzde 15 tarife getireceğini açıklaması sonrasında bakır fiyatları hızla yükseldi. Söz konusu tarifenin 1 Ocak'ta yürürlüğe gireceği ve 1 Ocak 2028'de yüzde 30'a çıkacağı belirtilirken, bu durumun üretim maliyetlerini artırması bekleniyor.",
+"facts": [
+"Rafine bakır ithalat tarifesi: %15 (1 Ocak'tan itibaren)",
+"Tarife artış tarihi ve oranı: 1 Ocak 2028'de %30",
+"Front-month U.S. copper futures artışı: %10",
+"Front-month U.S. copper futures kapanış fiyatı: $6.031 per pound",
+"Three-month copper futures (London) kazancı: %9'a kadar",
+"Freeport-McMoRan hisse artışı: %12.5",
+"Teck Resources hisse artışı: %4.5",
+"Rio Tinto ve BHP Group hisse artışı: %1.7"
+],
+"impact": "ABD'nin getirdiği yeni tarifeler ABD ve uluslararası bakır piyasaları arasındaki ayrımı derinleştirirken, ABD'de fiyatların primli seyretmesine ve diğer bölgelerde arzın daralarak fiyatların desteklenmesine yol açabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Freeport-McMoRan",
+"FCX"
+],
+[
+"Teck Resources",
+"TECK"
+],
+[
+"Rio Tinto",
+"RIO"
+],
+[
+"BHP Group",
+"BHP"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Copper surges after Trump imposes new tariff"
+},
+"https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main": {
+"title_tr": "İran'a Saldırı İhtimaliyle Petrol ve Treasury Yields Yükselirken Hisseler Düştü",
+"text": "Yılın son gününde ABD hisseleri düşüş yaşarken, Başkan Trump'ın hamleleri emtia piyasalarında büyük hareketliliğe neden oldu. İran'a olası saldırı beklentisi petrol ve Treasury yields artışını tetikledi.",
+"facts": [],
+"impact": "Piyasalar üzerinde olumsuz baskı yaratarak hisse senetlerinde düşüşe yol açtı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran"
+},
+"https://www.bloomberght.com/spk-dan-gayrimenkul-degerleme-ucretlerine-yeni-tarife-3799410": {
+"title_tr": "SPK'dan Gayrimenkul Değerleme Ücretlerine Yeni Tarife",
+"text": "Sermaye Piyasası Kurulu tarafından hazırlanan 2027 yılı gayrimenkul değerleme asgari ücret tarifesi Resmi Gazete'de yayımlandı. Yeni tarifeyle konut, ofis, arsa ve akaryakıt istasyonları gibi birçok gayrimenkul türü için uygulanacak taban ücretler yeniden belirlendi.",
+"facts": [
+"1-149 metrekare konut, ofis ve büro değerleme ücreti: 21 bin 450 lira",
+"150-250 metrekare konut, ofis ve büro değerleme ücreti: 22 bin 909 lira",
+"251-500 metrekare konut, ofis ve büro değerleme ücreti: 26 bin 282 lira",
+"501 metrekare üstü konut, ofis ve büro değerleme ücreti: 31 bin 130 lira ile 72 bin 240 lira arası",
+"Akaryakıt istasyonu değerleme ücreti: 127 bin 167 lira",
+"Karma kullanımlı akaryakıt istasyonu değerleme ücreti: 165 bin 317 lira",
+"Yalılar ve eski eser niteliğindeki gayrimenkuller değerleme ücreti: 110 bin 647 lira",
+"100 bin metrekareyi aşan özel amaçlı gayrimenkul değerleme ücreti: 348 bin 087 lira"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "SPK'dan gayrimenkul değerleme ücretlerine yeni tarife"
+},
+"https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
+"title_tr": "ABD 10 Yıllık Treasury Yield Yılı Yüzde 5'in Üzerinde Tamamladı",
+"text": "Başkan Trump'ın İran'a yönelik yeni bir saldırı turunu değerlendirdiği haberlerinin ardından ABD Treasury yields hızla yükseldi. Bu gelişmeyle birlikte 10 yıllık Treasury yield yılı 2001'den bu yana ilk defa yüzde 5'in üzerinde kapattı.",
+"facts": [
+"10-year yield: Yüzde 5'in üzerinde kapattı"
+],
+"impact": "Tahvil faizlerinde yukarı yönlü sert hareketler görüldü.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "U.S. 10-Year Treasury Yield Ends Year Above 5%"
+},
+"https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacirdan-milli-teknoloji-hamlesi-ile-2027-hedefi/4177462": {
+"title_tr": "Bakan Kacır'dan Milli Teknoloji Hamlesi ile 2027 Hedefi",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin üretim, teknoloji ve inovasyon odaklı kalkınma yolculuğunun kararlılıkla devam ettiğini belirtti. Bakan Kacır, 2027 yılının Türkiye'nin Milli Teknoloji Hamlesi'nde hız kazanacağı bir yıl olacağını ifade etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bakan Kacır'dan Milli Teknoloji Hamlesi ile 2027 hedefi",
+"tries": 3
 }
 }
