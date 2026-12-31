@@ -1,26 +1,4 @@
 {
-"https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745": {
-"title_tr": "MÜSİAD'dan AB'ye \"Made with Europe\" Çağrısı",
-"text": "MÜSİAD Genel Başkanı Burhan Özdemir, AB'nin sanayi politikalarında Türkiye'nin dışlanmasının hem Türk hem de Avrupa sanayisine zarar vereceğini belirtti. Avrupa'nın üretim hedeflerinde Türkiye ile birlikte hareket etmesi gerektiğini vurguladı.",
-"facts": [
-"AB GSYH içinde imalat sanayi payı 2024: yüzde 14,3",
-"AB imalat sanayi GSYH payı hedefi 2035: en az yüzde 20"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "AA",
-"head": "MÜSİAD'dan AB'ye \"Made with Europe\" Çağrısı"
-},
-"https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1": {
-"title_tr": "ABD borç krizinin mali reformu zorlamanın tek yolu olabileceği uyarısı",
-"text": "Giden Cumhuriyetçi Senatör Ron Johnson, artan bütçe açığı nedeniyle Kongre'nin harekete geçmesi gerektiğini belirtti. Yazara göre bu durum, mali reformları zorlamanın tek yolu olabilir.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": null
-},
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": {
 "title_tr": "Bakan Çiftçi: Vatandaşımızı eylül ayı itibarıyla evlerine kavuşturacağız",
 "text": "Van'da meydana gelen depremlerin ardından yürütülen iyileştirme ve barınma çalışmaları hakkında açıklama yapan yetkililer, 1 Eylül itibarıyla evlerin hak sahiplerine teslim edilmesinin planlandığını bildirdi. Açıklamada depremzedelere yönelik 2,5 milyon lira tutarında Evini Yapana Yardım desteği sağlanacağı ifade edildi.",
@@ -10732,8 +10710,8 @@
 "scale": 2,
 "from": null,
 "head": "Fırtınalı 2026’nın mirası, 2027’nin zorlu yol haritası",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.dunya.com/kose-yazisi/yuzde-30-artirilan-ve-pas-gecilen-vergilerin-anlami/852779": {
 "title_tr": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
@@ -10750,8 +10728,8 @@
 "scale": 2,
 "from": null,
 "head": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1": {
 "title_tr": "ABD hisseleri 2022'den bu yana en kötü yılda sınırlı kazanç elde etti",
@@ -10780,8 +10758,8 @@
 "scale": 2,
 "from": null,
 "head": "Öngörülemeyeni öngörebileceğimiz bir yeni yıl",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.dunya.com/kose-yazisi/yeni-yildan-ilk-beklenti-hatirlamak-mi-hatirlanmak-mi/852781": {
 "title_tr": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
@@ -10795,8 +10773,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.dunya.com/kose-yazisi/2027-yilinda-konut-aliminda-beklemenin-maliyeti/852797": {
 "title_tr": "2027 yılında konut alımında beklemenin maliyeti",
@@ -10810,8 +10788,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 yılında konut alımında beklemenin maliyeti",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": {
 "title_tr": "Suudi ordusuna göre Husiler güney Kızıldeniz'deki petrol geçiş noktasına mayın yerleştirdi",
@@ -10841,8 +10819,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yıla girerken",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.dunya.com/kose-yazisi/ingiltere-ile-serbest-ticaret-anlasmasi-sta-ve-otomotiv-sektorune-etkisi/852782": {
 "title_tr": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
@@ -10856,8 +10834,8 @@
 "scale": 2,
 "from": null,
 "head": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main": {
 "title_tr": "Artan İran Gerilimiyle ABD Hisseleri Yılın Son Gününü Düşüşle Kapattı",
@@ -10891,8 +10869,8 @@
 "scale": 2,
 "from": null,
 "head": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Kübalılar ABD saldırılarının ardından değişim çağrısı yapıyor",
@@ -10985,8 +10963,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayici 2027’de büyümekten önce ayakta kalmayı hesaplıyor",
-"tries": 1,
-"tried": 1798757527
+"tries": 2,
+"tried": 1798760955
 },
 "https://www.ekonomim.com/kose-yazisi/2027nin-ilk-moda-dalgasi-git-kendini-roastlat/941016": {
 "title_tr": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
@@ -10999,7 +10977,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027’nin ilk moda dalgası: “Git kendini roastlat”"
+"head": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
+"tries": 1,
+"tried": 1798760955
 },
 "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": {
 "title_tr": "Trump, Kanada otomobil tarifelerini yüzde 35'e yükseltti",
@@ -11114,5 +11094,46 @@
 "scale": 2,
 "from": "BBC",
 "head": "Trump says US working to get stranded Americans out of Cuba"
+},
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-2026-boyunca-yogun-diplomatik-temaslarda-bulundu/4177570": {
+"title_tr": "İletişim Başkanı Duran: Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan, 2026 boyunca yoğun diplomatik temaslarda bulundu",
+"text": "İletişim Başkanı Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 2026 yılı boyunca gerçekleştirdiği yurt içi ve yurt dışı temasları ile diplomatik faaliyetlerini paylaştı. Erdoğan yıl boyunca 9 ülkeye 11 ziyaret gerçekleştirirken, çok sayıda liderle görüşme ve uluslararası zirve düzenledi. Bu çalışmalar, Türkiye'nin bölgesel ve küresel barış vizyonu doğrultusunda yürütüldü.",
+"facts": [
+"Ziyaret edilen ülke sayısı: 9",
+"Yurt dışı ziyaret sayısı: 11",
+"Görüşülen lider ve temsilci sayısı: 31",
+"İkili görüşme sayısı: 90",
+"Telefon görüşmesi sayısı: 101",
+"Kabul edilen yerli ve yabancı konuk sayısı: 141",
+"Güven mektubu kabul edilen büyükelçi sayısı: 25",
+"Uluslararası zirve sayısı: 13"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İletişim Başkanı Duran: Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan, 2026 boyunca yoğun diplomatik temaslarda bulundu"
+},
+"https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-halkimizin-2027-yilina-huzurla-guvenle-girebilmesi-icin-tum-tedbirleri-planladik/4177515": {
+"title_tr": "İçişleri Bakanı Çiftçi: Halkımızın 2027 yılına huzurla, güvenle girebilmesi için tüm tedbirleri planladık",
+"text": "İçişleri Bakanı Çiftçi, yılbaşı tedbirleri kapsamında Ankara'da emniyet ve jandarma birimlerini ziyaret ederek denetimlerde bulundu. Vatandaşların güvenliği için ülke genelinde on binlerce ekip ve yüz binlerce personelin görev başında olduğunu belirtti. Bakan Çiftçi, yeni yılın huzur içinde geçmesi temennisinde bulunarak terörle mücadele sürecine de değindi.",
+"facts": [
+"Yılbaşı tedbirleri kapsamında görev yapacak ekip sayısı: 45 bin",
+"Görev yapacak personel sayısı: 310 bin",
+"İçişleri Bakanlığı toplam personel sayısı: 700 bin",
+"Yılbaşı günü görev yapacak nokta sayısı: 13 bin 789",
+"Yılbaşı günü görev yapacak personel sayısı: 223 bin"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İçişleri Bakanı Çiftçi: Halkımızın 2027 yılına huzurla, güvenle girebilmesi için tüm tedbirleri planladık"
 }
 }

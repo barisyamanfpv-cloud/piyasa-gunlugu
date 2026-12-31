@@ -3,18 +3,6 @@
 "hata": null,
 "ok": 2
 },
-"www.bbc.co.uk": {
-"hata": null,
-"ok": 1
-},
-"www.borsagundem.com.tr": {
-"hata": null,
-"ok": 1
-},
-"www.cnbc.com": {
-"hata": "metin bulunamadı",
-"ok": 1
-},
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
