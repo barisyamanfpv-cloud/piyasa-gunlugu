@@ -1,8 +1,15 @@
 {
 "day": "2026-12-31",
 "morning": true,
-"count": 2,
+"count": 3,
 "list": [
+{
+"id": "2026-12-31T08:52:38+00:00",
+"time": "2026-12-31T08:52:38+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "Dış ticaret açığı kasımda %30 arttı\nTÜİK verilerine göre Kasım ayında dış ticaret açığı yıllık bazda %30,1 artarak 10 milyar 421 milyon dolara yükseldi. İhracat %9,1, ithalat ise %14,6 artış…",
+"link": "https://www.ekonomim.com/ekonomi/dis-ticaret-acigi-kasimda-yuzde-30-artti-haberi-940878"
+},
 {
 "id": "2026-12-31T07:55:46+00:00",
 "time": "2026-12-31T07:55:46+00:00",
@@ -16,13 +23,6 @@
 "title": "Önemli gelişme · 4 kaynakta",
 "body": "Devlet tahvili ve hazine bonosu gelirlerinde yüzde sıfır tevkifat uygulaması bir yıl uzatıldı\nResmî Gazete'de yayımlanan düzenleme ile devlet tahvili ve kira sertifikalarındaki %0 stopaj uygulaması 31 Aralık 2027 tarihine kadar uzatıldı. Karar, 1 Ocak…",
 "link": "https://www.aa.com.tr/tr/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerinde-yuzde-sifir-tevkifat-uygulamasi-bir-yil-uzatildi/4176416"
-},
-{
-"id": "2026-12-31T05:51:59+00:00",
-"time": "2026-12-31T05:51:59+00:00",
-"title": "Günün öne çıkanları",
-"body": "• Fed Tutanakları Faiz Artırımı Beklentilerini Artırırken Altın Düştü\n• Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi\n• ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
-"link": ""
 }
 ],
 "sent": [
@@ -243,6 +243,19 @@
 "zorun",
 "çalış",
 "üzeri"
+]
+},
+{
+"time": "2026-12-31T08:52:38+00:00",
+"link": "https://www.ekonomim.com/ekonomi/dis-ticaret-acigi-kasimda-yuzde-30-artti-haberi-940878",
+"topic": null,
+"words": [
+"arttı",
+"açığı",
+"dış",
+"kasım",
+"ticar",
+"yüzde"
 ]
 }
 ],
