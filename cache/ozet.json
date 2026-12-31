@@ -1,276 +1,4 @@
 {
-"https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201": {
-"title_tr": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
-"text": "Rusya ve Çin'in desteğiyle toplanan BMGK acil oturumunda ABD'nin Küba'ya yönelik askeri saldırısı kınandı ve uluslararası hukukun ihlali olduğu vurgulandı. Küba Dışişleri Bakanı Bruno Rodriguez Washington ile diplomatik ilişkilerin kesildiğini bildirdi. ABD Başkanı Donald Trump ise saldırının Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak amacıyla düzenlendiğini duyurdu.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": "AA",
-"head": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı"
-},
-"https://www.bloomberght.com/ithal-elektronik-esyalar-icin-euro-cinsinden-bandrol-bedeli-degismedi-3799220": {
-"title_tr": "İthal Elektronik Eşyalar İçin Euro Cinsinden Bandrol Bedeli Değişmedi",
-"text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile ithal elektronik cihazlar için uygulanan euro cinsinden bandrol bedellerinin 2027 yılında da aynı şekilde geçerli olacağı duyuruldu. Bu kapsamda televizyon, cep telefonu ve bilgisayar gibi birçok ürün grubu için belirlenen euro tutarları korunuyor.",
-"facts": [
-"Cep telefonları bandrol bedeli: 20 euro",
-"Bilgisayarlar bandrol bedeli: 10 euro",
-"Televizyon bandrol bedeli: 8-80 euro",
-"Set üstü medya kutuları ve uydu alıcı bandrol bedeli: 7 euro"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İthal Elektronik Eşyalar İçin Euro Cinsinden Bandrol Bedeli Değişmedi"
-},
-"https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321": {
-"title_tr": "Borsa Güne Yükselişle Başladı",
-"text": "BIST 100 endeksi önceki günü artışla tamamlarken, yeni güne de sınırlı bir yükselişle başladı. Piyasalar içeride işsizlik verisi ile dışarıda Fed tutanaklarını takip ederken, SPK bazı fonların tasfiye sürecine ilişkin bilgilendirme yaptı.",
-"facts": [
-"BIST 100 endeksi: 11.503,99 puan",
-"Günlük değişim: %0,24 artış",
-"BIST 100 direnç seviyeleri: 11.600 ve 11.700",
-"BIST 100 destek seviyeleri: 11.400 ve 11.300",
-"Tasfiye kararı alınan fon sayısı: 131",
-"Tasfiyesi tamamlanan fon sayısı: 97"
-],
-"impact": "Borsa İstanbul güne alıcılı bir seyirle başladı.",
-"importance": 6,
-"scale": 2,
-"from": "AA",
-"head": "Borsa Güne Yükselişle Başladı"
-},
-"https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Artemis III Uzay Görevi İçin Hazırlıklar Sürüyor",
-"text": "Astronot Luca Parmitano, NASA'nın gelecek yıl gerçekleştirmeyi planladığı Artemis III görevi için yeni sistemlere uyum sağlamaya çalıştıklarını belirtti. Görev kapsamında Blue Origin ve SpaceX'e ait prototip lander araçları ile testler ve kenetlenmeler gerçekleştirilmesi hedefleniyor.",
-"facts": [
-"Artemis III misyon süresi: 14-17 gün",
-"Artemis III planlanan fırlatma tarihi: 2027 ortası sonu arası",
-"Artemis IV planlanan tarih: 2028"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340": {
-"title_tr": "Hizmet Üretici Fiyat Endeksi kasımda aylık yüzde 0,18 azaldı, yıllık yüzde 35,11 arttı",
-"text": "TÜİK verilerine göre kasım ayında Hizmet Üretici Fiyat Endeksi aylık bazda yüzde 0,18 gerilerken yıllık bazda yüzde 35,11 artış kaydetti. Veri, hizmet sektöründeki maliyet ve fiyat değişimlerinin seyrini göstermesi açısından takip ediliyor.",
-"facts": [
-"H-ÜFE aylık değişim: %-0,18",
-"H-ÜFE yıllık değişim: %35,11",
-"H-ÜFE aralık ayına göre değişim: %34,07",
-"H-ÜFE 12 aylık ortalamalara göre değişim: %34,32",
-"Ulaştırma ve depolama yıllık artış: %43,95",
-"Konaklama ve yiyecek yıllık artış: %29,5",
-"Bilgi ve iletişim yıllık artış: %28,08",
-"Gayrimenkul hizmetleri yıllık artış: %22,79"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "AA",
-"head": "Hizmet Üretici Fiyat Endeksi kasımda aylık yüzde 0,18 azaldı, yıllık yüzde 35,11 arttı"
-},
-"https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html": {
-"title_tr": "Ticaret Bakanlığı'na 245 personel alınacak",
-"text": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere toplam 245 sözleşmeli ve kadrolu personel alacağını duyurdu. Başvurular 11 Ocak 2027 ile 22 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden alınacak.",
-"facts": [
-"Toplam personel alımı: 245 kişi",
-"Sözleşmeli personel sayısı: 225",
-"Kadrolu personel sayısı: 20",
-"Başvuru başlangıç tarihi: 11 Ocak 2027 saat 10.00",
-"Başvuru bitiş tarihi: 22 Ocak 2027 saat 17.00"
-],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Ticaret Bakanlığı'na 245 personel alınacak"
-},
-"https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281": {
-"title_tr": "Akredite olmadan helal uygunluk hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
-"text": "Resmi Gazete'de yayımlanan tebliğe göre, akredite olmadan helal uygunluk değerlendirme hizmeti veren kuruluşlara kesilecek idari para cezaları yeniden değerleme oranına göre artırıldı. Bu kapsamda cezaların alt ve üst limitleri güncellendi.",
-"facts": [
-"Yeniden değerleme oranı artışı: %27,83"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "AA",
-"head": "Akredite olmadan helal uygunluk hizmeti veren kuruluşlara uygulanacak cezalar artırıldı"
-},
-"https://www.bloomberght.com/yendeki-ani-yukselis-mudahale-beklentisini-artirdi-3799209": {
-"title_tr": "Yendeki ani yükseliş müdahale beklentisini artırdı",
-"text": "Japon yeni dolar karşısında 162,79 seviyesinden 162,05 seviyesine yükselerek olası bir döviz müdahalesi ve kâr satışları piyasa gündemine geldi. Uzmanlar yükselişin doğrudan müdahaleden kaynaklanma ihtimalinin düşük olduğunu belirtirken tatil dönemi öncesi endişelerin sürdüğünü ifade ediyor.",
-"facts": [
-"Dolar/yen başlangıç seviyesi: 162,79",
-"Dolar/yen gün içi en yüksek yen seviyesi: 162,05",
-"Yeniden değerleme veya artış oranı: Temmuz ayından bu yana en düşük seviyeler"
-],
-"impact": "Yendeki hareketlilik ve artan müdahale endişeleri döviz piyasalarında volatiliteyi artırıyor.",
-"importance": 6,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Yendeki ani yükseliş müdahale beklentisini artırdı"
-},
-"https://www.dunya.com/kose-yazisi/kuresel-ticarette-kalici-olmanin-yolu-limanlardan-geciyor/852579": {
-"title_tr": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
-"text": "Yazara göre Türkiye ekonomisi ve iş dünyası açısından zorlu bir döneme girilmektedir. 2026 yılına doğru ilerlerken ekonomik göstergeler ve jeopolitik gelişmeler yakından takip edilmektedir. Yazar, küresel ticarette kalıcı olmanın limanlardan geçtiğini vurgulamaktadır.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor"
-},
-"https://www.dunya.com/ekonomi/tobb-yuksek-disiplin-kuruluna-iliskin-yeni-duzenleme-resmi-gazetede-haberi-852632": {
-"title_tr": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de",
-"text": "Ticaret Bakanlığı tarafından hazırlanan yönetmelik değişikliği Resmi Gazete’de yayımlanarak yürürlüğe girdi. Yapılan düzenleme ile TOBB Yüksek Disiplin Kurulu üyelerinin dört yıllığına seçilmesine ilişkin hüküm yönetmelikten çıkarıldı.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "TOBB Yüksek Disiplin Kurulu’na ilişkin yeni düzenleme Resmi Gazete’de"
-},
-"https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": {
-"title_tr": "TÜRKPATENT uzman yardımcısı alacak",
-"text": "Türk Patent ve Marka Kurumu, sözlü giriş sınavı ile 18 sınai mülkiyet uzman yardımcısı alacağını açıkladı. Adaylar başvurularını e-Devlet Kapısı ve Kariyer Kapısı üzerinden gerçekleştirebilecek.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "TRT Haber",
-"head": "TÜRKPATENT uzman yardımcısı alacak"
-},
-"https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html": {
-"title_tr": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi",
-"text": "Cumhurbaşkanı Kararı ile yurt dışından getirilecek cihazlar için avro cinsinden bandrol bedelleri 2027 yılında da aynen geçerli olacak şekilde belirlendi. Televizyon, cep telefonu, bilgisayar ve radyo gibi çeşitli cihazlar için belirlenen avro karşılığı Türk lirası bandrol ücretleri korundu.",
-"facts": [
-"Televizyon bandrol bedeli: 8-80 avro",
-"Radyo bandrol bedeli: 1-2 avro",
-"Video bandrol bedeli: 18 avro",
-"Televizyon ağırlıklı birleşik cihazlar: 9-21 avro",
-"Set üstü medya kutuları ve uydu alıcılar: 7 avro",
-"Radyo ağırlıklı birleşik cihazlar: 1-18 avro",
-"Görsel ve işitsel yayınları alabilen diğer cihazlar: 2-18 avro",
-"Cep telefonları bandrol bedeli: 20 avro"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi"
-},
-"https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216": {
-"title_tr": "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
-"text": "Sivil Havacılık Genel Müdürlüğü, 2027 yılı için idari para cezalarının yeniden değerleme oranında yüzde 27,83 artırıldığını açıkladı. Yeni düzenlemeyle birlikte ihlallere yönelik uygulanacak ceza tutarları ve kapsamı Resmi Gazete'de yayımlandı.",
-"facts": [
-"Yeniden değerleme oranı: yüzde 27,83",
-"Uygulama tarihi: 1 Ocak 2027",
-"İdari para cezası aralığı: 23 bin 87 lira ile 1 milyon 154 bin 417 lira",
-"İzinsiz uçuş ve açık arızayla sefere verme cezası: 210 bin 424 lira",
-"Uçuş emniyetini riske eden pilotlara ceza: 210 bin 424 lira",
-"İzinsiz lazer/havai fişek gösterisi ve uçakta duman çıkaran cihaz kullanımı cezası: 31 bin 549 lira"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Sivil havacılıkta 2027 yılı idari para cezalarında artış"
-},
-"https://www.ekonomim.com/ekonomi/2027de-asgari-ucrete-ara-zam-gelecek-mi-isverenin-1000-dolar-hesabi-haberi-940633": {
-"title_tr": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı",
-"text": "2027 yılı için net 36 bin 521 TL olarak belirlenen asgari ücretin ardından, çalışanların alım gücü kaybı nedeniyle ara zam beklentisi gündeme geldi. Ekonomi Gazetesi Genel Koordinatörü Vahap Munyar, işverenlerin artan personel giderlerine ve yan haklar dahil maliyetin 1.000 doları aşmasına dikkat çektiğini belirtti.",
-"facts": [
-"2027 net asgari ücret: 36 bin 521 TL",
-"İşverene maliyet (yan haklar dahil): 1.000 doların üzerinde"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": {
-"title_tr": "Türkiye-AB ticaretinde yeni dönem",
-"text": "Ticaret Bakanlığı, Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de yürürlüğe gireceğini duyurdu. Bu karar ile Türk firmalarının AB ülkelerindeki gümrük işlemlerinde güvenilir ticaret ortağı olarak tanınması ve rekabet güçlerinin artırılması hedefleniyor.",
-"facts": [
-"Yürürlük tarihi: 1 Ocak 2027",
-"AB Konseyi Karar tarihi: 4 Aralık 2025",
-"AB Resmi Gazete yayım tarihi: 11 Aralık 2025 ve 13 Ekim",
-"Gümrük İşbirliği Komitesi Karar tarihi: 16 Temmuz 2026",
-"Türkiye onay tarihi (Cumhurbaşkanı Kararı): 26 Kasım"
-],
-"impact": "Firmaların uluslararası ticaretteki rekabet gücünün artması, ihracat süreçlerinin öngörülebilir hale gelmesi ve gümrük işlemlerinde zaman ve maliyet avantajı elde edilmesi bekleniyor.",
-"importance": 5,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye-AB ticaretinde yeni dönem"
-},
-"https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631": {
-"title_tr": "Brent petrolün varili 88,50 dolardan işlem görüyor",
-"text": "Brent petrolün uluslararası piyasalardaki şubat vadeli varil fiyatı 88,50 dolar seviyesinde bulunuyor. Bu gelişme, küresel enerji piyasalarındaki mevcut fiyatlama seviyelerini yansıtıyor.",
-"facts": [
-"Brent petrol şubat vadeli varil fiyatı: 88,50 dolar"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"head": "Brent petrolün varili 88,50 dolardan işlem görüyor"
-},
-"https://www.ekonomim.com/dunya/petrol-ablukasi-askeri-saldiri-ekonomik-cokus-kubayi-simdi-ne-bekliyor-haberi-940637": {
-"title_tr": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?",
-"text": "ABD'nin askeri saldırısı ve petrol ablukası, ekonomik kriz yaşayan Küba'da hayatı olumsuz etkiliyor. Ülke ekonomisinin bu yıl yüzde 12 küçülmesi beklenirken elektrik, gıda ve ilaç sıkıntısı derinleşiyor. Turizm sektöründe otellerin yaklaşık dörtte üçü kapandı ve halk temel ihtiyaçlara erişmekte zorlanıyor.",
-"facts": [
-"Ekonomi büyüme: yüzde 12 küçülme bekleniyor"
-],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": null,
-"head": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?"
-},
-"https://www.trthaber.com/haber/ekonomi/serbest-muhasebecilikte-2027-tarifesi-belli-oldu-968402.html": {
-"title_tr": "Serbest muhasebecilikte 2027 tarifesi belli oldu",
-"text": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı tarafından hazırlanan 2027 yılı asgari ücret tarifesi Resmi Gazete'de yayımlandı. 1 Ocak 2027'den itibaren geçerli olacak tarifeye göre defter tutma bedelleri ile kuruluş ve değişiklik işlemlerine yönelik ücretler belirlendi.",
-"facts": [
-"Yürürlük tarihi: 1 Ocak 2027",
-"Defter tutma bedeli: 659 lira ile 15 bin lira arasında",
-"Kuruluş işlemleri ücreti: 18 bin 659 liraya kadar",
-"Değişiklik işlemleri ücreti: 20 bin 49 liraya kadar"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Serbest muhasebecilikte 2027 tarifesi belli oldu"
-},
-"https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-30-aralik-2026-doviz-fiyatlari-pkh2-3799213": {
-"title_tr": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları",
-"text": "Serbest piyasada döviz kurları 30 Aralık 2026 sabahı itibarıyla işlem görmeye başladı. Dolar güne yüzde 0.05 yükselişle başlarken, euro ve sterlinin dönemsel değişim oranları da açıklandı.",
-"facts": [
-"Dolar alış: 51.7000 TL",
-"Dolar satış: 51.7046 TL",
-"Dolar günlük değişim: yüzde 0.05 yükseliş",
-"Euro alış: 55.0343 TL",
-"Euro satış: 55.0918 TL",
-"Euro günlük değişim: yüzde 0.26",
-"Sterlin işlem fiyatı: 65.9907 TL",
-"Dolar yıllık değişim: yüzde 20,40 değer kazancı"
-],
-"impact": "",
-"importance": 6,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları"
-},
 "https://www.ntv.com.tr/turkiye/bakan-gurlekten-diploma-aciklamasi-imamoglunun-cezaevine-basvurusu-yok-1757960": {
 "title_tr": "Bakan Gürlekten Diploma Açıklaması",
 "text": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlunun Belçika'daki üniversite diplomasıyla ilgili soruşturma yürütüldüğünü ve cezaevinde eğitim için herhangi bir başvurusunun bulunmadığını belirtti. Açıklamada cezaevlerinde eğitim gören tutuklu ve hükümlü sayılarına da yer verildi.",
@@ -9604,8 +9332,8 @@
 "scale": 2,
 "from": null,
 "head": "Belirsizlik ve yıkıcılık gölgesinde 2027",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/ekonomi/uluslararasi-fuarlarda-yeni-donem-yabanci-firmalara-satis-yasagi-haberi-852768": {
 "title_tr": "Uluslararası fuarlarda yeni dönem: Yabancı firmalara satış yasağı",
@@ -9632,8 +9360,8 @@
 "scale": 2,
 "from": null,
 "head": "2027: Vizeli dünya",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
 "title_tr": "Üreten unsurlarımız kan ağlıyor",
@@ -9647,8 +9375,8 @@
 "scale": 2,
 "from": null,
 "head": "Üreten unsurlarımız kan ağlıyor",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
 "title_tr": "Yorumsuz ama yoruma açık",
@@ -9662,8 +9390,8 @@
 "scale": 2,
 "from": null,
 "head": "“Yorumsuz” ama yoruma açık…",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
 "title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
@@ -9697,8 +9425,8 @@
 "scale": 2,
 "from": null,
 "head": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
 "title_tr": "ABD’nin politik agorafobisi",
@@ -9712,8 +9440,8 @@
 "scale": 2,
 "from": null,
 "head": "ABD’nin politik agorafobisi",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
 "title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
@@ -9731,8 +9459,8 @@
 "scale": 2,
 "from": null,
 "head": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
 "title_tr": "Kim bu yapay zekâ?",
@@ -9746,8 +9474,8 @@
 "scale": 2,
 "from": null,
 "head": "Kim bu yapay zekâ?",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
 "title_tr": "“Verimsiz 2026”dan alınan dersler, “Verimli 2027”ye vesile olur mu?",
@@ -9761,8 +9489,8 @@
 "scale": 2,
 "from": null,
 "head": "“Verimsiz 2026”dan alınan dersler, “Verimli 2027”ye vesile olur mu?",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
 "title_tr": "2026 ‘da Dünya ve Türkiye ekonomisine damga vuran 10 gelişme, 2027’ye devreden sorunlar",
@@ -9776,8 +9504,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 ‘da Dünya ve Türkiye ekonomisine damga vuran 10 gelişme, 2027’ye devreden sorunlar",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
 "title_tr": "Hedeflerle gerçekler arasında 2026: Sabır testinden geçen ekonomi",
@@ -9796,8 +9524,8 @@
 "scale": 2,
 "from": null,
 "head": "Hedeflerle gerçekler arasında 2026: Sabır testinden geçen ekonomi",
-"tries": 2,
-"tried": 1798734011
+"tries": 3,
+"tried": 1798736816
 },
 "https://www.sozcu.com.tr/devlet-bahceli-den-yeni-yil-mesaji-p395235": {
 "title_tr": "Devlet Bahçeli'den yeni yıl mesajı",
@@ -10002,8 +9730,8 @@
 "scale": 2,
 "from": null,
 "head": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/abdde-kurduklari-falai-16-milyar-dolari-buldu-selcuk-yasar-odulu-aldi/940582": {
 "title_tr": "ABD'de kurdukları Fal.ai 16 milyar doları buldu, Selçuk Yaşar Ödülü aldı",
@@ -10019,8 +9747,8 @@
 "scale": 2,
 "from": null,
 "head": "ABD’de kurdukları ‘Fal.ai’ 16 milyar doları buldu, ‘Selçuk Yaşar Ödülü’ aldı",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/ekonomi/kitlerin-borc-stoku-14-trilyon-lirayi-asti-haberi-852775": {
 "title_tr": "KİT'lerin borç stoku 1,4 trilyon lirayı aştı",
@@ -10038,8 +9766,8 @@
 "scale": 2,
 "from": null,
 "head": "KİT'lerin borç stoku 1,4 trilyon lirayı aştı",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
 "title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
@@ -10056,8 +9784,8 @@
 "scale": 2,
 "from": null,
 "head": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
 "title_tr": "Türkiye nire, Küba nire?",
@@ -10071,8 +9799,8 @@
 "scale": 2,
 "from": null,
 "head": "Türkiye nire, Küba nire?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
 "title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
@@ -10088,8 +9816,8 @@
 "scale": 2,
 "from": null,
 "head": "Geçen yılın kazananları bu yıl ne yaptı?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan gri Bursa'ya: Bu şehir nereye gidiyor?",
@@ -10103,8 +9831,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeşil Bursa’dan gri Bursa’ya: Bu şehir nereye gidiyor?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
 "title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
@@ -10118,8 +9846,8 @@
 "scale": 2,
 "from": null,
 "head": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
 "title_tr": "Avrupa’nın 2027 bekleyişi",
@@ -10133,8 +9861,8 @@
 "scale": 2,
 "from": null,
 "head": "Avrupa’nın 2027 bekleyişi",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "2027’de rekabet gücümüzü nasıl koruyacağız?",
@@ -10148,8 +9876,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de rekabet gücümüzü nasıl koruyacağız?",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
 "title_tr": "2027’ye devreden kalkınma",
@@ -10163,8 +9891,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’ye devreden kalkınma",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
 "title_tr": "Şirketlerin 2027 sınavı",
@@ -10180,8 +9908,8 @@
 "scale": 2,
 "from": null,
 "head": "Şirketlerin 2027 sınavı",
-"tries": 1,
-"tried": 1798734011
+"tries": 2,
+"tried": 1798736816
 },
 "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-mevduati-artti-968653.html": {
 "title_tr": "Bankacılık sektörünün mevduatı arttı",
@@ -10661,7 +10389,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu"
+"head": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu",
+"tries": 1,
+"tried": 1798736816
 },
 "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390": {
 "title_tr": "Piyasa özeti: 31 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
@@ -10725,7 +10455,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı"
+"head": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı",
+"tries": 1,
+"tried": 1798736816
 },
 "https://www.borsagundem.com.tr/borsa-ve-viop-yilin-son-seansini-2yi-asan-artisla-kapatti": {
 "title_tr": "Borsa ve VİOP yılın son seansını %2’yi aşan artışla kapattı",
@@ -10748,5 +10480,331 @@
 "scale": 2,
 "from": "Borsa Gündem",
 "head": "Borsa ve VİOP yılın son seansını %2’yi aşan artışla kapattı"
+},
+"https://www.trthaber.com/haber/ekonomi/genel-kdv-uygulamalarinda-duzenleme-968673.html": {
+"title_tr": "Genel KDV uygulamalarında düzenleme",
+"text": "Katma Değer Vergisi Genel Uygulama Tebliğinde yapılan değişiklikler Resmi Gazete'de yayımlanarak yürürlüğe girdi. Yapılan düzenlemelerle savunma sanayisi projeleri, nükleer enerji santrali yatırımları, ticari plaka satışları ve yenilenmiş ürünler gibi birçok alanda KDV istisnaları ve uygulama esasları netleştirildi. İndirimli orana tabi teslimlerde iade sınırı 2026 yılı için yeniden değerleme oranına göre güncellendi.",
+"facts": [
+"Afet bölgesi bağış istisnası süresi: 31 Aralık 2028'e uzatıldı",
+"Nükleer enerji santrali yatırım istisnası süresi: 31 Aralık 2045'e kadar",
+"Yeniden değerleme oranı: %27,83",
+"İndirimli orana tabi teslim ve hizmetlerde iade sınırı: 206 bin 900 lira"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Genel KDV uygulamalarında düzenleme"
+},
+"https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html": {
+"title_tr": "Yurt dışına çıkış harcı ve IMEI kayıt ücretinde yeni tutarlar belirlendi",
+"text": "Yurt dışına çıkış harcı, 1 Ocak 2027 tarihinden itibaren geçerli olmak üzere yeniden belirlendi. Yapılan yüzde 27,2 oranındaki artışla harç tutarı 1.250 liradan 1.590 liraya yükseltildi.",
+"facts": [
+"Yurt dışına çıkış harcı artış oranı: %27,2",
+"Eski yurt dışına çıkış harcı: 1.250 lira",
+"Yeni yurt dışına çıkış harcı: 1.590 lira",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Yurt dışına çıkış harcı ve IMEI kayıt ücretinde yeni tutarlar belirlendi"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-rekor-kirdi-43433663": {
+"title_tr": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+"text": "Gabar'da günlük petrol üretiminde rekor kırıldığı duyuruldu. Haberin metni detay içermeyip sıcak gelişme formatında yayımlandı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı"
+},
+"https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories": {
+"title_tr": "2027'de ABD ekonomisini şekillendirecek üç büyük olay",
+"text": "Metin, 2027 yılında ABD ekonomisini şekillendirecek üç ana başlığı sıralıyor. Enflasyonun yavaşlayıp yavaşlamayacağı, yapay zeka rallisinin bitip bitmediği ve düşük işe alım ile düşük işten çıkarma eğilimindeki iş gücü piyasasının durumu ele alınıyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Three big things that will shape the U.S. economy in 2027"
+},
+"https://www.borsagundem.com.tr/haftalik-yatirim-araclarinin-performansi-95": {
+"title_tr": "BIST 100 Haftanın Kazandıranı Oldu: Yüzde 6,22 Yükseldi",
+"text": "Borsa İstanbul'da BIST 100 endeksi haftayı yüzde 6,22 artışla 11.762,39 puandan tamamladı. Aynı dönemde dolar/TL yüzde 0,44 ve altının gram fiyatı yüzde 0,45 değer kazanırken, avro/TL yüzde 0,79 değer kaybetti.",
+"facts": [
+"BIST 100: 11.762,39, haftalık değişim: %6,22, en düşük: 10.980,18, en yüksek: 11.790,88",
+"Dolar/TL: 51,8390, haftalık değişim: %0,44",
+"Avro/TL: 54,8720, haftalık değişim: %-0,79"
+],
+"impact": "Borsa İstanbul ve altın fiyatlarında haftalık bazda yükseliş kaydedildi.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "BIST 100 Haftanın Kazandıranı Oldu: Yüzde 6,22 Yükseldi"
+},
+"https://www.aa.com.tr/tr/spor/bakan-bak-milli-sporcularin-2026-yilinda-7027-madalya-kazandigini-acikladi/4177327": {
+"title_tr": "Bakan Bak, milli sporcuların 2026 yılında 7027 madalya kazandığını açıkladı",
+"text": "Bakan Osman Aşkın Bak, milli sporcuların 2026 yılında uluslararası organizasyonlarda toplam 7 bin 027 madalya kazandığını açıkladı. Bu madalyaların 2 bin 151'inin altın, 2 bin 115'inin gümüş ve 2 bin 761'inin bronz olduğunu belirtti.",
+"facts": [
+"Toplam madalya: 7.027"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Bak, milli sporcuların 2026 yılında 7027 madalya kazandığını açıkladı"
+},
+"https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories": {
+"title_tr": "ServiceNow 2027'de Toparlanması Beklenen Düşük Performanslı Hisseler Listesinde Öne Çıkıyor",
+"text": "ServiceNow, 2026 yılında S&P 500'ün en kötü performans gösteren 15 hissesi arasında yer almasına rağmen dikkat çekti. Wall Street analistleri, bu gruptaki dört hissenin 2027 yılında yüzde 50'den fazla bir yükselişle yeniden toparlanmasını bekliyor.",
+"facts": [
+"Wall Street analistlerinin 2027 beklentisi: S&P 500'ün en kötü 15 performansı arasından 4 hissenin %50'den fazla yükselmesi"
+],
+"impact": "ServiceNow ve benzeri hisseler için analistler 2027 yılında toparlanma öngörüyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [
+[
+"ServiceNow",
+"NOW"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027"
+},
+"https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399": {
+"title_tr": "2027 gelir vergisi dilimleri belli oldu",
+"text": "Gelir İdaresi Başkanlığı tarafından yayımlanan tebliğe göre 2027 yılı gelir vergisi tarifesi, istisna ve indirim tutarları yüzde 27,83'lük yeniden değerleme oranında artırıldı. İlk vergi dilimi 240 bin liraya yükseltilirken, yemek, ulaşım, kira istisnaları ve binek otomobil gider sınırları güncellendi. Yeni düzenleme 1 Ocak 2027'de yürürlüğe girecek.",
+"facts": [
+"Yeniden değerleme oranı: %27,83",
+"İlk vergi dilimi: 240 bin lira (%15)",
+"İkinci vergi dilimi: 240 bin - 500 bin lira (%20)",
+"Üçüncü vergi dilimi: 500 bin - 1 milyon 270 bin lira (%27)",
+"Dördüncü vergi dilimi: 1 milyon 270 bin - 6 milyon 700 bin lira (%35)",
+"Beşinci vergi dilimi: 6 milyon 700 bin lira üzeri (%40)",
+"Konut kira geliri istisnası: 74 bin lira",
+"Günlük yemek bedeli istisnası: 380 lira"
+],
+"impact": "Vergi dilimleri ve istisnalarının yeniden değerleme oranında artırılması, çalışanların net ücretlerini ve mükelleflerin vergi yükümlülüklerini doğrudan etkileyecektir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "2027 gelir vergisi dilimleri belli oldu"
+},
+"https://www.aa.com.tr/tr/ekonomi/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu/4177324": {
+"title_tr": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+"text": "CENTCOM, 2026 yılı boyunca kurumlar arası koordinasyonla İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki kripto para varlığına el konulduğunu açıkladı. Dondurulan bu varlıkların, mahkeme kararları gereğince Irak ve Afganistan'da görev yapan ABD askeri personeline ve ailelerine dağıtılacağı bildirildi. Açıklamada ayrıca İran'ın bu fonlarla vekil milisleri finanse ettiği vurgulandı.",
+"facts": [
+"El konulan toplam dijital varlık: 475 milyon dolar",
+"Ekim ayında dondurulan kripto para: 350 milyon dolar",
+"Etkilenen kurum: İran Merkez Bankası",
+"Fonların aktarıldığı dava: Benson - İran İslam Cumhuriyeti",
+"Yararlanıcılar: 1300'den fazla ABD askeri personeli, sivil yüklenici ve hayatını kaybeden askerlerin aileleri"
+],
+"impact": "İran'ın finansal kaynaklarına yönelik bu operasyonlar jeopolitik risk algısını ve ABD-İran gerilimini etkilemektedir.",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu"
+},
+"https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html": {
+"title_tr": "2026'nın son gününde hisseler düştü — ayrıca 2027'de portföyümüz nasıl değişebilir",
+"text": "Hisseler 2026'nın son işlem gününde düşüş kaydetti. Investing Club hafta içi her gün TSİ 10:20'de Morning Meeting gerçekleştirmektedir.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027"
+},
+"https://www.bloomberght.com/veraset-ve-intikal-vergisinde-istisna-tutarlari-artirildi-3799398": {
+"title_tr": "Veraset ve intikal vergisinde istisna tutarları artırıldı",
+"text": "Gelir İdaresi Başkanlığı tarafından yayımlanan tebliğe göre veraset ve intikal vergisinde uygulanacak istisna tutarları ile matrah dilimleri yüzde 27,83 oranında artırıldı. Çocuklar ve eşin her birine düşen miras payında vergiden muaf tutar 3 milyon 716 bin 191 lira olarak belirlendi. Düzenleme 1 Ocak 2027'de yürürlüğe girecektir.",
+"facts": [
+"Yeniden değerleme oranı: %27,83",
+"Çocuklar ve eşin miras payı istisnası: 3 milyon 716 bin 191 lira",
+"Alt soyun bulunmaması halinde eşe düşen miras payı istisnası: 7 milyon 436 bin 951 lira",
+"İkramiye ve karşılıksız edinimler vergi istisnası: 85 bin 563 lira",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "Mirasa ve şans oyunlarından elde edilen kazançlara uygulanan vergi istisnalarının artması vergi mükelleflerinin mali yükümlülüklerini güncelleyecektir.",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Veraset ve intikal vergisinde istisna tutarları artırıldı"
+},
+"https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiye-enerji-ve-madencilikte-yeni-hedeflere-ulasacak-968671.html": {
+"title_tr": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
+"text": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerji bağımsızlığı vizyonu doğrultusunda elektrikleşme adımlarının hızlandığını belirtti. Gabar, Sakarya Gaz Sahası ve Filyos gibi stratejik noktalarda yürütülen çalışmaların sürdüğünü ifade etti. Ayrıca Kerkük ve Bangladeş gibi uluslararası projelerde yer alacaklarını, Nijer'de ilk altın üretiminin gerçekleştirildiğini açıkladı.",
+"facts": [
+"Santral gücü: 620 megavat",
+"Çalışan sayısı: Çayırhan Termik Santrali'nde yaklaşık 2 bin 600 kişi",
+"Sektör istihdamı: Yaklaşık 400 bin kişi"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-bolat-2026da-gumruklerde-58-9-ton-uyusturucu-ele-gecirildi-43433642": {
+"title_tr": "Bakan Bolat: 2026'da gümrüklerde 58,9 ton uyuşturucu geçirildi",
+"text": "Ticaret Bakanı Ömer Bolat, 2026 yılında hizmet ihracatının yıllıklandırılmış bazda son 12 ayda 127,4 milyar dolara ulaştığını bildirdi. Gümrüklerde kaçakçılıkla mücadele kapsamında 114,5 milyar TL değerinde kaçak eşya yakalandığını kaydetti. Ayrıca 58,9 ton uyuşturucu madde ele geçirildiğini ve 81 ilde piyasa denetimlerinin aralıksız sürdürüldüğünü belirtti.",
+"facts": [
+"Hizmet ihracatı: 127,4 milyar dolar (son 12 ay)",
+"Kaçak eşya yakalaması: 114,5 milyar TL",
+"Uyuşturucu yakalaması: 58,9 ton"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Bakan Bolat: 2026'da gümrüklerde 58,9 ton uyuşturucu ele geçirildi"
+},
+"https://www.hurriyet.com.tr/gundem/ak-parti-genel-sekreteri-inandan-2026-yilinda-gerceklestirilen-projelere-iliskin-paylasim-43433637": {
+"title_tr": "AK Parti Genel Sekreteri İnan’dan 2026 yılında gerçekleştirilen projelere ilişkin paylaşım",
+"text": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, 2026 yılında hayata geçirilen savunma, altyapı ve sosyal projelere ilişkin açıklamalarda bulundu. 'Terörsüz Türkiye' hedefi kapsamında ilgili kanunun Meclis'te 467 oyla kabul edildiğini hatırlattı. Deprem bölgesinde tamamlanan bağımsız bölüm sayısının 670 bine ulaştığını ve İspanya ile 30 HÜRJET ihracatını kapsayan 2,6 milyar avroluk anlaşma imzalandığını belirtti.",
+"facts": [
+"Kanun oylaması: Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun 467 oy",
+"Bağımsız bölüm sayısı: 670 bin",
+"TOKİ konut teslimi: 199 bin 623 konut",
+"HÜRJET anlaşması: İspanya'ya 30 adet, 2,6 milyar avro",
+"Petrol keşfi: Gabar çevresinde 135 milyon varil",
+"Çalışan anne doğum izni: 16 haftadan 24 haftaya çıkarıldı",
+"Faizsiz evlilik kredisi: 250 bin liraya kadar yükseltildi"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "AK Parti Genel Sekreteri İnan’dan 2026 yılında gerçekleştirilen projelere ilişkin paylaşım"
+},
+"https://www.cumhuriyet.com.tr/siyaset/resmi-gazete-de-yayimlandi-yurtdisina-cikis-harcina-zam-geldi-2569659": {
+"title_tr": "Resmi Gazete'de zam yağmuru! Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisi, pasaport...",
+"text": "Resmi Gazete'de yayımlanan karara göre, harç ve vergiler yüzde 27,83 yeniden değerleme oranında artırılarak 1 Ocak 2027 itibarıyla güncellendi. Ayrıca pasaport, sürücü belgesi harçları ve çalışanlara sağlanan yemek bedeli gelir vergisi istisnası da yeniden belirlendi.",
+"facts": [
+"Yeniden değerleme oranı: %27,83",
+"Yurtdışı çıkış harcı: 1.250 TL'den 1.590 TL'ye",
+"Özel İletişim Vergisi: 700 TL'den 890 TL'ye",
+"Günlük yemek bedeli gelir vergisi istisnası: 300 TL'den 380 TL'ye",
+"Üç yıldan uzun süreli pasaport harcı: 17.142,50 TL",
+"B sınıfı sürücü belgesi harcı: 8.634,40 TL"
+],
+"impact": "Yeniden değerleme oranındaki artışlar, tüketici nezdinde vergi ve harç maliyetlerini yükselterek genel harcama kalemlerine yansıyacaktır.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Resmi Gazete'de zam yağmuru! Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisi, pasaport..."
+},
+"https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315": {
+"title_tr": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+"text": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar bölgesindeki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı. Bu gelişme yurt içi enerji üretimi açısından önem taşımaktadır.",
+"facts": [
+"Bölge: Gabar"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+"tries": 3
+},
+"https://www.trthaber.com/haber/ekonomi/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kalkti-968677.html": {
+"title_tr": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kalktı",
+"text": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı tarafından yapılan düzenlemeyle, yerel ve küresel asgari tamamlayıcı kurumlar vergisine ilişkin işlemler tasdik zorunluluğu kapsamından çıkarıldı. Karar, mükelleflerin ilave uyum maliyetlerinin önlenmesi ve denetim süreçlerinde etkinliğin sağlanması amacıyla alındı.",
+"facts": [
+"Vergi türü: Yerel ve küresel asgari tamamlayıcı kurumlar vergisi",
+"Karar: Yeminli mali müşavir tasdik zorunluluğu kaldırıldı"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kalktı"
+},
+"https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html": {
+"title_tr": "Elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+"text": "Gelir İdaresi Başkanlığı tarafından yapılan düzenlemeye göre, basit usulde vergilendirilen ticari kazanç sahipleri ve işletme hesabı esasına göre defter tutan mükelleflerin e-arşiv fatura geçiş takvimi ertelendi. Bu mükellefler için 5 bin lira sınırıyla e-arşiv fatura zorunluluğu 2027 yılına, tüm faturaların elektronik düzenlenme zorunluluğu ise 1 Ocak 2028 tarihine ötelendi.",
+"facts": [
+"Mükellef grubu: Basit usulde ticari kazanç sahipleri ve işletme hesabı esasına göre defter tutanlar",
+"E-arşiv fatura zorunluluk sınırı (2027): 5 bin lira",
+"Tüm faturaların elektronik belgeye geçiş tarihi: 1 Ocak 2028"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Elektronik arşiv fatura düzenleme zorunluluğu ertelendi"
+},
+"https://www.trthaber.com/haber/ekonomi/ciftcilere-286-milyon-liralik-tarimsal-destekleme-odemesi-yapilacak-968662.html": {
+"title_tr": "Çiftçilere 286 milyon liralık tarımsal destekleme ödemesi yapılacak",
+"text": "Tarım ve Orman Bakanı İbrahim Yumaklı, toplam 286 milyon lira tutarındaki tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu. Ödemeler kapsamında tasarruflu tarımsal sulama, kırsal kalkınma yatırımları ile biyolojik ve biyoteknik mücadele destekleri yer alıyor.",
+"facts": [
+"Toplam destek ödemesi: 286.000.000 TL"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Çiftçilere 286 milyon liralık tarımsal destekleme ödemesi yapılacak"
 }
 }
