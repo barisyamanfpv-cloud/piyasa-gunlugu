@@ -1,8 +1,16 @@
 {
 "day": "2026-12-31",
-"morning": false,
+"morning": true,
 "count": 0,
-"list": [],
+"list": [
+{
+"id": "2026-12-31T05:51:59+00:00",
+"time": "2026-12-31T05:51:59+00:00",
+"title": "Günün öne çıkanları",
+"body": "• Fed Tutanakları Faiz Artırımı Beklentilerini Artırırken Altın Düştü\n• Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi\n• ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
+"link": ""
+}
+],
 "sent": [
 {
 "time": "2026-12-29T06:39:44+00:00",
@@ -189,6 +197,49 @@
 "olpak",
 "tan",
 "türki"
+]
+},
+{
+"time": "2026-12-31T05:51:59+00:00",
+"link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+"words": [
+"boost",
+"drops",
+"expec",
+"fed",
+"gold",
+"hike",
+"minut",
+"rate"
+]
+},
+{
+"time": "2026-12-31T05:51:59+00:00",
+"link": "https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281",
+"words": [
+"artış",
+"faiz",
+"fed",
+"göste",
+"ilave",
+"tutan",
+"yetki",
+"çoğun",
+"öngör"
+]
+},
+{
+"time": "2026-12-31T05:51:59+00:00",
+"link": "https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583",
+"words": [
+"400",
+"abd",
+"ankar",
+"barra",
+"büyük",
+"nin",
+"payla",
+"tan"
 ]
 }
 ],
