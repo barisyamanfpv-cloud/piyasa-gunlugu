@@ -1,64 +1,4 @@
 {
-"https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main": {
-"title_tr": "Stock Futures, Fed Tutanakları Beklenirken Yatay Seyrediyor",
-"text": "ABD stock futures piyasası, Çarşamba günü yayımlanacak olan Fed'in aralık ayı politika toplantısı tutanakları öncesinde yatay bir seyir izliyor. Uzun vadeli Treasury yield değerlerinde ise yukarı yönlü bir hareket gözlemleniyor.",
-"facts": [],
-"impact": "Piyasalar Fed tutanaklarından gelecek sinyalleri bekliyor.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.aa.com.tr/tr/dunya/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi/4175472": {
-"title_tr": "Etiyopya Dışişleri Bakanı'ndan Sudan Ordusuna Eleştiri",
-"text": "Etiyopya Dışişleri Bakanı Timothewos, Sudan ordusunun tutumunun iki ülkeyi karşı karşıya getirebileceğini belirtti ve diyalog çağrısı yaptı. Sudan yönetimi ise Etiyopya'yı silahlı gruplara destek vermekle suçlarken, Etiyopya bu iddiaları reddetti.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "AA",
-"head": "Etiyopya Dışişleri Bakanı'ndan Sudan Ordusuna Eleştiri"
-},
-"https://www.sozcu.com.tr/akin-gurlek-imamoglu-nun-diplomasina-iliskin-konustu-p394863": {
-"title_tr": "Adalet Bakanı Akın Gürlek'ten İmamoğlu'nun Diploması ve Soruşturmalara Dair Açıklamalar",
-"text": "Adalet Bakanı Akın Gürlek, tutuklu Ekrem İmamoğlu'nun Belçika'daki bir üniversiteden aldığı iddia edilen diplomaya ilişkin soruşturmanın sürdüğünü belirtti. Gürlek ayrıca kişisel verilerin korunması ve devam eden yargı süreçleri hakkında değerlendirmelerde bulundu.",
-"facts": [
-"TOEFL: 79 puan",
-"Kredi: 144 kredi, 36 kredi"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "Sözcü",
-"head": "Adalet Bakanı Akın Gürlek'ten İmamoğlu'nun Diploması ve Soruşturmalara Dair Açıklamalar"
-},
-"https://www.trthaber.com/haber/gundem/bakan-isikhan-issizlik-43-aydir-tek-hanede-968440.html": {
-"title_tr": "Bakan Işıkhan: İşsizlik Oranı Kasım Ayında Yüzde 9,3 Olarak Gerçekleşti",
-"text": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, kasım ayı iş gücü istatistiklerini paylaşarak işsizlik oranının 43 aydır tek haneli seyrini sürdürdüğünü bildirdi. İstihdam sayısının artış kaydettiğini belirten Işıkhan, istihdamı artırıcı politikaların kararlılıkla sürdürüleceğini ifade etti.",
-"facts": [
-"İşsizlik oranı: %9,3",
-"İstihdam sayısı artışı: 84 bin kişi",
-"Toplam istihdam: 32 milyon 689 bin",
-"İstihdam oranı: %48,6, artış 0,1 puan",
-"İş gücü artışı: 444 bin kişi",
-"Toplam iş gücü: 36 milyon 41 bin",
-"İş gücüne katılma oranı: %53,6, artış 0,7 puan"
-],
-"impact": "İşsizlik oranının tek haneli seyrini koruması iç piyasa istikrarı açısından takip ediliyor.",
-"importance": 8,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Işıkhan: İşsizlik Oranı Kasım Ayında Yüzde 9,3 Olarak Gerçekleşti"
-},
-"https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593": {
-"title_tr": "Fransa'da Ulusal Meclis'in internet sitesine siber saldırı düzenlendi",
-"text": "Fransa Ulusal Meclisi'nin internet sitesi ve yasama seçimleri portalı eş zamanlı siber saldırıya uğradı ve geçici olarak erişime kapatıldı. Bu gelişme, ülkedeki kamu kuruluşlarına yönelik artan hibrit saldırı endişelerini ve veri güvenliği risklerini artırıyor.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "AA",
-"head": "Fransa'da Ulusal Meclis'in internet sitesine siber saldırı düzenlendi"
-},
 "https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820": {
 "title_tr": "2026 yılının kelimesi \"Gerçeklik\" olarak belirlendi",
 "text": "Türk Dil Kurumu ve Ankara Üniversitesi iş birliğiyle yürütülen halk oylaması sonucunda 2026 yılının kelimesi \"gerçeklik\" seçildi. Çalışma, yapay zekâ çağında doğru bilgiye ve hakikate duyulan artan ihtiyacı vurguluyor.",
@@ -5570,22 +5510,6 @@
 "from": "TRT Haber",
 "head": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor"
 },
-"https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main": {
-"title_tr": "Bitcoin Kuantum Konsensüsü Beklentileriyle Yıl Sonu Rally Yapıyor",
-"text": "Geliştiriciler arasında teknolojinin kuantum direnci konusunda artan mutabakat sinyalleri üzerine Bitcoin yıl sonu rally yaptı. Kripto para birimi %6 artışla 51.000 doların üzerine yükseldi.",
-"facts": [
-"Bitcoin fiyat değişimi: %6 yükseliş",
-"Bitcoin seviyesi: $51,000 üzerine çıktı"
-],
-"impact": "Bitcoin fiyatı %6 artarak 51,000 doların üzerine yükseldi.",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes"
-},
 "https://www.dunya.com/foto-galeri/ekonomi/15-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852728": {
 "title_tr": "1.5 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
 "text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları %45'e ulaştı ve 1,5 milyon TL'nin 32 günlük getirisi netleşti.",
@@ -8600,44 +8524,6 @@
 "from": "TRT Haber",
 "head": "Cumhurbaşkanı Erdoğan Rize'de"
 },
-"https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": {
-"title_tr": "ABD'nin işlenmiş bakır ithalatına yüzde 15 tarife getirmesiyle bakır fiyatları yükseldi",
-"text": "Beyaz Saray'ın işlenmiş bakır ithalatına yüzde 15 tarife getirmesinin ardından bakır fiyatları hızla yükseldi. Başkan Trump tarifelerin 1 Ocak'ta yürürlüğe gireceğini ve 1 Ocak 2028'de yüzde 30'a çıkacağını belirtti. Analistler bu hamlenحاتın ABD'de üretim maliyetlerini artıracağını ve küresel bakır piyasalarında arz dengelerini değiştireceğini ifade ediyor.",
-"facts": [
-"Bakır tarifesi: %15 (1 Ocak'tan itibaren), %30 (1 Ocak 2028'den itibaren)",
-"Front-month U.S. copper futures artışı: %11,32 ($6,097 per pound)",
-"Freeport-McMoRan hisse değişimi: %13,1 artış",
-"Teck Resources hisse değişimi: %5,8 artış",
-"Rio Tinto hisse değişimi: %1,46 artış",
-"BHP Group hisse değişimi: %3,5 artış",
-"ABD'nin 2025 yılı işlenmiş bakır ithalat bağımlılığı: %57"
-],
-"impact": "ABD'nin getirdiği tarifeler kısa vadede ABD'de bakır fiyat primlerini artırırken, küresel pazarlarda ve Çin'de arzın daralmasına ve fiyatların yüksek kalmasına neden olabilir.",
-"importance": 7,
-"area": "piyasa",
-"companies": [
-[
-"Freeport-McMoRan",
-"FCX"
-],
-[
-"Teck Resources",
-"TECK"
-],
-[
-"Rio Tinto",
-"RIO"
-],
-[
-"BHP Group",
-"BHP"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Copper prices surge as Trump puts 15% tariff on refined product"
-},
 "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119": {
 "title_tr": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
 "text": "Brent petrolün varil fiyatı, Orta Doğu'daki artış gösteren jeopolitik riskler ve arz endişeleriyle birlikte yüzde 5'in üzerinde artarak 89,06 dolara yükseldi. ABD'nin İran'ı hedef alan askeri saldırıları değerlendirdiği iddiaları ve Yemen'deki Husilerin enerji tesislerine yönelik saldırıları piyasadaki endişeleri artırdı. Analistler, bölgedeki sevkiyat aksaklıklarının 2027'nin ilk yarısında petrol fiyatlarını destekleyebileceğini belirtiyor.",
@@ -10890,26 +10776,6 @@
 "from": "TRT Haber",
 "head": "Bakan Kurum: Milat gibi adımları bir yıla sığdırdık"
 },
-"https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main": {
-"title_tr": "Comex Gold Yılı %17.13 Düşüşle 3584.70 Dolar Seviyesinden Tamamladı",
-"text": "Comex Gold yılın son işlem gününde gerilerken, altın ve gümüş günlük bazda yükseliş kaydetti. Ancak yıllık bazda her iki değerli metal de önemli oranlarda değer kaybetti. Bu veriler değerli metallerin yıl sonu kapanış performanslarını yansıtması bakımından izlenmektedir.",
-"facts": [
-"Comex Gold yıl sonu kapanış fiyatı: $3584.70",
-"Comex Gold yıllık değişim: %17.13 düşüş",
-"Altın günlük değişim (Perşembe): %1.8 artış",
-"Gümüş günlük değişim (Perşembe): %5.4 artış",
-"Altın yıllık değişim: %17 düşüş",
-"Gümüş yıllık değişim: %39 düşüş"
-],
-"impact": "Değerli metallerde yıllık bazda yaşanan düşüşler piyasalarda kar realizasyonu ve fiyat hareketliliğine işaret etmektedir.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Comex Gold Ends the Year 17.13% Lower at $3584.70"
-},
 "https://www.aa.com.tr/tr/bilim-teknoloji/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398": {
 "title_tr": "ABD'nin Virginia Eyaletinde Artan Siber Tehditler Nedeniyle Olağanüstü Hal İlan Edildi",
 "text": "Virginia Valisi Abigail Spanberger, kamu kurumlarını hedef alan artan siber saldırılar ve siber tehditler sebebiyle olağanüstü hal ilan eden kararnameyi imzaladı. Yapay zekanın siber saldırıların hızını ve etkinliğini artırdığı, müdahale taleplerinin ciddi oranlarda yükseldiği vurgulandı. Bu karar, eyalet kaynaklarının hızlıca seferber edilmesini ve temel hizmetlerin korunmasını amaçlıyor.",
@@ -10957,5 +10823,151 @@
 "scale": 2,
 "from": "BBC",
 "head": "Actor sues over Grand Theft Auto 6 character's resemblance to him"
+},
+"https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": {
+"title_tr": "Trump'ın %15 tarifesi sonrasında bakır fiyatları Temmuz 2025'ten bu yana en sert yükselişi kaydetti",
+"text": "Beyaz Saray, iç üretimi artırmak amacıyla rafine bakır ithalatına %15 oranında tarife getirildiğini açıkladı. Bu karar, ABD'li alıcıların tarifeler yürürlüğe girmeden önce stok yapmasına yol açarken ön ayarlı U.S. copper futures %10 artış kaydetti. Analistler tarifelerin ABD'li üreticiler için maliyetleri artıracağını ve küresel arz dengelerini değiştireceğini belirtiyor.",
+"facts": [
+"Tarife oranı: %15 (1 Ocak'tan itibaren geçerli)",
+"Tarife artış hedefi: %30 (1 Ocak 2028'den itibaren)",
+"Front-month U.S. copper futures artış: %10",
+"Front-month U.S. copper futures kapanış: $6.031 per pound",
+"Three-month copper futures (London) ve Shanghai kontratları artış: %9'a kadar",
+"Freeport-McMoRan hisse değişimi: %12.5 artış",
+"Teck Resources hisse değişimi: %4.5 artış",
+"Rio Tinto ve BHP Group hisse değişimi: %1.7 artış"
+],
+"impact": "Tarifeler kısa vadede ABD fiyatlarının London fiyatlarına göre prim yapmasını sağlayacak ve küresel piyasalarda arzı daraltarak fiyatları destekleyecektir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Freeport-McMoRan",
+"FCX"
+],
+[
+"Teck Resources",
+"TECK"
+],
+[
+"Rio Tinto",
+"RIO"
+],
+[
+"BHP Group",
+"BHP"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+},
+"https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html": {
+"title_tr": "Bu yılın en çok ve en az kazandıran 3 hissemiz ve geride kalanların toparlanması için gerekenler",
+"text": "Investing Club, her hafta içi son işlem saatine doğru yatırımcılara yönelik Homestretch bültenini yayınlamaktadır. Bülten, yılın en iyi ve en kötü performans gösteren 3 hissesini ele almaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+},
+"https://www.aa.com.tr/tr/dunya/abd-ulkedeki-ukraynalilar-icin-gecici-koruma-statusunu-nisana-kadar-uzatti/4177443": {
+"title_tr": "ABD, ülkedeki Ukraynalılar için geçici koruma statüsünü nisana kadar uzattı",
+"text": "ABD İç Güvenlik Bakanlığına bağlı kurum, ülkedeki Ukraynalılara yönelik geçici koruma statüsünün nisan ayına kadar uzatıldığını bildirdi. Kararın gerekçesi olarak Ukrayna'daki devam eden hava saldırıları ve güvenlik riskleri gösterildi.",
+"facts": [
+"Koruma statüsü bitiş tarihi: Nisan"
+],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD, ülkedeki Ukraynalılar için geçici koruma statüsünü nisana kadar uzattı"
+},
+"https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main": {
+"title_tr": "Altın ve Gümüş Tarihin En Kötü Yıllarını Yaşadı",
+"text": "Altın ve gümüş günlük bazda yükseliş kaydetse de, tarihi olarak en kötü yıllarından birini geride bıraktı.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gold and Silver Suffer Worst Years on Record"
+},
+"https://www.aa.com.tr/tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398": {
+"title_tr": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+"text": "Virginia Valisi Abigail Spanberger, artan siber tehditler ve kamu kurumlarına yönelik saldırılar nedeniyle olağanüstü hal ilan eden kararnameyi imzaladı. Açıklamada, yapay zekanın siber saldırıların hızını ve etkinliğini artırdığı, küresel müdahale taleplerinin 1 Aralık'tan bu yana yüzde 3 bin arttığı belirtildi. Kararname, eyaletin kaynaklarını seferber etmesini ve savunmasını güçlendirmesini sağlayacak.",
+"facts": [
+"Müdahale talebi artışı: yüzde 3 bin (1 Aralık'tan bu yana)"
+],
+"impact": "",
+"importance": 2,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi"
+},
+"https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main": {
+"title_tr": "Bitcoin Yıl Sonu Kuantum Rallisindeki Kazançlarını Siliyor",
+"text": "Lider kripto para birimi Bitcoin, gece ve sabah saatlerinde 51.000 doların üzerine çıkan ralliden geri çekildi. Öğleden sonra işlemlerinde yüzde 0,6 artıda 49.109 dolardan işlem görüyor.",
+"facts": [
+"Bitcoin fiyatı: 49.109 dolar",
+"Değişim: yüzde 0,6 yukarıda",
+"Ralli zirvesi: 51.000 dolar üzeri"
+],
+"impact": "Bitcoin, 51.000 dolar üzerini gördüğü ralliden geri çekilerek 49.109 dolar seviyesinde işlem görüyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bitcoin Pares Gains From Year-End Quantum Rally"
+},
+"https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409": {
+"title_tr": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+"text": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring A.Ş.'nin faaliyet iznini kendi talebi üzerine iptal etti. 30 Aralık 2026 tarihli ve 11631 sayılı karar Resmi Gazete'nin 5. Mükerrer sayısında yayımlandı. İptal işlemi ilgili kanunun 50'nci maddesinin birinci fıkrasının (e) bendi uyarınca gerçekleştirildi.",
+"facts": [
+"Kurum: BDDK",
+"Şirket: Kapital Faktoring A.Ş.",
+"Karar tarihi: 30 Aralık 2026",
+"Karar sayısı: 11631",
+"Yasal dayanak: 6361 sayılı Kanun'un 50'nci maddesinin birinci fıkrasının (e) bendi"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"BDDK"
+],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti"
+},
+"https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
+"title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
+"text": "Yazara göre Türkiye ekonomisi ve iş dünyası açısından zorlu bir döneme girilmektedir. 2026 yılı geride bırakılırken ekonomik göstergeler ve jeopolitik gelişmeler ön plana çıkmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?"
 }
 }
