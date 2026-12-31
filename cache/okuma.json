@@ -1,7 +1,7 @@
 {
-"www.aa.com.tr": {
+"www.bbc.co.uk": {
 "hata": null,
-"ok": 3
+"ok": 1
 },
 "www.bloomberght.com": {
 "hata": null,
@@ -20,11 +20,7 @@
 "ok": 0
 },
 "www.hurriyet.com.tr": {
-"hata": null,
-"ok": 1
-},
-"www.trthaber.com": {
-"hata": null,
-"ok": 3
+"hata": "metin bulunamadı",
+"ok": 0
 }
 }
