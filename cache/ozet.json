@@ -1,137 +1,4 @@
 {
-"https://www.cumhuriyet.com.tr/siyaset/yandas-nagehan-alci-mhp-li-isimden-aldigi-secim-tarihi-kulisini-paylasti-bir-kenara-yaz-dedi-2569220": {
-"title_tr": "MHP'li isimden seçim tarihi kulisi",
-"text": "Yazar Nagehan Alçı, MHP'li bir isimle yaptığı görüşmeye dayanarak olası seçim tarihleri için 2028 baharını işaret etti. En yüksek olasılıklı tarih olarak 16 Nisan ve 30 Nisan 2028 öne sürüldü.",
-"facts": [
-"Olası birinci tur seçim tarihi: 16 Nisan 2028",
-"Olası ikinci tur seçim tarihi: 30 Nisan 2028",
-"Alternatif birinci tur tarihleri: 5 Mart 2028 veya 19 Mart 2028",
-"Alternatif ikinci tur tarihleri: 12 Mart 2028 veya 26 Mart 2028"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "Yandaş Nagehan Alçı, MHP'li isimden aldığı 'seçim tarihi' kulisini paylaştı: 'Bir kenara yaz dedi'"
-},
-"https://www.cumhuriyet.com.tr/siyaset/erdogan-dan-partisine-2027-ve-burokrasi-uyarisi-bazi-seyler-olusmadan-tedbir-almaliyiz-2569215": {
-"title_tr": "Erdoğan'dan partisine 2027 ve bürokrasi uyarısı",
-"text": "AKP MYK toplantısında Hal Yasası teklifi ele alınırken, Cumhurbaşkanı Erdoğan 2027 yılının önemine vurgu yaptı. Erdoğan, raydan çıkmış bürokrasinin siyaset tarafından denetlenmesi gerektiğini belirtti.",
-"facts": [
-"Hedeflenen düzenlemeler: Ticaret Bakanlığının denetimlerde doğrudan devreye girmesi, yüksek idari yaptırımlar, aynı hal içinde tüccardan tüccara mal devrinin yasaklanması"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "Erdoğan'dan partisine 2027 ve bürokrasi uyarısı"
-},
-"https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506": {
-"title_tr": "Türkiye'nin 2027 Ekonomi Ajandasında Dezenflasyon ve Ticaret Diplomasisi Öne Çıkacak",
-"text": "Türkiye ekonomisi, 2027 yılında dezenflasyon süreci, sürdürülebilir büyüme hedefleri ve ticaret diplomasisi odaklı bir gündemle hareket edecek. Yılın ilk haftasında açıklanacak aralık ayı enflasyon ve dış ticaret verileri ile emeklilere yönelik yeni düzenlemeler yakından takip edilecek.",
-"facts": [
-"Kasım 2026 TÜFE yıllık enflasyon: %30,08",
-"Bakan Şimşek 2027 enflasyon öngörüsü: %21",
-"2026 üçüncü çeyrek GSYH büyümesi: %3",
-"2025 yılı büyümesi: %3,7",
-"2026 yılı büyüme tahmini: %3,3",
-"2027 yılı büyüme tahmini (OVP): %4,2",
-"TCMB repo ihale faiz oranı (10 Aralık 2026): %36",
-"TCMB 2027 ilk PPK toplantı tarihi: 21 Ocak"
-],
-"impact": "Açıklanacak enflasyon verileri, TCMB faiz kararları ve emekli maaşı düzenlemeleri iç piyasanın yönünü belirleyecek.",
-"importance": 7,
-"scale": 2,
-"from": "AA",
-"head": "Türkiye'nin 2027 Ekonomi Ajandasında Dezenflasyon ve Ticaret Diplomasisi Öne Çıkacak"
-},
-"https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-yazilimi-natoda-operasyonel-kullanima-sunuldu/4175481": {
-"title_tr": "HAVELSAN'ın Yazılımı NATO'da Operasyonel Kullanıma Sunuldu",
-"text": "HAVELSAN'ın çoklu taktik veri bağı ağ planlama yazılımı NAJT, NATO Müttefik Hava Komutanlığı bünyesinde operasyonel ortama konuşlandırıldı. Yazılım, uluslararası kabul ve güvenlik akreditasyon süreçlerini Almanya'nın Ramstein kentinde başarıyla tamamladı.",
-"facts": [
-"İlgili kurumlar: NATO AIRCOM, NCIA, HAVELSAN",
-"Sözleşme yılı: 2025",
-"Final System Acceptance (FSA) tamamlama tarihi: Aralık 2026",
-"Tamamlandığı yer: Ramstein, Almanya"
-],
-"impact": "HAVELSAN'ın mühendislik birikiminin uluslararası ölçekte kullanılmasını sağlayan önemli bir savunma sanayi gelişmesidir.",
-"importance": 3,
-"scale": 2,
-"from": "AA",
-"head": "HAVELSAN'ın Yazılımı NATO'da Operasyonel Kullanıma Sunuldu"
-},
-"https://www.trthaber.com/haber/gundem/turkiye-2026da-diplomasinin-merkezlerinden-oldu-968418.html": {
-"title_tr": "Türkiye 2026'da Diplomasinin Merkezlerinden Biri Oldu",
-"text": "Dışişleri Bakanı Hakan Fidan, 2026 yılı boyunca çok sayıda uluslararası zirveye katıldı ve Türkiye'de çok sayıda üst düzey ismi ağırladı. Yıl boyunca bölgesel krizler, ikili ilişkiler ve ticaret diplomasisi odaklı yoğun bir görüşme trafiği yürütüldü.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye 2026'da Diplomasinin Merkezlerinden Biri Oldu"
-},
-"https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": {
-"title_tr": "ABD Ekonomisi 2027'ye Girerken Büyümesini Sürdürse de Enflasyon Baskısı Devam Ediyor",
-"text": "ABD ekonomisi 2026 yılında tüketici harcamaları ve yapay zeka yatırımlarının desteğiyle büyüse de jeopolitik gerilimler ve enerji maliyetleri enflasyon baskısını artırdı. Fed projeksiyonlarına göre büyüme beklentileri yukarı yönlü revize edilirken, analistler 2027'de faiz artış ihtimallerine dikkat çekiyor.",
-"facts": [
-"2026 1. çeyrek GSYH büyümesi (yıllıklandırılmış): %2,5",
-"2026 2. çeyrek GSYH büyümesi (yıllıklandırılmış): %2,2",
-"2026 3. çeyrek GSYH büyümesi (yıllıklandırılmış): %4,3",
-"İşsizlik oranı aralığı (2026): %4 - %4,4",
-"Kasım 2026 TÜFE yıllık enflasyon: %3,7",
-"Fed 2026 GSYH büyüme tahmini: %2,9",
-"Fed 2027 GSYH büyüme tahmini: %2,5",
-"Fed 2027 enflasyon tahmini: %2,4"
-],
-"impact": "Yapay zeka yatırımları ve enerji fiyatlarındaki seyir piyasalarda volatiliteye ve Fed'in para politikası kararlarına doğrudan etki ediyor.",
-"importance": 8,
-"scale": 2,
-"from": "AA",
-"head": "ABD Ekonomisi 2027'ye Girerken Büyümesini Sürdürse de Enflasyon Baskısı Devam Ediyor"
-},
-"https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": {
-"title_tr": "Yapay Zeka Patlaması Beş Teknoloji Devini S&P 500'ün Kalanından Daha Fazla Harcama Yapmaya Yöneltiyor",
-"text": "Amazon, Alphabet, Meta, Microsoft ve Oracle gibi teknoloji devlerinin 2027 yılında toplam 1,2 trilyon dolar sermaye harcaması yapması bekleniyor. Bu durum yapay zeka yatırımlarının ulaştığı devasa boyutu gözler önüne seriyor.",
-"facts": [
-"Toplu sermaye harcamaları: 1,2 trilyon dolar",
-"Öngörülen yıl: 2027",
-"Etkilenen şirketler: Amazon, Alphabet, Meta, Microsoft, Oracle"
-],
-"impact": "Teknoloji sektöründeki devasa sermaye harcamaları piyasalarda yapay zeka odaklı harcama dalgasını destekliyor.",
-"importance": 5,
-"scale": 2,
-"from": null
-},
-"https://www.cumhuriyet.com.tr/siyaset/son-dakika-milli-savunma-bakanligi-duyurdu-s-400-ler-ulkemizden-ayrildi-2569219": {
-"title_tr": "Milli Savunma Bakanlığı Duyurdu: S-400'ler Ülkemizden Ayrıldı",
-"text": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını açıkladı. Konuya ilişkin mektup ABD Savaş Bakanı Pete Hegseth'e gönderilirken, sistemlerin nereye gittiği ve detaylar haftalık bilgilendirme toplantısında paylaşılacak.",
-"facts": [
-"Sistem: S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri",
-"İlgili makam: Milli Savunma Bakanlığı",
-"Muhatap: ABD Savaş Bakanı Pete Hegseth"
-],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "Milli Savunma Bakanlığı Duyurdu: S-400'ler Ülkemizden Ayrıldı"
-},
-"https://www.dunya.com/foto-galeri/ekonomi/2-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852634": {
-"title_tr": "2 Milyon TL'nin Aylık Getirisi Ne Kadar? Aralık Ayı Mevduat Faizleri",
-"text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları yüzde 45 seviyesine ulaşırken, 2 milyon TL'nin 32 günlük net getirisi bankalara göre farklılık gösteriyor. En yüksek ve en düşük getiri arasında 17 bin 358,91 TL fark bulunuyor.",
-"facts": [
-"Mevduat faiz oranları: %45",
-"Anapara tutarı: 2.000.000 TL",
-"Vade: 32 günlük",
-"Tarih: Aralık 2026 / 30 Aralık 2026"
-],
-"impact": "Yatırımcılar için TL mevduat getirileri alternatif getiri arayışında belirleyici olmaya devam ediyor.",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "2 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri"
-},
 "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
 "title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
 "text": "Yazara göre 2026 yılında jeopolitik gerilimler ve petrol şoklarına rağmen ekonomik büyüme dirençli kalırken, 2027'de yapay zeka yatırımlarının yarattığı baloncuk ve iklim riskleri küresel finansal kriz tehdidini artırıyor. Piyasaların beklediği yumuşak iniş senaryosunun düşük olasılık olduğunu savunan yazar, yatırımların sürmesi ya da balonun patlaması arasında bir tercih yapılması gerekeceğini öngörüyor.",
@@ -9616,8 +9483,8 @@
 "scale": 2,
 "from": null,
 "head": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.ekonomim.com/kose-yazisi/abdde-kurduklari-falai-16-milyar-dolari-buldu-selcuk-yasar-odulu-aldi/940582": {
 "title_tr": "ABD'de kurdukları Fal.ai 16 milyar doları buldu, Selçuk Yaşar Ödülü aldı",
@@ -9633,8 +9500,8 @@
 "scale": 2,
 "from": null,
 "head": "ABD’de kurdukları ‘Fal.ai’ 16 milyar doları buldu, ‘Selçuk Yaşar Ödülü’ aldı",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/ekonomi/kitlerin-borc-stoku-14-trilyon-lirayi-asti-haberi-852775": {
 "title_tr": "KİT'lerin borç stoku 1,4 trilyon lirayı aştı",
@@ -9652,8 +9519,8 @@
 "scale": 2,
 "from": null,
 "head": "KİT'lerin borç stoku 1,4 trilyon lirayı aştı",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581": {
 "title_tr": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
@@ -9670,8 +9537,8 @@
 "scale": 2,
 "from": null,
 "head": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.ekonomim.com/kose-yazisi/turkiye-nire-kuba-nire/940579": {
 "title_tr": "Türkiye nire, Küba nire?",
@@ -9685,8 +9552,8 @@
 "scale": 2,
 "from": null,
 "head": "Türkiye nire, Küba nire?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.ekonomim.com/kose-yazisi/gecen-yilin-kazananlari-bu-yil-ne-yapti/940580": {
 "title_tr": "Geçen yılın kazananları bu yıl ne yaptı?",
@@ -9702,8 +9569,8 @@
 "scale": 2,
 "from": null,
 "head": "Geçen yılın kazananları bu yıl ne yaptı?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan gri Bursa'ya: Bu şehir nereye gidiyor?",
@@ -9717,8 +9584,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeşil Bursa’dan gri Bursa’ya: Bu şehir nereye gidiyor?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/dunya-kac-beden-kuculecek-modanin-gelecegini-ilac-sirketleri-mi-belirliyor/852581": {
 "title_tr": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
@@ -9732,8 +9599,8 @@
 "scale": 2,
 "from": null,
 "head": "Dünya kaç beden küçülecek? Modanın geleceğini ilaç şirketleri mi belirliyor?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/avrupanin-2027-bekleyisi/852588": {
 "title_tr": "Avrupa’nın 2027 bekleyişi",
@@ -9747,8 +9614,8 @@
 "scale": 2,
 "from": null,
 "head": "Avrupa’nın 2027 bekleyişi",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
 "title_tr": "2027’de rekabet gücümüzü nasıl koruyacağız?",
@@ -9762,8 +9629,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de rekabet gücümüzü nasıl koruyacağız?",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/2027ye-devreden-kalkinma/852589": {
 "title_tr": "2027’ye devreden kalkınma",
@@ -9777,8 +9644,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’ye devreden kalkınma",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.dunya.com/kose-yazisi/sirketlerin-2027-sinavi/852578": {
 "title_tr": "Şirketlerin 2027 sınavı",
@@ -9794,8 +9661,8 @@
 "scale": 2,
 "from": null,
 "head": "Şirketlerin 2027 sınavı",
-"tries": 2,
-"tried": 1798736816
+"tries": 3,
+"tried": 1798741511
 },
 "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-mevduati-artti-968653.html": {
 "title_tr": "Bankacılık sektörünün mevduatı arttı",
@@ -10276,8 +10143,8 @@
 "scale": 2,
 "from": null,
 "head": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu",
-"tries": 1,
-"tried": 1798736816
+"tries": 2,
+"tried": 1798741511
 },
 "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390": {
 "title_tr": "Piyasa özeti: 31 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
@@ -10342,8 +10209,8 @@
 "scale": 2,
 "from": null,
 "head": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı",
-"tries": 1,
-"tried": 1798736816
+"tries": 2,
+"tried": 1798741511
 },
 "https://www.borsagundem.com.tr/borsa-ve-viop-yilin-son-seansini-2yi-asan-artisla-kapatti": {
 "title_tr": "Borsa ve VİOP yılın son seansını %2’yi aşan artışla kapattı",
@@ -10806,7 +10673,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027 Yılı Yemek Bedeli İstisnası KDV Dahil 418 TL olarak açıklandı: Pluxee ile Çalışan Başına Yılda 116.500 TL İşverenin Cebinde Kalacak"
+"head": "2027 Yılı Yemek Bedeli İstisnası KDV Dahil 418 TL olarak açıklandı: Pluxee ile Çalışan Başına Yılda 116.500 TL İşverenin Cebinde Kalacak",
+"tries": 1,
+"tried": 1798741511
 },
 "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html": {
 "title_tr": "Kişisel yapay zeka ajanlarına verilerinize veya paranıza erişim vermeden önce bilmeniz gerekenler",
@@ -10873,6 +10742,161 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor"
+"head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
+"tries": 1,
+"tried": 1798741511
+},
+"https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories": {
+"title_tr": "Borsa 2027 yılına girerken nasıl dönüştü",
+"text": "Haber, borsa piyasasının 2027 yılına girerken geçirdiği dönüşümü ele almaktadır. Metin aynı zamanda canlı istihdam pazarları ve emeklilik kaygıları üzerine öneriler içermektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "How the stock market has been transformed heading into 2027"
+},
+"https://www.dunya.com/enerji/bakan-bayraktar-duyurdu-gabarda-petrol-uretiminde-yeni-rekor-haberi-852791": {
+"title_tr": "Bakan Bayraktar duyurdu: Gabar'da petrol üretiminde yeni rekor",
+"text": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekoruna ulaştığını açıkladı. Açıklamada, yerli enerji kaynaklarının artırılması, dışa bağımlılığın azaltılması ve kömür sektörüne sağlanan desteklerin önemi vurgulandı.",
+"facts": [
+"Gabar günlük petrol üretimi: 86 bin 600 varil",
+"Yıl sonu hedefi: 90 bin varil",
+"Türkiye'nin elektrik kurulu gücü: 130 bin megavat",
+"Enerji ithalatı: Yılda ortalama 60-70 milyar dolar",
+"Yerli kömürden elektrik üretimi: 33 milyar kilovatsaat",
+"Alım garantisi süresi: 2029 sonuna kadar"
+],
+"impact": "Yerli enerji üretimi, istihdamın korunması ve enerji ithalatının azaltılmasına yönelik destekler enerji sektöründe faaliyet gösteren şirketler için öngörülebilirlik sağlıyor.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Bayraktar duyurdu: Gabar'da petrol üretiminde yeni rekor"
+},
+"https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-mirasimiz-kudus-dernegi-uyelerini-kabul-etti/4177342": {
+"title_tr": "Adalet Bakanı Gürlek, Mirasımız Kudüs Derneği üyelerini kabul etti",
+"text": "Adalet Bakanı Akın Gürlek, Mirasımız Kudüs Derneği heyetini kabul ederek Filistin halkının haklı davasını ve uluslararası alanda yürütülen hukuki süreçleri değerlendirdi. Gürlek, Türkiye'nin her zaman mazlumların ve Gazze halkının yanında yer almaya devam edeceğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Adalet Bakanı Gürlek, Mirasımız Kudüs Derneği üyelerini kabul etti"
+},
+"https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report": {
+"title_tr": "Demos raporuna göre, Londra dışına daha fazla harcama yapılmadıkça Burnham'ın her bölgede büyüme hedefi başarısız olacak",
+"text": "Demos tarafından hazırlanan rapora göre, Britanya'nın kamu finans kurumları kişi başına Londra'ya diğer bölgelere kıyasla dört kat daha fazla yatırım yapıyor. Rapor, bölgesel dengesizliğin giderilmesi ve hükümetin her bölgede büyüme hedefine ulaşabilmesi için Londra dışındaki yatırımların artırılması gerektiğini savunuyor.",
+"facts": [
+"British Business Bank ekonomik katkısı Londra: 380 pound per head",
+"İngiltere genel ortalaması: Yaklaşık 125 pound per head",
+"Kuzey batı: 91 pound",
+"Yorkshire ve Humber: 88 pound",
+"Kuzey doğu: 73 pound",
+"Doğu Midlands: 60 pound",
+"İskoçya ve Kuzey İrlanda: 50 poundun biraz üzerinden",
+"National Wealth Fund kişi başı yatırım Kuzey Doğu: Yaklaşık 290 pound"
+],
+"impact": "Kamu finansmanının coğrafi dağılımındaki olası değişimler bölgesel ekonomileri ve ilgili sektörlerdeki yatırımları etkileyebilir.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank"
+},
+"https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404": {
+"title_tr": "Trafik cezaları, MTV ve harçlara yeni yıl zammı",
+"text": "Yeni yılda trafik cezaları, Motorlu Taşıtlar Vergisi ile pasaport ve ehliyet harçları artırıldı. Kırmızı ışık ihlali, alkollü araç kullanımı ve cep telefonuyla konuşma gibi birçok kural ihlalinin cezaları güncellendi. Yeni tarife 1 Ocak 2027 tarihinden itibaren yürürlüğe girecek.",
+"facts": [
+"Kırmızı ışık ilk ihlal: 6 bin 391 lira",
+"Kırmızı ışık ikinci ihlal: 12 bin 783 lira",
+"Kırmızı ışık üçüncü ihlal: 19 bin 174 lira",
+"Ruhsatsız araç kullanma cezası: 58 bin 802 lira",
+"Emniyet kemeri takmama cezası: 3 bin 196 lira",
+"Alkollü araç ilk ihlal: 32 bin 196 lira",
+"Alkollü araç ikinci ihlal: 63 bin 915 lira",
+"Alkollü araç üçüncü ihlal: 191 bin 745 lira"
+],
+"impact": "Artan vergi, harç ve ceza tutarları hanehalkı harcamalarını ve enflasyon beklentilerini yukarı yönlü etkileyebilir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Trafik cezaları, MTV ve harçlara yeni yıl zammı"
+},
+"https://www.haberturk.com/ozel-icerikler/abdurrahman-yildirim-1018/3938865-2027de-kriz-nerede-firsat-nerede": {
+"title_tr": "2027'de kriz nerede, fırsat nerede?",
+"text": "Yazara göre 2027 yılında küresel piyasalar siber güvenlik kesintileri, Avrupa'nın borç sınavı, Fed'in enflasyon politikası, ABD-Çin rekabeti ve Tayvan gerilimi gibi önemli risklerle karşı karşıya kalacak. Bu risklerin yanında yapay zekâ verimliliği, altyapı yatırımları ve alternatif üretim merkezleri yeni yatırım fırsatları sunabilir. Yazar, yüksek reel faizlerin ve artan borçlanma maliyetlerinin varlık fiyatları üzerinde belirleyici olacağını öngörüyor.",
+"facts": [],
+"impact": "Yazara göre yüksek reel faizler ve borçlanma maliyetleri teknoloji hisselerinde düzeltmeye yol açabilirken, siber güvenlik, altyapı, enerji ve alternatif üretim alanları öne çıkabilir.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Habertürk",
+"head": "2027’de kriz nerede, fırsat nerede?"
+},
+"https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İran 'hazır ve nazır' uyarılarında bulunurken, Trump ABD'nin büyük saldırılarını değerlendiriyor",
+"text": "ABD medyasında yer alan haberlere göre Başkan Donald Trump, müzakerelerde ilerleme sağlanamaması ve Hürmüz Boğazı'ndaki saldırılar nedeniyle İran'a yönelik yeni bir askeri operasyon seçeneğini değerlendiriyor. İran Dışişleri Bakanı Abbas Araghchi, ülkesinin her türlü yeni saldırıya karşı tamamen hazır olduğunu belirtti. Gelişmelerin ardından küresel piyasalarda petrol fiyatları yükseliş gösterdi.",
+"facts": [
+"Brent crude: $89.46",
+"WTI crude: $81.12"
+],
+"impact": "Olası ABD askerî müdahalesi endişeleriyle Brent crude ve WTI crude fiyatlarında yükseliş görüldü.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
+},
+"https://www.ekonomim.com/ekonomi/mahfi-egilmez-2027-tahminlerini-acikladi-altin-dolar-faiz-ve-enflasyonda-neler-olacak-haberi-940997": {
+"title_tr": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?",
+"text": "İktisatçı Mahfi Eğilmez, 2027 yılına ilişkin küresel ve yerel ekonomi öngörülerini paylaştı. Değerlendirmede altının portföylerdeki yeri, doların küresel seyri, faiz ve enflasyon beklentileri ele alındı.",
+"facts": [],
+"impact": "Mahfi Eğilmez'in piyasa ve ekonomi üzerine analist görüşleri yatırımcı değerlendirmelerini etkileyebilir.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?"
+},
+"https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386": {
+"title_tr": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
+"text": "Hazine ve Maliye Bakanlığı tarafından 2027 yılında uygulanacak yeniden değerleme oranı yüzde 27,83 olarak belirlenmiştir. Bu oran doğrultusunda gelir vergisi tarifesi dilimleri, istisnalar, harçlar ve motorlu taşıtlar vergisi tutarları güncellenmiştir. Yapılan düzenlemelerle mükelleflerin vergi dilimleri ve istisna sınırları artırılmıştır.",
+"facts": [
+"Yeniden değerleme oranı: %27,83",
+"Gelir vergisi 1. dilim: 240 bin lira",
+"Gelir vergisi 2. dilim: 500 bin lira",
+"Gelir vergisi 3. dilim: 1 milyon 270 bin lira",
+"Ücret gelirleri 3. dilim: 1 milyon 900 bin lira",
+"Yemek parası istisnası: 380 lira",
+"Yol parası istisnası: 200 lira"
+],
+"impact": "Mükelleflerin daha yüksek vergi dilimlerine geçiş sınırları ve istisna tutarları artırılarak vergi yükü yeniden düzenlenmiştir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı"
 }
 }
