@@ -1,194 +1,4 @@
 {
-"https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories": {
-"title_tr": "Dow ve S&P 500, Nisan 2025'ten bu yana ilk 'death cross' sinyaline hazırlanıyor",
-"text": "Dow ve S&P 500 endeksleri Nisan 2025'ten bu yana ilk 'death cross' formasyonuna doğru ilerliyor. Analistler, 'death cross'un genellikle gecikmeli bir gösterge olduğunu ancak yine de takip edilmeye değer olduğunu belirtiyor.",
-"facts": [],
-"impact": "",
-"importance": 6,
-"scale": 2,
-"from": null
-},
-"https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1": {
-"title_tr": "Kering yöneticisinden lüks tüketim müşterileri için dikkat çeken sözler",
-"text": "Kering yöneticisi Luca de Meo, Gucci etkinliğinde lüks tüketim müşterilerinin bir tür hastalığa sahip olması gerektiğini söyledi. Bu açıklamalar, şirketin zengin alışverişçileri geri kazanmaya çalıştığı bir dönemde şirket üzerindeki baskıyı artırabilir.",
-"facts": [],
-"impact": "Şirketin zengin alışverişçileri geri kazanma çabaları üzerinde baskı oluşturabilir.",
-"importance": 3,
-"scale": 2,
-"from": null
-},
-"https://www.ekonomim.com/ekonomi/spk-kararlari-aciklandi-5-bankaya-borclanma-3-sirkete-birlesme-onayi-haberi-940561": {
-"title_tr": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı",
-"text": "Sermaye Piyasası Kurulu, Egeyapı Avrupa GYO'nun yüzde 400 bedelsiz sermaye artırımı başvurusunu onayladı. Ayrıca beş bankanın borçlanma aracı ihraçları ile üç gayrimenkul yatırım ortaklığının birleşme işlemlerine ilişkin başvurularına onay verildi.",
-"facts": [
-"Egeyapı Avrupa GYO bedelsiz sermaye artırımı: %400",
-"Onaylanan borçlanma aracı ihraç eden banka sayısı: 5",
-"Onaylanan birleşme işlemi yapan GYO sayısı: 3"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı"
-},
-"https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560": {
-"title_tr": "SPK'dan altı yatırım fonu için tasfiye kararı",
-"text": "Sermaye Piyasası Kurulu, dört farklı portföy yönetim şirketi bünyesinde faaliyet gösteren altı yatırım fonunun tasfiye edilmesine yönelik başvuruları onayladı.",
-"facts": [
-"Tasfiye edilen yatırım fonu sayısı: 6",
-"İlgili portföy yönetim şirketi sayısı: 4"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "SPK'dan altı yatırım fonu için tasfiye kararı"
-},
-"https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559": {
-"title_tr": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
-"text": "Sermaye Piyasası Kurulu, Borsa İstanbul'da kredili işlemler için uygulanan asgari yüzde 20 özkaynak oranı tedbirinin süresini uzattı. Bu karar, piyasadaki kredili işlem koşullarının mevcut esneklikle devam etmesini sağlıyor.",
-"facts": [
-"Özkaynak oranı: %20",
-"Asgari normal özkaynak oranı: %35",
-"Bitiş tarihi: 29 Ocak 2027 seans sonu"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558": {
-"title_tr": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
-"text": "Sermaye Piyasası Kurulu, serbest fonların portföylerindeki hisse senetleri için uygulanan yoğunlaşma sınırlamalarında değişikliğe gitti. Daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi paylarını da kapsayacak şekilde genişletildi.",
-"facts": [
-"Muafiyet kapsamı genişletilen endeks: BIST 100 Endeksi",
-"Önceki kapsam: BIST 30 hisseleri"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi"
-},
-"https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595": {
-"title_tr": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
-"text": "Sermaye Piyasası Kurulu, bir gayrimenkul yatırım ortaklığının bedelsiz sermaye artırımına izin verirken, çeşitli bankaların borçlanma aracı ihraç başvurularını onayladı. Ayrıca Kurul, altı fonun tasfiyesini ve üç gayrimenkul şirketinin birleşmesini onayladı.",
-"facts": [
-"Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı AŞ bedelsiz sermaye artırımı: 800 milyon lira",
-"Borçlanma aracı ihraç başvurusu onaylanan kurumlar: Türkiye İş Bankası, Misyon Yatırım Bankası, Aktif Yatırım Bankası, Akbank ve Ziraat Bankası",
-"Tasfiye edilen fon sayısı: 6",
-"Birleşmesine onay verilen gayrimenkul şirketi sayısı: 3"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay"
-},
-"https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190": {
-"title_tr": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
-"text": "Sermaye Piyasası Kurulu, doğrudan ve dolaylı pay sahipliği bilgilerinin açıklanmasında esas alınan yüzde 10'luk eşiği yüzde 3'e düşürdü. Ayrıca serbest fonların portföy yoğunlaşma sınırlamalarındaki muafiyet BIST 100 hisselerini kapsayacak şekilde genişletildi.",
-"facts": [
-"Eski eşik: %10",
-"Yeni eşik: %3",
-"Yürürlük tarihi: 25 Ocak 2027",
-"Muafiyet kapsamı: BIST 100 hisseleri"
-],
-"impact": "Borsada işlem gören şirketlerin pay sahipliği şeffaflığı artacak ve serbest fonlar için BIST 100 hisselerinde portföy esnekliği sağlanacak.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi"
-},
-"https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "ABD'nin Küba'ya Yönelik Saldırısı BM Güvenlik Konseyi'nde Tartışıldı",
-"text": "ABD'nin Havana'daki bir tersaneye düzenlediği hassas saldırı, BM Güvenlik Konseyi'nde Rusya ve Çin başta olmak üzere dünya güçlerinin sert eleştirilerine maruz kaldı. BM Genel Sekreteri ve uluslararası toplum saldırının uluslararası hukuku ihlal ettiğini belirtirken, Washington yönetimi Küba'nın artan bir askeri tehdit oluşturduğunu savundu.",
-"facts": [
-"ABD'nin gerekçesi: Küba'nın Florida ve uluslararası nakliye hatlarına saldırabilecek one-way suicide drones üretmesi",
-"Hedef: Havana'daki bir tersane"
-],
-"impact": "Küba saldırısı uluslararası piyasalarda jeopolitik riskleri ve diplomatik gerilimi artırdı.",
-"importance": 7,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.dunya.com/ekonomi/borsada-ortaklik-yapisinda-yeni-donem-dolayli-sahiplikte-esik-yuzde-3e-indi-haberi-852596": {
-"title_tr": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi",
-"text": "Sermaye Piyasası Kurulu borsada işlem gören şirketlerin ortaklık yapılarının takibine ilişkin yeni esaslar belirledi. Düzenleme ile doğrudan ve dolaylı pay sahipliği için uygulanan oran yüzde 10'dan yüzde 3'e düşürüldü. Yeni uygulama 25 Ocak 2027 tarihinde yürürlüğe girecek.",
-"facts": [
-"Doğrudan ve dolaylı pay sahipliği oranı eşiği: %10'dan %3'e düşürüldü",
-"Yürürlük tarihi: 25 Ocak 2027"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi"
-},
-"https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191": {
-"title_tr": "Nvidia, 2026'da Yapay Zeka Şirketlerine Yatırımlarını Arttırdı",
-"text": "Nvidia, yapay zeka ekosistemini genişletmek amacıyla 2024, 2025 ve 2026 yıllarında OpenAI, Anthropic, xAI ve Mistral AI gibi dev girişimlere milyarlarca dolarlık yatırımlar ve satın almalar gerçekleştirdi. Şirketin hisseleri, CEO Jensen Huang hakkındaki iddialar nedeniyle Ekim ayındaki zirvesinden 2026 sonuna kadar yaklaşık yüzde 40 değer kaybetti.",
-"facts": [
-"Nvidia hisseleri: Ekim ayındaki zirvesinden 2026 sonuna kadar yaklaşık yüzde 40 değer kaybetti",
-"PitchBook verileri: Nvidia 2024'te 54, 2025'te 67, 2026'da 139 yatırım anlaşmasına katıldı",
-"OpenAI yatırımı: Nvidia zaman içinde OpenAI'a 100 milyar dolara varan yatırım duyurdu, 122 milyar dolarlık yatırım turuna 30 milyar dolar yatırdı",
-"Anthropic yatırımı: Nvidia halka arz döneminde 10 milyar dolar yatırım yaptı",
-"Hugging Face satın alımı: Eylül 2026'da 12,93 milyar dolara gerçekleştirildi",
-"Groq anlaşması: Eylül 2025'te 20 milyar dolar değerinde teknoloji lisans anlaşması yapıldı",
-"xAI yatırımları: Aralık 2024'te 6 milyar dolarlık ve Ocak 2026'da 20 milyar dolarlık turlara katıldı",
-"Mistral AI yatırımı: Eylül 2026'da 3 milyar euro tutarında D Serisi yatırım turuna katıldı"
-],
-"impact": "Nvidia hisselerinde yaşanan yaklaşık yüzde 40'lık değer kaybı, şirketin yapay zeka alanındaki yoğun yatırım faaliyetleri ve yönetimle ilgili belirsizliklerin piyasadaki etkisini gösteriyor.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Nvidia, 2026'da Yapay Zeka Şirketlerine Yatırımlarını Arttırdı"
-},
-"https://www.ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572": {
-"title_tr": "Ya söylenenler ezber ya bu veriler boş!",
-"text": "Yazara göre, TÜİK tarafından açıklanan 2026 yılı yoksulluk ve yaşam koşulları istatistikleri ile genel söylemler arasında uyumsuzluk bulunmaktadır. Yazar, çalışmanın yöntemine ve verilerin güvenilirliğine dikkat çekmektedir.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Ya söylenenler ezber ya bu veriler boş!"
-},
-"https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": {
-"title_tr": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-"text": "İletişim Başkanı Burhanettin Duran, Türkiye'nin küresel çatışmalarda barış diplomasisi yürüttüğünü ve 2027 yılında müzakere arayışlarının süreceğini belirtti. Ayrıca 'Terörsüz Türkiye' sürecinin yasal çerçevede ilerlediğini ve 2027'de somut sonuçlar alınmasının hedeflendiğini ifade etti.",
-"facts": [
-"Meclis Desteği: 467",
-"Yürürlük Süreci: MGK kararı ile 6 aylık süreç"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "AA",
-"head": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda"
-},
-"https://www.dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571": {
-"title_tr": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı",
-"text": "Kalyon İnşaat ve Kalyon PV Başkanı Murathan Kalyoncu, 2027 hedefleri kapsamında Suriye'de enerji yatırımlarına başlanacağını açıkladı. Şirket ayrıca BAE hızlı tren projesi ve ABD'deki Kalyon PV yatırımlarına odaklanıyor.",
-"facts": [
-"Suriye Enerji Yatırımı: 7 milyar dolar",
-"Hedef Yıl: 2027"
-],
-"impact": "Kalyon İnşaat'ın bölgesel ve uluslararası projelerdeki büyüme hamlelerini destekler.",
-"importance": 3,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı"
-},
 "https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
 "title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
 "text": "Sanayiciler, yüksek finansman maliyetleri ve daralan talep ortamında 2027'de üretim gücünü korumayı hedefliyor. Sanayi odası başkanları, uygun koşullu finansman ve yatırım teşviklerinin hızla devreye alınmasını talep ediyor.",
@@ -3025,17 +2835,6 @@
 "from": null,
 "tries": 3,
 "head": "New York borsası Fed tutanakları öncesi karışık açıldı"
-},
-"https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories": {
-"title_tr": "Değer Hisselerinin 2026 Yılındaki Başarısının Sırrı",
-"text": "Russell 1000 Value Index, 2026 yılında Russell Growth Index karşısında 2000 yılından bu yana en geniş farkla üstünlük sağlamaya hazırlanıyor. Bu durum, değer hisselerinin yıl boyunca kaydettiği güçlü performansın beklenmeyen bir kaynaktan beslendiğini gösteriyor.",
-"facts": [
-"Russell 1000 Value Index performans: 2000'den bu yana en geniş marjla Russell Growth Index'i geride bırakma yolunda"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": null
 },
 "https://www.cumhuriyet.com.tr/siyaset/mhp-li-yildiz-dan-yeni-ahmet-ozer-aciklamasi-kayyum-uygulamasinda-kamu-yarari-kalmadigi-izahtan-varestedir-2569401": {
 "title_tr": "MHP'li Yıldız'dan Ahmet Özer Açıklaması",
@@ -6014,8 +5813,8 @@
 "scale": 2,
 "from": null,
 "head": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
-"tries": 2,
-"tried": 1798716037
+"tries": 3,
+"tried": 1798721458
 },
 "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893": {
 "title_tr": "Petrol, yeni İran saldırısı korkularıyla yükseliyor",
@@ -6085,8 +5884,8 @@
 "scale": 2,
 "from": null,
 "head": "Trump'tan bakır ithalatına yeni vergi: 2027'de yüzde 15, 2028'de yüzde 30",
-"tries": 2,
-"tried": 1798707190
+"tries": 3,
+"tried": 1798721458
 },
 "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-31-aralik-2026-dolar-euro-fiyatlari-haberi-940812": {
 "title_tr": "Dolar/TL bugün ne kadar? (31 Aralık 2026 dolar - Euro fiyatları)",
@@ -6456,8 +6255,8 @@
 "scale": 2,
 "from": null,
 "head": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.dunya.com/sektorler/tarim/ciftcilere-uc-yillik-kredi-destegi-yeni-limitler-belli-oldu-haberi-852715": {
 "title_tr": "Çiftçilere üç yıllık kredi desteği: Yeni limitler belli oldu",
@@ -8666,8 +8465,8 @@
 "scale": 2,
 "from": null,
 "head": "SPK, 5 şirkete bilanço için ek süre tanıdı",
-"tries": 2,
-"tried": 1798718360
+"tries": 3,
+"tried": 1798721458
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-guvenlik-ihmali-ve-rehaveti-kaldirmayan-bir-alandir-968606.html": {
 "title_tr": "Bakan Çiftçi: Güvenlik, ihmali ve rehaveti kaldırmayan bir alandır",
@@ -9321,8 +9120,8 @@
 "scale": 2,
 "from": null,
 "head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": {
 "title_tr": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
@@ -9483,8 +9282,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": {
 "title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
@@ -9532,8 +9331,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-ve-sanayi-odasinin-2027-butcesi-12-milyar-tl-haberi-852751": {
 "title_tr": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
@@ -9553,8 +9352,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752": {
 "title_tr": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
@@ -9572,8 +9371,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-"tries": 1,
-"tried": 1798716037
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.ekonomim.com/sirketler/bacaci-yatirim-holdingde-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-haberi-940931": {
 "title_tr": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
@@ -9783,8 +9582,8 @@
 "scale": 2,
 "from": null,
 "head": "440 milyon Euro yatırım taahhüdü aldı, iflastan kurtulamadı: 500 kişi işsiz kalabilir",
-"tries": 1,
-"tried": 1798718360
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-326-millet-bahcesini-tamamlayarak-sehirlerimize-yeni-nefes-alanlari-kazandirdik/4176818": {
 "title_tr": "Bakan Kurum: 326 millet bahçesini tamamlayarak şehirlerimize yeni nefes alanları kazandırdık",
@@ -9880,22 +9679,6 @@
 "from": "Bloomberg HT",
 "head": "Nissan borç yüküne karşı sermaye arayışında"
 },
-"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates": {
-"title_tr": "FTSE 100, 2026'da yüzde 10 kazanca yöneliyor; Trump'ın İran'a yeni saldırıları değerlendirmesiyle petrol fiyatı yüzde 5 zıpladı",
-"text": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir saldırı dalgasını değerlendirdiğine dair haberlerin ardından petrol fiyatları sert yükseldi. Hürmüz Boğazı'nda tankerlerin mayınlara çarpması ve çıkan yangınlar da jeopolitik risk primini artırarak petrol fiyatlarındaki artışı tetikledi.",
-"facts": [
-"Brent crude artış: %5,5",
-"Brent crude fiyatı: $89"
-],
-"impact": "Jeopolitik risklerin geri dönmesiyle petrol piyasasında yukarı yönlü sert bir hareket görüldü.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Guardian",
-"head": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live"
-},
 "https://www.ekonomim.com/kuresel-ekonomi/saxo-marketstan-kuresel-piyasalar-icin-dolar-uyarisi-gelisen-ulke-paralari-baski-altinda-haberi-940937": {
 "title_tr": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
 "text": "Saxo Markets, piyasalarda Fed'in ocak ayında faiz artıracağına yönelik beklentilerin arttığına dikkat çekti. Bu durumun etkisiyle hedge fonlar Euro ve Japon yenine yönelik düşüş pozisyonlarını artırırken, gelişşen ülke paraları baskı altında kalıyor.",
@@ -9910,8 +9693,8 @@
 "scale": 2,
 "from": null,
 "head": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
-"tries": 1,
-"tried": 1798718360
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932": {
 "title_tr": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
@@ -9928,8 +9711,8 @@
 "scale": 2,
 "from": null,
 "head": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-"tries": 1,
-"tried": 1798718360
+"tries": 2,
+"tried": 1798721458
 },
 "https://www.borsagundem.com.tr/cagdas-cam-manisadaki-yeni-fabrika-insaatini-tamamladi": {
 "title_tr": "Çağdaş Cam, Manisa'daki yeni fabrika inşaatını tamamladı",
@@ -9954,22 +9737,6 @@
 "from": "Borsa Gündem",
 "head": "Çağdaş Cam, Manisa’daki yeni fabrika inşaatını tamamladı"
 },
-"https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342": {
-"title_tr": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
-"text": "Yabancı yatırımcılar hisse alımlarını üç hafta üst üste sürdürdü. Önceki hafta 68 milyon dolar olan alım miktarı, 25 Aralık haftasında 247 milyon dolara yükseldi.",
-"facts": [
-"Alım miktarı (25 Aralık haftası): 247 milyon dolar",
-"Önceki hafta alım miktarı: 68 milyon dolar"
-],
-"impact": "Yabancı yatırımcıların hisse alımlarındaki artış piyasa için olumlu bir görünüm sunuyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı"
-},
 "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
 "title_tr": "Fed faiz artışı beklentileriyle U.S. Treasury yields yükseldi",
 "text": "Piyasaların önümüzdeki yıl için Fed faiz artışı beklentilerini artırmasıyla U.S. Treasury yields yükseldi. Bu gelişme ABD tahvil piyasasında yukarı yönlü harekete neden oldu.",
@@ -9985,24 +9752,6 @@
 "scale": 2,
 "from": null,
 "head": "U.S. Treasury Yields Rise Due to High Expectations of Fed Rate Rises"
-},
-"https://www.sozcu.com.tr/23-kisinin-oldugu-otobus-faciasi-oncesi-goruntuler-ortaya-cikti-otobusler-pes-pese-yola-cikmis-p395124": {
-"title_tr": "Kazada ihmal mi var? Bakan açıkladı",
-"text": "Erzurum'da tur otobüsünün şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. İçişleri Bakanı Mustafa Çiftçi olayda ihmaller zinciri olduğunu belirterek inceleme başlatıldığını açıkladı.",
-"facts": [
-"Ölüm sayısı: 23 kişi",
-"Yaralı sayısı: 26 kişi",
-"Yoğun bakımdaki yaralı sayısı: 7 kişi",
-"Entübe edilen hasta sayısı: 4 kişi"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Kazada ihmal mi var? Bakan açıkladı"
 },
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-genel-komutanindan-abd-ve-israilin-olasi-saldirilarina-sert-karsilik-veririz-mesaji/4176973": {
 "title_tr": "İran Ordusu Genel Komutanından \"ABD ve İsrail'in olası saldırılarına sert karşılık veririz\" mesajı",
@@ -10085,7 +9834,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Merkez Bankası rezervleri yeniden yükselişe geçti"
+"head": "Merkez Bankası rezervleri yeniden yükselişe geçti",
+"tries": 1,
+"tried": 1798721458
 },
 "https://www.bloomberght.com/doviz-mevduatlarinda-artis-devam-etti-3799343": {
 "title_tr": "Döviz mevduatlarında artış devam etti",
@@ -10129,7 +9880,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı"
+"head": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
+"tries": 1,
+"tried": 1798721458
 },
 "https://www.borsagundem.com.tr/fortenin-bagli-ortakligi-499-bin-250-dolarlik-siparis-aldi": {
 "title_tr": "Forte’nin bağlı ortaklığı 499 bin 250 dolarlık sipariş aldı",
@@ -10193,7 +9946,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yabancı yatırımcı hissede alımlarını 3 haftadır sürdürüyor"
+"head": "Yabancı yatırımcı hissede alımlarını 3 haftadır sürdürüyor",
+"tries": 1,
+"tried": 1798721458
 },
 "https://www.borsagundem.com.tr/borsa-istanbuldan-bir-hisse-icin-8-endeksten-cikarma-karari": {
 "title_tr": "Borsa İstanbul’dan bir hisse için 8 endeksten çıkarma kararı",
@@ -10275,5 +10030,318 @@
 "scale": 2,
 "from": null,
 "head": "Yaptırım yıllarının ardından Huawei tarihinin en yüksek cirosuna koşuyor"
+},
+"https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-yeni-yil-mesajinda-terorsuz-turkiye-vurgusu/4177028": {
+"title_tr": "MHP Genel Başkanı Bahçeli'den yeni yıl mesajında \"Terörsüz Türkiye\" vurgusu",
+"text": "MHP Genel Başkanı Bahçeli, yeni yıl mesajında Terörsüz Türkiye vurgusu yaptı. Metinde haberin detaylarına yer verilmedi.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "MHP Genel Başkanı Bahçeli'den yeni yıl mesajında \"Terörsüz Türkiye\" vurgusu"
+},
+"https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-yeni-yil-mesajinda-erken-secim-cagrisi-artik-2027-secim-yili-olmalidir-2569505": {
+"title_tr": "Özgür Özel'den yeni yıl mesajında erken seçim çağrısı: 'Artık 2027 seçim yılı olmalıdır'",
+"text": "YENİ Parti Genel Başkanı Özgür Özel, 2027 yılının seçim yılı olması gerektiği çağrısında bulundu. Özel, 2026 yılının ekonomik kriz ve adaletsizliklerle geçtiğini belirterek yeni yılda erken seçim yapılmasını talep etti.",
+"facts": [
+"Faiz bütçesi: 4 trilyon lira",
+"Vergi affı: 1 trilyon lira"
+],
+"impact": "",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Özgür Özel'den yeni yıl mesajında erken seçim çağrısı: 'Artık 2027 seçim yılı olmalıdır'"
+},
+"https://www.sozcu.com.tr/23-kisinin-oldugu-otobus-faciasi-oncesi-goruntuler-ortaya-cikti-otobusler-pes-pese-yola-cikmis-p395124": {
+"title_tr": "Kazada ihmaller zinciri mi var? Bakan açıkladı",
+"text": "Erzurum'da tur otobüsünün şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. İçişleri Bakanı Mustafa Çiftçi olayda ihmaller zinciri olduğunu belirterek inceleme başlatıldığını açıkladı.",
+"facts": [
+"Hayatını kaybedenler: 23 kişi",
+"Yaralılar: 26 kişi",
+"Entübe edilenler: 7 kişi"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Kazada ihmaller zinciri mi var? Bakan açıkladı"
+},
+"https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories": {
+"title_tr": "Değer hisselerinin bu yılki dramatik üstünlüğünün şaşırtıcı sürücüsü",
+"text": "Russell 1000 Value Index, bu yıl Russell Growth Index'i 2000 yılından bu yana en geniş marjla geride bırakmaya hazırlanıyor. Bu durum, piyasalarda değer hisselerinin güçlü performansına işaret ediyor.",
+"facts": [
+"Russell 1000 Value Index outperformance marjı: 2000 yılından bu yana en geniş seviye"
+],
+"impact": "Değer hisselerinin büyüme hisseleri karşısındaki üstünlüğü piyasa dinamiklerini etkiliyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "The unlikely driver of value stocks’ dramatic outperformance this year"
+},
+"https://www.aa.com.tr/tr/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abdde-oynayacak/4177020": {
+"title_tr": "Fenerbahçeli basketbolcu Emma Meesseman, üç ay ABD'de oynayacak",
+"text": "Fenerbahçe Tarfin Kadın Basketbol Takımı oyuncusu Emma Meesseman, sözleşmesinde yer alan Project B projesi kapsamında üç ay boyunca takımda yer almayacak. Kulüpten yapılan açıklamaya göre oyuncu, babasının sağlık durumu nedeniyle bu izni aldı ve sezonun final bölümünde İstanbul'a dönecek. Bu gelişme takımın sezon planlamasını etkilemeyecek.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Fenerbahçeli basketbolcu Emma Meesseman, üç ay ABD'de oynayacak"
+},
+"https://www.hurriyet.com.tr/gundem/otomobil-agaca-carpti-iki-amator-futbolcu-hayatini-kaybetti-43433281": {
+"title_tr": "Futbol kulübünü yasa boğan olay: İki amatör oyuncu hayatını kaybetti",
+"text": "Denizli-Antalya kara yolunda meydana gelen trafik kazasında, Karabulutspor 1992 Futbol Kulübü oyuncuları Ramazan Akadar olay yerinde hayatını kaybetti, Muhammet Enes Akgün ise kaldırıldığı hastanede kurtarılamadı. Kulüp tarafından başsağlığı mesajı yayımlanırken kaza ile ilgili soruşturma başlatıldı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Futbol kulübünü yasa boğan olay: İki amatör oyuncu hayatını kaybetti"
+},
+"https://www.aa.com.tr/tr/dunya/singapur-saglik-bakanina-gore-ulkedeki-siber-saldirilarin-ana-noktasi-saglik-sektoru/4176990": {
+"title_tr": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların ana noktası sağlık sektörü",
+"text": "Singapur Sağlık Bakanı Ong, son aylarda siber saldırıların katlanarak arttığını ve sağlık sektörünün bu saldırıların ana noktası olduğunu belirtti. Temel işletim sistemlerinin etkilenmediğini vurgulayan Ong, internete bağlı bazı sistemlerin geçici olarak devre dışı bırakılabileceğini ifade etti. Ülkede son dönemde birçok kuruluşa yönelik saldırılarda yüz binlerce kişinin verileri çalınmıştı.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
+},
+"https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories": {
+"title_tr": "Ölüm Haçını unutun. Borsa kısa süre önce bir alım sinyali verdi.",
+"text": "Yazar, piyasalardaki ölüm haçı endişelerinin bir kenara bırakılması gerektiğini ve borsanın bir alım sinyali ürettiğini belirtiyor. Metin, yapay zeka destekli ticaretten fayda sağlayan göz ardı edilmiş şirketlerin hisselerinin alındığını vurguluyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Forget the ‘death cross.’ The stock market just flashed a buy signal."
+},
+"https://www.dunya.com/ekonomi/bankacilik-sektorunun-kredi-hacmi-30-trilyon-lirayi-asti-haberi-852760": {
+"title_tr": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı",
+"text": "BDDK verilerine göre bankacılık sektörünün toplam kredi hacmi 268,2 milyar lira artarak 30,1 trilyon liraya ulaştı. Toplam mevduat 33,7 trilyon liraya yükselirken tüketici kredileri ve bireysel kredi kartı borçları da arttı.",
+"facts": [
+"Toplam kredi hacmi artış: 268,2 milyar lira",
+"Toplam kredi hacmi: 30,1 trilyon lira",
+"Toplam mevduat: 33,7 trilyon lira",
+"Tüketici kredileri: 3,7 trilyon lira",
+"Bireysel kredi kartı borçları: 3,6 trilyon liraya yaklaştı",
+"Dönem: 25 Aralık haftası"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı"
+},
+"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates": {
+"title_tr": "FTSE 100 tüm zamanların en iyi yıllık serisini yakaladı; Trump'ın İran'a yeni saldırıları değerlendirmesiyle petrol fiyatı %5 sıçradı - business live",
+"text": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni saldırı seçeneklerini değerlendirdiği haberleri ve Hürmüz Boğazı'ndaki gelişmeler petrol fiyatlarında sert yükselişe neden oldu. Brent crude %5,5 artışla varil başına 89 dolara yükseldi.",
+"facts": [
+"Brent crude değişim: %5,5 artış",
+"Brent crude fiyatı: $89"
+],
+"impact": "Jeopolitik risk priminin yeniden artmasıyla petrol fiyatlarında rally yaşandı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live"
+},
+"https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories": {
+"title_tr": "Wall Street'in 2027 için 21 'favori' hissesi bu yıl %47 düşen birini de içeriyor. Artı, değer vereceğimiz bir Warren Buffett anı.",
+"text": "Wall Street 2027 yılı için 21 favori hissesini belirlerken, yıl sonuna girilirken hisselerin düşmeden nasıl ucuzladığı ve 10-year Treasury yield oranının %5 seviyesinde bulunması ele alındı.",
+"facts": [
+"10-year Treasury yield: %5"
+],
+"impact": "",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish."
+},
+"https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories": {
+"title_tr": "Yıl sonunda yaşanan sert sell-off sonrasında Wall Street, Micron hisselerinin 2027'de eski gücüne kavuşmasını bekliyor",
+"text": "2026 yılının ikinci yarısındaki sert satışlara rağmen Micron hisseleri yapay zeka kaynaklı bellek talebiyle bu yıl iki katından fazla değer kazandı. Wall Street analistleri şirketin 2027 yılında yeniden toparlanmasını öngörüyor.",
+"facts": [
+"Etkilenen şirket: Micron"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Micron",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027"
+},
+"https://www.bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352": {
+"title_tr": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı",
+"text": "Türkiye İhracatçılar Meclisi (TİM) Başkan Yardımcısı Baran Çelik, Ticaret Bakanlığı'ndaki toplantıda AB'nin Made in EU politikası ve Sanayi Hızlandırma Yasası'nda Türkiye'nin dışarıda bırakılmaması gerektiğini belirtti. Çelik, 30 yıllık Gümrük Birliği sürecindeki üretim ve tedarik zinciri entegrasyonunun korunmasının önemine dikkat çekti. Türkiye'nin Avrupa sanayisinin ayrılmaz bir parçası olduğunu vurgulayan Çelik, ayrıcalık değil ortaklığın gereğinin yerine getirilmesini beklediklerini ifade etti.",
+"facts": [
+"Gümrük Birliği süresi: 30 yıl"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı"
+},
+"https://www.borsagundem.com.tr/yabancilar-gecen-hafta-2468-milyon-dolarlik-hisse-aldi": {
+"title_tr": "Yabancılar geçen hafta 246,8 milyon dolarlık hisse aldı",
+"text": "TCMB verilerine göre yurt dışında yerleşik kişiler geçen hafta 246,8 milyon dolarlık hisse senedi, 45,8 milyon dolarlık DİBS ve 21,6 milyon dolarlık ÖST aldı. Yurt dışı yerleşiklerin hisse senedi stoku 30 milyar 767,9 milyon dolara yükseldi. DİBS stoku 13 milyar 87,6 milyon dolara, ÖST stoku ise 1 milyar 836,6 milyon dolara çıktı.",
+"facts": [
+"Hisse senedi alımı: 246,8 milyon dolar",
+"DİBS alımı: 45,8 milyon dolar",
+"ÖST alımı: 21,6 milyon dolar",
+"Hisse senedi stoku: 30 milyar 767,9 milyon dolar",
+"DİBS stoku: 13 milyar 87,6 milyon dolar",
+"ÖST stoku: 1 milyar 836,6 milyon dolar"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Yabancılar geçen hafta 246,8 milyon dolarlık hisse aldı"
+},
+"https://www.dunya.com/finans/emtia/bakirda-sert-yukselisin-ardindan-ingden-2027-uyarisi-fiyatlar-beklentileri-asabilir-haberi-852762": {
+"title_tr": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir",
+"text": "ABD'nin rafine bakır ithalatına yönelik gümrük vergisi kararı fiyatlarda sert yükselişe yol açtı. ING, vergi oranının kademeli olarak yüzde 30'a çıkarılmasının ABD'de yeniden stoklamayı tetikleyebileceğini belirtti. Banka, küresel arzın daralabileceği ve bakır fiyatlarının tahminleri aşabileceği konusunda uyardı.",
+"facts": [
+"Vergi oranı: Yüzde 30'a çıkarılması planlanıyor",
+"Kurum: ING"
+],
+"impact": "Küresel arzın daralmasıyla bakır fiyatlarının tahminleri aşabileceği öngörülüyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761": {
+"title_tr": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
+"text": "2026 yılında TL mevduatın brüt getiri endeksi yüzde 44'ü aşarken, dolar yüzde 20 ve euro yüzde 8'in üzerinde yükseliş kaydetti. Altın, gümüş ve kripto paralarda kayıplar öne çıktı. TÜİK verilerine göre yılın ilk 11 ayında enflasyon yüzde 28,94 olarak gerçekleşti.",
+"facts": [
+"TL mevduat brüt getiri endeksi: Yüzde 44'ü aştı",
+"Dolar artışı: Yüzde 20'nin üzerinde",
+"Euro artışı: Yüzde 8'in üzerinde",
+"11 aylık enflasyon (TÜİK): Yüzde 28,94"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?"
+},
+"https://www.foreks.com/haber/detay/6b364b02d8174607027a11bc/PICNEWS/tr/wall-street-yili-satisla-kapatmaya-hazirlaniyor-petrol-ve-faiz-baskisi-artti-31-12-26/": {
+"title_tr": "Wall Street yılı satışla kapatmaya hazırlanıyor: Petrol ve faiz baskısı arttı",
+"text": "ABD borsaları petrol fiyatlarındaki sert yükseliş ve tahvil getirilerinin artmasıyla geriledi. Brent petrol 89 doların üzerine çıkarken, ABD 10 yıllık tahvil getirisi yüzde 5,14'e yükseldi. Bu gelişmeler yatırımcıların enflasyon endişelerini artırarak piyasalarda satış baskısı yarattı.",
+"facts": [
+"Nasdaq 100 futures: yüzde 0,55 geriledi",
+"S&P 500 futures: yüzde 0,5 geriledi",
+"Dow Jones futures: yüzde 0,5 geriledi",
+"S&P 500 yılbaşından bu yana getiri: yüzde 7,1",
+"Nasdaq Composite yılbaşından bu yana getiri: yüzde 6,4",
+"Dow Jones yılbaşından bu yana getiri: yüzde 4,0",
+"SpaceX hisseleri: yüzde 2 değer kaybetti",
+"Nvidia hisseleri: yüzde 2'nin üzerinde değer kaybetti"
+],
+"impact": "Petrol fiyatlarındaki artış ve tahvil getirilerindeki yükseliş ABD borsalarında satış baskısına ve doların değer kazanmasına neden oldu.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"SpaceX",
+""
+],
+[
+"Nvidia",
+"NVDA"
+],
+[
+"Meta",
+"META"
+],
+[
+"Antofagasta",
+""
+],
+[
+"Glencore",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Wall Street yılı satışla kapatmaya hazırlanıyor: Petrol ve faiz baskısı arttı"
+},
+"https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342": {
+"title_tr": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
+"text": "Türkiye Cumhuriyet Merkez Bankası haftalık menkul kıymet istatistiklerini yayımladı. Yurt dışı yerleşikler 25 Aralık haftasında 246,8 milyon dolarlık hisse senedi alımı gerçekleştirdi. Aynı dönemde yabancı yatırımcıların tahvil alımı 39 milyon dolar seviyesinde gerçekleşti.",
+"facts": [
+"Hisse alımı (25 Aralık haftası): 246,8 milyon dolar",
+"Tahvil alımı (25 Aralık haftası): 39 milyon dolar",
+"Tahvil alımı (18 Aralık haftası): 30 milyon dolar"
+],
+"impact": "Yabancı yatırımcının menkul kıymet alımlarına devam etmesi piyasa güvenini destekledi.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı"
 }
 }
