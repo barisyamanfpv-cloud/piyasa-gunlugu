@@ -1,42 +1,4 @@
 {
-"https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main": {
-"title_tr": "Gold Futures Move Lower as Yields, Dollar Edge Up",
-"text": "Gold futures, yükselen yield'lar ve güçlü U.S. dollar baskısı altında gerileme kaydetti.",
-"facts": [],
-"impact": "Gold futures fiyatları, yield ve U.S. dollar artışıyla baskı altında kaldı.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098": {
-"title_tr": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba Saldırısı Nedeniyle BMGK'yi Acil Toplantıya Çağırdı",
-"text": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba'ya yönelik askeri saldırısını kınayarak BMGK'yi acil toplantıya çağırdı. Lula, bu saldırının uluslararası barışı tehdit ettiğini ve Latin Amerika'nın barış bölgesi konumunu zedelediğini belirtti.",
-"facts": [],
-"impact": "",
-"from": "AA",
-"head": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba Saldırısı Nedeniyle BMGK'yi Acil Toplantıya Çağırdı"
-},
-"https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html": {
-"title_tr": "İran Savaşı Kripto Piyasasını Test Etti",
-"text": "Şubat ayındaki çatışmaların ardından Dubai'nin kripto merkezi olarak geleceği ve bitcoin'in güvenli liman işlevi test edildi. Analistler, stablecoin akışlarının hızla toparlandığını ancak bitcoin'in bir değer saklama aracı olarak beklentileri tam karşılayamadığını belirtiyor. ABD'nin İran borsalarına yönelik yaptırımları ve Fed'in faiz kararları piyasa tarafından yakından izleniyor.",
-"facts": [
-"Talos Verisi: Krizin ilk haftasında stablecoin mevduatları çekilişleri yaklaşık 1,3 milyar dolar aştı",
-"Bitcoin Fiyat Hareketi: Şubat sonundaki saldırılarda yaklaşık 63.000 dolara gerileyen bitcoin, pazartesi günü 69.100 dolara, aralık sonunda ise yaklaşık 49.000 dolara işlem gördü",
-"Fed Faiz Kararı: Aralık ayında benchmark faiz oranı çeyrek puan artırılarak yüzde 4 ile yüzde 4,25 aralığına yükseltildi"
-],
-"impact": "Jeopolitik gerilimler ve enerji arzındaki olası kesintiler petrol fiyatlarını yükselterek enflasyon baskısı yaratabilir ve Fed politikalarını etkileyebilir.",
-"importance": 7,
-"scale": 2,
-"from": "CNBC"
-},
-"https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698": {
-"title_tr": "Özgür Özel'den Cumhurbaşkanı Adayı Açıklaması: \"En Güçlü Aday Kimse O Olacak\"",
-"text": "Yeni Parti Genel Başkanı Özgür Özel, 2023 seçimlerindeki başarısızlığın yanlış aday tercihinden kaynaklandığını belirterek, önümüzdeki seçimlerde AK Parti karşısında mutlaka en güçlü ve kazanacak adayın çıkarılması gerektiğini vurguladı. Adayın Ekrem İmamoğlu veya Mansur Yavaş olabileceğini ifade eden Özel, gerektiğinde her iki ismin de fedakarlık yapacağını belirtti. Ayrıca 50+1 sisteminin partileri ittifaka zorladığını ve uzlaşıya açık olduklarını söyledi.",
-"facts": [],
-"impact": "",
-"from": "NTV",
-"head": "Özgür Özel'den Cumhurbaşkanı Adayı Açıklaması: \"En Güçlü Aday Kimse O Olacak\""
-},
 "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main": {
 "title_tr": "Oil futures Orta Doğu odaklı olarak düşüşünü sürdürüyor",
 "text": "Piyasanın Orta Doğu'ya odaklanmasıyla oil futures düşüşünü uzattı. İran'ın ABD'nin doğrudan görüşme teklifini yaptırımların ve liman ablukasının kaldırılması şartıyla reddetmesi piyasa tarafından sınırlı karşılandı ve oil futures düşük seviyede kapandı.",
@@ -7827,21 +7789,6 @@
 "from": "AA",
 "head": "ABD yönetimi, Türkiye’nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı"
 },
-"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main": {
-"title_tr": "Borsa Günün Özeti: Yatırımcıların Fed Tutanaklarını Sindirmesiyle Hisselerde Düşüş Sürüyor",
-"text": "Yatırımcıların Fed tutanaklarını değerlendirmesiyle birlikte hisse senetlerindeki düşüş devam etti. Piyasa, 2027 yılında olası ek rate increases ihtimaline hazırlanıyordu.",
-"facts": [
-"Rate increases: 2027 yılında daha fazla rate increases bekleniyor"
-],
-"impact": "Stocks continue slide as investors digest Fed minutes.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Stock Market Today: Stocks Continue Slide as Investors Digest Fed Minutes"
-},
 "https://www.ekonomim.com/kuresel-ekonomi/euro-bolgesinde-sirket-kredileri-dort-yilin-zirvesine-cikti-haberi-940724": {
 "title_tr": "Euro Bölgesi'nde şirket kredileri dört yılın zirvesine çıktı",
 "text": "Avrupa Merkez Bankası verilerine göre Euro Bölgesi'nde şirket kredileri kasım ayında yıllık %4,5 ile Mart 2023'ten bu yana en yüksek seviyesine ulaştı. Hane halkı kredileri %3 artarken, geniş para arzı M3 %2,9 ile beklentilerin altında kaldı. Bu veriler bölgedeki kredi dinamiklerinin ayrıştığını gösteriyor.",
@@ -7871,8 +7818,8 @@
 "scale": 2,
 "from": null,
 "head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -7886,8 +7833,8 @@
 "scale": 2,
 "from": null,
 "head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -7903,8 +7850,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 iklim bilançosu",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565": {
 "title_tr": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
@@ -7935,8 +7882,8 @@
 "scale": 2,
 "from": null,
 "head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
 "title_tr": "Quo Vadis S-400?",
@@ -7950,8 +7897,8 @@
 "scale": 2,
 "from": null,
 "head": "Quo Vadis S-400?",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -7969,8 +7916,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
@@ -7984,8 +7931,8 @@
 "scale": 2,
 "from": null,
 "head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -8001,8 +7948,8 @@
 "scale": 2,
 "from": null,
 "head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -8018,8 +7965,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -8033,8 +7980,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de Türkiye ekonomisi (2)",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.bloomberght.com/ispanya-futbol-federasyonu-na-siber-saldiri-3799286": {
 "title_tr": "İspanya Futbol Federasyonu'na siber saldırı",
@@ -8069,8 +8016,8 @@
 "scale": 2,
 "from": null,
 "head": "Asgari ücret ve dezenflasyon programı",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -8084,8 +8031,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -8099,8 +8046,8 @@
 "scale": 2,
 "from": null,
 "head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -8135,8 +8082,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -8150,8 +8097,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": {
 "title_tr": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
@@ -8178,8 +8125,8 @@
 "scale": 2,
 "from": null,
 "head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main": {
 "title_tr": "ABD Borsaları Year-End Rally Beklentilerinin Zayıflamasıyla Kayıplarını Uzattı",
@@ -8211,8 +8158,8 @@
 "scale": 2,
 "from": null,
 "head": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.dunya.com/sirketler/2027-kuresel-olcekte-derinlesme-yili-olacak-haberi-852698": {
 "title_tr": "2027 küresel ölçekte derinleşme yılı olacak",
@@ -8229,8 +8176,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 küresel ölçekte derinleşme yılı olacak",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.ekonomim.com/ekonomi/issizlik-cift-haneye-goz-kirpti-yuzde-93-haberi-940780": {
 "title_tr": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
@@ -8247,8 +8194,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
 "title_tr": "Gümrük Birliği var, “Made in EU” hakkı yok!",
@@ -8264,8 +8211,8 @@
 "scale": 2,
 "from": null,
 "head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -8279,8 +8226,8 @@
 "scale": 2,
 "from": null,
 "head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"tries": 2,
-"tried": 1798674649
+"tries": 3,
+"tried": 1798679904
 },
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": {
 "title_tr": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu",
@@ -8359,8 +8306,8 @@
 "scale": 2,
 "from": null,
 "head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
-"tries": 1,
-"tried": 1798674649
+"tries": 2,
+"tried": 1798679904
 },
 "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
 "title_tr": "WSJ Dollar Index Rises 0.08% to 100.87",
@@ -8393,8 +8340,8 @@
 "scale": 2,
 "from": null,
 "head": "New York borsası düşüşle kapandı",
-"tries": 1,
-"tried": 1798674649
+"tries": 2,
+"tried": 1798679904
 },
 "https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053": {
 "title_tr": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
@@ -8539,5 +8486,105 @@
 "scale": 2,
 "from": "Guardian",
 "head": "Fed officials see further rate hikes amid US inflation concern, minutes show"
+},
+"https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main": {
+"title_tr": "Fed Tutanakları Faiz Artırımı Beklentilerini Artırırken Altın Düştü",
+"text": "Asya seansının erken saatlerinde altın fiyatlarında düşüş görüldü. Son Federal Reserve toplantı tutanakları, merkez bankasının faiz artıracağına yönelik beklentileri güçlendirdi.",
+"facts": [
+"Federal Reserve toplantı tutanakları yayınlandı",
+"Faiz artırımı beklentileri arttı"
+],
+"impact": "Altın fiyatları erken Asya seansında geriledi.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gold Drops as Fed Minutes Boost Rate Hike Expectations"
+},
+"https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1": {
+"title_tr": "Pentagon'a Göre Çin'in Tayvan'a Saldırı İçin Gelişmiş Seçenekleri Var",
+"text": "Pentagon yayınladığı raporda, Çin Halk Kurtuluş Ordusu'nun ordusunu modernize etme ve adayı güç kullanarak ele geçirme yeteneğini artırma yönünde adımlar attığını belirtti.",
+"facts": [
+"Çin'in askeri modernizasyon çalışmaları vurgulandı",
+"Tayvan'ı güç kullanarak ele alma kapasitesi artırıldı"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "China advanced options to assault Taiwan, says Pentagon"
+},
+"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main": {
+"title_tr": "Hisse Senedi Piyasası Haberleri, 30 Aralık 2026: Yatırımcılar Fed Tutanaklarını Sindirirken Hisseler Düşüşünü Sürdürüyor",
+"text": "Piyasa, 2027 yılında daha fazla faiz artırımı olacağı beklentisine zaten hazırlanıyordu. Fed tutanaklarının ardından hisse senetleri düşüş eğilimini devam ettirdi.",
+"facts": [
+"2027 yılı için daha fazla rate increase bekleniyor"
+],
+"impact": "Hisse senetleri düşüşünü sürdürdü.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes"
+},
+"https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday": {
+"title_tr": "Milyonlarca İşçi Cuma Gününe Kadar Daha Güçlü Haksız İşten Çıkarılma Hakları Kazanacak",
+"text": "İstihdam Hakları Yasası'nın uygulanması kapsamında, İngiltere'deki milyonlarca çalışan iki yıl beklemek yerine altı ay sonra haksız işten çıkarılma iddiasında bulunma hakkı kazanıyor. İş dünyası liderleri ve Muhafazakar Parti maliyetlerin artacağı endişesiyle bu değişikliğe karşı çıkarken, TUC sendikası milyonlarca çalışanın bundan fayda göreceğini belirtti. Tazminat üst sınırının 123.543 sterlin veya 52 haftalık brüt ücret olması kuralı da kaldırıldı.",
+"facts": [
+"Haksız işten çıkarılma koruması için gereken süre 2 yıldan 6 aya indirildi",
+"Yaklaşık 6 milyon işçi etkilenecek",
+"Tazminat üzerindeki 123.543 sterlin veya 52 haftalık brüt ücret kuralı kaldırıldı",
+"Yılda yaklaşık 100.000 işten çıkarılmanın bu değişiklik kapsamına girmesi bekleniyor"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "Millions of workers to gain stronger unfair dismissal rights from Friday"
+},
+"https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html": {
+"title_tr": "Hindistan bülteni: Altının 2013'ten beri en kötü düşüşü Hindistan'ın hızla büyüyen kredi endüstrisini riske atıyor",
+"text": "Altın fiyatlarındaki sert düşüş, Hindistan'ın 224 milyar dolarlık altın kredisi pazarını baskı altında bırakıyor. Teminat değerlerinin azalması ve borçluların aşırı kaldıraçlı duruma gelmesi, özellikle bazı NBFC'lerin varlık kalitesinde stres yaratıyor. Finans Bakanı ve merkez bankası düzenleyicisi şirketleri uyarıp borçlulara makul süre tanınmasını isterken, hisselerde de düşüşler görülüyor.",
+"facts": [
+"Altın kredisi piyasası büyüklüğü: 21 trilyon rupi (224 milyar dolar)",
+"Sektör konumu: Hindistan'ın konut kredilerinden sonra en büyük ikinci perakende kredi segmenti",
+"Muthoot Finance hisse değişimi: Yılbaşından beri %35 düşüş",
+"Manappuram Finance hisse değişimi: Yılbaşından beri %19 düşüş",
+"IIFL Finance hisse değişimi: Yılbaşından beri %20 düşüş",
+"Nifty MidSmallcap 400 index değişimi: Yılbaşından beri %3 artış",
+"Hanehalkı altın varlığı (Ekim 2025): 34.000 ton",
+"Gecikmedeki krediler (31-90 gün) artış: Özel bankalar için %2,2 y/y, NBFC'ler için %3,9 y/y"
+],
+"impact": "Uzmanlara göre stres seçici kalıp sistemik bir sorun yaratmasa da, uzun süreli sıkıntı kredi daralmasına, likiditenin kısıtlanmasına ve tüketim büyümesinin yavaşlamasına yol açabilir.",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Muthoot Finance",
+""
+],
+[
+"Manappuram Finance",
+""
+],
+[
+"IIFL Finance",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
 }
 }
