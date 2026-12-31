@@ -1,100 +1,4 @@
 {
-"https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710": {
-"title_tr": "İAOSB Başkanı Cenk Karace: Üretimin, İstihdamın ve İhracatın Korunması Enflasyonla Mücadele Kadar Önemli",
-"text": "İzmir Atatürk Organize Sanayi Bölgesi (İAOSB) Yönetim Kurulu Başkanı Cenk Karace, Türk sanayisinin kur, yüksek enflasyon ve krediye ulaşamama gibi ciddi sorunlarla karşı karşıya olduğunu belirtti. Yazara veya konuşmacıya göre, üretimin ve ihracatın korunması enflasyonla mücadele kadar kritik bir öneme sahiptir.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "İAOSB Başkanı Cenk Karace: “Üretimin, istihdamın ve ihracatın korunması enflasyonla mücadele kadar önemli”"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": {
-"title_tr": "Türkiye ile Ukrayna Ticaretinde Yeni Dönem",
-"text": "Türkiye ve Ukrayna arasında mal ticareti, hizmetler, yatırımlar ve gümrük işbirliğini kapsayan yeni bir anlaşma imzalandı. Düzenlemenin 1 Ocak 2027 itibarıyla yürürlüğe girmesi ve ikili ticaret hacminin 10 milyar dolara ulaştırılması hedefleniyor.",
-"facts": [
-"Gümrük vergisi düzenlemesi yürürlük tarihi: 1 Ocak 2027",
-"Hedeflenen ticaret hacmi: 10 milyar dolar",
-"2021 ihracat: 2 milyar 901 milyon dolar",
-"2022 ihracat: 3 milyar 59 milyon dolar",
-"2023 ihracat: 3 milyar 444 milyon dolar",
-"2024 ihracat: 3 milyar 538 milyon dolar",
-"2025 ihracat: 3 milyar 968 milyon dolar",
-"2025 ithalat: 2 milyar 634 milyon dolar"
-],
-"impact": "İki ülke arasındaki ticaret hacminin artması ve taşımacılığın kotasızlaşması ilgili sektörleri olumlu etkileyecektir.",
-"importance": 5,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye ile Ukrayna ticaretinde yeni dönem"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html": {
-"title_tr": "Türkiye'de Doğrudan Turizm Amaçlı İstihdam 5 Yılda Yüzde 51,5 Arttı",
-"text": "TÜİK verilerine göre Türkiye'de toplam istihdam 2025 itibarıyla 32 milyon 566 bine ulaştı. Doğrudan turizm amaçlı istihdam ise son 5 yılda yüzde 51,5 artarak 1 milyon 185 bine yükseldi.",
-"facts": [
-"2021 toplam istihdam: 28 milyon 797 bin kişi",
-"2025 toplam istihdam: 32 milyon 566 bin kişi",
-"Toplam istihdam artış oranı: %13,1",
-"Doğrudan turizm istihdamı artış oranı: %51,5",
-"Doğrudan turizm istihdamı (2025): 1 milyon 185 bin",
-"Kültürel hizmetler istihdam artış oranı: %145,5"
-],
-"impact": "Turizm sektöründeki istihdam büyümesi hizmet sektörünün dinamizmini koruduğunu gösteriyor.",
-"importance": 4,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye'de doğrudan turizm amaçlı istihdam 5 yılda yüzde 51,5 arttı"
-},
-"https://www.aa.com.tr/tr/analiz/abdnin-kuba-saldirisi-ve-kuresel-duzlemde-stratejik-hedefler/4175658": {
-"title_tr": "ABD'nin Küba'ya Yönelik Askeri Müdahalesi ve Stratejik Hedefleri",
-"text": "Yazara göre ABD'nin Küba'ya düzenlediği hava saldırısı, uluslararası düzlemde kuvvet kullanma normlarının aşındığını ve müdahaleciliğin rutinleştiğini gösteriyor. Yazar, bu hamlenin iç politikadaki sıkışıklığı giderme ve Batı Yarımküre'deki kontrolü sağlama amacı taşıdığını belirtiyor.",
-"facts": [
-"Küba'nın ABD ana karasına uzaklığı: 145 kilometre",
-"Ulusal Güvenlik Strateji Belgesi yayımlanma tarihi: Aralık 2025",
-"Küba hava saldırısı tarihi: 28 Aralık 2026"
-],
-"impact": "Jeopolitik risk algısını artırarak bölgesel piyasalarda belirsizlik yaratabilir.",
-"importance": 7,
-"scale": 2,
-"from": "AA",
-"head": "ABD'nin Küba'ya Yönelik Askeri Müdahalesi ve Stratejik Hedefleri"
-},
-"https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories": {
-"title_tr": "Fed Tahmin Edilenden Daha Erken Faiz Artırımlarını Tamamlayabilir",
-"text": "Stratejist Tom Lee, Federal Reserve'ün parasal sıkılaştırmayı gevşetmeye başlamadan önce 2027 yılında nötr konuma geleceğini öngörüyor. Bu durum, piyasaların beklediğinden daha erken bir dovish pivot ihtimalini gündeme getiriyor.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-36-sanigin-tutukluluguna-devam-karari-968456.html": {
-"title_tr": "İmamoğlu Çıkar Amaçlı Suç Örgütü Davasında 36 Sanığın Tutukluluğunun Devamına Karar Verildi",
-"text": "İstanbul 33. Ağır Ceza Mahkemesi, Ekrem İmamoğlu'nun da aralarında bulunduğu 36 sanığın tutukluluk halinin devamına hükmetti. Bir sanık adli kontrol şartıyla tahliye edilirken, davanın duruşması 4 Ocak 2027'ye ertelendi.",
-"facts": [
-"Menkul kamu zararı yaklaşık: 160 milyar lira ve 24 milyon dolar",
-"Gayrimenkul kamu zararı: 95 taşınmaz",
-"Tutuklu sanık sayısı: 36",
-"Duruşma tarihi: 4 Ocak 2027"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "TRT Haber",
-"head": "İmamoğlu çıkar amaçlı suç örgütü davasında 36 sanığın tutukluluğuna devam kararı"
-},
-"https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main": {
-"title_tr": "Sumitomo Mitsui, Hindistan'ın Yes Bank'ının Kontrolünü Alacak",
-"text": "Sumitomo Mitsui Banking Corp., Hindistan'daki şubelerini Hintli kredi kuruluşu ile birleştirerek ve 5,7 milyar dolara kadar sermaye enjekte ederek Yes Bank'ın kontrolünü ele almayı planlıyor.",
-"facts": [
-"Sermaye enjeksiyonu: 5,7 milyar dolara kadar"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null
-},
 "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745": {
 "title_tr": "MÜSİAD'dan AB'ye \"Made with Europe\" Çağrısı",
 "text": "MÜSİAD Genel Başkanı Burhan Özdemir, AB'nin sanayi politikalarında Türkiye'nin dışlanmasının hem Türk hem de Avrupa sanayisine zarar vereceğini belirtti. Avrupa'nın üretim hedeflerinde Türkiye ile birlikte hareket etmesi gerektiğini vurguladı.",
@@ -10500,8 +10404,8 @@
 "scale": 2,
 "from": null,
 "head": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-"tries": 2,
-"tried": 1798753927
+"tries": 3,
+"tried": 1798757527
 },
 "https://www.aa.com.tr/tr/dunya/abd-ulkedeki-ukraynalilar-icin-gecici-koruma-statusunu-nisana-kadar-uzatti/4177443": {
 "title_tr": "ABD, ülkedeki Ukraynalılar için geçici koruma statüsünü nisana kadar uzattı",
@@ -10827,7 +10731,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Fırtınalı 2026’nın mirası, 2027’nin zorlu yol haritası"
+"head": "Fırtınalı 2026’nın mirası, 2027’nin zorlu yol haritası",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.dunya.com/kose-yazisi/yuzde-30-artirilan-ve-pas-gecilen-vergilerin-anlami/852779": {
 "title_tr": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
@@ -10843,7 +10749,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…"
+"head": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1": {
 "title_tr": "ABD hisseleri 2022'den bu yana en kötü yılda sınırlı kazanç elde etti",
@@ -10871,7 +10779,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Öngörülemeyeni öngörebileceğimiz bir yeni yıl"
+"head": "Öngörülemeyeni öngörebileceğimiz bir yeni yıl",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.dunya.com/kose-yazisi/yeni-yildan-ilk-beklenti-hatirlamak-mi-hatirlanmak-mi/852781": {
 "title_tr": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
@@ -10884,7 +10794,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?"
+"head": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.dunya.com/kose-yazisi/2027-yilinda-konut-aliminda-beklemenin-maliyeti/852797": {
 "title_tr": "2027 yılında konut alımında beklemenin maliyeti",
@@ -10897,7 +10809,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027 yılında konut alımında beklemenin maliyeti"
+"head": "2027 yılında konut alımında beklemenin maliyeti",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": {
 "title_tr": "Suudi ordusuna göre Husiler güney Kızıldeniz'deki petrol geçiş noktasına mayın yerleştirdi",
@@ -10926,7 +10840,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yeni yıla girerken"
+"head": "Yeni yıla girerken",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.dunya.com/kose-yazisi/ingiltere-ile-serbest-ticaret-anlasmasi-sta-ve-otomotiv-sektorune-etkisi/852782": {
 "title_tr": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
@@ -10939,7 +10855,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi"
+"head": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main": {
 "title_tr": "Artan İran Gerilimiyle ABD Hisseleri Yılın Son Gününü Düşüşle Kapattı",
@@ -10972,7 +10890,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi"
+"head": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
+"tries": 1,
+"tried": 1798757527
 },
 "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Kübalılar ABD saldırılarının ardından değişim çağrısı yapıyor",
@@ -11064,6 +10984,135 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Sanayici 2027’de büyümekten önce ayakta kalmayı hesaplıyor"
+"head": "Sanayici 2027’de büyümekten önce ayakta kalmayı hesaplıyor",
+"tries": 1,
+"tried": 1798757527
+},
+"https://www.ekonomim.com/kose-yazisi/2027nin-ilk-moda-dalgasi-git-kendini-roastlat/941016": {
+"title_tr": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
+"text": "Yazara göre, yeni yılın ilk günlerinde WhatsApp gruplarında kişilerin kendilerini mizahi bir dille eleştirmesi anlamına gelen roastlatma trendi popülerleşti. Bu durum, arkadaş grupları arasında yeni bir eğlence ve sohbet konusu haline geldi.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2027’nin ilk moda dalgası: “Git kendini roastlat”"
+},
+"https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": {
+"title_tr": "Trump, Kanada otomobil tarifelerini yüzde 35'e yükseltti",
+"text": "ABD Başkanı Donald Trump, Kanada'dan gelen binek araçlara uygulanan gümrük tarifesini yüzde 25'ten yüzde 35'e çıkaran bir bildiri imzaladı. Beyaz Saray, bu hamlenin Amerikan otomotiv endüstrisinin ulusal güvenliğini tehdit eden Kanada eylemlerine yanıt olarak alındığını belirtti.",
+"facts": [
+"Kanada otomobil tarifesi: %35 (önceki %25)",
+"Yasal dayanak: Trade Expansion Act of 1962 Section 232"
+],
+"impact": "ABD ile Kanada arasındaki ticaret gerilimini tırmandırması bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Trump hikes Canada auto tariffs to 35%"
+},
+"https://www.aa.com.tr/tr/gundem/milli-piyangonun-yilbasi-ozel-cekilisi/4177572": {
+"title_tr": "Milli Piyango'nun yılbaşı özel çekilişi",
+"text": "Milli Piyango'nun yılbaşı özel çekilişinde dağıtım garantili 1 milyar liralık büyük ikramiye, Milli Piyango Online'dan alınan 1 adet çeyrek bilete isabet etti. Çekilişte farklı tutarlarda çok sayıda ikramiye kazanan numaralar açıklandı.",
+"facts": [
+"Büyük ikramiye: 1 milyar lira",
+"İkramiye tipi: Çeyrek bilet, dağıtım garantili"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Milli Piyango'nun yılbaşı özel çekilişi"
+},
+"https://www.borsagundem.com.tr/new-york-borsasi-2026yi-dususle-tamamladi": {
+"title_tr": "New York borsası 2026'yı düşüşle tamamladı",
+"text": "New York borsası, ABD'nin İran'a yönelik olası askeri saldırı haberleriyle petrol fiyatlarının yükselmesi ve tahvil faizlerinin artması sonucunda yılı düşüşle kapattı. Dow Jones endeksi 400 puanın üzerinde gerilerken, makro tarafta işsizlik maaşı başvuruları artış kaydetti.",
+"facts": [
+"Dow Jones endeksi: 49.520,78 puana geriledi (%0,88 azalış, 400+ puan kayıp)",
+"S&P 500 endeksi: 7.265,61 puana geriledi (%0,90 azalış)",
+"Nasdaq endeksi: 24.493,17 puana geriledi (%0,96 kayıp)",
+"Brent petrol vadeli varil fiyatı: 90,15 dolar (%6,91 artış)",
+"WTI ham petrol varil fiyatı: 80,54 dolar (%5,47 artış)",
+"ABD 10 yıllık Treasury yield: %5,20 seviyesine yükseldi",
+"Comex bakır vadeli işlemleri: Libre başına 6,0285 dolar (gün içi tepe 6,4965 dolar, %18,6 artış)",
+"İlk kez işsizlik maaşı başvurusu (26 Aralık haftası): 188 bin (6 bin artış)"
+],
+"impact": "Artan petrol fiyatlarının enflasyonist baskıları güçlendirmesi ve Fed'in ilave faiz artışlarına gidebileceği beklentisi tahvil piyasasında satış baskısı yarattı.",
+"importance": 8,
+"area": "piyasa",
+"companies": [
+[
+"Freeport-McMoRan",
+"FCX"
+],
+[
+"Southern Copper",
+"SCCO"
+],
+[
+"Micron Technology",
+"MU"
+],
+[
+"Intel",
+"INTC"
+],
+[
+"Broadcom",
+"AVGO"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "New York borsası 2026'yı düşüşle tamamladı"
+},
+"https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main": {
+"title_tr": "Kanada Acil Durum Nakit Parası Saklanmasını Tavsiye Etti. Ardından Bankaya Rekor Bir Koşu Geldi.",
+"text": "Ottawa yönetiminin finansal firmalara yönelik yapay zeka destekli siber saldırı riskine karşı nakit para bulundurulmasını tavsiye etmesinin ardından Kanada'da dolaşımdaki dolarlar hızla arttı. Bu uyarı halkın bankalara akın etmesine ve rekor düzeyde nakit talebine yol açtı.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank."
+},
+"https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528": {
+"title_tr": "Siyasilerden yeni yıl mesajları",
+"text": "Adalet Bakanı Akın Gürlek, Milli Eğitim Bakanı Yusuf Tekin ve Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran sosyal medya hesaplarından yeni yıl dolayısıyla kutlama ve iyi niyet mesajları yayımladılar. Açıklamalarda adalet sisteminin etkinliği, eğitim politikaları, çocukların güvenliği ve dünyada barış temennileri vurgulandı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Siyasilerden yeni yıl mesajları"
+},
+"https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Trump ABD'nin Küba'da mahsur kalan Amerikalıları kurtarmaya çalıştığını söylüyor",
+"text": "ABD Başkanı Donald Trump, ülkesinin Küba'ya düzenlediği askeri saldırının ardından Küba'da mahsur kalan Amerikalıları tahliye etmek için çalıştıklarını açıkladı. Saldırının Küba'nın ABD'ye tehdit oluşturan drone ve füzelerini hedef aldığını belirten Trump, istihbarat raporlarını ve iddiaları savunurken Küba yönetimi saldırıyı ve suçlamaları yalanladı.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Trump says US working to get stranded Americans out of Cuba"
 }
 }
