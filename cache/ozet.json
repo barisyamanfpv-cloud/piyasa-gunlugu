@@ -1,155 +1,4 @@
 {
-"https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160": {
-"title_tr": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu",
-"text": "İGA İstanbul Havalimanı CEO'su Selahattin Bilgen, bu yılı yaklaşık 86 milyon yolcuyla kapattıklarını, Orta Doğu'daki savaş nedeniyle yaklaşık 5 milyon yolcu kaybı yaşandığını belirtti. Bilgen, 2027 yılı için 87,3 milyon yolcu planlaması yaptıklarını, iyimser senaryoda ise 90 milyon yolcuya ulaşmayı öngördüklerini ifade etti.",
-"facts": [
-"Yolcu sayısı: Yaklaşık 86 milyon (bu yıl)",
-"Yolcu kaybı: Yaklaşık 5 milyon (Orta Doğu'daki savaş nedeniyle)",
-"Tarifeli hava yolu sayısı: 121",
-"Toplam hava yolu sayısı: 200'ü aşkın",
-"2027 planlanan yolcu sayısı: 87,3 milyon",
-"2027 iyimser senaryo yolcu sayısı: 90 milyon",
-"Kargo hacmi: 2 milyon tonu aşkın"
-],
-"impact": "Jeopolitik koşulların istikrarlı hale gelmesiyle petrol fiyatlarının ve jet yakıtı maliyetlerinin düşmesi havacılık sektörü açısından daha olumlu bir tablo ortaya çıkarabilir.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu"
-},
-"https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992": {
-"title_tr": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı",
-"text": "BM Genel Sekreteri Guterres, BM Güvenlik Konseyi'nin acil toplantısında ABD'nin Küba'ya yönelik askeri saldırısını uluslararası hukukun ihlali olarak nitelendirip kınadı. Taraflara azami itidal ve diplomasi çağrısında bulunan Guterres, anlaşmazlıkların askeri yöntemlerle çözülemeyeceğini vurguladı.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": "AA",
-"head": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı"
-},
-"https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html": {
-"title_tr": "Kamu Konutlarının 2027 Aylık Kira Bedelleri Belirlendi",
-"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hazırlanan tebliğ ile yurt içindeki kamu konutlarının 2027 yılı aylık kira, yakıt ve ek hizmet bedellerinin tespitine ilişkin usul ve esaslar Resmi Gazete'de yayımlanarak belirlendi. Düzenleme, kamu konutlarında oturanların metrekare başına ödeyeceği taban kira, yakıt, elektrik, su ve ortak gider tutarlarını detaylı olarak yeniden düzenlemektedir.",
-"facts": [
-"Kerpiç, ahşap, bağdadi ve benzeri konutlar aylık metrekare kira bedeli: 13,08 lira",
-"Kalorifersiz konutlar aylık metrekare kira bedeli: 20,44 lira",
-"Kaloriferli konutlar aylık metrekare kira bedeli: 26,81 lira",
-"Kaloriferci ve/veya kapıcı hizmeti ilave aylık metrekare kira bedeli: 3,14 lira",
-"Elektrik sayacı ayrılamayan konutlar ilave aylık metrekare bedeli: 5,96 lira",
-"Su sayacı ayrılamayan konutlar ilave aylık metrekare bedeli: 5,16 lira",
-"Elektrik ve su sayacı her ikisi de ayrılamayan konutlar ilave aylık metrekare bedeli: 11,10 lira",
-"Şehir şebekesi dışında kaynak kullanan konutlar ilave aylık metrekare su bedeli: 2,77 lira"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Kamu Konutlarının 2027 Aylık Kira Bedelleri Belirlendi"
-},
-"https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
-"title_tr": "Teknoloji Şirketi CEO'ları Demokratların Yapay Zeka Güvenliği Duruşmasında İfade Verecek",
-"text": "Elon Musk, Mark Zuckerberg ve önde gelen yapay zeka şirketi yöneticileri yeni Kongre önünde ifade verecek. Bu gelişme, yapay zeka güvenliği konusunda atılan önemli bir siyasi adım olarak öne çıkıyor.",
-"facts": [
-"Tarih: 9 Şubat",
-"Katılımcılar: Elon Musk, Mark Zuckerberg, OpenAI, Anthropic ve Google liderleri"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": null
-},
-"https://www.dunya.com/ekonomi/enflasyonda-son-viraj-ekonomistlerin-yil-sonu-tahmini-degisti-haberi-852562": {
-"title_tr": "Enflasyonda son viraj: Ekonomistlerin yıl sonu tahmini değişti",
-"text": "Bloomberg HT anketine göre ekonomistler aralık ayında TÜFE'nin aylık yüzde 0,70 artmasını bekliyor. Yıl sonu enflasyon beklentisi 2026 için yüzde 29,81, 2027 için ise yüzde 24,1 olarak öngörülüyor.",
-"facts": [
-"Aralık ayı aylık TÜFE medyan beklentisi: %0,70",
-"2026 yılı enflasyon medyan tahmini: %29,81",
-"2027 yılı enflasyon tahmini: %24,1",
-"Aralık ayı en düşük aylık beklenti: %0,46",
-"Aralık ayı en yüksek aylık beklenti: %0,94",
-"Kasım ayı TÜFE aylık artış: %1,11",
-"Kasım ayı TÜFE yıllık artış: %30,08"
-],
-"impact": "Enflasyon beklentilerindeki değişim piyasalarda fiyatlamaları etkiliyor.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT"
-},
-"https://www.ntv.com.tr/turkiye/galeri-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-uc-kisi-hastaneye-kaldirildi-1757840": {
-"title_tr": "NATO Boru Hattı Delindi, Üç Kişi Hastaneye Kaldırıldı",
-"text": "Antalya'da arazi düzeltme çalışması sırasında bir iş makinesinin NATO'ya ait uçak yakıtı boru hattını delmesi sonucu çevreye yakıt sızdı. Yoğun kokudan etkilenen üç kişi kontrol amacıyla hastaneye kaldırılırken ekipler güvenlik önlemi aldı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "NTV",
-"head": "NATO Boru Hattı Delindi, Üç Kişi Hastaneye Kaldırıldı"
-},
-"https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories": {
-"title_tr": "Net-zero ekonomi? 2026 sonunda GDP büyüme göstermeyebilir ancak aldanmayın",
-"text": "ABD ekonomisi, son üç yıldaki en hızlı büyüme hızının ardından 2026'nın son aylarında büyük bir düşüş yaşayabilir ve potansiyel olarak hiç büyüme göstermeyebilir. Bu durum net-zero ekonomi tartışmaları bağlamında dikkat çekmektedir.",
-"facts": [
-"GDP büyümesi: 2026 sonunda sıfır büyüme potansiyeli"
-],
-"impact": "ABD ekonomisinin 2026 sonunda büyüme durması piyasalarda beklentileri zayıflatabilir.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149": {
-"title_tr": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
-"text": "BDDK verilerine göre, ocak-kasım döneminde Türkiye'deki bankacılık sektörünün toplam net kârı yıllık bazda artış gösterdi. Sektörün toplam kredi hacmi ve sermaye yeterlilik oranları da aynı dönemde belirli seviyelerde gerçekleşti.",
-"facts": [
-"Ocak-kasım dönemi toplam net kâr: 963 milyar TL",
-"Net kâr yıllık artış oranı: %14,3",
-"Toplam kredi hacmi: 29,7 trilyon TL",
-"Takipteki alacak oranı (NPL): %3,35",
-"Ortalama çekirdek sermaye yeterlilik oranı: %12",
-"Ortalama standart sermaye yeterlilik oranı: %16,7"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı"
-},
-"https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184": {
-"title_tr": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor",
-"text": "OpenAI, Anthropic, Alphabet, Meta ve SpaceX üst yöneticileri, yapay zeka teknolojilerinin güvenliğini görüşmek üzere ABD Temsilciler Meclisi'ndeki komite oturumuna katılacak. Kongre üyeleri yapay zeka için temel kurallar ve daha sıkı güvenlik önlemleri getirmeyi hedefliyor.",
-"facts": [
-"Katılımcı şirketler: OpenAI, Anthropic, Alphabet, Meta, SpaceX",
-"Tarih: 9 Şubat",
-"Etkilenen sektör: Yapay zeka teknolojileri"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor"
-},
-"https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181": {
-"title_tr": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
-"text": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), akü voltajı düşüklüğü nedeniyle elektronik kapı kollarının çalışmadığı iddiaları üzerine Tesla'ya yönelik yürüttüğü soruşturmanın kapsamını genişletti. İnceleme kapsamına 2013-2026 yılları arasındaki farklı Tesla modellerinden oluşan yaklaşık 3,7 milyon araç dahil edildi.",
-"facts": [
-"Etkilenen şirket: Tesla",
-"İnceleme kapsamındaki modeller: 2013-2026 Model S, 2016-2026 Model X, 2017-2026 Model 3, 2020-2026 Model Y, 2023-2026 Cybertruck"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor"
-},
-"https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180": {
-"title_tr": "İran: ABD, Küba'ya itibar için saldırdı",
-"text": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, ABD'nin Küba'ya saldırarak İran'a karşı yürüttüğü savaşta yaşadığı çıkmazı ve kaybettiği itibarı telafi etmeye çalıştığını belirtti. Rızai, bu girişimin Washington'un uluslararası alandaki itibarını daha da zedelediğini savundu.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İran: ABD, Küba'ya itibar için saldırdı"
-},
 "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170": {
 "title_tr": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor",
 "text": "ABD'nin petrol yaptırımları ve deniz ablukası nedeniyle ihracatı azalan İran, ham petrolü Enerji Borsası üzerinden fonlayarak vatandaşların yatırımına sunmayı planlıyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı yatırım fonlarına yatırım tutarı 100 dolardan başlayacak.",
@@ -6384,8 +6233,8 @@
 "scale": 2,
 "from": null,
 "head": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
-"tries": 1,
-"tried": 1798696327
+"tries": 2,
+"tried": 1798716037
 },
 "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893": {
 "title_tr": "Petrol, yeni İran saldırısı korkularıyla yükseliyor",
@@ -6825,7 +6674,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü"
+"head": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.dunya.com/sektorler/tarim/ciftcilere-uc-yillik-kredi-destegi-yeni-limitler-belli-oldu-haberi-852715": {
 "title_tr": "Çiftçilere üç yıllık kredi desteği: Yeni limitler belli oldu",
@@ -8464,23 +8315,6 @@
 "from": "NTV",
 "head": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak"
 },
-"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates": {
-"title_tr": "FTSE 100, Trump'ın bakır tarifesini açıklamasıyla 2026'da %10 kazanca hazırlanıyor",
-"text": "Küresel borsalarda 2026 yılı dalgalı ancak olumlu bir seyirle tamamlama aşamasındadır. İngiltere'nin FTSE 100 endeksi, yıl başındaki düşüşlerin ardından toparlanarak yıllık bazda yüzde 10 artış kaydetmiştir.",
-"facts": [
-"MSCI All Countries World Index yıllık değişim: %6",
-"FTSE 100 yıllık değişim: %10",
-"FTSE 100 seviyesi: 11,025 (aralık başı rekoru)"
-],
-"impact": "Küresel hisse senedi piyasaları yılı artıda kapatmaya hazırlanırken endeksler rekor seviyelerine yakın seyretmektedir.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Guardian",
-"head": "FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live"
-},
 "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
 "title_tr": "Kısaltılmış İşlem Gününde Treasury ve Gilt Yield'leri Yükseldi",
 "text": "Tatil nedeniyle hacmin düşük olduğu işlem gününde, artan petrol fiyatlarının enflasyon baskılarını körüklemesiyle tahvil faizleri keskin bir yükseliş kaydetti. ABD ve İngiltere tahvil faizleri bu gelişmelerle yukarı yönlü hareket etti.",
@@ -9705,7 +9539,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor"
+"head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": {
 "title_tr": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
@@ -9865,7 +9701,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türk şirketi Avrupa'da büyük satın almaya imza attı"
+"head": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": {
 "title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
@@ -9912,7 +9750,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe"
+"head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-ve-sanayi-odasinin-2027-butcesi-12-milyar-tl-haberi-852751": {
 "title_tr": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
@@ -9931,7 +9771,9 @@
 ],
 "scale": 2,
 "from": null,
-"head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL"
+"head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752": {
 "title_tr": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
@@ -9948,7 +9790,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL"
+"head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.ekonomim.com/sirketler/bacaci-yatirim-holdingde-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-haberi-940931": {
 "title_tr": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
@@ -9964,7 +9808,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi"
+"head": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.ekonomim.com/emtia/japon-bankacilik-devinden-petrol-fiyatlari-icin-2027-uyarisi-yeni-sicramalar-kapida-haberi-940929": {
 "title_tr": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
@@ -9980,7 +9826,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda"
+"head": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
+"tries": 1,
+"tried": 1798716037
 },
 "https://www.foreks.com/haber/detay/6b362d4640c5af52fdc49875/PICNEWS/tr/asya-nin-en-cok-kazandiran-borsasi-tayvan-oldu-yillik-getiri-yuzde-34-u-asti-31-12-26/": {
 "title_tr": "Asya'nın en çok kazandıran borsası Tayvan oldu: Yıllık getiri yüzde 34'ü aştı",
@@ -10077,5 +9925,246 @@
 "scale": 2,
 "from": "AA",
 "head": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye'ye 9,3 milyar dolar civarı doğrudan yatırım geldi"
+},
+"https://www.borsagundem.com.tr/bist-100de-gun-ortasinda-72-hisse-yukseldi": {
+"title_tr": "BIST 100’de gün ortasında 72 hisse yükseldi",
+"text": "BIST 100 endeksi günün ilk yarısında önceki kapanışa göre artış kaydederek 11.591,04 puana yükseldi. Endeksteki hisselerin çoğunluğu değer kazanırken uluslararası piyasalarda altın ve Brent petrol fiyatları da yukarı yönlü bir seyir izledi.",
+"facts": [
+"BIST 100 endeksi: 11.591,04 puan, %0,64 artış",
+"Değer kazanan hisse sayısı: 72",
+"Değer kaybeden hisse sayısı: 23",
+"Fiyatı değişmeyen hisse sayısı: 5",
+"15 Mart 2028 vadeli gösterge tahvil basit getiri: %37,74",
+"15 Mart 2028 vadeli gösterge tahvil bileşik getiri: %41,30",
+"Dolar satış fiyatı: 51,8385 lira",
+"Avro satış fiyatı: 55,0180 lira"
+],
+"impact": "BIST 100 endeksi gün ortasında yüzde 0,64 artışla 11.591,04 puana yükseldi.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"ASELSAN",
+"ASELS"
+],
+[
+"Türkiye İş Bankası",
+"ISCTR"
+],
+[
+"Tüpraş",
+"TUPRS"
+],
+[
+"Türk Hava Yolları",
+"THYAO"
+],
+[
+"Akbank",
+"AKBNK"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "BIST 100’de gün ortasında 72 hisse yükseldi"
+},
+"https://www.aa.com.tr/tr/dunya/israil-savunma-bakani-liberman-netanyahunun-ulkede-ic-savas-cikarmak-istedigini-soyledi/4176896": {
+"title_tr": "İsrail Savunma Bakanı Liberman, Netanyahu'nun ülkede iç savaş çıkarmak istediğini söyledi",
+"text": "İsrail Savunma Bakanı Liberman, Başbakan Netanyahu'nun ülkede iç savaş ve kan istediğini öne sürdü. Liberman ayrıca Batı Şeria'da yasa dışı konut inşasına onay verildiğini ve askeri faaliyetlerin sürdüğünü belirtti.",
+"facts": [
+"Batı Şeria'da onay verilen yasa dışı konut sayısı: 3 bin 455",
+"Hamas mensubu olduğu iddiasıyla öldürülen Filistinli sayısı: 43",
+"Orduya katılan Ultra Ortodoks Yahudi genç sayısı: 548"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İsrail Savunma Bakanı Liberman, Netanyahu'nun ülkede iç savaş çıkarmak istediğini söyledi"
+},
+"https://www.ekonomim.com/sirketler/440-milyon-euro-yatirim-taahhudu-aldi-iflastan-kurtulamadi-500-kisi-issiz-kalabilir-haberi-940935": {
+"title_tr": "440 milyon Euro yatırım taahhüdü aldı, iflastan kurtulamadı: 500 kişi işsiz kalabilir",
+"text": "Robot teknolojileriyle ahşap bina üreten Gropyus, milyonlarca Euro'luk yatırım taahhüdü almasına rağmen finansman ihtiyacını karşılayamayarak iflas süreçleriyle karşı karşıya kaldı. Almanya'daki üç iştiraki hakkında iflas süreci başlatılırken Viyana merkezinin de iflas başvurusunda bulunması bekleniyor ve 500 kişinin işsiz kalma riski bulunuyor.",
+"facts": [
+"Yatırım taahhüdü tutarı: 440 milyon Euro",
+"Karşılanamayan finansman ihtiyacı: 50 مليون Euro",
+"Risk altındaki çalışan sayısı: 500"
+],
+"impact": "Şirketin iflas süreciyle birlikte 500 kişinin işsiz kalma riski bulunmaktadır.",
+"importance": 5,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "440 milyon Euro yatırım taahhüdü aldı, iflastan kurtulamadı: 500 kişi işsiz kalabilir"
+},
+"https://www.aa.com.tr/tr/gundem/bakan-kurum-326-millet-bahcesini-tamamlayarak-sehirlerimize-yeni-nefes-alanlari-kazandirdik/4176818": {
+"title_tr": "Bakan Kurum: 326 millet bahçesini tamamlayarak şehirlerimize yeni nefes alanları kazandırdık",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, yıl boyunca yürütülen çevre ve şehircilik faaliyetleri kapsamında Türkiye genelinde 326 millet bahçesinin tamamlandığını açıkladı. Ayrıca koruma statüleri güçlendirilen doğal sit alanları ile kesin korunacak hassas alan sayısının artırıldığı bildirildi.",
+"facts": [
+"Tamamlanan millet bahçesi sayısı: 326",
+"Kesin Korunacak Hassas Alan toplam sayısı: 631",
+"Kesin Korunacak Hassas Alanların toplam büyüklüğü: 4 bin 255 kilometrekare",
+"Toplam Doğal Sit Alanı büyüklüğü: 31 bin 198 kilometrekare",
+"Tescilli anıt ağaç sayısı: 10 bin 964"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Kurum: 326 millet bahçesini tamamlayarak şehirlerimize yeni nefes alanları kazandırdık"
+},
+"https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump": {
+"title_tr": "ABD konut piyasası krizde ve gelecek yıl pek iyi olmayabilir",
+"text": "ABD konut piyasası, yüksek mortgage oranları ve ev fiyatları nedeniyle zor bir yıl geçirdi ve konut resesyonuna girdi. Savaşın enerji fiyatlarını artırması ve 10-year Treasury yield oranlarını yukarı itmesi piyasayı olumsuz etkiledi. Uzmanlar gelecek yıl da yüksek faizler ve düşük satış hacmi nedeniyle piyasanın sıkışık kalmasını bekliyor.",
+"facts": [
+"Existing-home sales: 16-year-low",
+"30-year-fixed mortgage rate: 7.40%",
+"Existing-home sales reading: 3.76m",
+"10-year treasury yield yükseldi"
+],
+"impact": "Yüksek mortgage oranları ve devam eden enflasyon baskısı nedeniyle konut piyasasındaki durgunluğun ve düşük satış hacminin gelecek yıl da sürmesi bekleniyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "US housing market is in a slump – and next year might not be much better"
+},
+"https://www.bloomberght.com/avrupa-nin-lng-ithalati-rekor-kirdi-3799338": {
+"title_tr": "Avrupa'nın LNG ithalatı rekor kırdı",
+"text": "Avrupa'nın sıvılaştırılmış doğalgaz ithalatı Aralık ayında aylık bazda rekor kırarak kış sezonu öncesi arz endişelerini hafifletti. Türkiye dahil bölgeye yapılan sevkiyatlar yaklaşık 14,5 milyon tona ulaştı. Asya'da talebin düşük seyretmesi ve ABD'nin ana tedarikçi olması bu rekoru destekledi.",
+"facts": [
+"LNG sevkiyatları: 14,5 milyon ton",
+"Dünyanın en büyük LNG üreticisi: ABD"
+],
+"impact": "Arz endişelerinin hafiflemesi Avrupa doğalgaz piyasasını rahatlattı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Avrupa'nın LNG ithalatı rekor kırdı"
+},
+"https://www.bloomberght.com/abd-nin-ankara-buyukelciligi-nden-s-400-lere-iliskin-paylasim-3799341": {
+"title_tr": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım",
+"text": "ABD'nin Ankara Büyükelçisi Tom Barrack, S-400 sistemlerinin Türkiye'den ayrılmasını memnuniyetle karşıladıklarını belirtti. Sürecin ardından doğrulama aşamasına geçileceğini ve CAATSA yaptırımlarından muafiyet ile F-35 programına katılımın Kongre dahilinde ayrı süreçler olarak ele alınacağını kaydetti.",
+"facts": [],
+"impact": "Siyasi ilişkiler ve savunma sanayi işbirliği açısından olumlu bir adım olarak değerlendiriliyor.",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım"
+},
+"https://www.bloomberght.com/nissan-borc-yukune-karsi-sermaye-arayisinda-3799340": {
+"title_tr": "Nissan borç yüküne karşı sermaye arayışında",
+"text": "Mali zorluklar yaşayan Nissan Motor Co., borç yükü ve yaklaşan tahvil ödemeleri nedeniyle hisse satış yoluyla özsermaye finansmanını değerlendiriyor. Şirket banka kredisi sağlamakta zorlanırken, zayıf satışlar ve nakit çıkışı nedeniyle maliyet düşürücü önlemler alıyor. Nissan hisseleri 2008'den bu yana en kötü yıllık performansını sergiledi.",
+"facts": [
+"Mart ayında vadesi dolacak tahvil: 200 milyon doların üzerinde",
+"Eylül ayında vadesi dolacak tahvil: 3,2 milyar dolar",
+"Otomotiv birimi nakit kullanımı: 493 milyar yen",
+"Renault SA hisse düşüşü: yüzde 3",
+"Nissan hisse kaybı: yüzde 30"
+],
+"impact": "Hisse satışı potansiyeli mevcut hissedarların paylarını azaltarak otomotiv hisseleri üzerinde baskı yaratabilir.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Nissan Motor Co.",
+""
+],
+[
+"Renault SA",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Nissan borç yüküne karşı sermaye arayışında"
+},
+"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates": {
+"title_tr": "FTSE 100, 2026'da yüzde 10 kazanca yöneliyor; Trump'ın İran'a yeni saldırıları değerlendirmesiyle petrol fiyatı yüzde 5 zıpladı",
+"text": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir saldırı dalgasını değerlendirdiğine dair haberlerin ardından petrol fiyatları sert yükseldi. Hürmüz Boğazı'nda tankerlerin mayınlara çarpması ve çıkan yangınlar da jeopolitik risk primini artırarak petrol fiyatlarındaki artışı tetikledi.",
+"facts": [
+"Brent crude artış: %5,5",
+"Brent crude fiyatı: $89"
+],
+"impact": "Jeopolitik risklerin geri dönmesiyle petrol piyasasında yukarı yönlü sert bir hareket görüldü.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/saxo-marketstan-kuresel-piyasalar-icin-dolar-uyarisi-gelisen-ulke-paralari-baski-altinda-haberi-940937": {
+"title_tr": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
+"text": "Saxo Markets, piyasalarda Fed'in ocak ayında faiz artıracağına yönelik beklentilerin arttığına dikkat çekti. Bu durumun etkisiyle hedge fonlar Euro ve Japon yenine yönelik düşüş pozisyonlarını artırırken, gelişşen ülke paraları baskı altında kalıyor.",
+"facts": [
+"Fed ocak ayı faiz artışı beklentisi: %85"
+],
+"impact": "Gelişen ülke paraları baskı altında kalırken hedge fonlar Euro ve Japon yeninde short pozisyonlarını artırıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında"
+},
+"https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932": {
+"title_tr": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
+"text": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi kullandırılmasına karar verildi. Yayımlanan Cumhurbaşkanlığı Kararı ile tarım sektörüne önemli finansman desteği sağlanması hedefleniyor.",
+"facts": [
+"Faiz oranı: %0",
+"Kredi limiti: 130 milyon liraya kadar"
+],
+"impact": "Tarım sektöründeki yatırımların finansman maliyetini düşürerek sektörel faaliyeti desteklemesi bekleniyor.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı"
+},
+"https://www.borsagundem.com.tr/cagdas-cam-manisadaki-yeni-fabrika-insaatini-tamamladi": {
+"title_tr": "Çağdaş Cam, Manisa'daki yeni fabrika inşaatını tamamladı",
+"text": "Çağdaş Cam Sanayi ve Ticaret A.Ş., Manisa Organize Sanayi Bölgesi'ndeki yeni fabrika binasının inşaatını tamamladı ve yapı kullanma izin belgesi için başvurularını yaptı. Şirket onay sürecinin sonuçlanmasını beklerken, üretime başlama tarihi henüz açıklanmadı.",
+"facts": [
+"Arazi büyüklüğü: 29 bin 800 metrekare",
+"Fabrika yeri: Manisa Organize Sanayi Bölgesi 6. kısım"
+],
+"impact": "Şirket yatırımı açısından olumlu bir aşama kaydedilmiş olup üretime geçiş süreci takip edilmektedir.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Çağdaş Cam Sanayi ve Ticaret A.Ş.",
+"CGCAM"
+]
+],
+"codes": [
+"CGCAM"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Çağdaş Cam, Manisa’daki yeni fabrika inşaatını tamamladı"
 }
 }
