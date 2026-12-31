@@ -1,102 +1,4 @@
 {
-"https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis": {
-"title_tr": "Yazara Göre 2027 Yılı Yapay Zeka Balonu ve Ekonomik Riskler Nedeniyle Boom ile Bust Arasında Bir Seçim Sunuyor",
-"text": "Yazara göre 2026 yılında jeopolitik gerilimler ve petrol şoklarına rağmen ekonomik büyüme dirençli kalırken, 2027'de yapay zeka yatırımlarının yarattığı baloncuk ve iklim riskleri küresel finansal kriz tehdidini artırıyor. Piyasaların beklediği yumuşak iniş senaryosunun düşük olasılık olduğunu savunan yazar, yatırımların sürmesi ya da balonun patlaması arasında bir tercih yapılması gerekeceğini öngörüyor.",
-"facts": [
-"Petrol fiyatları: 100 doların üzerine çıktı",
-"İşsizlik oranı: Batı ekonomilerinde %5 seviyesinde kaldı",
-"TS Lombard analisti Dario Perkins'in uyarıları: Döngüsel finansman, Federal Reserve politikalarının sıkılaşması, artan borçlanma",
-"Öngörülen enflasyon hedefi: %2"
-],
-"impact": "Yazara göre yapay zeka yatırımlarındaki olası bir çöküş küresel finansal krizi tetikleyebilir ve borsalarda düşüşlere yol açabilir.",
-"importance": 0,
-"scale": 2,
-"from": "Guardian"
-},
-"https://www.ekonomim.com/dunya/hirvatistanda-bankalara-ve-marketlere-siber-saldiri-duzenlendi-haberi-940677": {
-"title_tr": "Hırvatistan'da bankalara ve marketlere siber saldırı düzenlendi",
-"text": "Hırvatistan'daki bazı bankalar ve büyük bir market zinciri siber saldırının hedefi oldu. Olayın ardından kişisel verilerin güvenliği için resmi soruşturma başlatıldı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Hırvatistan'da bankalara ve marketlere siber saldırı düzenlendi"
-},
-"https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640": {
-"title_tr": "Motorine indirim geliyor: Litre fiyatı 90 TL'nin altına inecek",
-"text": "Yarından itibaren geçerli olmak üzere motorin fiyatlarında indirim yapılması bekleniyor. Bu indirimle birlikte motorinin litre fiyatı Türkiye genelinde 90 TL'nin altına gerileyecek.",
-"facts": [
-"Motorin indirimi: 3 lira 26 kuruş",
-"Yeni motorin litre fiyatı: 90 TL'nin altı"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Motorine indirim geliyor: Litre fiyatı 90 TL’nin altına inecek"
-},
-"https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239": {
-"title_tr": "MSB: S-400'ler ülkemizden ayrıldı",
-"text": "Milli Savunma Bakanlığı tarafından yapılan açıklamada S-400 sistemlerinin Türkiye dışına çıktığı duyuruldu.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "MSB: S-400'ler ülkemizden ayrıldı"
-},
-"https://www.dunya.com/kose-yazisi/turkiyenin-onundeki-belirsizlik-haritasi-2027de-rekabet-gucumuzu-nasil-koruyacagiz/852579": {
-"title_tr": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?",
-"text": "Yazara göre Türkiye ekonomisi ve iş dünyası 2026'yı geride bırakırken zorlu bir döneme giriyor ve 2027'de rekabet gücünü korumak için belirsizliklerin yönetilmesi gerekiyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Türkiye'nin önündeki belirsizlik haritası: 2027'de rekabet gücümüzü nasıl koruyacağız?"
-},
-"https://www.ekonomim.com/sektorler/enerji/2027-tahmini-sasirtti-petrol-fiyatlarinda-iki-senaryo-40-dolara-mi-dusecek-180-dolara-mi-cikacak-haberi-940686": {
-"title_tr": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları",
-"text": "Petrol piyasasında 2027 yılına yönelik beklentiler Orta Doğu'daki savaşın seyrine ve Asya ekonomilerinin talebine göre şekilleniyor. Analistler varil başına 40 ila 180 dolar arasında değişen tahminlerde bulunurken, jeopolitik risklerin azalması fiyatları düşürebilir, yeni gerilimler ise sert yükselişe yol açabilir.",
-"facts": [
-"Analistlerin petrol fiyatı tahmini: 40 ila 180 dolar"
-],
-"impact": "Jeopolitik risklerin azalması fiyatları aşağı çekebilir, yeni gerilimler ise petrolü yeniden sert yükselişe taşıyabilir.",
-"importance": 4,
-"scale": 2,
-"from": null,
-"head": "Petrol Fiyatlarında 2027 İçin 40 ve 180 Dolar Senaryoları"
-},
-"https://www.ekonomim.com/ekonomi/mtvye-yuzde-278-zam-geliyor-2027-emekli-maaslarina-yapilacak-zam-da-etkili-oldu-haberi-940678": {
-"title_tr": "MTV'ye Yüzde 27,8 Zam Geliyor",
-"text": "Motorlu Taşıtlar Vergisi'nde yeni yıl artış oranı yüzde 27,8 olarak belirlendi. Hazine ve Maliye Bakanlığı MTV tutarlarını yeniden değerleme oranında artıracak olup, bu düzenlemede kamu mali dengeleri ve 2027 emekli maaşları zammı dikkate alındı.",
-"facts": [
-"MTV artış oranı: %27,8"
-],
-"impact": "",
-"importance": 6,
-"scale": 2,
-"from": null,
-"head": "MTV'ye Yüzde 27,8 Zam Geliyor"
-},
-"https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-enerji-arzi-ve-ticaret-risklerini-artiriyor/4175438": {
-"title_tr": "ABD'nin Küba'ya Saldırısı Enerji Arzı ve Ticaret Risklerini Artırıyor",
-"text": "ABD ordusunun Küba'ya yönelik hava saldırısı jeopolitik risk algısını yükseltirken, uluslararası alanda tepkilere neden oldu. Bu gelişmenin turizm gelirlerini düşürerek ve dış ticaret maliyetlerini artırarak Küba'nın enerji arz güvenliğini olumsuz etkilemesi bekleniyor.",
-"facts": [
-"Etkilenen ülke: Küba",
-"Etkilenen sektörler: Enerji, turizm, dış ticaret"
-],
-"impact": "Gerilimin deniz ticaret rotalarına sıçraması durumunda fiyatlar genel düzeyinde yukarı yönlü risklerin belirginleşebileceği değerlendiriliyor.",
-"importance": 7,
-"scale": 2,
-"from": "AA",
-"head": "ABD'nin Küba'ya Saldırısı Enerji Arzı ve Ticaret Risklerini Artırıyor"
-},
 "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main": {
 "title_tr": "Stock Futures, Fed Tutanakları Beklenirken Yatay Seyrediyor",
 "text": "ABD stock futures piyasası, Çarşamba günü yayımlanacak olan Fed'in aralık ayı politika toplantısı tutanakları öncesinde yatay bir seyir izliyor. Uzun vadeli Treasury yield değerlerinde ise yukarı yönlü bir hareket gözlemleniyor.",
@@ -9408,19 +9310,6 @@
 "from": "AA",
 "head": "Dışişleri: İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerinde gerçekleştirdiği saldırıları en güçlü şekilde kınıyoruz"
 },
-"https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main": {
-"title_tr": "Gold Futures Yükseldi, Orta Doğu Riski Petrolü Destekledi",
-"text": "ABD'nin İran'a yönelik yeni saldırılar değerlendirdiği yönündeki haberlerin petrol fiyatlarını artırmasının ardından Gold futures yukarı yönlü seyretti. Yaşanan jeopolitik riskler kıymetli maden fiyatlarını yukarı taşıdı.",
-"facts": [],
-"impact": "Orta Doğu gerilimi ve petrol fiyatlarındaki artış Gold futures fiyatlarını yukarı çekti.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Gold Futures Rise As Middle East Risk Lifts Oil"
-},
 "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html": {
 "title_tr": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
 "text": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarını ve sivil ihlallerini en güçlü şekilde kınadı. Açıklamada, İsrail'in işgal ettiği Suriye topraklarından çekilmesi ve 1974 Kuvvetlerin Ayrıştırılması Anlaşması'na uyması gerektiği yinelendi.",
@@ -10143,8 +10032,8 @@
 "scale": 2,
 "from": null,
 "head": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu",
-"tries": 2,
-"tried": 1798741511
+"tries": 3,
+"tried": 1798744797
 },
 "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390": {
 "title_tr": "Piyasa özeti: 31 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
@@ -10209,8 +10098,8 @@
 "scale": 2,
 "from": null,
 "head": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı",
-"tries": 2,
-"tried": 1798741511
+"tries": 3,
+"tried": 1798744797
 },
 "https://www.borsagundem.com.tr/borsa-ve-viop-yilin-son-seansini-2yi-asan-artisla-kapatti": {
 "title_tr": "Borsa ve VİOP yılın son seansını %2’yi aşan artışla kapattı",
@@ -10401,8 +10290,8 @@
 "scale": 2,
 "from": null,
 "head": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-"tries": 1,
-"tried": 1798739263
+"tries": 2,
+"tried": 1798744797
 },
 "https://www.bloomberght.com/veraset-ve-intikal-vergisinde-istisna-tutarlari-artirildi-3799398": {
 "title_tr": "Veraset ve intikal vergisinde istisna tutarları artırıldı",
@@ -10674,8 +10563,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 Yılı Yemek Bedeli İstisnası KDV Dahil 418 TL olarak açıklandı: Pluxee ile Çalışan Başına Yılda 116.500 TL İşverenin Cebinde Kalacak",
-"tries": 1,
-"tried": 1798741511
+"tries": 2,
+"tried": 1798744797
 },
 "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html": {
 "title_tr": "Kişisel yapay zeka ajanlarına verilerinize veya paranıza erişim vermeden önce bilmeniz gerekenler",
@@ -10743,8 +10632,8 @@
 "scale": 2,
 "from": null,
 "head": "Küresel ticarette kalıcı olmanın yolu limanlardan geçiyor",
-"tries": 1,
-"tried": 1798741511
+"tries": 2,
+"tried": 1798744797
 },
 "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories": {
 "title_tr": "Borsa 2027 yılına girerken nasıl dönüştü",
@@ -10876,7 +10765,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?"
+"head": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?",
+"tries": 1,
+"tried": 1798744797
 },
 "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386": {
 "title_tr": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
@@ -10898,5 +10789,173 @@
 "scale": 2,
 "from": "AA",
 "head": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı"
+},
+"https://www.dunya.com/ekonomi/avrupa-borsalari-yili-karisik-seyirle-tamamladi-haberi-852802": {
+"title_tr": "Avrupa borsaları yılı karışık seyirle tamamladı",
+"text": "Avrupa borsaları, birçok piyasanın kapalı olduğu günde yılı sınırlı değişimlerle kapattı. Stoxx Europe 600 endeksi yüzde 0,05 değer kaybederek 662,68 puana gerilerken, Euro Stoxx 50 2026 genelinde yüzde 9 civarında kazanç sağladı. Emtia ve madencilik hisseleri ABD'nin tarife kararı ve jeopolitik gelişmelerle destek buldu.",
+"facts": [
+"Stoxx Europe 600: 662,68 puan, yüzde -0,05",
+"Euro Stoxx 50: 6.300,81 puan, yüzde -0,17, 2026 yılı genelinde getiri yüzde 9",
+"FTSE 100: 10.960,29 puan, yüzde +0,11",
+"CAC 40: 8.377,92 puan, yüzde -0,32",
+"IBEX 35: 19.522,1 puan, yüzde -0,24",
+"Avro/dolar paritesi: 1,054, yüzde -0,519"
+],
+"impact": "Emtia hisseleri ABD'nin bakır tarifesinden olumlu etkilenirken, değerli metaller ve petrol fiyatlarında yükseliş görüldü.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Antofagasta",
+""
+],
+[
+"BP",
+""
+],
+[
+"Shell",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Avrupa borsaları yılı karışık seyirle tamamladı"
+},
+"https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories": {
+"title_tr": "Tahvil piyasası 2027 öncesinde hisseler ve ekonomi için yüzde 5 uyarısı veriyor",
+"text": "Tahvil piyasası 2027 yılına girilirken hisse senetleri ve ekonomi için yüzde 5'lik bir uyarı sinyali gönderiyor. Bir ekonomist, bir noktada sistemin çatlayacağını ve tahvil piyasasının bu aşamada rally yapacağını belirtiyor.",
+"facts": [
+"Tahvil piyasası uyarısı: Yüzde 5"
+],
+"impact": "Tahvil piyasasındaki hareketlerin hisse senetleri ve ekonomi üzerinde baskı yaratabileceği sinyali veriliyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
+},
+"https://www.trthaber.com/haber/ekonomi/halka-arzda-yeni-donem-968685.html": {
+"title_tr": "Halka arzda yeni dönem",
+"text": "Sermaye Piyasası Kurulu, 2027 yılı için yeniden değerleme oranını yüzde 27,83 olarak belirledi. Halka arz başvurusunda aranan aktif büyüklük 4,6 milyar liraya, ciro şartı ise 2,3 milyar liraya yükseltildi. Ayrıca yatırımcı tazmin sınırları, ceza üst sınırları ve portföy yönetim şirketlerinin asgari başlangıç sermayesi artırıldı.",
+"facts": [
+"Yeniden değerleme oranı (2027): Yüzde 27,83",
+"Halka arz aktif büyüklük şartı: 4,6 milyar lira",
+"Halka arz ciro şartı: 2,3 milyar lira",
+"Portföy yönetim şirketleri asgari başlangıç sermayesi: 500 milyon lira",
+"Serbest özel fonlar nitelikli yatırımcı asgari yatırım tutarı: 2,6 milyar lira"
+],
+"impact": "Sermaye piyasalarındaki mali yükümlülükler, halka arz eşikleri ve idari para cezaları artırıldı.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Halka arzda yeni dönem"
+},
+"https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1": {
+"title_tr": "Kanada yaklaşan Trump tarife tarihiyle karşı karşıya",
+"text": "Kanada, yeni yılın girmesiyle birlikte otomotiv sektörüne yönelik yeni tarifelerin yürürlüğe gireceği tarihle karşı karşıya bulunuyor. Yeni vergilerin devreye girmesi bekleniyor.",
+"facts": [],
+"impact": "Otomotiv sektörü üzerinde tarife baskısı oluşması bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Canada faces looming Trump tariff deadline"
+},
+"https://www.trthaber.com/haber/gundem/bakan-kurum-milat-gibi-adimlari-bir-yila-sigdirdik-968687.html": {
+"title_tr": "Bakan Kurum: Milat gibi adımları bir yıla sığdırdık",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılı boyunca gerçekleştirilen kentsel dönüşüm, konut teslimi ve sıfır atık projelerini paylaştı. TOKİ tarafından 200 bine yakın konut teslim edildiği ve deprem bölgesinde 670 bin ev ile iş yerinin tamamlandığı belirtildi. Açıklama, bakanlığın yıllık çalışmalarının ve hedeflerinin kamuoyuna duyurulması açısından önem taşıyor.",
+"facts": [
+"Kentsel dönüşüme ayrılan miktar: 8 katına çıkarıldı",
+"TOKİ teslim edilen konut sayısı (2026): 200 bine yakın",
+"Bugüne kadar teslim edilen toplam konut sayısı: 1 milyon 770 bin",
+"Depremden etkilenen 11 ilde tamamlanan ev ve iş yeri sayısı: 670 bin",
+"Depozito Yönetim Sistemi ambalaj toplama miktarı: 1,1 milyar adet",
+"COP31 ziyaretçi sayısı: 1 milyonu geçti"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Kurum: Milat gibi adımları bir yıla sığdırdık"
+},
+"https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main": {
+"title_tr": "Comex Gold Yılı %17.13 Düşüşle 3584.70 Dolar Seviyesinden Tamamladı",
+"text": "Comex Gold yılın son işlem gününde gerilerken, altın ve gümüş günlük bazda yükseliş kaydetti. Ancak yıllık bazda her iki değerli metal de önemli oranlarda değer kaybetti. Bu veriler değerli metallerin yıl sonu kapanış performanslarını yansıtması bakımından izlenmektedir.",
+"facts": [
+"Comex Gold yıl sonu kapanış fiyatı: $3584.70",
+"Comex Gold yıllık değişim: %17.13 düşüş",
+"Altın günlük değişim (Perşembe): %1.8 artış",
+"Gümüş günlük değişim (Perşembe): %5.4 artış",
+"Altın yıllık değişim: %17 düşüş",
+"Gümüş yıllık değişim: %39 düşüş"
+],
+"impact": "Değerli metallerde yıllık bazda yaşanan düşüşler piyasalarda kar realizasyonu ve fiyat hareketliliğine işaret etmektedir.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Comex Gold Ends the Year 17.13% Lower at $3584.70"
+},
+"https://www.aa.com.tr/tr/bilim-teknoloji/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398": {
+"title_tr": "ABD'nin Virginia Eyaletinde Artan Siber Tehditler Nedeniyle Olağanüstü Hal İlan Edildi",
+"text": "Virginia Valisi Abigail Spanberger, kamu kurumlarını hedef alan artan siber saldırılar ve siber tehditler sebebiyle olağanüstü hal ilan eden kararnameyi imzaladı. Yapay zekanın siber saldırıların hızını ve etkinliğini artırdığı, müdahale taleplerinin ciddi oranlarda yükseldiği vurgulandı. Bu karar, eyalet kaynaklarının hızlıca seferber edilmesini ve temel hizmetlerin korunmasını amaçlıyor.",
+"facts": [
+"Siber olaylara müdahale taleplerindeki artış (1 Aralık'tan bu yana): %3 bin"
+],
+"impact": "Kamu kurumlarını ve temel hizmetleri hedef alan siber saldırılar eyalet genelinde güvenlik önlemlerinin artırılmasına yol açmaktadır.",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi"
+},
+"https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-yeni-yil-mesaji-43433733": {
+"title_tr": "Adalet Bakanı Gürlek'ten Yeni Yıl Mesajı",
+"text": "Adalet Bakanı Gürlek, 2026 yılı boyunca adalet hizmetlerinin etkinliğini artırmak ve vatandaşların adalete erişimini kolaylaştırmak için çalışıldığını belirtti. Yurt içi ve yurt dışı temaslarla adli iş birliğinin güçlendirildiğini aktaran bakan, 2027 yılında da güçlü bir yargı sistemi için çalışmaya devam edeceklerini ifade etti. Mesaj, bakanlığın yıllık faaliyetlerinin ve gelecek döneme ilişkin hedeflerinin özetini içermektedir.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Adalet Bakanı Gürlek'ten yeni yıl mesajı"
+},
+"https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Aktör, Grand Theft Auto 6 karakterinin kendisine benzerliği nedeniyle dava açtı",
+"text": "Aktör George Anthony Richardson, Grand Theft Auto 6 oyunundaki bir karakterin fiziksel özelliklerinin kendisine benzediğini iddia ederek yapımcılara dava açtı. Richardson, sözleşme ihlali ve kimliğinin izinsiz kullanımı gerekçesiyle tazminat talep ediyor. Take-Two Interactive ve bağlı ortaklıkları ise benzerlik iddialarını reddediyor.",
+"facts": [
+"GTA 6 ilk tam gününde gelir: $3.8bn (£2.9bn)"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Take-Two Interactive",
+"TTWO"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Actor sues over Grand Theft Auto 6 character's resemblance to him"
 }
 }
