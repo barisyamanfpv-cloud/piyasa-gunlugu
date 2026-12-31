@@ -1,11 +1,11 @@
 {
 "www.aa.com.tr": {
 "hata": null,
-"ok": 2
+"ok": 3
 },
 "www.bloomberght.com": {
-"hata": null,
-"ok": 3
+"hata": "metin bulunamadı",
+"ok": 2
 },
 "www.borsagundem.com.tr": {
 "hata": null,
@@ -19,8 +19,12 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.theguardian.com": {
+"www.sozcu.com.tr": {
 "hata": null,
-"ok": 2
+"ok": 1
+},
+"www.trthaber.com": {
+"hata": null,
+"ok": 1
 }
 }
