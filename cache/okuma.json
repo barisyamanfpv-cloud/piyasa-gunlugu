@@ -1,7 +1,15 @@
 {
+"www.aa.com.tr": {
+"hata": null,
+"ok": 4
+},
 "www.bloomberght.com": {
 "hata": null,
-"ok": 5
+"ok": 2
+},
+"www.borsagundem.com.tr": {
+"hata": null,
+"ok": 3
 },
 "www.cnbc.com": {
 "hata": null,
@@ -19,8 +27,20 @@
 "hata": null,
 "ok": 2
 },
-"www.youtube.com": {
-"hata": "metin bulunamadı",
-"ok": 0
+"www.hurriyet.com.tr": {
+"hata": null,
+"ok": 1
+},
+"www.ntv.com.tr": {
+"hata": null,
+"ok": 1
+},
+"www.sozcu.com.tr": {
+"hata": null,
+"ok": 1
+},
+"www.trthaber.com": {
+"hata": null,
+"ok": 3
 }
 }

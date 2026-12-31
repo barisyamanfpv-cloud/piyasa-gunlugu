@@ -1,8 +1,15 @@
 {
 "day": "2026-12-31",
 "morning": true,
-"count": 0,
+"count": 1,
 "list": [
+{
+"id": "2026-12-31T06:41:40+00:00",
+"time": "2026-12-31T06:41:40+00:00",
+"title": "Önemli gelişme · 4 kaynakta",
+"body": "Devlet tahvili ve hazine bonosu gelirlerinde yüzde sıfır tevkifat uygulaması bir yıl uzatıldı\nResmî Gazete'de yayımlanan düzenleme ile devlet tahvili ve kira sertifikalarındaki %0 stopaj uygulaması 31 Aralık 2027 tarihine kadar uzatıldı. Karar, 1 Ocak…",
+"link": "https://www.aa.com.tr/tr/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerinde-yuzde-sifir-tevkifat-uygulamasi-bir-yil-uzatildi/4176416"
+},
 {
 "id": "2026-12-31T05:51:59+00:00",
 "time": "2026-12-31T05:51:59+00:00",
@@ -12,52 +19,6 @@
 }
 ],
 "sent": [
-{
-"time": "2026-12-29T06:39:44+00:00",
-"link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-"words": [
-"analy",
-"and",
-"belie",
-"cuba",
-"drone",
-"said",
-"threa",
-"trump",
-"weapo",
-"were",
-"what"
-]
-},
-{
-"time": "2026-12-29T06:39:44+00:00",
-"link": "https://www.aa.com.tr/tr/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi/4174158",
-"words": [
-"2027",
-"aylık",
-"bedel",
-"belir",
-"kamu",
-"kira",
-"konut"
-]
-},
-{
-"time": "2026-12-29T06:39:44+00:00",
-"link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086",
-"words": [
-"arabi",
-"bakan",
-"bin",
-"dışiş",
-"ferha",
-"fidan",
-"ile",
-"konuş",
-"suudi",
-"telef"
-]
-},
 {
 "time": "2026-12-29T10:05:39+00:00",
 "link": "https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html",
@@ -240,6 +201,25 @@
 "nin",
 "payla",
 "tan"
+]
+},
+{
+"time": "2026-12-31T06:41:40+00:00",
+"link": "https://www.aa.com.tr/tr/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerinde-yuzde-sifir-tevkifat-uygulamasi-bir-yil-uzatildi/4176416",
+"topic": null,
+"words": [
+"bir",
+"bonos",
+"devle",
+"gelir",
+"hazin",
+"sıfır",
+"tahvi",
+"tevki",
+"uygul",
+"uzatı",
+"yüzde",
+"yıl"
 ]
 }
 ],
