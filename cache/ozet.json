@@ -1,175 +1,4 @@
 {
-"https://www.dunya.com/ekonomi/sanayicinin-2027-beklentisi-uretim-gucunu-korumak-haberi-852587": {
-"title_tr": "Sanayicinin 2027 beklentisi üretim gücünü korumak",
-"text": "Sanayiciler, yüksek finansman maliyetleri ve daralan talep ortamında 2027'de üretim gücünü korumayı hedefliyor. Sanayi odası başkanları, uygun koşullu finansman ve yatırım teşviklerinin hızla devreye alınmasını talep ediyor.",
-"facts": [],
-"impact": "Sanayi sektöründe üretim ve istihdam kayıplarının önlenmesi için politika desteği beklentisi yaratmaktadır.",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Sanayicinin 2027 beklentisi üretim gücünü korumak"
-},
-"https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562": {
-"title_tr": "2027'de tahvil alımları daha aktif kullanılacak",
-"text": "Merkez Bankası 2027 para politikası metni ile finansal risklere daha hızlı tepki verebilmek adına esnek bir çerçeveye yöneliyor. Bu kapsamda, bu yıl 594,6 milyar liraya ulaşan tahvil alımlarının yeni yılda para politikası aracı olarak daha aktif kullanılabilmesi öngörülüyor.",
-"facts": [
-"2027 tahvil alımları: Para politikası aracı olarak daha aktif kullanılacak",
-"Bu yılki tahvil alımları: 594,6 milyar lira"
-],
-"impact": "",
-"importance": 6,
-"scale": 2,
-"from": null,
-"tries": 2,
-"head": "2027'de tahvil alımları daha aktif kullanılacak"
-},
-"https://www.ekonomim.com/ekonomi/norvec-teslimatlari-ile-ihracat-rekor-kiriyor-ama-gemi-ve-yat-sektorunde-karamsarlik-hakim-haberi-940567": {
-"title_tr": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim",
-"text": "Gemi ve yat sektörü 2026'nın ilk 11 ayında rekor ihracata ulaşsa da, tersanelerin yaklaşık bir yıldır yeni kontrat imzalayamaması 2027 ve sonrası için karamsarlık yaratıyor. Norveç teslimatlarının desteklediği ihracat artışı, sektör temsilcilerine göre gelecek dönemde olumsuz etkilenebilir.",
-"facts": [
-"2025 yılı gemi ve yat ihracatı: 2 milyar 243 milyon dolar",
-"2026'nın ilk 11 ayı gemi ve yat ihracatı: 2 milyar 572 milyon dolar",
-"Tersanelerin yeni kontrat imzalayamadığı süre: Yaklaşık 1 yıl"
-],
-"impact": "Yeni kontrat imzalanamamasının 2027 ve sonrası ihracatı olumsuz etkilemesi bekleniyor.",
-"importance": 5,
-"scale": 2,
-"from": null,
-"head": "Norveç teslimatları ile ihracat rekor kırıyor ama gemi ve yat sektöründe karamsarlık hakim"
-},
-"https://www.ekonomim.com/kose-yazisi/belirsizlik-ve-yikicilik-golgesinde-2027/940578": {
-"title_tr": "Belirsizlik ve yıkıcılık gölgesinde 2027",
-"text": "Yazara göre geride kalan iki yıl ve 2026 yılı büyük bir belirsizlik ve yıkıcılık içinde geçti. Yazar, yılın son yazısında dünya ve Türkiye ekonomisine yönelik değerlendirmeler ile gelecek yıla ilişkin öngörülerini paylaşıyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Belirsizlik ve yıkıcılık gölgesinde 2027"
-},
-"https://www.ekonomim.com/kose-yazisi/2027-vizeli-dunya/940576": {
-"title_tr": "2027: Vizeli dünya",
-"text": "Yazara göre yıl biterken dünya ticaretinin geleceğini etkileyen dört önemli gelişme yaşandı. AB çelik ithalatı kotalarının dağılımını süre koymadan yayımlarken, ABD Kongresi Çin'in gelişmiş çiplere erişimini zorlaştıracak bir düzenlemeyi kabul etti.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "2027: Vizeli dünya"
-},
-"https://www.ekonomim.com/kose-yazisi/ureten-unsurlarimiz-kan-agliyor/940575": {
-"title_tr": "Üreten unsurlarımız kan ağlıyor",
-"text": "Yazara göre tüketerek büyümenin tercih edilmesi ekonomik krizin baş müsebbiplerinden biridir. Yazar, tüketim ithalatının yatırım ithalatının üzerine yerleşmesinin ekonomik istikrarı olumsuz etkilediğini savunuyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Üreten unsurlarımız kan ağlıyor"
-},
-"https://www.ekonomim.com/kose-yazisi/yorumsuz-ama-yoruma-acik/940574": {
-"title_tr": "Yorumsuz ama yoruma açık",
-"text": "Yazara göre 2026 yılı içeride ve dışarıda büyük fırtınalar, bireysel ve toplumsal zorluklarla geride kaldı. Yazar, yılın son gününde karmaşık ve zor geçen bu dönemin ardından ekonomi odaklı değerlendirmelerde bulunuyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "“Yorumsuz” ama yoruma açık…"
-},
-"https://www.ekonomim.com/kose-yazisi/satisini-buyuten-15-sirketin-11inde-faaliyet-karliligi-da-yukari-tasindi/940573": {
-"title_tr": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
-"text": "Yazara göre yeni yıla büyüyerek giren bazı şirketler satışlarını ve faaliyet kârlılıklarını artırmayı başardı. Kıraç Galvaniz ve Borusan Boru güçlü marjlarıyla öne çıkarken, Türk Hava Yolları ve Pegasus maliyet baskısı yaşadı.",
-"facts": [
-"Satış büyümesi: %15'in üzerinde",
-"Kıraç Galvaniz ve Borusan Boru: Güçlü marj",
-"Türk Hava Yolları ve Pegasus: Artan maliyet baskısı"
-],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı"
-},
-"https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564": {
-"title_tr": "ABD'nin politik agorafobisi",
-"text": "Yazar, devletlerin dış politika yaklaşımlarının kurumsallaşmış geleneklerin ve tarihsel tecrübelerin bir ürünü olduğunu belirtiyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "ABD’nin politik agorafobisi"
-},
-"https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566": {
-"title_tr": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
-"text": "Yazara göre en alttakiler daha da yoksullaşırken konut giderleri bütçeyi zorladı. Göreli yoksulluk oranı ve derin yoksul sayısında artış yaşandı.",
-"facts": [
-"Göreli yoksulluk oranı artış: 0,3 puan",
-"Göreli yoksulluk oranı: %13,3",
-"Yoksul sayısı artış: 286 bin kişi",
-"Toplam yoksul sayısı: 11 milyon 216 bin",
-"Derin yoksul sayısı artış: 600 bin",
-"Derin yoksul sayısı: 5 milyon 833 bin"
-],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi"
-},
-"https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582": {
-"title_tr": "Kim bu yapay zekâ?",
-"text": "Yazar, yapay zekânın hayatımıza hızla girdiğini ve bilgisayar programından akıllı asistana kadar farklı biçimlerde karşımıza çıktığını ele alıyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Kim bu yapay zekâ?"
-},
-"https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573": {
-"title_tr": "Verimsiz 2026'dan Alınan Dersler, Verimli 2027'ye Vesile Olur Mu?",
-"text": "Yazara göre reel sektör 2027 yılı beklentilerini dile getirirken, unutulmak istenen 2026'nın ardından 2027 başında güvenin yeniden inşa edilmesi hedefleniyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "“Verimsiz 2026”dan alınan dersler, “Verimli 2027”ye vesile olur mu?"
-},
-"https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570": {
-"title_tr": "2026'da Dünya ve Türkiye Ekonomisine Damga Vuran 10 Gelişme, 2027'ye Devreden Sorunlar",
-"text": "Yazar 2026 yılını ekonomik dengelerin değiştiği, savaş maliyetlerinin mutfaklara ulaştığı ve dünyanın enflasyonla mücadele ettiği bir dönem olarak özetliyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "2026 ‘da Dünya ve Türkiye ekonomisine damga vuran 10 gelişme, 2027’ye devreden sorunlar"
-},
-"https://www.dunya.com/kose-yazisi/hedeflerle-gercekler-arasinda-2026-sabir-testinden-gecen-ekonomi/852565": {
-"title_tr": "Hedeflerle Gerçekler Arasında 2026: Sabır Testinden Geçen Ekonomi",
-"text": "Yazara göre yumuşak iniş ve dezenflasyon vaadiyle girilen 2026 yılı dış enerji şokları, hizmet enflasyonu katılığı ve sanayideki ivme kaybıyla tamamlandı.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Hedeflerle gerçekler arasında 2026: Sabır testinden geçen ekonomi"
-},
 "https://www.dunya.com/kose-yazisi/yesil-bursadan-gri-bursaya-bu-sehir-nereye-gidiyor/852586": {
 "title_tr": "Yeşil Bursa'dan Gri Bursa'ya: Bu Şehir Nereye Gidiyor?",
 "text": "Yazar iki yıldır yaşadığı Bursa'daki değişimleri ve şehirdeki dönüşümü ele alıyor.",
@@ -6255,8 +6084,8 @@
 "scale": 2,
 "from": null,
 "head": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.dunya.com/sektorler/tarim/ciftcilere-uc-yillik-kredi-destegi-yeni-limitler-belli-oldu-haberi-852715": {
 "title_tr": "Çiftçilere üç yıllık kredi desteği: Yeni limitler belli oldu",
@@ -9120,8 +8949,8 @@
 "scale": 2,
 "from": null,
 "head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": {
 "title_tr": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
@@ -9282,8 +9111,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": {
 "title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
@@ -9331,8 +9160,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-ve-sanayi-odasinin-2027-butcesi-12-milyar-tl-haberi-852751": {
 "title_tr": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
@@ -9352,8 +9181,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752": {
 "title_tr": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
@@ -9371,8 +9200,8 @@
 "scale": 2,
 "from": null,
 "head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.ekonomim.com/sirketler/bacaci-yatirim-holdingde-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-haberi-940931": {
 "title_tr": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
@@ -9582,8 +9411,8 @@
 "scale": 2,
 "from": null,
 "head": "440 milyon Euro yatırım taahhüdü aldı, iflastan kurtulamadı: 500 kişi işsiz kalabilir",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-326-millet-bahcesini-tamamlayarak-sehirlerimize-yeni-nefes-alanlari-kazandirdik/4176818": {
 "title_tr": "Bakan Kurum: 326 millet bahçesini tamamlayarak şehirlerimize yeni nefes alanları kazandırdık",
@@ -9693,8 +9522,8 @@
 "scale": 2,
 "from": null,
 "head": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932": {
 "title_tr": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
@@ -9711,8 +9540,8 @@
 "scale": 2,
 "from": null,
 "head": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-"tries": 2,
-"tried": 1798721458
+"tries": 3,
+"tried": 1798724799
 },
 "https://www.borsagundem.com.tr/cagdas-cam-manisadaki-yeni-fabrika-insaatini-tamamladi": {
 "title_tr": "Çağdaş Cam, Manisa'daki yeni fabrika inşaatını tamamladı",
@@ -9736,22 +9565,6 @@
 "scale": 2,
 "from": "Borsa Gündem",
 "head": "Çağdaş Cam, Manisa’daki yeni fabrika inşaatını tamamladı"
-},
-"https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
-"title_tr": "Fed faiz artışı beklentileriyle U.S. Treasury yields yükseldi",
-"text": "Piyasaların önümüzdeki yıl için Fed faiz artışı beklentilerini artırmasıyla U.S. Treasury yields yükseldi. Bu gelişme ABD tahvil piyasasında yukarı yönlü harekete neden oldu.",
-"facts": [
-"Gelişme: U.S. Treasury yields yükseldi",
-"Neden: Fed interest-rate rises beklentileri arttı"
-],
-"impact": "Artan faiz beklentileri tahvil getirilerini yukarı taşıdı.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Treasury Yields Rise Due to High Expectations of Fed Rate Rises"
 },
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-genel-komutanindan-abd-ve-israilin-olasi-saldirilarina-sert-karsilik-veririz-mesaji/4176973": {
 "title_tr": "İran Ordusu Genel Komutanından \"ABD ve İsrail'in olası saldırılarına sert karşılık veririz\" mesajı",
@@ -9835,8 +9648,8 @@
 "scale": 2,
 "from": null,
 "head": "Merkez Bankası rezervleri yeniden yükselişe geçti",
-"tries": 1,
-"tried": 1798721458
+"tries": 2,
+"tried": 1798724799
 },
 "https://www.bloomberght.com/doviz-mevduatlarinda-artis-devam-etti-3799343": {
 "title_tr": "Döviz mevduatlarında artış devam etti",
@@ -9881,8 +9694,8 @@
 "scale": 2,
 "from": null,
 "head": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
-"tries": 1,
-"tried": 1798721458
+"tries": 2,
+"tried": 1798724799
 },
 "https://www.borsagundem.com.tr/fortenin-bagli-ortakligi-499-bin-250-dolarlik-siparis-aldi": {
 "title_tr": "Forte’nin bağlı ortaklığı 499 bin 250 dolarlık sipariş aldı",
@@ -10162,7 +9975,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı"
+"head": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı",
+"tries": 1,
+"tried": 1798724799
 },
 "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates": {
 "title_tr": "FTSE 100 tüm zamanların en iyi yıllık serisini yakaladı; Trump'ın İran'a yeni saldırıları değerlendirmesiyle petrol fiyatı %5 sıçradı - business live",
@@ -10264,7 +10079,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir"
+"head": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir",
+"tries": 1,
+"tried": 1798724799
 },
 "https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761": {
 "title_tr": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
@@ -10282,7 +10099,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?"
+"head": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
+"tries": 1,
+"tried": 1798724799
 },
 "https://www.foreks.com/haber/detay/6b364b02d8174607027a11bc/PICNEWS/tr/wall-street-yili-satisla-kapatmaya-hazirlaniyor-petrol-ve-faiz-baskisi-artti-31-12-26/": {
 "title_tr": "Wall Street yılı satışla kapatmaya hazırlanıyor: Petrol ve faiz baskısı arttı",
@@ -10343,5 +10162,275 @@
 "scale": 2,
 "from": "Bloomberg HT",
 "head": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı"
+},
+"https://www.bloomberght.com/ithalat-rejimi-ve-ilave-gumruk-vergilerine-guncelleme-3799354": {
+"title_tr": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
+"text": "Resmi Gazete'de yayımlanan kararlarla Türkiye'nin 2027 yılı ithalat rejimi ve ilave gümrük vergileri revize edildi. Yapılan düzenlemeler tarım, otomotiv, tekstil, kimya ve elektronik gibi geniş bir ürün yelpazesini kapsıyor. Belirli ürünlerde gümrük vergileri yüzde 225'e kadar yükselirken, bazı ithalatlar için geçiş dönemi ve vergi muafiyetleri getirildi.",
+"facts": [
+"Tarım ürünleri ithalat vergisi: %225'e kadar",
+"Tahıl ithalat vergisi: %130'a kadar",
+"Geçiş dönemi tescil tarihi: 31 Ocak",
+"Kaplamalı kumaş ithalat muafiyeti: 8 milyon metrekare (2027 sonuna kadar)"
+],
+"impact": "",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "İthalat rejimi ve ilave gümrük vergilerine güncelleme"
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-rizede-968634.html": {
+"title_tr": "Cumhurbaşkanı Erdoğan Rize'de",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, ailesiyle vakit geçirmek üzere Rize'nin Güneysu ilçesine geldi. Güneysu Merkez Camisi önünde vatandaşlarlalaşan Erdoğan, çocuklara harçlık verdiktan sonra konutuna geçti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Erdoğan Rize'de"
+},
+"https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": {
+"title_tr": "ABD'nin işlenmiş bakır ithalatına yüzde 15 tarife getirmesiyle bakır fiyatları yükseldi",
+"text": "Beyaz Saray'ın işlenmiş bakır ithalatına yüzde 15 tarife getirmesinin ardından bakır fiyatları hızla yükseldi. Başkan Trump tarifelerin 1 Ocak'ta yürürlüğe gireceğini ve 1 Ocak 2028'de yüzde 30'a çıkacağını belirtti. Analistler bu hamlenحاتın ABD'de üretim maliyetlerini artıracağını ve küresel bakır piyasalarında arz dengelerini değiştireceğini ifade ediyor.",
+"facts": [
+"Bakır tarifesi: %15 (1 Ocak'tan itibaren), %30 (1 Ocak 2028'den itibaren)",
+"Front-month U.S. copper futures artışı: %11,32 ($6,097 per pound)",
+"Freeport-McMoRan hisse değişimi: %13,1 artış",
+"Teck Resources hisse değişimi: %5,8 artış",
+"Rio Tinto hisse değişimi: %1,46 artış",
+"BHP Group hisse değişimi: %3,5 artış",
+"ABD'nin 2025 yılı işlenmiş bakır ithalat bağımlılığı: %57"
+],
+"impact": "ABD'nin getirdiği tarifeler kısa vadede ABD'de bakır fiyat primlerini artırırken, küresel pazarlarda ve Çin'de arzın daralmasına ve fiyatların yüksek kalmasına neden olabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Freeport-McMoRan",
+"FCX"
+],
+[
+"Teck Resources",
+"TECK"
+],
+[
+"Rio Tinto",
+"RIO"
+],
+[
+"BHP Group",
+"BHP"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Copper prices surge as Trump puts 15% tariff on refined product"
+},
+"https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119": {
+"title_tr": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+"text": "Brent petrolün varil fiyatı, Orta Doğu'daki artış gösteren jeopolitik riskler ve arz endişeleriyle birlikte yüzde 5'in üzerinde artarak 89,06 dolara yükseldi. ABD'nin İran'ı hedef alan askeri saldırıları değerlendirdiği iddiaları ve Yemen'deki Husilerin enerji tesislerine yönelik saldırıları piyasadaki endişeleri artırdı. Analistler, bölgedeki sevkiyat aksaklıklarının 2027'nin ilk yarısında petrol fiyatlarını destekleyebileceğini belirtiyor.",
+"facts": [
+"Brent petrol varil fiyatı: 89,06 dolar (%5,6 artış)",
+"WTI ham petrol mart vadeli varil fiyatı: 80 dolar",
+"Brent petrol direnç seviyesi: 89,46 dolar",
+"Brent petrol destek seviyesi: 88,44 dolar"
+],
+"impact": "Hürmüz Boğazı'ndaki sevkiyat aksaklıkları ve jeopolitik belirsizlikler, petrol fiyatlarını 2027'nin ilk yarısında desteklemeyi sürdürebilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi"
+},
+"https://www.aa.com.tr/tr/dunya/yunanistanda-dinleme-davasinda-bakanlarin-tanikliginin-engellenmesine-yargi-ve-muhalefetten-tepki/4177121": {
+"title_tr": "Yunanistan'da dinleme davasında bakanların tanıklığının engellenmesine yargı ve muhalefetten tepki",
+"text": "Yunanistan hükümetinin dinleme skandalı istinaf davasında bakanların tanıklık yapmasını engelleme kararı yargı ve muhalefet tarafından kınandı. Savcılar ve idari yargıçlar birliği bu kararın yargı bağımsızlığını zedelediğini belirtirken, muhalefet liderleri Başbakan Miçotakis'i eleştirdi. Davaya 12 Ocak'ta devam edilmesi bekleniyor.",
+"facts": [
+"Duruşma tarihi: 12 Ocak"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"PASOK"
+],
+"scale": 2,
+"from": "AA",
+"head": "Yunanistan'da dinleme davasında bakanların tanıklığının engellenmesine yargı ve muhalefetten tepki"
+},
+"https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mehmetcikin-yeni-yilini-kutladi-43433404": {
+"title_tr": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+"text": "Milli Savunma Bakanı Yaşar Güler ve TSK Komuta Kademesi Konya 3'üncü Ana Jet Üs Komutanlığı'nı ziyaret ederek personelin yeni yılını kutladı. Ziyarette telefonla Mehmetçik'e seslenen Cumhurbaşkanı Erdoğan, savunma sanayindeki projelere ve terörle mücadeledeki kararlılığa vurgu yaptı. Bakan Güler ise ordunun geleceğin harp ortamına hazırlandığını belirtti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı"
+},
+"https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
+"title_tr": "Gilt ve U.S. Treasury Yields, Yüksek Faiz Artırım Beklentileriyle Yükseldi",
+"text": "Fed'in 2027 yılında faiz artıracağına yönelik artan beklentiler, tahvil piyasalarında hareketliliğe neden oldu. Bu beklentilerle birlikte U.S. Treasury yields ve Gilt yükseliş kaydetti.",
+"facts": [
+"Fed faiz artırım beklentileri 2027 yılı için arttı",
+"U.S. Treasury yields yükseldi"
+],
+"impact": "Fed'in faiz artırım beklentileri nedeniyle Treasury yields hızlandı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gilt, U.S. Treasury Yields Climb on High Rate-Rise Expectations"
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-milletimizin-guvenliginden-hicbir-surette-taviz-vermeyecegiz-968637.html": {
+"title_tr": "Bakan Çiftçi: Milletimizin güvenliğinden hiçbir surette taviz vermeyeceğiz",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Araç Teslim Töreni'nde konuştu. Bakanlık bütçesiyle alınan 100 yeni aracın iki komutanlığa teslim edildiğini duyuran Çiftçi, suçla mücadelede kararlılık mesajı verdi. Güvenliğin kalkınmanın ön şartı olduğunu vurguladı.",
+"facts": [
+"Toplam tahsis edilen araç sayısı: 100",
+"Jandarma Genel Komutanlığı'na tahsis edilen pikap: 50",
+"Sahil Güvenlik Komutanlığı'na tahsis edilen pikap ve minibüs: 40 pikap, 10 minibüs"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Çiftçi: Milletimizin güvenliğinden hiçbir surette taviz vermeyeceğiz"
+},
+"https://www.sozcu.com.tr/erdogan-baba-ocagi-rize-ye-gitti-p395258": {
+"title_tr": "Erdoğan baba ocağı Rize'ye gitti",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'nin Güneysu ilçesini ziyaret etti. Havalimanında karşılanan Erdoğan, çocuklara harçlık vererek konutuna geçti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Erdoğan baba ocağı Rize'ye gitti"
+},
+"https://www.dunya.com/ekonomi/yabanci-yatirimcidan-2468-milyon-dolarlik-hisse-senedi-alimi-haberi-852769": {
+"title_tr": "Yabancı yatırımcıdan 246,8 milyon dolarlık hisse senedi alımı",
+"text": "Yurt dışında yerleşik yatırımcılar 25 Aralık haftasında hisse senedi ve devlet iç borçlanma senedi alımı gerçekleştirdi. Yabancıların toplam menkul kıymet alımı 314,2 milyon dolara ulaştı.",
+"facts": [
+"Hisse senedi alımı: 246,8 milyon dolar",
+"Devlet iç borçlanma senedi alımı: 45,8 milyon dolar",
+"Toplam menkul kıymet alımı: 314,2 milyon dolar",
+"Dönem: 25 Aralık haftası"
+],
+"impact": "Yabancı yatırımcının menkul kıymet alımlarının devam etmesi piyasada pozitif izlenmektedir.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yabancı yatırımcıdan 246,8 milyon dolarlık hisse senedi alımı"
+},
+"https://www.ekonomim.com/ekonomi/turkiyenin-ham-celik-uretimi-363-milyon-tona-cikti-haberi-940967": {
+"title_tr": "Türkiye'nin ham çelik üretimi 36,3 milyon tona çıktı",
+"text": "Türkiye'nin kasım ayında ham çelik üretimi azalsa da ocak-kasım döneminde yıllık bazda artış kaydetti. Çelik ürünleri ihracatı değer bazında yükselirken, ithalat geriledi ve ihracatın ithalatı karşılama oranı arttı.",
+"facts": [
+"Kasım ham çelik üretimi: 3,1 milyon ton (yüzde 7,4 azalış)",
+"Ocak-kasım ham çelik üretimi: 36,3 milyon ton (yüzde 4,8 artış)",
+"Kasım nihai mamul tüketimi: 2,8 milyon ton (yüzde 22,8 azalış)",
+"Ocak-kasım nihai mamul tüketimi: 35,4 milyon ton (yüzde 1,1 azalış)",
+"Kasım çelik ihracatı değer: 978,4 milyon dolar (yüzde 26,9 artış)",
+"Ocak-kasım çelik ihracatı değer: 9,7 milyar dolar (yüzde 5 artış)",
+"Kasım çelik ithalatı değer: 1 milyar dolar (yüzde 9,7 azalış)",
+"Ocak-kasım çelik ithalatı değer: 11,3 milyar dolar (yüzde 6,5 azalış)"
+],
+"impact": "Çelik sektöründe dış ticaret dengesindeki iyileşmeye rağmen küresel kapasite fazlalığı ve AB'nin korumacı politikaları risk oluşturmaya devam ediyor.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [
+"SKDM"
+],
+"scale": 2,
+"from": "AA",
+"head": "Türkiye'nin ham çelik üretimi 36,3 milyon tona çıktı"
+},
+"https://www.ekonomim.com/ekonomi/bankacilik-sektorunun-mevduati-artti-haberi-940966": {
+"title_tr": "Bankacılık sektörünün mevduatı arttı",
+"text": "Bankacılık sektörünün toplam mevduatı 25 Aralık ile biten haftada önemli bir artış kaydetti. Toplam mevduat 35 trilyon liranın üzerine çıktı.",
+"facts": [
+"Toplam mevduat artışı: 410 milyar 898 milyon 5 bin lira",
+"Toplam mevduat seviyesi: 35 trilyon 61 milyar 817 milyon 700 bin lira",
+"Dönem: 25 Aralık ile biten hafta"
+],
+"impact": "Mevduatlardaki artış bankacılık sektörünün fonlama yapısını ve likidite görünümünü etkilemektedir.",
+"importance": 5,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bankacılık sektörünün mevduatı arttı"
+},
+"https://www.ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572": {
+"title_tr": "Ya söylenenler ezber ya bu veriler boş!",
+"text": "Yazara göre TÜİK tarafından açıklanan 2026 yılı yoksulluk ve yaşam koşulları istatistikleri tartışma yaratıyor. Yazar, açıklanan verilerin sahadaki gerçeklerle ne derece örtüştüğünü sorguluyor. Yazıda resmi verilerin güvenilirliği eleştiriliyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Ya söylenenler ezber ya bu veriler boş!"
+},
+"https://www.ekonomim.com/ekonomi/bazi-sanayi-urunlerinin-ithalatinda-sifir-gumruk-donemi-yeni-kontenjanlar-belirlendi-haberi-940969": {
+"title_tr": "Bazı sanayi ürünlerinin ithalatında sıfır gümrük dönemi: Yeni kontenjanlar belirlendi",
+"text": "Bazı sanayi ürünlerinin gümrük vergisiz ithalatına yönelik yeni kontenjanlar tespit edildi. Konuya ilişkin Cumhurbaşkanı kararları Resmi Gazete'nin üçüncü mükerrer sayısında yayımlandı. Bu karar ilgili sanayi kolları için dış ticaret maliyetlerini etkileyecek.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bazı sanayi ürünlerinin ithalatında sıfır gümrük dönemi: Yeni kontenjanlar belirlendi"
+},
+"https://www.foreks.com/haber/detay/6b3657d040c5af52fdc4996b/PICNEWS/tr/avrupa-borsalarinin-2026-karnesi-italya-ve-ispanya-zirvede-fransa-geride-kaldi-31-12-26/": {
+"title_tr": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı",
+"text": "Avrupa borsaları jeopolitik gerilimler, yükselen faizler ve ekonomik belirsizliklerin gölgesinde 2026 yılını kazançla tamamladı. İtalya ve İspanya borsaları getiri sıralamasında ilk iki sırayı alırken, Fransa siyasi belirsizlikler nedeniyle bölge ortalamasının gerisinde kaldı. Stoxx Europe 600 endeksi yüzde 11,18 yükselerek art arda dördüncü yıllık kazancını kaydetti.",
+"facts": [
+"Stoxx Europe 600: 662,79, yıllık getiri +%11,18",
+"FTSE MIB: 51.683,41, yıllık getiri +%14,99",
+"IBEX 35: 19.516,10, yıllık getiri +%12,76",
+"FTSE 100: 10.954,15, yıllık getiri +%10,30",
+"Euro Stoxx 50: 6.319,05, yıllık getiri +%9,11",
+"DAX 40: 26.585,06, yıllık getiri +%8,55",
+"CAC 40: 8.377,92, yıllık getiri +%2,80",
+"SOFIX: yıllık getiri +%90"
+],
+"impact": "Güçlü banka bilançoları ve iç dinamikler İtalya ile İspanya borsalarını öne çıkarırken, Fransa'da siyasi belirsizlikler ve bütçe tartışmaları endeks performansını sınırladı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı"
 }
 }

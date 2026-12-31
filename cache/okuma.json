@@ -5,13 +5,9 @@
 },
 "www.bloomberght.com": {
 "hata": null,
-"ok": 2
-},
-"www.borsagundem.com.tr": {
-"hata": null,
 "ok": 1
 },
-"www.cumhuriyet.com.tr": {
+"www.cnbc.com": {
 "hata": null,
 "ok": 1
 },
@@ -35,8 +31,8 @@
 "hata": null,
 "ok": 1
 },
-"www.theguardian.com": {
+"www.trthaber.com": {
 "hata": null,
-"ok": 1
+"ok": 2
 }
 }
