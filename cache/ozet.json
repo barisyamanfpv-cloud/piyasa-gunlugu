@@ -1,100 +1,4 @@
 {
-"https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main": {
-"title_tr": "Oil futures Orta Doğu odaklı olarak düşüşünü sürdürüyor",
-"text": "Piyasanın Orta Doğu'ya odaklanmasıyla oil futures düşüşünü uzattı. İran'ın ABD'nin doğrudan görüşme teklifini yaptırımların ve liman ablukasının kaldırılması şartıyla reddetmesi piyasa tarafından sınırlı karşılandı ve oil futures düşük seviyede kapandı.",
-"facts": [
-"Oil futures: Düşüşünü sürdürdü",
-"İran'ın tutumu: ABD'nin doğrudan görüşme teklifini yaptırımların ve liman ablukasının kaldırılması şartıyla reddetti"
-],
-"impact": "Oil futures gerileyerek kapandı.",
-"importance": 6,
-"scale": 2,
-"from": null
-},
-"https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Kanada Kültürel Başarılarını Yumuşak Güç Oyununa Dönüştürüyor",
-"text": "Kanada hükümeti, ABD'nin tarife baskılarına ve kültürel etkisine karşı ulusal egemenliğini güçlendirmek amacıyla sanatçılara yönelik vergi muafiyetleri ve fonlarla kültürel dışa açılımı destekliyor. Bağımsız filmlerin yanı sıra uluslararası alanda büyük başarı yakalayan yapımlar, ülkenin yumuşak güç stratejisinin önemli bir parçası haline geldi. Başbakan Mark Carney yönetimi, Eurovision katılımı ve yerli içerik projeleriyle Kanada'nın kültürel kimliğini küresel boyutta pekiştirmeyi hedefliyor.",
-"facts": [
-"Güney Kore kültür ihracatı: Yaklaşık $15bn (£11.7bn) değerinde",
-"Sanatçı vergi indirimi: Orijinal yaratıcı işlerden elde edilen yıllık en fazla $45,000 iş gelirine vergi muafiyeti",
-"Eurovision izleyici kitlesi: 130 milyondan fazla izleyici",
-"Heated Rivalry dizi izleyici sayısı: ABD'de ortalama 10.6 milyon izleyici",
-"Blue Heron film bütçesi: Yaklaşık $500,000",
-"Kamusal fon desteği (Heated Rivalry): C$3m üzerinde"
-],
-"impact": "",
-"from": "BBC"
-},
-"https://www.ekonomim.com/ekonomi/pet-cips-icin-tarife-kontenjani-acildi-haberi-940345": {
-"title_tr": "PET cips için tarife kontenjanı açıldı",
-"text": "Ticaret Bakanlığı, PET cips ithalatında tarife kontenjanı uygulaması başlattı. Bu kapsamda toplam 10 bin 926 tonluk kontenjan açılırken, ülke başına 3 bin 642 tonluk sınır getirildi.",
-"facts": [
-"Ürün: PET cips"
-],
-"impact": "",
-"from": null,
-"tries": 1,
-"head": "PET cips için tarife kontenjanı açıldı"
-},
-"https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Hasina'nın engellenen eve dönüşü Hindistan'ın Bangladeş kumarını test ediyor",
-"text": "Devrik başbakan Sheikh Hasina'nın Bangladeş'e dramatik geri dönüş denemesi başarısızlıkla sonuçlandı ancak bu durum siyasi bir gösteriye dönüştü. Olay, Hindistan ile Bangladeş arasındaki ilişkileri ve Awami League'in siyasi geleceğini yeniden test ederken, ticaret verileri de dikkat çekti.",
-"facts": [
-"Sheikh Hasina'nın yaşı: 79",
-"İktidar süresi: 15 yıl",
-"Sürgün başlangıcı: Ağustos 2024",
-"Ölen kişi sayısı tahmini: 1.400",
-"İkili mal ticareti (2025-26): $12,36bn",
-"İkili mal ticareti (önceki yıl): $13,49bn"
-],
-"impact": "Olay, Hindistan ile Bangladeş arasındaki ilişkileri ve güvenlik dinamiklerini risk altında bırakıyor.",
-"from": "BBC"
-},
-"https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html": {
-"title_tr": "ABD'nin Sert Çip Kısıtlamaları Washington ile Pekin Arasındaki Ticaret Ateşkesini Test Ediyor",
-"text": "ABD'nin Çin'e yönelik çip ihracat kısıtlamalarını genişleten yasa tasarısının Ocak ayında yürürlüğe girecek olması iki ülke arasındaki gerilimi artırıyor. Yasanın tam olarak nasıl uygulanacağı belirsizliğini korurken, Çin misilleme yapma tehdidinde bulunuyor ve bu durum küresel teknoloji sektörü ile tedarik zincirleri açısından riskler barındırıyor.",
-"facts": [
-"Yürürlük tarihi: 1 Ocak",
-"Etkilenen şirket: Nvidia (Blackwell çiplerinin satışı yasaklandı), ChangXin Memory Technologies (CXMT - Pentagon'un listesinden çıkarıldı)",
-"İlgili kurumlar ve kişiler: ABD Ticaret ve Dışişleri Bakanlıkları, Andrew Nien-dzu Yang, Wendy Cutler, Homin Lee, Ed Mills (Raymond James analisti)",
-"Belirtilen riskler: Nadir toprak elementleri ve kritik minerallere erişimin kısıtlanması, optik ekipman tedarik sorunları, tarım ürünleri ve ABD şirketlerinin regülasyon onaylarında gecikmeler"
-],
-"impact": "ABD ile Çin arasındaki ticaret gerilimlerinin tırmanması ve olası misillemeler teknoloji sektörü ile küresel piyasalarda belirsizlik yaratmaktadır.",
-"from": "CNBC"
-},
-"https://www.ekonomim.com/finans/haberler/altin/altin-gune-nasil-basladi-iste-29-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940347": {
-"title_tr": "Altın Güne Nasıl Başladı? İşte 29 Aralık 2026 Çeyrek, Gram ve Yarım Altın Satış Fiyatları",
-"text": "Altın fiyatlarında yaşanan hareketlilik sürerken ons altın ve gram altın günlük bazda düşüş kaydetti. Yıl başından bu yana olan performansta ons altın gerilerken gram altın sınırlı bir artış gösterdi.",
-"facts": [
-"Ons altın fiyatı: 3.605,00 dolar (saat 10:00 itibarıyla), günlük değişim %-0.95",
-"Gram altın alış: 5.993,06 TL, satış: 5.993,83 TL, günlük değişim %-0.70",
-"Çeyrek altın alış: 9.588,90 TL, satış: 9.799,91 TL",
-"Cumhuriyet altını fiyatı: 39.079,76 TL",
-"Gram altın aylık performans: 78,05 TL artış, %1,32 değer kazancı",
-"Gram altın yılbaşı başlangıç değeri: 5.985,85 TL, artış 8,0 lira, %0,13 değer kazancı",
-"Gram altın son bir yıllık performans: 6.249,60 TL'den 5.993,83 TL'ye düşüş, %-4,09 değer kaybı",
-"Ons altın aylık performans: -2,59 Dolar, %-0,07 değer kaybı"
-],
-"impact": "",
-"from": "Bloomberg HT"
-},
-"https://www.hurriyet.com.tr/gundem/ozel-milletin-oylari-her-seyi-duzene-koyar-43430140": {
-"title_tr": "Özel: Milletin Oyları Her Şeyi Düzene Koyar",
-"text": "YENİ Parti Genel Başkanı Özgür Özel, iktidarın demokratik süreçlere ve sandığa müdahale ettiğini belirterek halkın ilk seçimlerde duruma müdahale edeceğini ifade etti. Ayrıca fon soruşturmasındaki tahliyelere ve ABD'nin Küba'ya yönelik politikalarına tepki gösterdi.",
-"facts": [],
-"impact": "",
-"from": "Hürriyet",
-"head": "Özel: Milletin Oyları Her Şeyi Düzene Koyar"
-},
-"https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main": {
-"title_tr": "Avrupa Hisse Senedi Piyasaları Enerji Sektörünün Desteğiyle Yüksek Açıldı",
-"text": "Avrupa stock markets, artan oil prices öncülüğündeki energy sector desteğiyle güne yükselişle başladı.",
-"facts": [],
-"impact": "Artan oil prices sayesinde European stock markets güne yeşil bölgede (higher) başladı.",
-"importance": 5,
-"scale": 2,
-"from": null
-},
 "https://www.bloomberght.com/dolartlde-son-durum-ne-29-aralik-2026-euro-ve-doviz-fiyatlari-pkh2-3799112": {
 "title_tr": "Dolar/TL'de son durum ne? 29 Aralık 2026 Euro ve döviz fiyatları…",
 "text": "Serbest piyasada döviz kurları 29 Aralık 2026 sabahı itibariyle hafif yükselişle güne başladı. Dolar ve euro aylık ve yıllık bazda yatırımcısına farklı oranlarda kazanç sağladı.",
@@ -8306,8 +8210,8 @@
 "scale": 2,
 "from": null,
 "head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
-"tries": 2,
-"tried": 1798679904
+"tries": 3,
+"tried": 1798686244
 },
 "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
 "title_tr": "WSJ Dollar Index Rises 0.08% to 100.87",
@@ -8340,8 +8244,8 @@
 "scale": 2,
 "from": null,
 "head": "New York borsası düşüşle kapandı",
-"tries": 2,
-"tried": 1798679904
+"tries": 3,
+"tried": 1798686244
 },
 "https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053": {
 "title_tr": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
@@ -8586,5 +8490,145 @@
 "scale": 2,
 "from": "CNBC",
 "head": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
+},
+"https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": {
+"title_tr": "Çin'in imalat aktivitesi üst üste üçüncü ayda da daraldı",
+"text": "Çin'in resmi imalat PMI verisi aralık ayında 49,5 olarak gerçekleşti ve beklentilere paralel geldi. İmalat sektörü üst üste üçüncü ayda da daralma bölgesinde kalmaya devam etti. Açıklanan veriler zayıf iç talep ve emlak sektöründeki durgunluğun ekonomiyi baskıladığını gösteriyor.",
+"facts": [
+"Manufacturing PMI: 49,5, önceki 49,4, beklenti 49,5",
+"Large manufacturers PMI: 50,8",
+"Medium-sized manufacturers PMI: 48,1",
+"Small manufacturers PMI: 47",
+"Consumer inflation: Kasım ayında %0,6, ekim ayında %0,7",
+"Producer price inflation: %5,3, önceki %5,7",
+"Non-manufacturing PMI: 50, önceki 49,7",
+"GDP: Üçüncü çeyrekte %4,5"
+],
+"impact": "Zayıf imalat verileri ve daralan talep Çin ekonomisindeki toparlanma süreciyle ilgili endişeleri canlı tutuyor.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "China's factory activity contracts for a third straight month"
+},
+"https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main": {
+"title_tr": "Weil Gotshal İflas Uzmanıydı, Kendi Tasfiye Süreci Karmaşıklaşıyor",
+"text": "Eski ortaklar, alacaklarının tam olarak ödenmeyeceği endişesiyle avukat tutmaya başladı. Bir dönemin saygın hukuk firmasındaki bu tasfiye süreci hukuki ve finansal anlaşmazlıklara sahne oluyor.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy."
+},
+"https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main": {
+"title_tr": "Petrol Fiyatları Yeni ABD Saldırı Endişeleriyle Toparlandı",
+"text": "Beklenenden yüksek gelen ABD ham petrol stok artışı raporunun ardından düşüş yaşayan petrol fiyatları toparlandı. Asya seansının erken saatlerinde fiyatlar yeni ABD saldırı endişeleriyle yükseliş kaydetti.",
+"facts": [],
+"impact": "Petrol fiyatları jeopolitik saldırı endişeleri ve stok verileri doğrultusunda dalgalanıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes"
+},
+"https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main": {
+"title_tr": "Hawkish Fed, Safe Haven Talebi Doları Yıl Sonunda Yukarı Taşıdı",
+"text": "Dolar, yıl sonuna doğru zirve seviyelerine yakın seyretti. Saxo Markets'e göre bu harekette hawkish Fed beklentileri, güçlü ABD büyümesi ve Orta Doğu ile Küba gerilimlerinin yarattığı safe haven talebi etkili oldu.",
+"facts": [],
+"impact": "Hawkish Fed beklentileri ve artan jeopolitik riskler dolara safe haven talebi olarak yansıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End"
+},
+"https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main": {
+"title_tr": "Yapay Zeka Ticaretindeki Çalkantı Wall Street'in İyimser Görünümünü Neredeyse Hiç Zedelemedi",
+"text": "Yatırımcılar ve analistler, piyasadaki zorlu çeyreğe ve yavaşlayan kazanç büyümesi beklentilerine rağmen 2027 yılında çift haneli stock kazançları öngörüyor. Bu durum, yapay zeka ticaretindeki sarsıntıların Wall Street'in genel iyimserliğini kıramadığını gösteriyor.",
+"facts": [
+"Öngörülen kazanç dönemi: 2027",
+"Beklenti: Çift haneli stock kazançları"
+],
+"impact": "Piyasada yapay zeka odaklı hisselere yönelik iyimserliğin korunduğunu gösteriyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook"
+},
+"https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories": {
+"title_tr": "Siber Güvenlik Hisseleri 2027'de Yeniden Yükselişe Geçmeye Hazırlanıyor",
+"text": "Palo Alto, CrowdStrike ve Okta gibi siber güvenlik şirketlerinin hisseleri, yapay zeka bağlantılı ihlallerin artmasıyla birlikte güçlü yükselişler kaydetti. Sektör, siber tehditlerin beklenenden hızlı büyümesiyle 2027 yılında da yükselişini sürdürmeye hazırlanıyor.",
+"facts": [
+"Palo Alto ve CrowdStrike hisseleri: 2026'da triple-digit yüzde kazançları gördü",
+"Okta hisseleri: Neredeyse üçe katlandı"
+],
+"impact": "Siber güvenlik hisselerine olan talebin artması bekleniyor.",
+"importance": 3,
+"area": "sektör",
+"companies": [
+[
+"Palo Alto Networks",
+"PANW"
+],
+[
+"CrowdStrike",
+"CRWD"
+],
+[
+"Okta",
+"OKTA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’"
+},
+"https://www.hurriyet.com.tr/gundem/tutun-urunlerinde-ozel-tuketim-vergisi-oranlari-resmi-gazetede-43432610": {
+"title_tr": "Tütün Ürünlerinde Özel Tüketim Vergisi Oranları Resmi Gazete'de",
+"text": "Cumhurbaşkanı Kararı ile tütün ürünlerinin Özel Tüketim Vergisi oranları ve maktu vergi tutarları yeniden düzenlendi. Buna göre sigara ve diğer tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı ise 28,05 TL olarak belirlendi.",
+"facts": [
+"Tütün ürünleri ÖTV oranı: %40",
+"Maktu vergi tutarı: 28,05 TL",
+"Geçerlilik dönemi: 1 Ocak - Haziran 2027"
+],
+"impact": "Tütün mamulleri fiyatlarında artış beklenmektedir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de"
+},
+"https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Kaliforniya'nın Rose Parade'i Şiddetli Fırtına Nedeniyle Tarihinde İlk Kez Ertelendi",
+"text": "Amerika'da milyonlarca kişi tarafından izlenen geleneksel Rose Parade, eyaleti vuran şiddetli fırtına ve olumsuz hava koşulları nedeniyle 137 yıllık tarihinde ilk kez ertelendi. Şiddetli yağmur, kuvvetli rüzgarlar ve taşkın riskleri nedeniyle eyalet genelinde acil durum önlemleri alındı ve binlerce kişi elektriksiz kaldı.",
+"facts": [
+"Tarih: 1 Ocak",
+"Rüzgar hızı: 60mph (97km/h) üzeri, Lake Tahoe bölgesinde 184mph",
+"Elektrik kesintisi yaşayan müşteri sayısı: 70.000'den fazla"
+],
+"impact": "Hava koşullarının ulaşım, uçuşlar ve bölge ekonomisi üzerinde olumsuz etkileri görülmektedir.",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "California's Rose Parade postponed for first time ever over relentless storm"
 }
 }

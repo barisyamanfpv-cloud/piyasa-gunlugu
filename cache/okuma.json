@@ -1,4 +1,8 @@
 {
+"www.bbc.co.uk": {
+"hata": null,
+"ok": 1
+},
 "www.cnbc.com": {
 "hata": null,
 "ok": 1
@@ -11,7 +15,7 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.theguardian.com": {
+"www.hurriyet.com.tr": {
 "hata": null,
 "ok": 1
 }
