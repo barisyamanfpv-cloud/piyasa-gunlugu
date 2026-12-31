@@ -1,379 +1,4 @@
 {
-"https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
-"title_tr": "Siber Güvenlik Hisseleri Alphabet'in Yapay Zeka İhlaliyle Yükseldi",
-"text": "Alphabet'in yapay zeka ihlalinin ardından siber güvenlik hisseleri değer kazandı. Investing Club, Anthropic ve SpaceX yatırımlarındaki sonraki hamlelerini değerlendirdi.",
-"facts": [],
-"impact": "Siber güvenlik hisseleri Alphabet'in yapay zeka ihlali sonrasında yükseliş gösterdi.",
-"importance": 3,
-"scale": 2,
-"from": null,
-"tries": 3
-},
-"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087": {
-"title_tr": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi",
-"text": "YENİ Parti İzmir Milletvekili Deniz Yücel, doğalgazda kademeli tarife uygulamasının vatandaşlara ağır ekonomik yük getirdiğini belirtti. Tüketim sınırının 1 metreküp aşılmasıyla tüm faturanın üst kademeden hesaplanmasını eleştiren Yücel, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar'a yazılı soru önergesi sundu.",
-"facts": [
-"Ankara Fiyatları: Kademe-1 metreküp fiyatı 17 TL, Kademe-2 metreküp fiyatı 27 TL"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "YENİ Partili Yücel'den Doğalgazda Kademeli Tarife Tepkisi"
-},
-"https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183": {
-"title_tr": "Nissan, ABD'de 197 bin aracini geri cagiriyor",
-"text": "Japon otomobil ureticisi Nissan, geri gorus kamerasindaki yazilim hatasi nedeniyle ABD'de yuz binlerce aracta geri cagrildi. Yetkili bayiler tarafindan yazilim ucretsiz olarak guncellenecek.",
-"facts": [
-"Geri cagrilan arac sayisi: 196 bin 617",
-"Kapsanan modeller: 2026 model bazi Kicks ve Sentra araclar",
-"Sorun: Geri gorus kamerasinda goruntunun kaybolmasi veya bozulmasi"
-],
-"impact": "Olayin sirketin hisseleri uzerinde sinirli bir baski yaratmasi muhtemeldir.",
-"importance": 3,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Nissan, ABD'de 197 bin aracini geri cagiriyor"
-},
-"https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "ABD Doğumlu 11 Yaşındaki Çocuk Moğolistan'ın En Üst Düzey Budist Lideri Oldu",
-"text": "ABD'de doğan 11 yaşındaki bir çocuk, Ulan Batur'daki bir manastırda düzenlenen törenle Moğolistan'ın en yüksek rütbeli Budist lideri olan 10. Jebtsundamba Khutuktu olarak tahta çıktı. Çin, Tibet'in ruhani lideri Dalai Lama'nın bu tanıma kararını eleştirerek Moğolistan'ı uyardı ve bu durum iki ülke arasında diplomatik hassasiyet yarattı.",
-"facts": [
-"Tören tarihi: Salı",
-"Yeni liderin yaşı: 11",
-"Önceki liderin ölüm yılı: 2012"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Hawaii yanardağı 2024'ten bu yana 59. patlamasıyla rekor kırdı",
-"text": "Hawaii'deki Kilauea yanardağı, 28 Aralık'taki 59. patlama epizodunda lav fıskiyeleri fırlatarak zirve lav çıkış hızı rekoru kırdı. US Geological Survey, çıkış hızını saniyede yaklaşık 1.600 metreküp olarak kaydetti.",
-"facts": [
-"Lav fıskiyesi yüksekliği: 198m (650ft)",
-"Püskürme tarihi: 28 Aralık",
-"Zirve lav çıkış hızı: Saniyede yaklaşık 1.600 metreküp",
-"Sürekli lav fıskiyesinin başlama saati: 06:15 yerel saat",
-"Sürekli lav fıskiyesinin süresi: 2 saat",
-"Püskürme serisi: 2024'ten bu yana 59. patlama"
-],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Finlandiya Devlet Başkanı, Putin'in Düşürülen Rus Füzesi İçin Özür Dilediğini Açıkladı",
-"text": "Finlandiya Devlet Başkanı Alexander Stubb, Rusya Devlet Başkanı Vladimir Putin'in geçen hafta Finlandiya hava sahasını ihlal eden seyir füzesi için arayıp özür dilediğini ve olayın bir arıza olduğunu belirttiğini açıkladı. Putin, olayla ilgili kapsamlı bir soruşturma başlatılacağını güvence etti.",
-"facts": [
-"Olay Tarihi: 23 Aralık",
-"Füze Türü: Kh-101 cruise missile"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978": {
-"title_tr": "ABD'de Önde Gelen Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak",
-"text": "Temsilciler Meclisi Enerji ve Ticaret Komitesi, yapay zeka alanında kurallar ve güvenlik önlemleri belirlemek amacıyla önde gelen teknoloji şirketlerinin CEO'larının katılımıyla bir oturum düzenleyecek. 9 Şubat 2027'de gerçekleşecek toplantıda sektöre yönelik olası düzenleyici adımlar ele alınacak.",
-"facts": [
-"Oturum Tarihi: 9 Şubat 2027",
-"Katılımcı İsimler: Dario Amodei (Anthropic), Sundar Pichai (Google ve Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), Elon Musk (SpaceX)"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "AA",
-"head": "ABD'de Önde Gelen Yapay Zeka Şirketlerinin CEO'ları Kongre Karşısına Çıkacak"
-},
-"https://www.hurriyet.com.tr/gundem/bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti-43431151": {
-"title_tr": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını Ziyaret Etti",
-"text": "Milli Eğitim Bakanı Yusuf Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığı'nı ziyaret ederek yürütülen eğitim faaliyetleri ile ortaklaşa hayata geçirilebilecek projeleri değerlendirdi.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "Hürriyet",
-"head": "Bakan Tekin, Alevi-Bektaşi Kültür ve Cemevi Başkanlığını Ziyaret Etti"
-},
-"https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548": {
-"title_tr": "55 yıllık sanayi şirketi Normsan Basınçlı Döküm için konkordato kararı",
-"text": "Otomotiv ve beyaz eşya sektörlerine üretim yapan köklü sanayi şirketlerinden Normsan Basınçlı Döküm'ün konkordato davasında bir yıl kesin mühlet kararı çıktı. Şirket geçmişte Arçelik'ten tedarikçi ödülleri almıştı.",
-"facts": [
-"Şirket adı: Normsan Basınçlı Döküm",
-"Şirket yaşı: 55 yıl",
-"Konkordato karar süresi: 1 yıl kesin mühlet"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "55 yıllık sanayi şirketi Normsan Basınçlı Döküm için konkordato kararı"
-},
-"https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": {
-"title_tr": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık",
-"text": "İçişleri Bakanı Mustafa Çiftçi, AFAD il müdürleri toplantısında afet yönetimi vizyonunu ve Gazze'ye yapılan yardımları değerlendirdi. Deprem bölgesindeki kalıcı konut çalışmalarının 2027 Eylül ayında tamamlanmasının hedeflendiğini açıkladı.",
-"facts": [
-"Van depremi sonrası aktarılan toplam kaynak: 190 milyon lira",
-"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı kaynağı: 50 milyon lira",
-"Aile ve Sosyal Hizmetler Bakanlığı kaynağı: 40 milyon lira",
-"İçişleri Bakanlığı AFAD kaynağı: 100 milyon lira",
-"Gazze'ye ulaştırılan insani yardım malzemesi: 114 bin tonu aşkın",
-"Gazze'ye giriş yapan insani yardım tırı sayısı: 1136",
-"Filistinlilere yapılan toplam un yardımı (2010'dan bu yana): 285 bin tonu aşkın"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık"
-},
-"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-gunaydin-dan-muradiye-cagrisi-esnafin-borclari-ertelensin-2569081": {
-"title_tr": "YENİ Partili Günaydın'dan Muradiye'de Deprem Sonrası Borçların Ertelenmesi Çağrısı",
-"text": "YENİ Grup Başkanvekili Gökhan Günaydın, Van'ın Muradiye ilçesinde depremzedelerin barınma ve hasar tespiti sorunlarına dikkat çekti. İlçede ticari hayatın durma noktasına geldiğini belirten Günaydın, elektrik faturaları, esnaf kredileri ve kredi kartı borçlarının acilen ertelenmesini talep etti.",
-"facts": [
-"Hasarlı binalar: Resmi verilere göre 600 bina orta, 1.400 bina ağır hasarlı",
-"Konteyner kapasitesi: İlçeye 1.200 konteyner planlandı, 700'ü ulaştı, 35 bin nüfusa yetersiz",
-"Tarihler: Ziyaret tarihleri 20 ve 21 Aralık"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "YENİ Partili Günaydın'dan Muradiye'de Deprem Sonrası Borçların Ertelenmesi Çağrısı"
-},
-"https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1": {
-"title_tr": "Yapay zekâ odaklı büyük anlaşmalar küresel M&A hacmini 5 trilyon doların üzerine çıkardı",
-"text": "Yapay zekâ yeteneklerini artırma çabası, küresel M&A hacmini tüm zamanların en yüksek ikinci yılı seviyesine taşıdı. Bu eğilim, devasa büyüklükteki birleşme ve satın alma anlaşmalarının hız kazandığını gösteriyor.",
-"facts": [
-"Küresel M&A hacmi: 5 trilyon doların üzerinde",
-"Yıl sıralaması: Kayıtlardaki en büyük ikinci yıl"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null
-},
-"https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937": {
-"title_tr": "Nissan Yazılım Hatası Nedeniyle ABD'de 196 Binden Fazla Aracı Geri Çağırıyor",
-"text": "ABD Ulusal Kara Yolu Trafik Güvenliği İdaresi, geri görüş kamerasındaki yazılım hatası nedeniyle Nissan'ın bazı 2026 model araçlarının geri çağrıldığını duyurdu. Yetkili bayiler AV Kontrol Ünitesi yazılımını ücretsiz olarak güncelleyecek.",
-"facts": [
-"Geri çağrılan araç sayısı: 196 binden fazla",
-"Etkilenen modeller: 2026 model bazı Kicks ve Sentra araçları",
-"Sorun: Yazılım hatası nedeniyle geri görüş kamerasının boş veya bozulmuş görüntü göstermesi"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "AA",
-"head": "Nissan Yazılım Hatası Nedeniyle ABD'de 196 Binden Fazla Aracı Geri Çağırıyor"
-},
-"https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": {
-"title_tr": "Amazon hisseleri alışılmadık bir seyir izliyor",
-"text": "Amazon hisselerindeki Kasım ayı dalgalanması yatışırken, realized volatility medyanın altına geriledi ancak options piyasası daha fazla hareket fiyatlamaya devam ediyor. Yazar, bu durumdan yararlanmak için Jan. 15 vadeli bir iron condor stratejisi uygulayarak nötr bir pozisyon alıyor.",
-"facts": [
-"Hisse kapanış fiyatı (Pazartesi): $274,04",
-"Ekim 30 düşüğünden bu yana yükseliş: yaklaşık %14",
-"30 günlük realized volatility: yaklaşık %26",
-"Nov. 27 realized volatility zirvesi: yaklaşık %48",
-"30 günlük implied volatility: %29,7",
-"Uygulanan işlem: Jan. 15 250/260 put spread ve 290/300 call spread (iron condor)",
-"Kredi geliri: yaklaşık $2,19",
-"Maksimum kâr: condor başına $219"
-],
-"impact": "",
-"from": "CNBC"
-},
-"https://www.ekonomim.com/ekonomi/turk-sirketlerinin-siparisleri-milyar-dolari-asti-abd-iki-urune-8-milyar-dolar-harciyor-haberi-940541": {
-"title_tr": "Türk şirketlerinin siparişleri milyar doları aştı: ABD iki ürüne 8 milyar dolar harcıyor",
-"text": "ABD'nin yapay zekâ yatırımları Türk sanayicilerine yeni ihracat kapısı açtı. İki ürün grubundaki 8 milyar dolarlık ithalat pazarı ve alınan milyar dolarlık siparişler büyüme potansiyeli sunuyor.",
-"facts": [
-"ABD'nin ithalat pazarı: İki ürün grubunda 8 milyar doları aşıyor",
-"Türk şirketlerinin siparişleri: Milyar doları aştı"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Türk şirketlerinin siparişleri milyar doları aştı: ABD iki ürüne 8 milyar dolar harcıyor"
-},
-"https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main": {
-"title_tr": "Görüş: Kredi Kartı Faizlerine Üst Sınır Getirilmeli mi?",
-"text": "Yazara göre okurlar, devlet tarafından getirilen bir faiz tavanının tüketici borçlarına çözüm olup olmadığını tartıştılar.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": null
-},
-"https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories": {
-"title_tr": "Aptiv Yatırımcıları İçin Kötü Haber: Hisse Senedi S&P 500'den Çıkarıldı",
-"text": "Aptiv'in hisse senedindeki sell-off devam ediyor ve şirket S&P 500'den S&P SmallCap 600'e düşürüldü. Buna rağmen Wall Street, hissenin yeniden yükselişe geçebileceğini düşünüyor.",
-"facts": [
-"Endeks Değişikliği: S&P 500'den S&P SmallCap 600'e düşürüldü"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null
-},
-"https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html": {
-"title_tr": "Tahmin Piyasalarında Uzmanların Kaçınılmasını Önerdiği 4 Bahis Türü",
-"text": "Yatırımcıların tahmin piyasalarında dikkat etmesi gereken dezavantajlı bahis türleri ele alınıyor. Uzmanlar içeriden bilgi riski, düşük işlem hacmi ve karmaşık kombine bahislerin getirdiği dezavantajlara karşı uyarıyor. Bu piyasalarda işlem yaparken ince detayların ve kuralların iyi incelenmesi gerektiği vurgulanıyor.",
-"facts": [
-"Eylül 2026 itibarıyla federal düzenlemeye tabi tahmin piyasalarında 1 milyondan fazla etkinlik kontratı mevcuttu (bir yıl önce yaklaşık 5.200 idi)",
-"CFTC aralık verilerine göre eşsiz trader sayısı yaklaşık on kat artarak 6,8 milyona ulaştı",
-"Spor bahisleri ve kombine bahisler bu yıl tahmin piyasası işlem hacminin yaklaşık yüzde 86'sını oluşturdu"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "CNBC"
-},
-"https://www.sozcu.com.tr/bakan-kurum-dan-yarisi-bizden-paylasimi-p394726": {
-"title_tr": "Bakan Kurum’dan Yarısı Bizden paylaşımı",
-"text": "İstanbul'daki kentsel dönüşüm çalışmaları kapsamında Yarısı Bizden Kampanyası ile Bahçelievler'de yenilenen binalar hak sahiplerine teslim edildi. Hak sahipleri süreçten duydukları memnuniyeti ve devlet desteğinin önemini dile getirdi.",
-"facts": [
-"Yarısı Bizden Kampanyası kapsamında 875 bin TL hibe, 875 bin TL kredi ve 125 bin TL taşınma desteği sağlanıyor",
-"Bahçelievler Kocasinan Merkez Mahallesi'nde 3 bloktan oluşan 72 bağımsız bölümün dönüşümü tamamlandı"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "Sözcü",
-"head": "Bakan Kurum’dan Yarısı Bizden paylaşımı"
-},
-"https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-vanda-deprem-konutlari-2027-eylulde-teslim-edilecek-1757846": {
-"title_tr": "İçişleri Bakanı Çiftçi: Van'da Deprem Konutları 2027 Eylül'de Teslim Edilecek",
-"text": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesindeki depremlerin ardından kalıcı konutların 2027 eylül ayından itibaren teslim edileceğini duyurdu. Bölgedeki yaraların sarılması için toplam 190 milyon lira kaynak aktarıldığı belirtildi.",
-"facts": [
-"Orta ve üzeri hasarlı bağımsız bölüm: 1336",
-"Aktarılan toplam kaynak: 190 milyon lira",
-"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı kaynağı: 50 milyon lira",
-"Aile ve Sosyal Hizmetler Bakanlığı kaynağı: 40 milyon lira",
-"İçişleri Bakanlığı/AFAD kaynağı: 100 milyon lira",
-"Konut teslim hedef tarihi: Eylül 2027"
-],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "NTV",
-"head": "İçişleri Bakanı Çiftçi: Van'da Deprem Konutları 2027 Eylül'de Teslim Edilecek"
-},
-"https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591": {
-"title_tr": "Avrupa Borsaları, Fransa Hariç Yükselişle Kapandı",
-"text": "Avrupa borsaları, yıl sonu tatili ve düşük işlem hacminin etkisinde kaldığı haftanın ikinci işlem gününü Fransa hariç yükselişle tamamladı.",
-"facts": [],
-"impact": "Avrupa borsaları Fransa hariç yükselişle kapandı.",
-"importance": 3,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Avrupa Borsaları, Fransa Hariç Yükselişle Kapandı"
-},
-"https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories": {
-"title_tr": "Bu Yıl Yine Santa Claus Rally Yaşanmazsa Ne Olur? Yatırımcılar 2027 İçin Neden Panik Yapmamalı?",
-"text": "Yazara göre, Noel ile Yeni Yıl arasındaki dönemde stock-market düşüşleri yaşanması piyasalar için kesin bir felaket anlamına gelmiyor ve yatırımcıların 2027 yılı için panik yapmasına gerek yok.",
-"facts": [],
-"impact": "Noel ve yeni yıl arasındaki olası düşüşler piyasalarda kalıcı bir panik yaratmayabilir.",
-"importance": 4,
-"scale": 2,
-"from": null
-},
-"https://www.hurriyet.com.tr/gundem/bahceliden-kibris-sorununa-iliskin-aciklama-turk-milletinin-dogu-akdenizdeki-tarihi-varligi-ve-guvenligi-acisindan-stratejik-bir-43431194": {
-"title_tr": "MHP Lideri Bahçeli'den Kıbrıs Sorununa İlişkin Açıklama",
-"text": "MHP Genel Başkanı Devlet Bahçeli, Doğu Akdeniz ve Kıbrıs meselesinin Türkiye'nin tarihi varlığı açısından stratejik bir güvenlik meselesi olduğunu belirtti. Bölgedeki silahlanma dinamiklerine ve iki devletli çözüm perspektifine dikkat çekti.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Hürriyet",
-"head": "MHP Lideri Bahçeli'den Kıbrıs Sorununa İlişkin Açıklama"
-},
-"https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1": {
-"title_tr": "Demokratların Trump'ın Küba Hamlesini Hızla Durdurmak İçin Sınırlı Seçeneği Var",
-"text": "Demokratlar, Kongre'deki muhalefet çoğunluğuna rağmen Trump'ın Küba hamlesini hızla durdurmakta zorlanıyor. Analistler, mart ortasındaki bütçe mücadelesine kadar bu adımları engellemenin kesin bir yolu olmadığını belirtiyor.",
-"facts": [
-"Zamanlama: Mart ortası bütçe showdown"
-],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": null
-},
-"https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553": {
-"title_tr": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle",
-"text": "Koç Holding, Otokar ve RMK Marine şirketlerine sermaye desteği sağlayarak bu şirketlerdeki ortaklık payını artırdı.",
-"facts": [
-"Toplam sermaye desteği: 4 milyar 126 milyon TL",
-"Destek sağlanan şirketler: Otokar ve RMK Marine"
-],
-"impact": "",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle"
-},
-"https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549": {
-"title_tr": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
-"text": "S&P Dow Jones Indices verilerine göre ABD genelinde konut fiyat artışları ekim ayında yavaşlama kaydetti. Yıllık bazda ulusal endeks yüzde 1,9, 20 büyük kentteki endeks ise yüzde 2,4 arttı. Enflasyonun konut fiyat artışının üzerinde kalmasıyla reel bazda düşüş üst üste 17. ayda devam etti.",
-"facts": [
-"Ulusal konut fiyat endeksi ekim ayında yıllık bazda yüzde 1,9 yükseldi (eylülde yüzde 2,1 artmıştı)",
-"20 büyük kent konut fiyat endeksi ekim ayında yıllık bazda yüzde 2,4 arttı (eylülde yüzde 2,6 artmıştı)",
-"Ekim ayında fiyatların en fazla arttığı kent yüzde 6,5 ile Chicago oldu",
-"Ekim ayında fiyatların en fazla gerilediği kent yüzde 2,8 düşüşle Seattle oldu",
-"Ekim ayında enflasyon yüzde 3,7 olarak gerçekleşti",
-"Konut fiyatlarındaki artış enflasyonun 1,7 puan altında kaldı ve reel bazda düşüş üst üste 17. ayda gerçekleşti"
-],
-"impact": "ABD'de konut fiyat artışlarının yavaşlaması ve reel bazda düşüşün sürmesi, gayrimenkul sektörü ve genel enflasyon dinamikleri açısından takip ediliyor.",
-"importance": 6,
-"scale": 2,
-"from": "Bloomberg HT"
-},
-"https://www.ntv.com.tr/turkiye/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-1757807": {
-"title_tr": "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti",
-"text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığına seçilen Muhterem İnce'yi ziyaret ederek başarı dileklerini iletti. Ziyarette kurumlar arası dayanışmanın önemi vurgulandı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"scale": 2,
-"from": "NTV",
-"head": "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti"
-},
-"https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179": {
-"title_tr": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
-"text": "Rusya Maliye Bakanı Anton Siluanov, petrol ve doğalgaz bütçe gelirlerinin hedefin 1 trilyon ruble altında kalacağını, buna karşılık petrol ve doğalgaz dışı gelirlerin beklentileri aştığını açıkladı. Bakan, gelecek yıl borçlanma politikası ve politika faizi varsayımlarına ilişkin değerlendirmelerde bulundu.",
-"facts": [
-"Petrol ve doğalgaz bütçe gelirleri: hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacak",
-"Petrol ve doğalgaz dışı gelirler: bütçe yasasında öngörülenden 3,2 trilyon ruble daha yüksek olacak",
-"Katma değer vergisi: 860 milyar ruble",
-"Özelleştirme gelirleri: 391 milyar ruble",
-"Devlet tahvillerinde uygun görülen getiri: yaklaşık yüzde 16",
-"Borç servisi giderleri: bu yıl toplam bütçe harcamalarının yaklaşık yüzde 7,5'i",
-"Gelecek yıl bütçe hazırlık varsayımı politika faizi: yüzde 13"
-],
-"impact": "Piyasa fiyatlarındaki değişimler ve ihracat alternatifinin bulunmaması nedeniyle akaryakıt üreticilerine uygulanan telafi mekanizmasının değiştirilmesi gerekiyor.",
-"importance": 7,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde"
-},
-"https://www.hurriyet.com.tr/gundem/iran-lideri-hamaneyden-abdnin-kuba-saldirisina-tepki-43431187": {
-"title_tr": "İran lideri Hamaney’den ABD’nin Küba saldırısına tepki",
-"text": "İran lideri Hamaney, ABD'nin Küba'ya düzenlediği askeri saldırıyı zorbalık ve vahşet olarak nitelendirerek tepki gösterdi. ABD Başkanı Donald Trump Küba'nın İHA ve füze programını hedef aldıklarını duyururken, Küba Dışişleri Bakanlığı saldırıyı kınayarak Washington ile diplomatik ilişkilerin kesildiğini açıkladı.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"scale": 2,
-"from": "Hürriyet",
-"head": "İran lideri Hamaney’den ABD’nin Küba saldırısına tepki"
-},
 "https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160": {
 "title_tr": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu",
 "text": "İGA İstanbul Havalimanı CEO'su Selahattin Bilgen, bu yılı yaklaşık 86 milyon yolcuyla kapattıklarını, Orta Doğu'daki savaş nedeniyle yaklaşık 5 milyon yolcu kaybı yaşandığını belirtti. Bilgen, 2027 yılı için 87,3 milyon yolcu planlaması yaptıklarını, iyimser senaryoda ise 90 milyon yolcuya ulaşmayı öngördüklerini ifade etti.",
@@ -7827,8 +7452,8 @@
 "scale": 2,
 "from": null,
 "head": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-"tries": 1,
-"tried": 1798710605
+"tries": 2,
+"tried": 1798713341
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-kamil-yilmazdan-2027-ongorusu-ikinci-yarida-buyume-guclenebilir-haberi-940834": {
 "title_tr": "Prof. Dr. Kamil Yılmaz'dan 2027 öngörüsü: İkinci yarıda büyüme güçlenebilir",
@@ -8237,8 +7862,8 @@
 "scale": 2,
 "from": null,
 "head": "1.5 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-"tries": 2,
-"tried": 1798710605
+"tries": 3,
+"tried": 1798713341
 },
 "https://www.foreks.com/haber/detay/6b3607bb40c5af52fdc497a4/PICNEWS/tr/musk-tan-nvidia-yi-sevindirecek-aciklama-spacex-in-cip-sayisi-1-2-milyonu-asti-31-12-26/": {
 "title_tr": "Musk'tan Nvidia'yı sevindirecek açıklama: SpaceX'in çip sayısı 1,2 milyonu aştı",
@@ -8357,8 +7982,8 @@
 "scale": 2,
 "from": null,
 "head": "Çin ekonomisinde yıl sonu freni: Fabrikalarda siparişler sert geriledi",
-"tries": 2,
-"tried": 1798710605
+"tries": 3,
+"tried": 1798713341
 },
 "https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315": {
 "title_tr": "ABD'den Çinli otomobillere 15 yıllık yasak",
@@ -8411,8 +8036,8 @@
 "scale": 2,
 "from": null,
 "head": "İtalyan teknoloji devi, Gebzeli şirketin yüzde 51'ini satın aldı",
-"tries": 2,
-"tried": 1798710605
+"tries": 3,
+"tried": 1798713341
 },
 "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Rusya ve Ukrayna Yılbaşı Ateşkesi Sırasında Karşılıklı Saldırılar Düzenledi",
@@ -8793,8 +8418,8 @@
 "scale": 2,
 "from": null,
 "head": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!",
-"tries": 2,
-"tried": 1798710605
+"tries": 3,
+"tried": 1798713341
 },
 "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535": {
 "title_tr": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
@@ -8889,24 +8514,6 @@
 "scale": 2,
 "from": "AA",
 "head": "Ukrayna Dışişleri Bakanı Sybiha: Türkiye, barış çabalarımızda temel bir rol oynadı, oynuyor ve oynamaya devam edecek"
-},
-"https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": {
-"title_tr": "Trump'ın İran'a büyük yeni saldırılar değerlendirdiği haberiyle petrol fiyatları sıçradı, 5 yılın en büyük yıllık kazancına yöneldi",
-"text": "Başkan Donald Trump'ın İran'a karşı yeni askeri saldırılar değerlendirdiğine yönelik haberlerin ardından petrol fiyatları artış gösterdi. Bu gelişmeyle birlikte küresel gösterge Brent crude oil futures ve West Texas Intermediate futures yükselirken, jeopolitik gerilimler ve tedarik kısıtlamaları etkili oldu. Brent ve WTI son yılların en yüksek yıllık kazançlarını kaydetmeye hazırlanıyor.",
-"facts": [
-"Front-month Brent crude oil futures: %4,3 artışla $87,88 per barrel",
-"U.S. West Texas Intermediate futures: %4,4 artışla $79,75 per barrel",
-"Brent 2026 yılı kazanç beklentisi: %44 (2021'den bu yana en büyük yıllık artış)",
-"WTI 2026 yılı kazanç beklentisi: %39 (5 yılın en büyük yıllık kazancı)"
-],
-"impact": "Jeopolitik risklerin artmasıyla petrol fiyatlarında belirgin bir yükseliş yaşandı ve piyasalarda arz endişeleri öne çıktı.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
 },
 "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceliden-kazada-hayatini-kaybedenler-icin-taziye-mesaji-43432946": {
 "title_tr": "MHP lideri Bahçeli'den kazada hayatını kaybedenler için taziye mesajı",
@@ -9216,8 +8823,8 @@
 "scale": 2,
 "from": null,
 "head": "İzmir Ticaret Odası Başkanı Mahmut Özgener: “2027’de yatırım ve ihracata odaklanmalıyız\"",
-"tries": 1,
-"tried": 1798710605
+"tries": 2,
+"tried": 1798713341
 },
 "https://www.ekonomim.com/ekonomi/sirin-sari-2027-yili-altin-ve-dolar-beklentilerini-acikladi-haberi-940897": {
 "title_tr": "Şirin Sarı 2027 yılı altın ve dolar beklentilerini açıkladı",
@@ -9231,8 +8838,8 @@
 "scale": 2,
 "from": null,
 "head": "Şirin Sarı 2027 yılı altın ve dolar beklentilerini açıkladı",
-"tries": 1,
-"tried": 1798710605
+"tries": 2,
+"tried": 1798713341
 },
 "https://www.ekonomim.com/ekonomi/sumer-holdinge-ait-tarla-bir-yilligina-kiraya-verilecek-haberi-940901": {
 "title_tr": "Sümer Holding'e ait tarla bir yıllığına kiraya verilecek",
@@ -9344,8 +8951,8 @@
 "scale": 2,
 "from": null,
 "head": "Asgari ücret cebe girmeden eriyor",
-"tries": 1,
-"tried": 1798710605
+"tries": 2,
+"tried": 1798713341
 },
 "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html": {
 "title_tr": "İran haberinin ardından petrol rallisiyle 10 yıllık Treasury yield %5,1'i aştı",
@@ -9443,7 +9050,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "SPK, 5 şirkete bilanço için ek süre tanıdı"
+"head": "SPK, 5 şirkete bilanço için ek süre tanıdı",
+"tries": 1,
+"tried": 1798713341
 },
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-guvenlik-ihmali-ve-rehaveti-kaldirmayan-bir-alandir-968606.html": {
 "title_tr": "Bakan Çiftçi: Güvenlik, ihmali ve rehaveti kaldırmayan bir alandır",
@@ -9459,23 +9068,6 @@
 "scale": 2,
 "from": "TRT Haber",
 "head": "Bakan Çiftçi: Güvenlik, ihmali ve rehaveti kaldırmayan bir alandır"
-},
-"https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Nijeryalı şarkıcı Seyi Vibez, konserine gelmemesi ve ölümcül olayların çıkması üzerine hayranlarından özür diledi",
-"text": "Nijeryalı şarkıcı Seyi Vibez'in Lagos'taki konserine gelmemesi hayranları arasında gerginliğe ve arbedeye yol açtı. Çıkan olaylarda 3 kişi hayatını kaybeterken, şarkıcı polise teslim olarak soruşturmaya iş birliği yapacağını açıkladı.",
-"facts": [
-"Bilet fiyatı: en az 35.000 naira ($25; £20)",
-"Can kaybı: 3 kişi (bir kadın, iki erkek)",
-"Yaralı sayısı: 5 kişi"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage"
 },
 "https://www.trthaber.com/haber/gundem/turkiye-kuresel-diplomasi-trafiginin-onemli-merkezlerinden-oldu-968604.html": {
 "title_tr": "Türkiye, küresel diplomasi trafiğinin önemli merkezlerinden oldu",
@@ -9551,22 +9143,6 @@
 "scale": 2,
 "from": "Hürriyet",
 "head": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı"
-},
-"https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main": {
-"title_tr": "Yapay Zeka 2027 Dolar Görünümünde Kilit Faktör",
-"text": "Dolar 22 ayın en yüksek seviyesine yükseldi. MUFG'ye göre, yapay zeka yatırım patlamasının sürdürülebilirliği, para biriminin 2027 yılında ne kadar süre aşırı değerli kalacağını belirlemede kilit faktör olacak.",
-"facts": [
-"Dolar seviyesi: 22 ayın en yüksek seviyesi",
-"Kurum: MUFG"
-],
-"impact": "Yapay zeka yatırımlarının seyrine bağlı olarak doların değerini koruması bekleniyor.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "AI a Key Factor in Dollar Outlook For 2027"
 },
 "https://www.bloomberght.com/enerji-bakani-bayraktar-yeni-yil-hedeflerini-acikladi-3799333": {
 "title_tr": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
@@ -9777,7 +9353,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Dardanel, 2027’ye güneş enerjisiyle giriyor!"
+"head": "Dardanel, 2027’ye güneş enerjisiyle giriyor!",
+"tries": 1,
+"tried": 1798713341
 },
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-lisanssiz-elektrik-uretiminde-14-bin-megavati-asan-yatirim-yolda/4176604": {
 "title_tr": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda",
@@ -9869,5 +9447,635 @@
 "scale": 2,
 "from": "AA",
 "head": "Cumhurbaşkanı Erdoğan: 2026 küresel diplomaside merkeze yerleştiğimiz, başarılarla dolu bir yıl oldu"
+},
+"https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": {
+"title_tr": "Trump'ın İran'a yönelik büyük yeni saldırılar değerlendirdiği haberiyle petrol fiyatları %6 zıpladı ve 5 yılın en büyük yıllık kazancına yöneldi",
+"text": "ABD Başkanı Trump'ın İran'a karşı yeni askeri saldırılar planladığı yönündeki haberlerin ardından petrol fiyatları sert yükseliş kaydetti. Brent petrol ve WTI futures varil fiyatlarında yüzde 6'ya yakın artış görüldü. Bu gelişmelerle birlikte petrol fiyatları son beş yılın en büyük yıllık kazancına ilerledi.",
+"facts": [
+"Brent crude oil futures: %5,9 artışla $89,31",
+"U.S. West Texas Intermediate futures: %5,9 artışla $80,88",
+"Brent yıllık kazanç beklentisi: %47",
+"WTI yıllık kazanç beklentisi: %41"
+],
+"impact": "Petrol fiyatları, İran'a yönelik olası askeri müdahale endişeleriyle yüzde 6'ya yakın yükseliş kaydetti.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+},
+"https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html": {
+"title_tr": "Bakan Fidan, 2026'da 84 ülkeden 244 mevkidaşıyla bir araya geldi",
+"text": "Dışişleri Bakanı Hakan Fidan, 2026 yılında toplam 528 diplomatik görüşme gerçekleştirdi. Fidan, yıl boyunca 33 ülkeye 56 yurt dışı ziyaretinde bulundu ve çok sayıda yabancı mevkidaşını Türkiye'de konuk etti.",
+"facts": [
+"Toplam görüşme sayısı: 528",
+"Mevkidaş görüşme sayısı: 244",
+"Yurt dışı ziyaret sayısı: 56",
+"Ziyaret edilen ülke sayısı: 33"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Fidan, 2026'da 84 ülkeden 244 mevkidaşıyla bir araya geldi"
+},
+"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main": {
+"title_tr": "Günün Borsası: Trump, Petrol ve Bakır Yükselişiyle Piyasaları Yönlendiriyor",
+"text": "Yılın son seansında hisse senetlerinin düşüşe hazırlanmasında Trump'ın politikalarının etkili olduğu belirtildi. Petrol ve bakır fiyatlarındaki artış piyasaların odağında yer aldı.",
+"facts": [],
+"impact": "Hisse senetleri yılın son seansında düşüşe hazırlanıyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump"
+},
+"https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yayimladi/4176835": {
+"title_tr": "Rekabet Kurumu dondurma sektörüne ilişkin kapsamlı inceleme raporu yayımladı",
+"text": "Rekabet Kurumu, endüstriyel dondurma sektöründeki rekabet sorunlarını inceleyen kapsamlı bir rapor yayımladı. Raporda pazardaki yüksek yoğunlaşma, dağıtım kanalları ve Unilever'in pazar payı ile münhasırlık uygulamalarına dikkat çekildi. Sektördeki rekabet endişelerinin firma hakkında açılan soruşturma kapsamında incelendiği belirtildi.",
+"facts": [
+"UNILEVER/MAGNUM pazar payı: En yakın rakibinin 7-10 katı",
+"Algida dolaplarının rakip ürünlere yer vermeyen oranı: %85,7"
+],
+"impact": "Endüstriyel dondurma pazarındaki rekabet koşulları ve Unilever'in uygulamaları inceleme altına alındı.",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Unilever",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Rekabet Kurumu dondurma sektörüne ilişkin kapsamlı inceleme raporu yayımladı"
+},
+"https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories": {
+"title_tr": "Bakır fiyatları yükseliyor. İşte Trump'ın son tarife kararının kazananları ve kaybedenleri.",
+"text": "Trump'ın son tarife kararının ardından bakır fiyatları yükselişe geçti. Bu gelişmeyle birlikte bakır madenciliği şirketleri rally yaparken, konut üreticileri gibi duyarlı sektörler geriledi.",
+"facts": [
+"Bakır fiyatları: Yükseliyor",
+"Etkilenen sektörler: Bakır madencileri, konut üreticileri"
+],
+"impact": "Bakır madenciliği hisseleri yükselirken, konut üreticileri gibi maliyet artışına duyarlı sektörler hafifçe geriledi.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action."
+},
+"https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor/4176780": {
+"title_tr": "Fransa: Cumhurbaşkanı seçimlerinin yaklaşmasıyla siber saldırılar giderek artıyor",
+"text": "Fransız yetkili Laurent Nunez, ülkenin benzeri görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu belirtti. Yaklaşan cumhurbaşkanı seçimleri nedeniyle kamu ve özel sektörü hedef alan bu saldırıların arttığı ifade edildi.",
+"facts": [
+"Görevlendirilen kolluk kuvveti: 93 bin"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Fransa: Cumhurbaşkanı seçimlerinin yaklaşmasıyla siber saldırılar giderek artıyor"
+},
+"https://www.borsagundem.com.tr/bist-100-ilk-yarida-yuzde-064-yukseldi": {
+"title_tr": "BIST 100 ilk yarıda yüzde 0,64 yükseldi",
+"text": "Borsa İstanbul'da BIST 100 endeksi, yılın son işlem gününün ilk yarısında yüzde 0,64 değer kazanarak 11.591,04 puana ulaştı. Günün ilk yarısında toplam işlem hacmi 65,1 milyar lira olarak gerçekleşti.",
+"facts": [
+"BIST 100 endeksi: %0,64 artışla 11.591,04 puan",
+"İşlem hacmi: 65,1 milyar lira",
+"Holding endeksi: %0,82 yükseliş",
+"Bankacılık endeksi: %0,40 düşüş",
+"Spor sektörü: %6,69 artış",
+"İnşaat sektörü: %0,49 düşüş",
+"Direnç seviyeleri: 11.700 ve 11.800 puan",
+"Destek seviyeleri: 11.500 ve 11.400 puan"
+],
+"impact": "BIST 100 endeksi yılın son işlem gününün ilk yarısını alıcılı bir seyirle tamamladı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"TCMB"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "BIST 100 ilk yarıda yüzde 0,64 yükseldi"
+},
+"https://www.hurriyet.com.tr/gundem/ak-partili-omer-celik-bu-yilin-en-asil-kelimesi-gazzedir-43433118": {
+"title_tr": "AK Partili Ömer Çelik: Bu yılın en asil kelimesi 'Gazze'dir",
+"text": "AK Parti Sözcüsü Ömer Çelik, yeni yıl dolayısıyla yayımladığı mesajda millete ve insanlığa umut dileklerini iletti. Çelik, bu yılın en asil kelimesinin 'Gazze' olduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "AK Partili Ömer Çelik: Bu yılın en asil kelimesi 'Gazze'dir"
+},
+"https://www.cumhuriyet.com.tr/siyaset/erdogan-dan-yeni-yil-mesaji-temennimiz-467-ruhunun-ozellikle-milli-meselelerde-2027-yilinda-da-korunmasidir-2569539": {
+"title_tr": "Erdoğan'dan yeni yıl mesajı: 'Temennimiz '467 ruhunun' özellikle milli meselelerde 2027 yılında da korunmasıdır'",
+"text": "Cumhurbaşkanı Erdoğan yeni yıl mesajında, Türkiye ekonomisinin 2026 yılının ilk üç çeyreğinde yüzde 2,6 büyüdüğünü ve yıllıklandırılmış olarak 1,8 trilyon dolara ulaştığını belirtti. İhracatın kasım ayı itibarıyla yıllık 288 milyar dolarla Orta Vadeli Program hedefini aştığını, turizm gelirlerinin ise 66,4 milyar dolara yükseldiğini ifade etti. Ayrıca Terörsüz Türkiye süreci kapsamında Gazi Meclis'te kabul edilen kanuna ve '467 ruhunun' korunması temennisine dikkat çekti.",
+"facts": [
+"2026 ilk üç çeyrek büyüme: %2,6",
+"Yıllıklandırılmış ekonomi büyüklüğü: 1,8 trilyon dolar",
+"Yıllık ihracat (kasım ayı itibarıyla): 288 milyar dolar",
+"Orta Vadeli Program ihracat hedefi: 282 milyar dolar",
+"Turizm gelirleri: 66,4 milyar dolar",
+"Terörsüz Türkiye kanunu kabul oyu: 467",
+"Kanunun yürürlük tarihi: 18 Ağustos 2026"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Erdoğan'dan yeni yıl mesajı: 'Temennimiz '467 ruhunun' özellikle milli meselelerde 2027 yılında da korunmasıdır'"
+},
+"https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Nijeryalı şarkıcı, konserine gelmeyince çıkan ölümcül olayların ardından polise teslim oldu",
+"text": "Nijeryalı şarkıcı Seyi Vibez, Lagos'taki konserine zamanında gelmeyerek hayranlarının tepkisine yol açmasının ardından polise teslim oldu. Konserin gerçekleşmemesi üzerine hayranların çıkardığı olaylarda üç kişi hayatını kaybetti, beş kişi yaralandı. Şarkıcı, olaylardan duyduğu üzüntüyü dile getirerek soruşturmada polisle tam işbirliği yapacağını açıkladı.",
+"facts": [
+"Konser bilet fiyatı: En az 35.000 naira ($25; £20)",
+"Olaylarda hayatını kaybeden kişi sayısı: 3",
+"Yaralı kişi sayısı: 5"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
+},
+"https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main": {
+"title_tr": "Bitcoin her testten başarısız geçti",
+"text": "Kripto para birimi Bitcoin için zorlu geçen bir yıl, varlığın vadettiği pek çok sözü henüz yerine getiremediğini ortaya koydu. Yaşanan gelişmeler piyasada kripto varlıkların güvenilirliğine dair tartışmaları yeniden alevlendirdi.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bitcoin Has Flunked Every Test"
+},
+"https://www.bloomberght.com/tarimda-3-yillik-subvansiyonlu-kredi-sartlari-belli-oldu-3799335": {
+"title_tr": "Tarımda 3 yıllık sübvansiyonlu kredi şartları belli oldu",
+"text": "Ziraat Bankası, Tarım Kredi Kooperatifleri ve Ziraat Katılım Bankası aracılığıyla kullandırılacak 2027-2029 dönemi tarımsal sübvansiyonlu kredi şartları Resmi Gazete'de yayımlandı. Yeni düzenlemeye göre mikro üretimden sözleşmeli üretime, hayvancılıktan traktör alımlarına kadar pek çok alanda kredi üst limitleri ve üretim konusuna göre değişen faiz indirim oranları belirlendi. Ayrıca planlı üretim, kadın ve genç çiftçiler ile lisanslı depoculuk için ilave faiz indirimleri ve sıfır faizli kredi imkânları getirildi.",
+"facts": [
+"Kapsanan dönem: 1 Ocak 2027 - 31 Aralık 2029",
+"Mikro bitkisel ve hayvansal üretim kredi üst limiti: 500 bin TL (yüzde 100 faiz indirimi)",
+"Temel bitkisel üretim kredi üst limiti: 13 milyon TL (standart yüzde 50 faiz indirimi)",
+"Temel hayvansal üretim kredi üst limiti: 20 milyon TL (standart yüzde 50 faiz indirimi)",
+"Sütçü ve kombine sığır yetiştiriciliği ile etçi ırk sığır yetiştiriciliği kredi üst limiti: 90 milyon TL",
+"Büyükbaş hayvan besiciliği kredi üst limiti: 50 milyon TL",
+"Küçükbaş hayvancılık kredi üst limiti: 50 milyon TL (yüzde 75 faiz indirimi)",
+"Hastalıktan ari hayvan yetiştiriciliği kredi üst limiti: 100 milyon TL (standart yüzde 70 faiz indirimi)"
+],
+"impact": "Tarımsal üretimde sübvansiyonlu kredilerin ve faiz indirimlerinin yeniden düzenlenmesi, tarım sektöründeki üreticilerin finansmana erişimini kolaylaştırarak yatırım ve üretim faaliyetlerini destekleyecektir.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Tarımda 3 yıllık sübvansiyonlu kredi şartları belli oldu"
+},
+"https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-yeni-yil-mesaji/4176800": {
+"title_tr": "TBMM Başkanı Kurtulmuş'tan yeni yıl mesajı",
+"text": "TBMM Başkanı Numan Kurtulmuş, yayımladığı yeni yıl mesajında Terörsüz Türkiye hedefi ve millî dayanışma vurgusu yaptı. Gazze ve Filistin'deki çatışmaların son bulması temennisini iletti. Ayrıca yeni bir anayasa beklentisini dile getirdi.",
+"facts": [
+"Mecliste kabul edilen kanun düzenlemesi: 467 milletvekilinin oyuyla"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "TBMM Başkanı Kurtulmuş'tan yeni yıl mesajı"
+},
+"https://www.aa.com.tr/tr/gundem/bakan-kurum-2026da-meteorolojik-gozlem-ve-tahmin-altyapisini-guclendirdik/4176793": {
+"title_tr": "Bakan Kurum: 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdik",
+"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılında meteoroloji altyapısının güçlendirildiğini açıkladı. Samsun, İzmir, Muğla ve Antalya'daki radarlar modernize edildi. Süper bilgisayar yatırımı tamamlandı.",
+"facts": [
+"Modernize edilen radar sayısı: 4",
+"Yayımlanan erken uyarı ve değerlendirme sayısı: 689"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Kurum: 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdik"
+},
+"https://www.ekonomim.com/sirketler/6-yilda-4-iflas-basvurusu-alman-perakende-devinin-iflas-sureci-basliyor-haberi-940927": {
+"title_tr": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
+"text": "Alman perakende zinciri Galeria, altı yıl içinde dördüncü kez iflas başvurusunda bulundu. Şirketin iflas süreci Düsseldorf Sulh Mahkemesi tarafından resmen başlatılacak. Faaliyetini sürdürecek mağazalar ocak ayında netleşecek.",
+"facts": [
+"İflas başvuru sayısı: 6 yılda 4",
+"İflas sürecinin başlangıç tarihi: 1 Ocak 2027",
+"Süreci yürüten mahkeme: Düsseldorf Sulh Mahkemesi"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor"
+},
+"https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": {
+"title_tr": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
+"text": "Milli Eğitim Bakanlığı, 2026 yılındaki eğitim faaliyetlerini içeren e-bülteni yayımladı. Bakan Yusuf Tekin, Türkiye Yüzyılı Maarif Modeli ile eğitim sisteminin geleceğin ihtiyaçlarına göre geliştirildiğini belirtti. Öğretmenlerin ve eğitimin desteklenmesine vurgu yapıldı.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı"
+},
+"https://www.borsagundem.com.tr/2-hisse-bist-halka-arz-endeksinden-cikariliyor": {
+"title_tr": "2 hisse BIST Halka Arz Endeksi’nden çıkarılıyor",
+"text": "Borsa İstanbul, kural seti gereği işlem görmeye başladıkları tarihi izleyen 25. ayın ilk işlem gününde iki şirketin payını endeksden çıkaracak. Çağdaş Cam Sanayi ve Sümer Varlık Yönetim payları 4 Ocak 2027 Pazartesi günü BIST Halka Arz Endeksi'nden çıkarılacak. Bu değişiklik, ilgili payların borsadaki sürelerinin dolması nedeniyle gerçekleştirilmektedir.",
+"facts": [
+"Çıkarılacak paylar: Çağdaş Cam Sanayi ve Ticaret A.Ş. (CGCAM), Sümer Varlık Yönetim A.Ş. (SMRVA)",
+"Endeks: BIST Halka Arz Endeksi (XHARZ)",
+"Tarih: 4 Ocak 2027 Pazartesi",
+"Kural: BIST Piyasa Değeri Ağırlıklı Pay Endeksleri Kural Seti 8.18’inci madde",
+"İşlem başlangıç tarihleri: Çağdaş Cam 17 Aralık 2024, Sümer Varlık Yönetim 18 Aralık 2024"
+],
+"impact": "",
+"importance": 3,
+"area": "piyasa",
+"companies": [
+[
+"Çağdaş Cam Sanayi ve Ticaret A.Ş.",
+"CGCAM"
+],
+[
+"Sümer Varlık Yönetim A.Ş.",
+"SMRVA"
+]
+],
+"codes": [
+"CGCAM",
+"SMRVA",
+"XHARZ"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "2 hisse BIST Halka Arz Endeksi’nden çıkarılıyor"
+},
+"https://www.borsagundem.com.tr/spk-gundg-ktlev-ve-kontr-dahil-5-sirkete-finansal-rapor-icin-ek-sure-verdi": {
+"title_tr": "SPK, GUNDG, KTLEV ve KONTR dahil 5 şirkete finansal rapor için ek süre verdi",
+"text": "Sermaye Piyasası Kurulu, beş şirketin 30 Eylül 2026 tarihli finansal raporlarının KAP'a bildirim süresi için yaptığı ek süre talebini kabul etti. Gündoğdu Gıda raporunu en geç 28 Ocak 2027'de bildirebilecek. Diğer dört şirket için son bildirim tarihi 5 Şubat 2027 olarak belirlendi.",
+"facts": [
+"Gündoğdu Gıda (GUNDG) son bildirim tarihi: 28 Ocak 2027 Perşembe",
+"Katılımevim (KTLEV) son bildirim tarihi: 5 Şubat 2027 Cuma",
+"Kontrolmatik (KONTR) son bildirim tarihi: 5 Şubat 2027 Cuma",
+"Emek Elektrik (EMKEL) son bildirim tarihi: 5 Şubat 2027 Cuma",
+"Atlas Portföy (ALA) son bildirim tarihi: 5 Şubat 2027 Cuma",
+"Rapor dönemi: 30 Eylül 2026"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş.",
+"GUNDG"
+],
+[
+"Katılımevim Tasarruf Finansman A.Ş.",
+"KTLEV"
+],
+[
+"Kontrolmatik Teknoloji Enerji ve Mühendislik A.Ş.",
+"KONTR"
+],
+[
+"Emek Elektrik Endüstrisi A.Ş.",
+"EMKEL"
+],
+[
+"Atlas Portföy Yönetimi A.Ş.",
+"ALA"
+]
+],
+"codes": [
+"GUNDG",
+"KTLEV",
+"KONTR",
+"EMKEL"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "SPK, GUNDG, KTLEV ve KONTR dahil 5 şirkete finansal rapor için ek süre verdi"
+},
+"https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main": {
+"title_tr": "Euro’nun Dolar Karşısındaki Toparlanma Alanı Sınırlı Kalabilir",
+"text": "Euro, dolar karşısında kısa süre önce 22 ayın en düşük seviyesini gördükten sonra yatay seyrediyor. XS.com'a göre, ABD ve euro bölgesindeki kalıcı enflasyon baskılarının arkasındaki farklı nedenler, euro'nun 2027 yılında dolar karşısında toparlanmasını zorlaştırabilir.",
+"facts": [
+"XS.com değerlendirmesi: Euro'nun toparlanma alanı sınırlı kalabilir",
+"Seviye: 22 ayın en düşük seviyesi"
+],
+"impact": "Euro'nun 2027'de dolar karşısında toparlanması zorlaşabilir.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Euro’s Scope to Recover Against Dollar Could Prove Limited"
+},
+"https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html": {
+"title_tr": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
+"text": "Enerji ve Tabii Kaynaklar Bakanlığı, 2027 yılında enerji üretimini artırma ve yeni projeleri hayata geçirme hedeflediğini açıkladı. Karadeniz'de doğal gaz üretiminin günlük 20 milyon metreküpe, Şırnak'ta petrol üretiminin ise 100 bin varilin üzerine çıkarılması planlanıyor. Ayrıca nükleer enerji ilk üniteye kavuşurken deniz üstü rüzgar için YEKA yarışmaları düzenlenecek.",
+"facts": [
+"Karadeniz doğal gaz üretimi hedefi: Günlük 20 milyon metreküp (2027)",
+"Şırnak petrol üretimi hedefi: Günlük 100 bin varilin üzerinde (2027)",
+"Şırnak Gabar günlük petrol üretimi: 85 bin varil",
+"Şırnak'ta keşfedilen yeni rezerv: 135 milyon varil",
+"Sakarya Gaz Sahası günlük üretimi (2026): 9,5 milyon metreküp",
+"Toplam elektrik kurulu gücü: 129 bin megavatın üzerinde",
+"Yenilenebilir enerji kaynaklarının payı: %63,6",
+"Yerli ve yenilenebilir kaynakların toplam payı: %72,5"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor"
+},
+"https://www.aa.com.tr/tr/dunya/israil-hindistan-orta-dogu-avrupa-ekonomik-koridoru-icin-bakanlar-komitesi-kurmayi-planliyor-/4176749": {
+"title_tr": "İsrail, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru için bakanlar komitesi kurmayı planlıyor",
+"text": "İsrail hükümeti, Hindistan'ı Orta Doğu üzerinden Avrupa'ya bağlamayı amaçlayan IMEC projesini ilerletmek amacıyla bir bakanlar komitesi kurmaya hazırlanıyor. Proje, İsrail'in bölgedeki ticaret ve lojistik merkez konumunu güçlendirmeyi hedeflerken, güzergah üzerindeki jeopolitik tartışmalar devam ediyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İsrail, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru için bakanlar komitesi kurmayı planlıyor"
+},
+"https://www.ekonomim.com/is-dunyasi/turk-sirketi-avrupada-buyuk-satin-almaya-imza-atti-haberi-940904": {
+"title_tr": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
+"text": "Fransa merkezli frigorifik kasa üreticisi Lamberet, Türk Prive Holding tarafından satın alındı. Lyon Ekonomik Faaliyetler Mahkemesi, Türk grubunun 650 çalışanın istihdamını ve üç fabrikanın faaliyetlerini koruyan teklifini onayladı.",
+"facts": [
+"Satın alınan şirket: Lamberet",
+"Alıcı şirket: Prive Holding",
+"Korunan istihdam: 694 çalışandan 650'si",
+"Faaliyetleri korunan fabrika sayısı: 3"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türk şirketi Avrupa'da büyük satın almaya imza attı"
+},
+"https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": {
+"title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, 2026 yılında uluslararası ve yurt içi temaslarında Filistin'deki insani duruma, çocukların dijital güvenliğine ve Sıfır Atık projelerine dikkati çekti. Çeşitli zirvelere ev sahipliği yapan Erdoğan, çok sayıda devlet ve hükümet başkanı eşiyle bir araya geldi.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu"
+},
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-tortumdaki-trafik-kazasiyla-ilgili-5-mufettis-gorevlendirildi-968594.html": {
+"title_tr": "Bakan Çiftçi: Tortumdaki trafik kazasıyla ilgili 5 müfettiş görevlendirildi",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Erzurum'un Tortum ilçesinde meydana gelen trafik kazasını soruşturmak üzere 1 Mülkiye Müfettişi, 2 Polis Başmüfettişi ve 2 Jandarma Başmüfettişi görevlendirildiğini açıkladı. Sürecin titizlikle takip edildiği belirtildi.",
+"facts": [
+"Görevlendirilen Mülkiye Müfettişi sayısı: 1",
+"Görevlendirilen Polis Başmüfettişi sayısı: 2",
+"Görevlendirilen Jandarma Başmüfettişi sayısı: 2"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Çiftçi: Tortumdaki trafik kazasıyla ilgili 5 müfettiş görevlendirildi"
+},
+"https://www.dunya.com/ekonomi/bursada-2027nin-yatirim-gundemi-75-elektrikli-otobus-32-milyar-tllik-sosyal-butce-haberi-852753": {
+"title_tr": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
+"text": "Bursa Büyükşehir Belediyesi, 2027 yılında ulaşımda elektrikli otobüs dönüşümünü hızlandırma kararı aldı. Sosyal hizmetler, gençlik, spor ve sağlık bütçesini 3 milyar 242 milyon TL'ye çıkardı. BURULAŞ filosuna katılacak 75 elektrikli otobüs mart ayına kadar teslim edilecek.",
+"facts": [
+"Sosyal bütçe: 3 milyar 242 milyon TL",
+"Elektrikli otobüs sayısı: 75",
+"Teslim tarihi: Mart ayı"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe"
+},
+"https://www.dunya.com/ekonomi/bursa-ticaret-ve-sanayi-odasinin-2027-butcesi-12-milyar-tl-haberi-852751": {
+"title_tr": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
+"text": "Bursa Ticaret ve Sanayi Odası'nın (BTSO) 2027 yılı bütçesi yüzde 13,8 artışla 1 milyar 205 milyon TL olarak kabul edildi. Üyelerin aidat yükünü hafifletecek düzenlemeler yapılırken, 70 meslek komitesine 25 milyon TL kaynak ayrıldı.",
+"facts": [
+"BTSO 2027 bütçesi: 1 milyar 205 milyon TL",
+"Bütçe artış oranı: %13,8",
+"Meslek komitelerine ayrılan kaynak: 25 milyon TL"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [
+"BTSO"
+],
+"scale": 2,
+"from": null,
+"head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL"
+},
+"https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752": {
+"title_tr": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
+"text": "Bursa Ticaret Borsası'nın 2027 yılı bütçesi 150 milyon TL olarak oy birliğiyle kabul edildi. Yönetim Kurulu Başkanı İbrahim Özhan, 11 aylık tescil işlem hacminin 76 milyar TL'yi aştığını ve yıl sonunda 80 milyar TL'yi geçmesini beklediklerini belirtti.",
+"facts": [
+"Bursa Ticaret Borsası 2027 bütçesi: 150 milyon TL",
+"11 aylık tescil işlem hacmi: 76 milyar TL",
+"Yıl sonu tescil işlem hacmi beklentisi: 80 milyar TL"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL"
+},
+"https://www.ekonomim.com/sirketler/bacaci-yatirim-holdingde-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-haberi-940931": {
+"title_tr": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
+"text": "Murat Akbudak, Bacacı Yatırım Holding’de Finans İcra Kurulu Üyeliği görevini üstlendi. Akbudak, holdingin finansal yönetim ve yatırım süreçlerine liderlik edecek.",
+"facts": [
+"Yeni görev: Finans İcra Kurulu Üyeliği",
+"Atanan isim: Murat Akbudak"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi"
+},
+"https://www.ekonomim.com/emtia/japon-bankacilik-devinden-petrol-fiyatlari-icin-2027-uyarisi-yeni-sicramalar-kapida-haberi-940929": {
+"title_tr": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
+"text": "Japonya merkezli MUFG, petrol fiyatlarının 2026 yılını yüzde 43 yükselişle tamamlamaya hazırlandığını bildirdi. Banka, düşük küresel stoklar ve jeopolitik gerilimler nedeniyle 2027 yılında petrol fiyatlarında yeni sert yükselişler bekliyor. Bu durum küresel enerji piyasaları açısından risk unsuru oluşturuyor.",
+"facts": [
+"MUFG 2026 petrol fiyatı artış beklentisi: %43",
+"Beklenen risk faktörleri: Düşük küresel stoklar, jeopolitik gerilimler"
+],
+"impact": "Petrol fiyatlarında 2027 yılında yeni sert yükselişler yaşanması bekleniyor.",
+"importance": 5,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda"
+},
+"https://www.foreks.com/haber/detay/6b362d4640c5af52fdc49875/PICNEWS/tr/asya-nin-en-cok-kazandiran-borsasi-tayvan-oldu-yillik-getiri-yuzde-34-u-asti-31-12-26/": {
+"title_tr": "Asya'nın en çok kazandıran borsası Tayvan oldu: Yıllık getiri yüzde 34'ü aştı",
+"text": "Tayvan Borsası, yarı iletken ve yapay zeka yatırımlarının desteğiyle 2026'da Asya'nın en çok kazandıran borsası oldu. Çin ve Hong Kong borsaları zayıf iç talep ve gayrimenkul sorunlarıyla en kötü performansı sergilerken, uluslararası kurumlar 2027'de Çin borsalarında yükseliş bekliyor. Çin'in 10 yıllık devlet tahvili getirisi ise yüzde 1,4825 ile rekor düşük seviyeye geriledi.",
+"facts": [
+"Tayvan TAIEX endeksi yıllık getiri: %34,08",
+"TAIEX kapanış puanı: 38.835,27",
+"Güney Kore KOSPI endeksi yıllık getiri: %22,90, kapanış: 5.177,80",
+"Japonya Nikkei 225 endeksi yıllık getiri: %21,30, kapanış: 61.060,46",
+"Japonya TOPIX endeksi yıllık getiri: %16,79, kapanış: 3.981,45",
+"Singapur Straits Times endeksi yıllık getiri: %4,31, kapanış: 4.846,56",
+"Avustralya S&P/ASX 200 endeksi yıllık getiri: %3,22, kapanış: 8.994,50",
+"Hindistan Nifty 50 endeksi yıllık getiri: -%3,33, kapanış: 25.260,40"
+],
+"impact": "Asya borsalarında ayrışma sürerken, yabancı kurumlar 2027 için Çin varlıklarında yükseliş öngörüyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Asya'nın en çok kazandıran borsası Tayvan oldu: Yıllık getiri yüzde 34'ü aştı"
+},
+"https://www.borsagundem.com.tr/yabanci-yatirimci-hangi-hisselerde-agirlik-artirdi-hangilerinde-azaltti": {
+"title_tr": "Yabancı yatırımcı hangi hisselerde ağırlık artırdı? Hangilerinde azalttı?",
+"text": "Borsa İstanbul'da 2026 yılı sonu itibarıyla BIST 100 hisselerinde yabancı takas oranlarındaki değişimler sektörel bazda farklılık gösterdi. Akçansa ve Akfen Yenilenebilir Enerji yabancı payında en yüksek artışı yaşayan şirketler olurken, Kıraç Galvaniz ve Limak Doğu Anadolu Çimento en sert düşüşü kaydeden şirketler arasında yer aldı. Yabancı yatırımcıların portföy tercihleri aynı sektördeki şirketler arasında bile ayrıştı.",
+"facts": [
+"Akçansa (AKCNS) yabancı takas oranındaki yıllık değişim: %573,66, yabancı payı: %75,70, kapanış: 145,1",
+"Akfen Yenilenebilir Enerji (AKFYE) yabancı takas oranındaki yıllık değişim: %532,17, yabancı payı: %22,92, kapanış: 2,68",
+"Fenerbahçe (FENER) yabancı takas oranındaki yıllık değişim: %163,36, yabancı payı: %5,84, kapanış: 1,99",
+"TAB Gıda (TABGD) yabancı takas oranındaki yıllık değişim: %110,51, yabancı payı: %50,79, kapanış: 173,6",
+"Kıraç Galvaniz (TCKRC) yabancı takas oranındaki yıllık değişim: -%73,50, yabancı payı: %4,08, kapanış: 114,5",
+"Limak Doğu Anadolu Çimento (LMKDC) yabancı takas oranındaki yıllık değişim: -%68,00, yabancı payı: %1,97, kapanış: 18,87",
+"Tekfen Holding (TKFEN) yabancı takas oranındaki yıllık değişim: -%66,33, yabancı payı: %4,24, kapanış: 173,3",
+"Ford Otosan (FROTO) yabancı takas oranındaki yıllık değişim: -%65,17, yabancı payı: %12,50, kapanış: 61,85"
+],
+"impact": "Yabancı takasındaki değişimlerin hisse bazlı ayrışması 2027'de de piyasanın izleyeceği ana başlıklardan biri olacak.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Akçansa",
+"AKCNS"
+],
+[
+"Akfen Yenilenebilir Enerji",
+"AKFYE"
+],
+[
+"Fenerbahçe",
+"FENER"
+],
+[
+"TAB Gıda",
+"TABGD"
+],
+[
+"Kıraç Galvaniz",
+"TCKRC"
+]
+],
+"codes": [
+"AKCNS",
+"AKFYE",
+"FENER",
+"TABGD",
+"TCKRC",
+"LMKDC",
+"TKFEN",
+"FROTO",
+"VAKBN"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Yabancı yatırımcı hangi hisselerde ağırlık artırdı? Hangilerinde azalttı ?"
+},
+"https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-turkiyeye-9-3-milyar-dolar-civari-dogrudan-yatirim-geldi/4176596": {
+"title_tr": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye'ye 9,3 milyar dolar civarı doğrudan yatırım geldi",
+"text": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, 2026 yılının ilk 10 ayında Türkiye'ye 9,3 milyar dolar civarında doğrudan yatırım geldiğini açıkladı. Yıllıklandırılmış verinin 11 milyar doların biraz üzerinde olduğunu belirten Dağlıoğlu, jeopolitik gelişmeler ve artan finansman maliyetlerinin yatırımları etkilediğini vurguladı. Yatırımların çoğunluğunun Avrupa ülkelerinden geldiği ve imalat sanayinin öne çıktığı ifade edildi.",
+"facts": [
+"2026 ilk 10 aylık doğrudan yatırım tutarı: 9,3 milyar dolar",
+"Yıllıklandırılmış doğrudan yatırım tutarı: 11 milyar doların biraz üstü",
+"Geçen yıl toplam doğrudan yatırım tutarı: 13 milyar dolar",
+"Avrupa ülkelerinin yatırım payı: %66",
+"AB ülkelerinin yatırım payı: %53",
+"Asya ve Körfez ülkelerinin payı: %20'nin üzerinde",
+"İmalat sanayinin sektörel yatırımlardaki payı: %40'ın üzerinde"
+],
+"impact": "Doğrudan yatırımlarda yaşanan yavaşlama küresel jeopolitik risklere ve artan maliyetlere bağlanırken, son dönemde toparlanma sinyalleri izleniyor.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye'ye 9,3 milyar dolar civarı doğrudan yatırım geldi"
 }
 }
