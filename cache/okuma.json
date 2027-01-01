@@ -1,26 +1,14 @@
 {
+"www.aa.com.tr": {
+"hata": null,
+"ok": 1
+},
 "www.bbc.co.uk": {
-"hata": "metin bulunamadı",
+"hata": null,
 "ok": 2
-},
-"www.bloomberght.com": {
-"hata": null,
-"ok": 1
-},
-"www.borsagundem.com.tr": {
-"hata": null,
-"ok": 1
-},
-"www.dunya.com": {
-"hata": "robots.txt HTTP 403",
-"ok": 0
 },
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
-},
-"www.hurriyet.com.tr": {
-"hata": null,
-"ok": 1
 }
 }

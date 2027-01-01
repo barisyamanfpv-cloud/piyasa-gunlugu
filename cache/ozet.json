@@ -1,102 +1,4 @@
 {
-"https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
-"title_tr": "Quo Vadis S-400?",
-"text": "Yazara göre S-400 füzeleri ülkeden çıkarılmış olup, nereye gönderildiği hâlâ bilinmemektedir. Bu gelişmenin Amerikan uçaklarının yolunu açabileceği ifade edilmektedir.",
-"facts": [],
-"impact": "Yazara göre S-400'lerin gidişi Batı'ya mesaj niteliği taşımakta ve savunma politikalarında yeni bir dönemin yolunu açabilmektedir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Quo Vadis S-400?",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
-"title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"text": "Yazara göre mevsim etkisinden arındırılmış işsizlik oranı ekim ayında yüzde 8,4 iken kasım ayında 0,9 puanlık hızlı bir artışla yüzde 9,3'e yükselmiştir. Yazar, bu ani artışın arkasındaki nedenleri ve işten çıkarmaların hızlanıp hızlanmadığını sorgulamaktadır.",
-"facts": [
-"Ekim işsizlik oranı: %8,4",
-"Kasım işsizlik oranı: %9,3",
-"Aylık değişim: 0,9 puan artış"
-],
-"impact": "Yazara göre istihdam piyasasındaki bu ani kötüleşme ekonomik dengeler açısından dikkatle takip edilmelidir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
-"title_tr": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"text": "Yazara göre ilkesiz gizlilik ve veri özensizliği, yaşamın her alanında malumat işportacılığını beslemektedir. İşportacılık, örgütlü işlere geçememiş olanların geçim sağlama yöntemi olarak hayatın her alanında varlık göstermektedir.",
-"facts": [],
-"impact": "Yazara göre veri kalitesindeki eksiklikler ve gizlilik sorunları güvenilir bilgiye erişimi olumsuz etkilemektedir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
-"title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"text": "Yazara göre Bisse Yönetim Kurulu Başkanı Mustafa Kefeli, sanayideki sıkıntılara rağmen Türkiye'nin güçlü olduğunu ve bu dönemin geçici geçeceğine inanıyor. Hazır giyim sektöründe ise durumun çok vahim olduğunu vurguluyor.",
-"facts": [
-"Hazır giyim sektörü: Durum çok vahim"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
-"title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"text": "Yazara göre 2026 yılına kur tartışmaları damga vurdu ve ihracatçı aşırı değerli Türk lirasından yakınarak TL'de reel değer kaybı bekledi. Merkez Bankası ise dezenflasyon programı çerçevesinde ihracatçının istediği boyutta bir kur düzeltmesine tolerans göstermiyor.",
-"facts": [
-"İhracatçı beklentisi: TL'de reel değer kaybı"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
-"title_tr": "2027’de Türkiye ekonomisi (2)",
-"text": "Yazara göre 2027'de seçim ekonomisi uygulanmaya başlanırsa mevcut tahminler değişebilir. Yargı sistemi, ihale, imar yasaları ve sanayi politikasında olumlu yönde yeni bir düzenleme olmayacağı varsayılıyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2027’de Türkiye ekonomisi (2)",
-"tries": 3,
-"tried": 1798679904
-},
 "https://www.bloomberght.com/ispanya-futbol-federasyonu-na-siber-saldiri-3799286": {
 "title_tr": "İspanya Futbol Federasyonu'na siber saldırı",
 "text": "İspanya Futbol Federasyonu, lisans işlemlerinin yürütüldüğü Fenix platformunu etkileyen bir siber saldırıya uğradığını duyurdu. Olay ülkenin veri koruma kurumuna bildirilirken, sistemin yeniden hizmete alınması sürecinde gecikmeler yaşanabileceği belirtildi.",
@@ -11385,21 +11287,6 @@
 "from": "Bloomberg HT",
 "head": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor"
 },
-"https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "New York'ta kamyon patlaması en az üç kişiyi yaraladı",
-"text": "New York City'nin East Village mahallesinde bir kamyon infilak etti ve en az üç kişinin yaralanmasına yol açtı. Patlama çevrede büyük paniğe neden olurken itfaiye ve polis ekipleri bölgeyi güvenlik çemberine aldı.",
-"facts": [
-"Yaralı sayısı: En az üç kişi"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Truck explosion in New York City injures at least three"
-},
 "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1": {
 "title_tr": "Aktör Lesley Manville: Bir role çekinerek girmek istemiyorum",
 "text": "Tiyatro ve sinema yıldızı Lesley Manville, kariyerini dönüştüren Mike Leigh'yi ve August: Osage County'deki yeni performansı hakkındaki içgüdülerini anlatıyor.",
@@ -11428,6 +11315,116 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Gebze müteahhitlerinden ortak üretim modeli"
+"head": "Gebze müteahhitlerinden ortak üretim modeli",
+"tries": 1,
+"tried": 1798832634
+},
+"https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "New York'ta kamyon patlaması sekiz kişiyi yaraladı",
+"text": "New York City'nin Manhattan semtinde bir kamyonda henüz belirlenemeyen bir nedenle patlama meydana geldi. Olayda ikisi ağır olmak üzere sekiz kişi yaralanarak hastaneye kaldırıldı. Yetkililer olayın kaza olduğunu tahmin ederken, soruşturma devam ediyor.",
+"facts": [
+"Yaralı sayısı: 8 kişi",
+"Ağır yaralı sayısı: 2 kişi",
+"Orta derecede yaralı sayısı: 2 kişi",
+"Hafif yaralı sayısı: 4 kişi"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Truck explosion in New York City injures eight people"
+},
+"https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İngiltere Dışişleri Bakanlığı, İran'daki büyükelçilik personelinin geçici olarak çekildiğini açıkladı",
+"text": "İngiltere Dışişleri Bakanlığı, güvenlik gerekçesiyle İran'daki büyükelçilik personelinin ihtiyati tedbir olarak geçici olarak geri çekildiğini bildirdi. Bölgedeki gerilim ve ani tırmanış riski yüksek kalmaya devam ediyor. ABD Başkanı Donald Trump ise İran'a karşı yakın zamanda planlanmış bir eylem olmadığını belirtti.",
+"facts": [
+"Bölgesel risk: Orta Doğu'da ani tırmanış riski yüksek"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+},
+"https://www.aa.com.tr/tr/gundem/bakan-memisoglu-rizede-taksiyle-hastaneye-gittigi-anlari-paylasti/4178276": {
+"title_tr": "Bakan Memişoğlu, Rize'de taksiyle hastaneye gittiği anları paylaştı",
+"text": "Sağlık Bakanı Kemal Memişoğlu, Rize'de ziyaret ettiği taksi durağında günün ilk siftahını yaparak hastaneye taksiyle gitti. Yolculuk sırasında hastanenin kapasitesi ve projeleri hakkında bilgi verdi. Recep Tayyip Erdoğan Üniversitesi Eğitim ve Araştırma Hastanesi'nin 1053 yatak kapasitesine sahip olduğunu belirtti.",
+"facts": [
+"Hastane kapasitesi: 1053 yatak",
+"Kullanım alanı: Yaklaşık 300 bin metrekare"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Memişoğlu, Rize'de taksiyle hastaneye gittiği anları paylaştı"
+},
+"https://www.ekonomim.com/kose-yazisi/yilin-veda-esprisi-o-pahali-italyan-restorani-niye-tiklim-tiklim-doluydu/940798": {
+"title_tr": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
+"text": "Yazara göre, eski yıla veda yemeğinde bir araya gelen grup, kötü konuları konuşmama kararı almıştır. Yazıda pahalı bir İtalyan restoranının kalabalık olması üzerine bir sohbete değinilmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?"
+},
+"https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
+"title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
+"text": "Yazara göre, şirketlerin nakdi sermaye faiz indiriminden yararlanması önemli bir vergisel avantaj sağlasa da kapsamın dar yorumlanması ileride yaptırım riski doğurabilir. Şirketler bu haktan yararlanma konusunda tereddüt yaşamaktadır.",
+"facts": [
+"Vergisel avantaj: Nakdi sermaye faiz indirimi"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!"
+},
+"https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
+"title_tr": "2026 iklim bilançosu",
+"text": "Yazara göre 2026 yılında iklim kriziyle mücadelede ekonomik ve teknolojik açıdan önemli kazanımlar elde edilirken siyasi iradede gerileme yaşandı. Temiz enerji yatırımları 2,2 trilyon dolara ulaştı ancak Antalya'daki COP31 sonuç bildirgesi olmadan sona erdi.",
+"facts": [
+"Temiz enerji yatırımları: 2,2 trilyon dolar",
+"COP31: Antalya'da sonuç bildirgesi olmadan sona erdi"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2026 iklim bilançosu"
+},
+"https://www.ekonomim.com/kose-yazisi/borc-iqyu-13e-dusuruyor-yapilandirma-dogru-yol-gorunuyor-otomasyon-isci-verimini-3e-katliyor/940795": {
+"title_tr": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
+"text": "Yazara göre 2026 yılı ekonomik açıdan zorlu geçerken borcun bilişsel kapasiteyi düşürdüğü, borç yapılandırmasının doğru bir yol olduğu ve otomasyonun işçi verimini artırdığı belirtilmektedir. Hazine ve Maliye Bakanı Mehmet Şimşek 2026'yı zor bir yıl olarak nitelendirmiştir.",
+"facts": [
+"Hazine ve Maliye Bakanı Mehmet Şimşek: 2026'yı zor bir yıl olarak değerlendirdi"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor"
 }
 }
