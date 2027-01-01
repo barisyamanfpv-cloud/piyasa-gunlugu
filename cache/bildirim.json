@@ -1,57 +1,17 @@
 {
 "day": "2027-01-01",
-"morning": false,
+"morning": true,
 "count": 0,
-"list": [],
+"list": [
+{
+"id": "2027-01-01T05:55:20+00:00",
+"time": "2027-01-01T05:55:20+00:00",
+"title": "Günün öne çıkanları",
+"body": "• Trump, Kanada otomobil tarifelerini %35'e yükseltti\n• Milyonları ilgilendiriyor: 2027 gelir vergisi dilimleri belli oldu\n• Eski Küba lideri Castro ABD'nin saldırısını değerlendirdi: Bu durumun üstesinden…",
+"link": ""
+}
+],
 "sent": [
-{
-"time": "2026-12-30T05:12:51+00:00",
-"link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-"words": [
-"2022",
-"2027",
-"china",
-"expec",
-"for",
-"heade",
-"here",
-"its",
-"marke",
-"since",
-"stock",
-"what",
-"worst",
-"year"
-]
-},
-{
-"time": "2026-12-30T05:12:51+00:00",
-"link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
-"words": [
-"doğal",
-"gelir",
-"geris",
-"hedef",
-"nın",
-"petro",
-"rusya"
-]
-},
-{
-"time": "2026-12-30T05:12:51+00:00",
-"link": "https://www.hurriyet.com.tr/gundem/iran-lideri-hamaneyden-abdnin-kuba-saldirisina-tepki-43431187",
-"words": [
-"abd",
-"den",
-"haman",
-"küba",
-"lider",
-"nin",
-"ran",
-"saldı",
-"tepki"
-]
-},
 {
 "time": "2026-12-30T07:29:15+00:00",
 "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html",
@@ -189,6 +149,54 @@
 "kasım",
 "ticar",
 "yüzde"
+]
+},
+{
+"time": "2027-01-01T05:55:20+00:00",
+"link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+"words": [
+"auto",
+"canad",
+"escal",
+"raise",
+"tarif",
+"trade",
+"trump",
+"war"
+]
+},
+{
+"time": "2027-01-01T05:55:20+00:00",
+"link": "https://www.ekonomim.com/ekonomi/milyonlari-ilgilendiriyor-2027-gelir-vergisi-dilimleri-belli-oldu-haberi-941019",
+"words": [
+"2027",
+"belli",
+"dilim",
+"gelir",
+"ilgil",
+"milyo",
+"oldu",
+"vergi"
+]
+},
+{
+"time": "2027-01-01T05:55:20+00:00",
+"link": "https://www.aa.com.tr/tr/dunya/eski-kuba-lideri-castro-abdnin-saldirisini-degerlendirdi-bu-durumun-ustesinden-gelecegiz-ve-tum-engelleri-asacagiz/4177643",
+"words": [
+"abd",
+"aşaca",
+"castr",
+"değer",
+"durum",
+"engel",
+"eski",
+"gelec",
+"küba",
+"lider",
+"nin",
+"saldı",
+"tüm",
+"üstes"
 ]
 }
 ],

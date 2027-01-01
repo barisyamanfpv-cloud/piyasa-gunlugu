@@ -1,4 +1,8 @@
 {
+"www.aa.com.tr": {
+"hata": null,
+"ok": 1
+},
 "www.cnbc.com": {
 "hata": null,
 "ok": 1
@@ -10,5 +14,9 @@
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
+},
+"www.theguardian.com": {
+"hata": null,
+"ok": 1
 }
 }
