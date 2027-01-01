@@ -8769,23 +8769,6 @@
 "from": "AA",
 "head": "ABD'den Starcloud şirketine yörüngede 88 bin veri merkezi işletme izni"
 },
-"https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "California'da Şiddetli Fırtına ve Yılbaşı Kutlamalarını Aksatan Tornado",
-"text": "Los Angeles bölgesinde etkili olan şiddetli fırtına ve Altadena'da meydana gelen tornado, yılbaşı kutlamalarının iptal edilmesine yol açtı. Hava durumu yetkilileri tehlikeli taşkınlar, heyelanlar ve aşırı yağışlar konusunda uyarıda bulundu.",
-"facts": [
-"Tornado hızı: En az 75mph (120km/h)",
-"Tornado derecesi: F0",
-"Sierra Nevada kar yağışı: Son bir haftada 7ft (2m) üzeri"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Tornado hits LA as powerful storm upends California New Year celebrations"
-},
 "https://www.hurriyet.com.tr/gundem/erdogan-barisin-merkezi-turkiye-43433965": {
 "title_tr": "Erdoğan: Barışın merkezi Türkiye",
 "text": "Cumhurbaşkanı Erdoğan, yayınladığı video mesajla 2026 yılını geride bırakırken ekonomi, dış politika ve savunma alanındaki gelişmeleri değerlendirdi. Ekonominin 2026'nın ilk üç çeyreğinde yüzde 2.6 büyüdüğünü, yıllıklandırılmış olarak 1.8 trilyon dolara ulaştığını belirtti. İhracatın kasım ayı itibarıyla yıllık 288 milyar dolarla OVP hedefinin aşıldığını, turizm gelirlerinin ise 66.4 milyar dolara ulaştığını vurguladı.",
@@ -11224,7 +11207,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "As war drags on, what are Russians' hopes and fears for 2027?"
+"head": "As war drags on, what are Russians' hopes and fears for 2027?",
+"tries": 1,
+"tried": 1798822816
 },
 "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1": {
 "title_tr": "Trump, Küba ve küresel çatışma reçetesi",
@@ -11316,7 +11301,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı"
+"head": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
+"tries": 1,
+"tried": 1798822816
 },
 "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Raúl Castro Küba'nın engelleri aşacağını söylüyor, Trump ise Castro'ların ülkeden ayrabileceğini belirtiyor",
@@ -11349,22 +11336,6 @@
 "scale": 2,
 "from": null,
 "head": "Hakeem Jeffries calls for pause of advanced AI models"
-},
-"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "İsrail saldırıları Gazze'de 14 Filistinliyi öldürdü, sağlık görevlileri ve tanıklar bildiriyor",
-"text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 14 Filistinli hayatını kaybetti. İsrail ordusu saldırıların 'teröristleri' hedef aldığını belirtirken, BM verilerine göre savaşın başlangıcından bu yana 75.000'den fazla Filistinli yaşamını yitirdi.",
-"facts": [
-"Ölü sayısı: 14 Filistinli",
-"Toplam can kaybı (BM verisi): 75.000'den fazla"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say"
 },
 "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426": {
 "title_tr": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
@@ -11401,5 +11372,42 @@
 "from": null,
 "head": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
 "tries": 3
+},
+"https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Los Angeles yakınlarında güçlü fırtına ikinci bir hortumu tehdit ediyor",
+"text": "Güney Kaliforniya'yı etkisi altına alan şiddetli fırtına ve sağanak yağışlar sele, toprak kaymalarına ve ev tahliyelerine yol açtı. National Weather Service Los Angeles County için hortum uyarısı yayınlarken, bölgede hayatı tehdit eden hava koşullarının sürmesi bekleniyor.",
+"facts": [
+"Hortum hızı: En az 75mph (120km/h)",
+"Sierra Nevada kar yağışı: 7ft (2m) üzerinde",
+"Beklenen yağış (kıyı ve vadiler): 8in (20cm) kadar",
+"Beklenen yağış (etekler ve dağlar): 16in kadar",
+"Hollywood ve Santa Monica yağış tahmini: 10in (25cm) kadar",
+"En yüksek üç günlük yağış toplamı: 10.44in ile 12.56in arası"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Powerful storm threatens second tornado near Los Angeles"
+},
+"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İsrail saldırıları Gazze'de 18 Filistinliyi öldürdü, sağlık görevlileri ve tanıklar belirtiyor",
+"text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 18 Filistinli yaşamını yitirdi. Sağlık kaynakları ve tanıklar, Gazze Şehri'nin yanı sıra Jabalia, Zawayda ve Deir al-Balah bölgelerinin hedef alındığını aktardı.",
+"facts": [
+"Ölen Filistinli sayısı: 18 kişi",
+"Toplam can kaybı (Gazze sağlık bakanlığı): 75.000'den fazla",
+"Ateşkes sonrası ölenler: 1.800'den fazla"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
 }
 }
