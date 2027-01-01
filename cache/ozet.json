@@ -1,206 +1,4 @@
 {
-"https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646": {
-"title_tr": "Borsa günü yükselişle kapattı",
-"text": "BIST 100 endeksi önceki kapanışa göre 40,94 puan artış kaydetti ve toplam işlem hacmi 109,9 milyar lira oldu. Sektörler arasında en çok kazandıran finansal kiralama faktoring olurken, turizm en çok kaybettiren sektör olarak kayda geçti.",
-"facts": [
-"BIST 100 artış: 40,94 puan",
-"Toplam işlem hacmi: 109,9 milyar lira",
-"Bankacılık endeksi değişim: %0,55",
-"Holding endeksi değişim: %0,87",
-"En çok kazandıran sektör: %3,63 ile finansal kiralama faktoring",
-"En çok kaybettiren sektör: %2,44 ile turizm",
-"BIST 100 direnç seviyeleri: 11.600 ve 11.700",
-"BIST 100 destek seviyeleri: 11.400 ve 11.300"
-],
-"impact": "Borsa günü yükselişle tamamlarken, yatırımcılar TCMB istatistikleri ve yurt dışı PMI verilerini bekliyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"TCMB"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Borsa günü yükselişle kapattı"
-},
-"https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories": {
-"title_tr": "10 yıllık Treasury yield, 2001'den bu yana ilk kez yılı %5'in üzerinde tamamlamaya hazırlanıyor",
-"text": "10 yıllık Treasury yield, 2001 yılından bu yana ilk defa yılı yüzde 5 seviyesinin üzerinde bitirme yolunda ilerliyor. 10 yıllık ve 30 yıllık Treasury tahvilleri bu ay alışılagelmedik uzunlukta bir yükseliş trendi yaşadı.",
-"facts": [
-"10-year Treasury yield: yılı %5 üzerinde tamamlama yolunda",
-"10-year ve 30-year Treasurys: uzun süreli yield yükselişi görüldü"
-],
-"impact": "Tahvil piyasasında faizlerin yüksek seyretmesi risk iştahını baskılıyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed."
-},
-"https://www.dunya.com/ekonomi/fed-tutanaklarinda-faiz-artisi-sinyali-enflasyon-riskleri-one-cikti-haberi-852701": {
-"title_tr": "Fed tutanaklarında faiz artışı sinyali: Enflasyon riskleri öne çıktı",
-"text": "ABD Merkez Bankası'nın Aralık ayı FOMC toplantı tutanaklarında tüm katılımcılar 25 baz puanlık faiz artışını destekledi. Yetkililer enflasyona ilişkin risklerin yukarı yönlü olduğunu ve enflasyonu düşürmede ilerlemenin durduğunu ifade etti. Tutanaklarda ayrıca siber güvenlik risklerine de geniş yer verildi.",
-"facts": [
-"Faiz artışı: 25 baz puan",
-"Alternatif değerlendirme: İki katılımcı 50 baz puanlık artışı değerlendirdi",
-"Enflasyon hedefi: Yüzde 2"
-],
-"impact": "Piyasalarda Fed'in ilave faiz artırımlarına gidebileceği ve enflasyon risklerinin devam ettiği beklentisini güçlendirdi.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"FOMC"
-],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Fed tutanaklarında faiz artışı sinyali: Enflasyon riskleri öne çıktı"
-},
-"https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1": {
-"title_tr": "Küba Devlet Başkanı ABD saldırılarının ardından imperatorluk önünde diz çkmeyeceğini söyledi",
-"text": "Küba Devlet Başkanı Miguel Díaz-Canel, ABD ordusunun Havana'daki bir tersaneye düzenlediği saldırının ardından ülkesinin boyun eğmeyeceğini belirtti. ABD yönetimi saldırıyı Küba'nın gizli silah geliştirdiği iddialarıyla savunurken, saldırı uluslararası alanda eleştirilere yol açtı.",
-"facts": [
-"Saldırı hedefi: Havana'daki bir tersane",
-"İhracat ürünleri: Nikel, kobalt, çinko ve zeolitler"
-],
-"impact": "Jeopolitik gerilimleri artırarak uluslararası piyasalarda güvenli liman arayışını destekleyebilir.",
-"importance": 6,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes"
-},
-"https://www.dunya.com/sirketler/aselsandan-yil-bitmeden-dev-imza-274-milyon-dolarlik-anlasma-haberi-852625": {
-"title_tr": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma",
-"text": "ASELSAN, Cumhurbaşkanlığı Savunma Sanayii Başkanlığı ile toplam 274 milyon 390 bin dolar tutarında güdümlü mühimmat tedarik sözleşmesi imzaladı. Şirket, bu anlaşmanın ciroya olumlu katkı yapmasını bekliyor.",
-"facts": [
-"İş ilişkisi başlangıç tarihi: 30 Aralık 2026",
-"SSB'nin net satışlardaki payı: Yüzde 31,8",
-"SSB'nin ticari alacaklardaki payı: Yüzde 36,8"
-],
-"impact": "ASELSAN hisseleri için ciroya olumlu katkısı nedeniyle şirket bazında pozitif etki yaratması bekleniyor.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"ASELSAN Elektronik Sanayi ve Ticaret A.Ş.",
-"ASELS"
-]
-],
-"codes": [
-"ASELS"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma"
-},
-"https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html": {
-"title_tr": "Elon Musk SpaceX hisselerini baskılayan New York Times makalesine itiraz ediyor",
-"text": "Elon Musk, New York Times'da yer alan ve SpaceX hisseleri üzerinde baskı yaratan bir makaleye tepki gösterdi. Metin içerisinde günün işlem saatlerine yönelik kısa bir bülten bilgisi de yer almaktadır.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-"tries": 3,
-"tried": 1798661089
-},
-"https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html": {
-"title_tr": "Bakan Gürlek: İmamoğlu'nun Belçika'da eğitim almak için cezaevi idaresine başvurusu yok",
-"text": "Adalet Bakanı Gürlek, Ekrem İmamoğlu'na Belçika'daki bir üniversiteden diploma verilmesine ilişkin resmi bir başvuru bulunmadığını ve durumun araştırıldığını açıkladı. İBB soruşturmasında iddia makamının 174 milyar liralık kamu zararı tespit ettiğini belirtti. Ayrıca yatırımcıların mülkiyet hakkı ve kayyum uygulamalarına yönelik yeni yasal düzenleme çalışmaları yapılacağını duyurdu.",
-"facts": [
-"İddia makamının tespiti: 174 milyar lira kamu zararı",
-"Etkin pişmanlıktan yararlanan itirafçı sayısı: 58 kişi",
-"Kişisel verileri sızdırılan vatandaş sayısı: 11 milyon 400 bin",
-"Kişisel verileri sızdırılan şahıs sayısı: 2 milyon 700 bin"
-],
-"impact": "",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Gürlek: İmamoğlu'nun Belçika'da eğitim almak için cezaevi idaresine başvurusu yok"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html": {
-"title_tr": "Türkiye'nin OSB sayısı 376'ya ulaştı",
-"text": "Sanayi ve Teknoloji Bakanı Kacır, Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi ile Türkiye'nin toplam OSB sayısının 376'ya ulaştığını açıkladı. Kurulan ASO 4 Mamak OSB ve Çorum Alaca OSB ile sanayi yatırımlarına alan açıldığı ve üretim ile istihdamın artırıldığı belirtildi.",
-"facts": [
-"Türkiye'nin toplam OSB sayısı: 376",
-"Yeni kurulan OSB'ler: ASO 4 Mamak OSB ve Çorum Alaca OSB"
-],
-"impact": "",
-"importance": 2,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye'nin OSB sayısı 376'ya ulaştı"
-},
-"https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html": {
-"title_tr": "Gelir ve kurum geçici vergisinde e-Beyan dönemi başlıyor",
-"text": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin e-Beyan uygulaması üzerinden alınmaya başlayacağını duyurdu. Ekim-Aralık 2026 vergilendirme döneminden itibaren beyannameler Dijital Vergi Dairesi üzerinden verilebilecek. Bu uygulama ile mükelleflere daha hızlı, güvenli ve kaliteli hizmet sunulması amaçlanıyor.",
-"facts": [
-"Uygulama dönemi: Ekim-Aralık 2026 vergilendirme dönemi ve sonrası",
-"Başlangıç tarihi: 1 Ocak"
-],
-"impact": "",
-"importance": 3,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor"
-},
-"https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1": {
-"title_tr": "Japon SMFG, 5,7 milyar dolarlık anlaşmayla Hindistan'ın Yes Bank'ının kontrolünü alacak",
-"text": "Japonya merkezli SMFG, Hindistan'ın Yes Bank'ını 5,7 milyar dolarlık bir anlaşmayla devralmaya hazırlanıyor. Bu hamle, Hindistan'daki bir borç veren kuruma yönelik tarihteki en büyük yabancı devralma olma özelliğini taşıyor. Gerçekleşen işlemle birlikte SMFG'nin bankadaki hisse payı yüzde 62'ye yükselecek.",
-"facts": [
-"İşlem tutarı: 5,7 milyar dolar",
-"SMFG hisse payı artışı: yüzde 62",
-"İşlem niteliği: Hindistan'daki bir lender için tarihteki en büyük yabancı takeover"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Yes Bank",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal"
-},
-"https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main": {
-"title_tr": "ABD ham petrol stoklarında büyük haftalık artış",
-"text": "EIA verilerine göre ABD ticari ham petrol stokları haftalık bazda önemli bir artış kaydetti. Wall Street Journal anketine katılan analistler stoklarda düşüş beklerken, stoklar beklenenin aksine yükseldi. Bu gelişme piyasalarda arz fazlası endişelerini gündeme getirdi.",
-"facts": [
-"Ticari ham petrol stok değişim: 5 milyon varil artış",
-"Beklenti: 900.000 varil düşüş (Wall Street Journal analist anketi)"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Crude Oil Stockpiles Post Large Weekly Increase"
-},
 "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
 "title_tr": "Çin borsası 2022'den bu yana en kötü yılına hazırlanıyor. İşte 2027 beklentileri",
 "text": "Çin hisse senedi piyasaları, teknoloji odaklı küresel ralliden uzaklaşarak 2022'den bu yana en kötü yıllık performansına doğru ilerliyor. MSCI China Index bu yıl %22.2 düşerken, CSI 300 endeksi %15.51 geriledi. Analistler, gayrimenkul krizinin ve zayıf iç talebin şirket kârlılıklarını baskıladığını belirtiyor.",
@@ -10762,8 +10560,8 @@
 "scale": 2,
 "from": null,
 "head": "Avrupa havacılığında iflas dalgası: 2027'de uçak bileti fiyatları ne olacak?",
-"tries": 2,
-"tried": 1798799732
+"tries": 3,
+"tried": 1798804681
 },
 "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek-968749.html": {
 "title_tr": "Kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
@@ -10911,8 +10709,8 @@
 "scale": 2,
 "from": null,
 "head": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
-"tries": 2,
-"tried": 1798799732
+"tries": 3,
+"tried": 1798804681
 },
 "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html": {
 "title_tr": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
@@ -11028,8 +10826,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul'da aralık ayı enflasyonu belli oldu",
-"tries": 1,
-"tried": 1798799732
+"tries": 2,
+"tried": 1798804681
 },
 "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845": {
 "title_tr": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
@@ -11047,8 +10845,8 @@
 "scale": 2,
 "from": null,
 "head": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
-"tries": 1,
-"tried": 1798799732
+"tries": 2,
+"tried": 1798804681
 },
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-ar-ge-ve-teknoloji-amacli-ithalatta-gumruk-kolayligi-968752.html": {
 "title_tr": "Ticaret Bakanlığından ArGe ve teknoloji amaçlı ithalatta gümrük kolaylığı",
@@ -11437,6 +11235,245 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler"
+"head": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler",
+"tries": 1,
+"tried": 1798804681
+},
+"https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Trump, Ticaret Savaşının Tırmanmasıyla Kanada'ya Yönelik ABD Otomobil Tarifelerini Artırdı",
+"text": "ABD Başkanı Donald Trump, Kanada'dan gelen araçlar ile temel otomobil parçalarına uygulanan tarifeleri yüzde 25'ten yüzde 35'e çıkaran bir bildiriyi imzaladı. Kanada Başbakanı Mark Carney bu hamleyi haksız bulurken, yeni vergilerin Kuzey Amerika'daki otomotiv sektörüne zarar vereceği belirtiliyor. Tarife baskıları ve enflasyon nedeniyle Stellantis gibi dev üreticiler bazı fabrikalarda üretime ara vermek zorunda kaldı.",
+"facts": [
+"Oto tarifeleri artış oranı: %25'ten %35'e",
+"Kanada otomobil üretimi düşüşü (2025): %5,4",
+"ABD otomobil satışları değişim: %2 düşüş",
+"Stellantis fabrika desteği: Üç yıl boyunca yılda C$159m ($110m; £90m)",
+"Stellantis tarife yardımı: C$60m"
+],
+"impact": "Tarifelerin artması Kuzey Amerika otomotiv sektöründe aksamalara ve enflasyon baskısına yol açarak üreticilerin operasyonlarını olumsuz etkiliyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Stellantis",
+"STLA"
+],
+[
+"TD Bank",
+"TD"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Trump raises US auto tariffs on Canada in trade war escalation"
+},
+"https://www.ekonomim.com/sirketler/thyye-75-milyon-dolar-borcu-var-abdli-havacilik-sirketi-iflasin-esiginde-haberi-941072": {
+"title_tr": "THY'ye 7,5 Milyon Dolar Borcu Var! ABD'li Havacılık Şirketi İflasın Eşiğinde",
+"text": "ABD merkezli uçak bakım firması Quality Aircraft Parts Inc., İngiltere'deki davayı kaybetmesinin ardından borçlarını ödeyemeyerek iflas sürecine girdi. Şirketin en büyük alacaklısı ise 7,5 milyon dolarlık ticari alacakla THY iştiraki Turkish Technic oldu.",
+"facts": [
+"Turkish Technic ticari alacağı: 7,5 milyon dolar"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Türk Hava Yolları",
+"THYAO"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde"
+},
+"https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846": {
+"title_tr": "Dünya Gündeminin Ana Eksenini 2027'de Seçimler ve Uluslararası Zirveler Oluşturacak",
+"text": "2027 yılında G7, G20, ASEAN ve Afrika Birliği gibi önemli küresel zirveler planlanırken; Fransa, Polonya, İtalya ve Arjantin dahil birçok ülkede kritik seçimler gerçekleştirilecek. Ayrıca CES 2027, Davos Zirvesi ve Dünya Mobil Kongresi gibi teknoloji ve ekonomi buluşmaları küresel takvimde yer alacak. Catherine Pollard BM Geçici Genel Sekreteri olarak göreve başlarken, Yunanistan'da 15 yaş altı için sosyal medya yasağı yürürlüğe girdi.",
+"facts": [
+"G20 küresel ekonomi temsil oranı: Yaklaşık %85",
+"G20 dünya ticareti temsil oranı: %75"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [
+[
+"Nvidia",
+"NVDA"
+],
+[
+"Panasonic",
+"6752"
+],
+[
+"Samsung",
+"005930"
+]
+],
+"codes": [
+"ASEAN",
+"PIFLM"
+],
+"scale": 2,
+"from": "AA",
+"head": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak"
+},
+"https://www.aa.com.tr/tr/gundem/ak-partide-ceyrek-asirlik-hikaye-temasiyla-103-bin-teskilat-mensubuna-egitim/4177983": {
+"title_tr": "AK Parti'de \"Çeyrek Asırlık Hikaye\" Temasıyla 103 Bin Teşkilat Mensubuna Eğitim",
+"text": "AK Parti, 2027 yılını teşkilat eğitimlerine ayırma kararı alarak 5. dönem Teşkilat Akademisi'ni hayata geçiriyor. Türkiye genelinde 81 ilde yaklaşık 103 bin teşkilat mensubunun katılacağı eğitimlerde dünya sistemindeki gelişmeler ve liderlik gibi konular ele alınacak. Programın nihai hedefi ise 2028 seçimlerine yönelik hazırlıkları güçlendirmek olarak açıklandı.",
+"facts": [
+"Eğitime katılacak teşkilat mensubu sayısı: Yaklaşık 103 bin",
+"Hedeflenen seçim yılı: 2028"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "AK Parti'de \"Çeyrek Asırlık Hikaye\" temasıyla 103 bin teşkilat mensubuna eğitim"
+},
+"https://www.aa.com.tr/tr/dunya/israilin-gozaltina-aldigi-filistin-asilli-abd-vatandasi-mohtaseb-aclik-grevine-basladi/4177941": {
+"title_tr": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Mohtaseb açlık grevine başladı",
+"text": "İsrail güçleri tarafından gözaltına alınan Filistin asıllı ABD vatandaşı Mohtaseb, avukatıyla görüşme talebinin reddedilmesi üzerine serbest bırakılması talebiyle açlık grevine başladı. Olay, ABD'li temsilcilerin ve kamuoyunun tepkisini çekerken Washington yönetiminin vatandaşını koruma sorumluluğunu gündeme getirdi.",
+"facts": [
+"Gözaltı süresi: 4 Ocak Pazartesi gününe kadar uzatıldı"
+],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Mohtaseb açlık grevine başladı"
+},
+"https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1": {
+"title_tr": "Yapay zeka devleri ABD eyaletlerinin yeni yasaları kapsamında güvenlik ihlallerini hızla bildirmek zorunda",
+"text": "New York ve Illinois'de yapay zeka devlerinin güvenlik ihlallerini hızla bildirmesini zorunlu kılan yeni yasalar yürürlüğe girdi. Bu düzenlemeler, yeni Kongre sektör üzerindeki regülasyonları sıkılaştırmaya hazırlanırken hayata geçirildi.",
+"facts": [
+"Etkilenen eyaletler: New York ve Illinois",
+"Hedeflenen sektör: Yapay zeka devleri"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "AI giants must rapidly report safety breaches under US states’ new laws"
+},
+"https://www.aa.com.tr/tr/dunya/devrim-muhafizlari-sozcusu-muhibbi-abd-irani-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor/4177908": {
+"title_tr": "Devrim Muhafızları Sözcüsü Muhibbi: ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor",
+"text": "Devrim Muhafızları Sözcüsü Muhibbi, Meşhed'deki bir toplantıda yaptığı konuşmada ABD ve İsrail'in saldırılarının İran'ı ortadan kaldırmayı amaçladığını belirtti. Muhibbi, ABD'nin ülkeyi kolayca yutabilmek için beş küçük ülkeye bölmeyi hedeflediğini ifade etti.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Devrim Muhafızları Sözcüsü Muhibbi: ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor"
+},
+"https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972": {
+"title_tr": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+"text": "Bakan Uraloğlu, 2026 yılında kara yolu altyapısına yönelik tünel ve köprü yatırımlarının detaylarını paylaştı. Yıl boyunca toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımı tamamlandı.",
+"facts": [
+"Tamamlanan tünel sayısı: 21 adet, toplam uzunluk 62,8 kilometre",
+"Tamamlanan köprü sayısı: 161 adet, toplam uzunluk 28,7 kilometre",
+"2026 sonu itibarıyla toplam tünel uzunluğu: 909 kilometre (559 tünel)",
+"Tamamlanan tarihi köprü sayısı (2026): 20 adet"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Geçen yıl 21 tünel ve 161 köprü tamamlandı"
+},
+"https://www.aa.com.tr/tr/dunya/sudanin-ankara-buyukelcisi-eltayeb-hdk-saldirilarinin-arkasinda-israilin-oldugunu-soyledi/4177834": {
+"title_tr": "Sudan'ın Ankara Büyükelçisi Eltayeb, HDK saldırılarının arkasında İsrail'in olduğunu söyledi",
+"text": "Sudan'ın Ankara Büyükelçisi Nadir Yousif Eltayeb, ülkesindeki çatışmaların arkasında İsrail ve Etiyopya'nın olduğunu öne sürdü. Etiyopya topraklarından Sudan'a yönelik insansız hava aracı saldırıları düzenlendiğini belirten Eltayeb, bu durumun kabul edilemez olduğunu vurguladı. Ayrıca 11-13 Ocak'ta Port Sudan'da Türkiye-Sudan İş Forumu düzenleneceğini ve 35'ten fazla Türk şirketin kayıt yaptırdığını aktardı.",
+"facts": [
+"2027 yılı Türkiye ile Sudan ilişkilerinin 70. yıl dönümü",
+"HDK'den 30 binden fazla savaşçının Darfur'dan Etiyopya'ya nakledildiği belirtildi",
+"25 Aralık'ta 500'den fazla aracın Etiyopya'dan Gallabat kasabasına akın ettiği ifade edildi",
+"11-13 Ocak'ta Port Sudan'da Türkiye-Sudan İş Forumu düzenlenecek",
+"Foruma Türkiye'den farklı alanlarda 35'ten fazla şirket kaydoldu"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"BMGK"
+],
+"scale": 2,
+"from": "AA",
+"head": "Sudan'ın Ankara Büyükelçisi Eltayeb, HDK saldırılarının arkasında \"İsrail'in\" olduğunu söyledi"
+},
+"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html": {
+"title_tr": "OpenAI, Anthropic, Google, Meta ve diğer yapay zeka şirketleri 1 Ocak'ta yürürlüğe giren New York'un RAISE Yasası ile düzenlenecek",
+"text": "New York Eyaleti'nin Responsible AI Safety and Education (RAISE) Yasası cuma günü yürürlüğe girdi. Büyük yapay zeka model geliştiricilerini kapsayan yasa, kritik güvenlik olaylarının 72 saat içinde bildirilmesini zorunlu kılıyor. Anthropic, Google, Meta, Microsoft, OpenAI ve SpaceX Super Intelligence gibi büyük şirketler kayıt yaptırarak düzenlemeye tabi oldu.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak",
+"Kritik güvenlik olaylarını bildirme süresi: 72 saat",
+"Kayıt yaptırılarak tabi olunacak şirketler: Anthropic, Google, Meta, Microsoft, OpenAI, SpaceX Super Intelligence"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [
+[
+"Anthropic",
+""
+],
+[
+"Google",
+"GOOGL"
+],
+[
+"Meta",
+"META"
+],
+[
+"Microsoft",
+"MSFT"
+],
+[
+"OpenAI",
+""
+]
+],
+"codes": [
+"RAISE",
+"DIGIT"
+],
+"scale": 2,
+"from": "CNBC",
+"head": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+},
+"https://www.ekonomim.com/ekonomi/ihtiyac-kredisi-kullanacaklar-ve-mevduat-sahipleri-dikkat-faizlerde-yeni-oranlar-belli-oldu-haberi-941077": {
+"title_tr": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
+"text": "25 Aralık 2026 haftasında ihtiyaç kredisi faizleri düşüş gösterirken, konut ve taşıt kredisi faizlerinde artış kaydedildi. Ortalama mevduat faizi ise yükselişini dördüncü haftaya taşıdı. Açıklanan yeni oranlar kredi kullanıcıları ve mevduat sahipleri tarafından takip ediliyor.",
+"facts": [
+"İhtiyaç kredisi faiz değişimi: 3,11 puan gerileme",
+"İhtiyaç kredisi faiz seviyesi: %56,95",
+"Ortalama mevduat faizi seviyesi: %44,19"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu"
 }
 }
