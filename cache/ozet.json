@@ -1,147 +1,4 @@
 {
-"https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283": {
-"title_tr": "ABD: Türkiye'nin S-400 kararı F-35 işbirliğinin önünü açacak",
-"text": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 füze savunma sistemini elinden çıkarma kararını memnuniyetle karşıladı. Bu gelişme, F-35 savaş uçakları konusunda iki ülke arasında yeniden işbirliği yapılmasının önünü açtı. ABD, şartların yerine getirilmesi için Türkiye ile yakın çalışmayı bekliyor.",
-"facts": [
-"NDAA şartları: F-35 teslimatı için ABD yasaları ve NDAA kapsamındaki şartların yerine getirilmesi gerekiyor"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "ABD: Türkiye'nin S-400 kararı F-35 işbirliğinin önünü açacak"
-},
-"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284": {
-"title_tr": "Küba lideri Diaz-Canel'den ABD'ye Boyun eğmeyeceğiz mesajı",
-"text": "Küba lideri Diaz-Canel, ABD'nin ülkesine yönelik saldırısına boyun eğmeyeceklerini belirtti. Saldırının sivil ve askeri tesisleri hedef aldığını ifade eden Diaz-Canel, uluslararası desteğe teşekkür ederken BMGK oturumunda ABD lehine oy kullanan ülkeleri eleştirdi. The Washington Post anketine göre ABD'lilerin yüzde 60'ından fazlasının saldırıyı onaylamadığını kaydetti.",
-"facts": [
-"The Washington Post anketi: ABD'lilerin yüzde 60'ından fazlası saldırıyı onaylamıyor"
-],
-"impact": "",
-"importance": 6,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"BMGK"
-],
-"scale": 2,
-"from": "AA",
-"head": "Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı"
-},
-"https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252": {
-"title_tr": "ABD yönetimi, Türkiye’nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı",
-"text": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 füze savunma sistemini elinden çıkarma kararının ulusal güvenlik önceliği açısından önemli bir ilerleme olduğunu bildirdi. Açıklamada, bu adımın F-35 konusunda yeniden işbirliği yapılmasının önünü açacağı vurgulandı. ABD, ilgili yasal şartların yerine getirilmesi için Türkiye ile çalışmayı bekliyor.",
-"facts": [
-"NDAA şartları: F-35'lerin gelecekte teslim edilebilmesi için NDAA dahil ABD yasalarındaki şartların yerine getirilmesi gerekiyor"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD yönetimi, Türkiye’nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı"
-},
-"https://www.ekonomim.com/kuresel-ekonomi/euro-bolgesinde-sirket-kredileri-dort-yilin-zirvesine-cikti-haberi-940724": {
-"title_tr": "Euro Bölgesi'nde şirket kredileri dört yılın zirvesine çıktı",
-"text": "Avrupa Merkez Bankası verilerine göre Euro Bölgesi'nde şirket kredileri kasım ayında yıllık %4,5 ile Mart 2023'ten bu yana en yüksek seviyesine ulaştı. Hane halkı kredileri %3 artarken, geniş para arzı M3 %2,9 ile beklentilerin altında kaldı. Bu veriler bölgedeki kredi dinamiklerinin ayrıştığını gösteriyor.",
-"facts": [
-"Şirket kredileri yıllık büyüme: %4,5",
-"Hane halkı kredileri yıllık artış: %3",
-"Geniş para arzı M3 yıllık büyüme: %2,9, beklenti %3,5"
-],
-"impact": "Veriler, şirket kredilerinde güçlenmeye işaret ederken M3 büyümesinin beklentinin altında kaldığını gösterdi.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Euro Bölgesi'nde şirket kredileri dört yılın zirvesine çıktı"
-},
-"https://www.ekonomim.com/kose-yazisi/yilin-veda-esprisi-o-pahali-italyan-restorani-niye-tiklim-tiklim-doluydu/940798": {
-"title_tr": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"text": "Yazara göre, bir grup arkadaş yılın son günlerinde akşam yemeğinde bir araya geldi. Yemekte kötü konuların konuşulmaması ve sadece gülünmesi kararlaştırıldı.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
-"title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"text": "Yazara göre, şirketlerin sağlanan vergisel avantajlardan biri olan nakdi sermaye faiz indiriminden yararlanması dar kapsamlı yorumlanıyor. Şirketler ileride olası yaptırımlarla karşılaşmamak konusunda endişe yaşıyor.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
-"title_tr": "2026 iklim bilançosu",
-"text": "Yazara göre, 2026 yılında iklim kriziyle mücadelede ekonomik ve teknolojik kazanımlar elde edilirken siyasi iradede gerileme görüldü. Temiz enerji yatırımları artarken COP31 sonuç bildirgesiz sona erdi.",
-"facts": [
-"Temiz enerji yatırımları: 2,2 trilyon dolar"
-],
-"impact": "",
-"importance": 3,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2026 iklim bilançosu",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565": {
-"title_tr": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
-"text": "Dışişleri Bakanlığı, Mozambik'in kuzeyindeki terör saldırılarını kınayarak hayatını kaybedenler için taziye mesajı iletti. Türkiye'nin Mozambik ile dayanışma içinde olacağı vurgulandı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Dışişleri’nden Mozambik’teki terör saldırılarına kınama"
-},
-"https://www.ekonomim.com/kose-yazisi/borc-iqyu-13e-dusuruyor-yapilandirma-dogru-yol-gorunuyor-otomasyon-isci-verimini-3e-katliyor/940795": {
-"title_tr": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"text": "Yazara göre 2026 yılı zor bir yıl olarak geride kalırken, yıl boyunca kaleme alınan yazılardan borcun IQ üzerindeki olumsuz etkisi, borç yapılandırmasının doğru bir yol olduğu ve otomasyonun işçi verimini artırdığı öne çıkmaktadır. Yazar, yıl boyunca yazdığı yaklaşık 270 yazının bir demetiyle ekonomik ve toplumsal durumu özetlemektedir.",
-"facts": [
-"Borç: IQ'yu 13 düşürüyor",
-"Yapılandırma: Doğru yol",
-"Otomasyon: İşçi verimini 3'e katlıyor"
-],
-"impact": "Yazara göre borçluluk ve otomasyon süreçleri ekonomik verimlilik ve bireysel kararlar üzerinde belirleyici olmaya devam etmektedir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"tries": 3,
-"tried": 1798679904
-},
 "https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
 "title_tr": "Quo Vadis S-400?",
 "text": "Yazara göre S-400 füzeleri ülkeden çıkarılmış olup, nereye gönderildiği hâlâ bilinmemektedir. Bu gelişmenin Amerikan uçaklarının yolunu açabileceği ifade edilmektedir.",
@@ -11103,8 +10960,8 @@
 "scale": 2,
 "from": null,
 "head": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
-"tries": 2,
-"tried": 1798825016
+"tries": 3,
+"tried": 1798830226
 },
 "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Savaş sürerken Rusların 2027 için umutları ve korkuları neler?",
@@ -11118,8 +10975,8 @@
 "scale": 2,
 "from": null,
 "head": "As war drags on, what are Russians' hopes and fears for 2027?",
-"tries": 1,
-"tried": 1798822816
+"tries": 2,
+"tried": 1798830226
 },
 "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1": {
 "title_tr": "Trump, Küba ve küresel çatışma reçetesi",
@@ -11212,8 +11069,8 @@
 "scale": 2,
 "from": null,
 "head": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
-"tries": 2,
-"tried": 1798826932
+"tries": 3,
+"tried": 1798830226
 },
 "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Raúl Castro Küba'nın engelleri aşacağını söylüyor, Trump ise Castro'ların ülkeden ayrabileceğini belirtiyor",
@@ -11405,5 +11262,172 @@
 "scale": 2,
 "from": "BBC",
 "head": "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ciftci-izin-verdi-kirsehir-mucurdaki-memur-alimi-iddialari-incelenecek-43434767": {
+"title_tr": "Bakan Çiftçi izin verdi! Kırşehir Mucur'daki memur alımı iddiaları incelenecek",
+"text": "İçişleri Bakanı Mustafa Çiftçi, Mucur Belediyesi'nin memur alımına ilişkin iddiaların tüm yönleriyle incelenmesi için talimat verdi. Yüksek puanlı adayların başvurularının reddedilme gerekçeleri mercek altına alınacak. İnceleme sonucunun şeffaflıkla paylaşılacağı belirtildi.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Bakan Çiftçi izin verdi! Kırşehir Mucur'daki memur alımı iddiaları incelenecek"
+},
+"https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1": {
+"title_tr": "İngiltere, yeni ABD askeri saldırıları korkusu artarken İran'dan diplomatlarını geri çekiyor",
+"text": "İngiltere, artan yeni ABD askeri saldırısı korkuları nedeniyle İran'daki diplomatlarını geri çekti. Donald Trump'ın İslam Cumhuriyeti'ne yönelik yeni saldırıları değerlendirdiği belirtiliyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "UK withdraws diplomats from Iran as fears rise of new US military strikes"
+},
+"https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1": {
+"title_tr": "Trump saldırıları haklı çıkarmaya çalışırken ABD istihbarat başkanları Küba drone programını özetliyor",
+"text": "ABD istihbarat teşkilatlarının başındaki isimler, Havana'nın hızlandırılmış drone geliştirme programının kısmen savunma amaçlı olduğunu ve gelişmiş bileşenlerden yoksun bulunduğunu belirtti. Gelişme, Trump'ın olası saldırıları gerekçelendirme baskısı altında olduğu bir dönemde açıklandı.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes"
+},
+"https://www.borsagundem.com.tr/2026da-halka-arz-edilen-36-sirketten-sadece-9u-yatirimcisina-kazandirdi": {
+"title_tr": "2026'da halka arz edilen 36 şirketten sadece 9'u yatırımcısına kazandırdı",
+"text": "2026 yılında borsaya kote olan 36 şirketten sadece 9'u yatırımcısına kazanç sağladı. En fazla getiri sağlayan hisse yüzde 65,98 artışla Netcad Yazılım oldu. Onu Empa Elektronik ve Çitlekçi Mağazacılık takip etti.",
+"facts": [
+"NETCD halka arz fiyatı: 46 TL, 31 Aralık kapanış: 76,35 TL, getiri: %65,98",
+"EMPAE halka arz fiyatı: 22 TL, yıl sonu kapanış: 31,42 TL, getiri: %42,82",
+"CITAS halka arz fiyatı: 73,70 TL, hisse fiyatı: 103,60 TL, getiri: %40,57",
+"AKHAN getiri: %31,53",
+"MCARD getiri: %24,31",
+"BETAE getiri: %23,35",
+"ZGYO getiri: %17,71",
+"METEN getiri: %13,10"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Netcad Yazılım",
+"NETCD"
+],
+[
+"Empa Elektronik",
+"EMPAE"
+],
+[
+"Çitlekçi Mağazacılık",
+"CITAS"
+],
+[
+"Akhan Un Fabrikası",
+"AKHAN"
+],
+[
+"Metropal Kurumsal Hizmetler",
+"MCARD"
+]
+],
+"codes": [
+"NETCD",
+"EMPAE",
+"CITAS",
+"AKHAN",
+"MCARD",
+"BETAE",
+"ZGYO",
+"METEN",
+"KARCL"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "2026'da halka arz edilen 36 şirketten sadece 9'u yatırımcısına kazandırdı"
+},
+"https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Küba, ABD saldırılarında hedef alınan droneların savunma amaçlı olduğunu belirtti",
+"text": "Küba, ABD'nin askeri tesislere yönelik hava ve deniz droneları programını hedef alan saldırılarına yanıt verdi. Yetkililer, droneların yalnızca savunma amaçlı olduğunu savundu. ABD Başkanı Donald Trump ise tesisin taarruz silahları geliştirmek için kullanıldığını öne sürdü.",
+"facts": [
+"Tesis kapasitesi: 30 hava dronela, 50 deniz droneları",
+"ABD istihbarat tespiti: Küba 2019'dan beri insansız sistemler geliştiriyor",
+"Sualtı araçları test ve üretim tarihi: En az 2024'ten beri"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Cuba says drones targeted in US strikes were for 'defensive' use"
+},
+"https://www.bloomberght.com/trump-iran-da-yeni-bir-askeri-hamle-yapmayi-dusunuyor-3799428": {
+"title_tr": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor",
+"text": "ABD basınına göre Başkan Donald Trump, İsrail Başbakanı Gadi Eisenkot ile görüşmesinde İran'a karşı yeni bir askeri harekat düzenlemeyi değerlendirdiğini belirtti ancak henüz karar vermedi. Öte yandan güvenlik durumu gerekçesiyle İngiltere, İran'daki personelini geçici olarak geri çektiğini açıkladı.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor"
+},
+"https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "New York'ta kamyon patlaması en az üç kişiyi yaraladı",
+"text": "New York City'nin East Village mahallesinde bir kamyon infilak etti ve en az üç kişinin yaralanmasına yol açtı. Patlama çevrede büyük paniğe neden olurken itfaiye ve polis ekipleri bölgeyi güvenlik çemberine aldı.",
+"facts": [
+"Yaralı sayısı: En az üç kişi"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Truck explosion in New York City injures at least three"
+},
+"https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1": {
+"title_tr": "Aktör Lesley Manville: Bir role çekinerek girmek istemiyorum",
+"text": "Tiyatro ve sinema yıldızı Lesley Manville, kariyerini dönüştüren Mike Leigh'yi ve August: Osage County'deki yeni performansı hakkındaki içgüdülerini anlatıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’"
+},
+"https://www.ekonomim.com/sehirler/gebze-muteahhitlerinden-ortak-uretim-modeli-haberi-941121": {
+"title_tr": "Gebze müteahhitlerinden ortak üretim modeli",
+"text": "Gebze Müteahhitler Birliği, artan maliyetler ve finansman sorunları nedeniyle yeni yılda ortak üretim modeli uygulayacaklarını açıkladı. Bu projeyle müteahhitler finansman ve üretim güçlerini birleştirerek büyük projelere imza atmayı hedefliyor.",
+"facts": [
+"Hedef yıl: 2026",
+"Proje adı: Ortak Havuz, Ortak Akıl",
+"Kurum: Gebze Müteahhitler Birliği"
+],
+"impact": "",
+"importance": 2,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gebze müteahhitlerinden ortak üretim modeli"
 }
 }
