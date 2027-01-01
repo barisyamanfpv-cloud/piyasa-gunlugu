@@ -1,200 +1,4 @@
 {
-"https://www.bloomberght.com/ispanya-futbol-federasyonu-na-siber-saldiri-3799286": {
-"title_tr": "İspanya Futbol Federasyonu'na siber saldırı",
-"text": "İspanya Futbol Federasyonu, lisans işlemlerinin yürütüldüğü Fenix platformunu etkileyen bir siber saldırıya uğradığını duyurdu. Olay ülkenin veri koruma kurumuna bildirilirken, sistemin yeniden hizmete alınması sürecinde gecikmeler yaşanabileceği belirtildi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [
-"RFEF"
-],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İspanya Futbol Federasyonu'na siber saldırı"
-},
-"https://www.ekonomim.com/kose-yazisi/asgari-ucret-ve-dezenflasyon-programi/940793": {
-"title_tr": "Asgari ücret ve dezenflasyon programı",
-"text": "Yazara göre 2027 yılı için asgari ücret %30 oranında artırılarak 36.521 TL'ye yükseltildi. 2027 başındaki dolar kuru 51,75 TL baz alındığında asgari ücret yaklaşık 706 dolara denk geliyor. Yazar, 2026 başında bu rakamın 654 dolar seviyesinde olduğunu belirtiyor.",
-"facts": [
-"2027 yılı asgari ücret artışı: %30",
-"2027 yılı asgari ücret tutarı: 36.521 TL",
-"2027 başı dolar kuru tahmini: 51,75 TL",
-"2027 yılı asgari ücret dolar karşılığı: Yaklaşık 706 dolar",
-"2026 başı asgari ücret dolar karşılığı: 654 dolar"
-],
-"impact": "Yazara göre asgari ücretteki artış dezenflasyon programını ve maliyetleri etkilemektedir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Asgari ücret ve dezenflasyon programı",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
-"title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"text": "Yazar, Plastik Sanayicileri Derneği (PAGDER) Yönetim Kurulu Başkanı Kenan Benliler ile Türk plastik sektörünün 2026 yılı performansını ve 2027 yılı beklentilerini ele alıyor. Sektörün üretim gücü ve rekabet koşulları üzerindeki görüşler paylaşılıyor.",
-"facts": [],
-"impact": "Plastik sektörünün üretim ve rekabet gücüne yönelik beklentileri yansıtır.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
-"title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"text": "Yazar, küreselleşme ve dijitalleşmeyle birlikte hızlanan sermaye hareketleri çerçevesinde yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda sağlanan istisnaları ele alıyor.",
-"facts": [],
-"impact": "Sermaye hareketleri ve yabancı yatırımcıların vergilendirilmesi üzerinde dolaylı etki oluşturabilir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
-"title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"text": "Tukaş, Aselsan ve Otokar uzun tahsilat döngüsüyle faaliyet gösterirken, Şişe Cam ve Rönesans Gayrimenkul güçlü nakit rezervleriyle bilançolarını dengeliyor.",
-"facts": [
-"Nakit çevirme dili 135 günü aşan şirket sayısı: 15",
-"Uzun tahsilat döngüsüne sahip şirketler: Tukaş, Aselsan, Otokar",
-"Güçlü nakit rezerviyle denge kuran şirketler: Şişe Cam, Rönesans Gayrimenkul"
-],
-"impact": "Yazara göre uzun tahsilat süreleri şirketlerin nakit yönetiminde risk oluştururken güçlü rezervler koruma sağlıyor.",
-"importance": 0,
-"area": "yok",
-"companies": [
-[
-"Tukaş",
-"TUKAS"
-],
-[
-"Aselsan",
-"ASELS"
-],
-[
-"Otokar",
-"OTKAR"
-],
-[
-"Şişe Cam",
-"SISE"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
-"title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"text": "Yazara göre 2026 yılı vergi ve ekonomi politikası, mükellef üzerindeki enflasyonist baskıyı sınırlamayı, kayıt dışılıkla mücadeleyi ve dijitalleşmeyi hedefliyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": {
-"title_tr": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
-"text": "Kabine üyeleri, 1 Ocak'ta Galata'da düzenlenecek Filistin'e destek yürüyüşüne katılım çağrısında bulundu. Bakanlar sosyal medya üzerinden mazlumların yanında olduklarını vurguladı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım"
-},
-"https://www.dunya.com/kose-yazisi/evden-cikan-genc-kafeye-degil-fabrikaya-kosunca/852689": {
-"title_tr": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"text": "Yazara göre 2017 yılında kafe kültürü yaygınlaşırken, gençlerin son dönemde kafeler yerine fabrikalara ve üretime yönelmesi dikkat çekiyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main": {
-"title_tr": "ABD Borsaları Year-End Rally Beklentilerinin Zayıflamasıyla Kayıplarını Uzattı",
-"text": "ABD hisse senetleri, Federal Reserve'ün son toplantı tutanaklarının yeni yılda daha fazla interest rate hikes beklentilerini teyit etmesiyle sert düşüş yaşadı.",
-"facts": [
-"Federal Reserve toplantı tutanakları yeni yılda daha fazla interest rate hikes sinyali verdi"
-],
-"impact": "Fed tutanaklarının ardından U.S. stocks düşüşünü sürdürdü.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade"
-},
-"https://www.ekonomim.com/ekonomi/gidadan-otomotive-elektronikten-tekstile-ithalatta-2027-tarifesi-belli-oldu-haberi-940801": {
-"title_tr": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
-"text": "Türkiye'nin 2027 yılında geçerli olacak gümrük tarife cetveli Resmi Gazete'de yayımlandı. Otomobilden cep telefonuna, kırmızı etten kahveye kadar birçok ürünün gümrük sınıflandırmaları ve kanuni vergi hadleri açıklandı.",
-"facts": [
-"Yürürlük yılı: 2027",
-"Kapsanan ürünler: Otomobil, cep telefonu, kırmızı et, kahve"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.dunya.com/sirketler/2027-kuresel-olcekte-derinlesme-yili-olacak-haberi-852698": {
-"title_tr": "2027 küresel ölçekte derinleşme yılı olacak",
-"text": "OMSAN Lojistik Yönetim Kurulu Başkanı Ergun Arıburnu, 2027 yılının küresel ölçekte derinleşme yılı olacağını belirtti. Şirket, otomotiv, enerji ve kontrat lojistiğindeki konumunu geliştirirken demir yolu ve kombine taşımacılığın iş hacmindeki payını artırmayı hedefliyor.",
-"facts": [
-"Hedeflenen alanlar: Otomotiv, enerji, kontrat lojistiği",
-"Stratejik odak: Demir yolu ve kombine taşımacılığın payının artırılması"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2027 küresel ölçekte derinleşme yılı olacak",
-"tries": 3,
-"tried": 1798679904
-},
 "https://www.ekonomim.com/ekonomi/issizlik-cift-haneye-goz-kirpti-yuzde-93-haberi-940780": {
 "title_tr": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
 "text": "Talebi kısmaya yönelik önlemlerin etkisiyle sanayi üretimindeki daralma ekonomik göstergelere yansımaya başladı. Açıklanan son verilere göre işsizlik oranı yüzde 9.3 seviyesinde gerçekleşti.",
@@ -10877,8 +10681,8 @@
 "scale": 2,
 "from": null,
 "head": "As war drags on, what are Russians' hopes and fears for 2027?",
-"tries": 2,
-"tried": 1798830226
+"tries": 3,
+"tried": 1798834917
 },
 "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1": {
 "title_tr": "Trump, Küba ve küresel çatışma reçetesi",
@@ -11379,7 +11183,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?"
+"head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
+"tries": 1,
+"tried": 1798834917
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -11394,7 +11200,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!"
+"head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
+"tries": 1,
+"tried": 1798834917
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -11410,7 +11218,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 iklim bilançosu"
+"head": "2026 iklim bilançosu",
+"tries": 1,
+"tried": 1798834917
 },
 "https://www.ekonomim.com/kose-yazisi/borc-iqyu-13e-dusuruyor-yapilandirma-dogru-yol-gorunuyor-otomasyon-isci-verimini-3e-katliyor/940795": {
 "title_tr": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
@@ -11425,6 +11235,179 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor"
+"head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
+"tries": 1,
+"tried": 1798834917
+},
+"https://www.hurriyet.com.tr/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi-43434798": {
+"title_tr": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+"text": "Dışişleri Bakanlığı, İsrail'in Gazze'deki sivilleri hedef alan saldırılarını en güçlü şekilde kınadı. Açıklamada, bu saldırıların Gazze Barış Planı'nı baltaladığı ve bölgedeki istikrarsızlığı derinleştirdiği vurgulandı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı"
+},
+"https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Teksas'ta yılbaşı kutlamalarında havaya ateş açılması bir kişinin ölümüne, sekiz kişinin yaralanmasına yol açtı",
+"text": "Teksas genelinde düzenlenen yılbaşı kutlamaları sırasında havaya rastgele ateş açılması sonucu bir kişi hayatını kaybetti, aralarında çocukların da bulunduğu sekiz kişi yaralandı. Polis yetkilileri havaya ateş açmanın tehlikelerine dikkat çekerek halkı uyardı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
+},
+"https://www.aa.com.tr/tr/dunya/turkiyenin-kahire-buyukelcisi-turkiye-ile-misirin-bolgesel-istikrar-vizyonunda-kararli-olduklarini-soyledi/4178322": {
+"title_tr": "Türkiye'nin Kahire Büyükelçisi, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını söyledi",
+"text": "Türkiye'nin Kahire Büyükelçisi Salih Mutlu Şen, Türkiye ile Mısır arasındaki ilişkilerin her alanda güçlenerek sürdüğünü belirtti. Şen, ikili ticaret hacminin 2026'da 10 milyar dolara yaklaştığını ve yaklaşık 50 Türk firmasının Mısır'da yatırım sürecine girdiğini aktardı.",
+"facts": [
+"2026 ikili ticaret hacmi: 10 milyar dolara yakın",
+"Mısır'da yatırım sürecine giren Türk firması sayısı: Yaklaşık 50"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [
+[
+"Trabzonspor",
+"TSPOR"
+]
+],
+"codes": [
+"EDEX"
+],
+"scale": 2,
+"from": "AA",
+"head": "Türkiye'nin Kahire Büyükelçisi, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını söyledi"
+},
+"https://www.aa.com.tr/tr/dunya/abd-istihbaratina-gore-kuba-insansiz-hava-araclari-konusunda-hizla-ilerliyor/4178282": {
+"title_tr": "ABD istihbaratına göre Küba, insansız hava araçları konusunda hızla ilerliyor",
+"text": "ABD Kongresi'ne sunulan istihbarat mektubunda, Küba'nın insansız sistemler konusunda hızla ilerlediği ve ABD çıkarları için tehdit oluşturduğu belirtildi. ABD Başkanı Trump, Küba'nın İHA ve füze programını ortadan kaldırmak amacıyla ülkeye askeri saldırı düzenlediklerini duyurmuştu.",
+"facts": [
+"Küba'nın İHA programı başlangıç yılı: 2019"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD istihbaratına göre Küba, insansız hava araçları konusunda \"hızla ilerliyor\""
+},
+"https://www.ekonomim.com/kose-yazisi/quo-vadis-s-400/940789": {
+"title_tr": "Quo Vadis S-400?",
+"text": "Yazara göre yedi yıl boyunca Doğu ve Batı'ya mesaj için kullanılan S-400 füze sistemleri ülkeden çıkarıldı ancak nereye gittiği bilinmiyor. Yazara bu hamlenin Amerikan uçaklarının yolunu açabileceğini ifade ediyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Quo Vadis S-400?"
+},
+"https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
+"title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
+"text": "Yazara göre mevsim etkisinden arındırılmış işsizlik oranı ekimde yüzde 8,4 iken kasımda 0,9 puanlık yüksek bir artışla yüzde 9,3'e yükseldi. Yazar, bu ani artışın ardındaki sebepleri sorguluyor.",
+"facts": [
+"Mevsim etkisinden arındırılmış işsizlik oranı (ekim): %8,4",
+"Mevsim etkisinden arındırılmış işsizlik oranı (kasım): %9,3",
+"Aylık değişim: 0,9 puan artış"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?"
+},
+"https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
+"title_tr": "'İlkesiz gizlilik' ve 'veri özensizliği' 'malumat işportacılığını' besliyor",
+"text": "Yazara göre ilkesiz gizlilik ve veri özensizliği, yaşamın her alanında var olabilen malumat işportacılığını beslemektedir. İşportacılık örgütsüz bir alışveriş eylemi olarak uzun dönemli güveni zedelemektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor"
+},
+"https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
+"title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
+"text": "Yazara göre Bisse Yönetim Kurulu Başkanı Mustafa Kefeli, birçok sanayi sektöründe sıkıntılar olduğunu ancak Türkiye'nin güçlü kalmaya devam edeceğini belirtiyor. Hazır giyim sektöründe ise durumun çok vahim olduğunu ve sanayicinin faiz karşısında zorlandığını vurguluyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [
+[
+"Bisse",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!"
+},
+"https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
+"title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
+"text": "Yazara göre 2026 yılında ihracatçı aşırı değerli Türk lirasından yakınarak reel değer kaybı beklerken, Merkez Bankası dezenflasyon programı çerçevesinde kura müdahale etmiştir. 2027 yılında Türk lirasının izleyeceği yol ve kur politikası ekonominin ana tartışma konularından biri olmaya devam etmektedir.",
+"facts": [
+"Dezenflasyon programı: Merkez Bankası tarafından uygulanmaktadır",
+"İhracatçı beklentisi: Aşırı değerli Türk lirasında reel değer kaybı"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türk lirası 2027’de nasıl bir yol izlemeli?"
+},
+"https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
+"title_tr": "2027’de Türkiye ekonomisi (2)",
+"text": "Yazara göre yargı sisteminde, ihale ve imar yasalarında ile sanayi politikasında olumlu yeni düzenlemeler yapılmayacağı varsayılmaktadır. 2027 yılında seçim ekonomisinin uygulanmaya başlaması durumunda daha önceki ekonomik tahminlerin değişeceği öngörülmektedir.",
+"facts": [
+"Yargı, ihale, imar yasaları ve sanayi politikası: Olumlu yeni düzenleme beklenmiyor"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2027’de Türkiye ekonomisi (2)"
+},
+"https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986": {
+"title_tr": "Özel: 2027 seçim yılı olmalıdır",
+"text": "YENİ Parti Genel Başkanı Özgür Özel, 2027 yılında ekonomik krizin derinleşerek devam edeceğini belirterek erken seçim çağrısında bulundu. Adil rekabet içinde yapılacak bir seçimin Türkiye'yi siyasi ve ekonomik açıdan rahatlatacağını ifade etti.",
+"facts": [
+"Önerilen seçim tarihi: 2027 yılı"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Özel: 2027 seçim yılı olmalıdır"
 }
 }
