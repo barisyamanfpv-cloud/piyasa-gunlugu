@@ -1,85 +1,4 @@
 {
-"https://www.foreks.com/haber/detay/6b35154a8e9c8544769832df/PICNEWS/tr/kirac-galvaniz-450-milyon-tl-harcanan-yeni-tesisin-insaatini-tamamladi-30-12-26/": {
-"title_tr": "Kıraç Galvaniz, 450 Milyon TL Harcanan Yeni Tesisin İnşaatını Tamamladı",
-"text": "Kıraç Galvaniz, Bursa'da enerji ve savunma sanayi alanındaki üretim altyapısını güçlendirmek amacıyla planladığı yeni tesisin inşaatını tamamladı. Yaklaşık 450 milyon TL harcanan yatırımda sonraki aşamada makine ve ekipman tedariki ile kurulum faaliyetleri yürütülecek.",
-"facts": [
-"Yatırım tutarı: Yaklaşık 450 milyon TL",
-"Arsa alanı: 16.122 metrekare",
-"Kapalı alan: 31.332,70 metrekare",
-"Lokasyon: Bursa, Nilüfer, Başköy Mahallesi"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kıraç Galvaniz",
-"TCKRC"
-]
-],
-"codes": [
-"TCKRC"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Kıraç Galvaniz, 450 milyon TL harcanan yeni tesisin inşaatını tamamladı"
-},
-"https://www.foreks.com/haber/detay/6b35150b8e9c8544769832de/PICNEWS/tr/europower-in-istiraki-1-66-milyar-tl-lik-teias-ihalesinde-ilk-sirada-yer-aldi-30-12-26/": {
-"title_tr": "Europower'ın İştiraki 1,66 Milyar TL'lik TEİAŞ İhalesinde İlk Sırada Yer Aldı",
-"text": "Europower Enerji ve Girişim Elektrik ortaklığındaki Euroes Teknoloji, TEİAŞ'ın trafo merkezi yapım ihalesinde en avantajlı teklifi vererek birinci oldu. Projede kullanılacak çeşitli elektrik ekipmanları ve güç transformatörleri Europower Enerji ve bağlı ortaklığı tarafından üretilecek.",
-"facts": [
-"İhale konusu: 400 kV Sarıhöyük-Havza Trafo Merkezi Yapımı"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Europower Enerji",
-"EUPWR"
-],
-[
-"Girişim Elektrik",
-"GESAN"
-]
-],
-"codes": [
-"EUPWR",
-"GESAN"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Europower'ın iştiraki 1,66 milyar TL'lik TEİAŞ ihalesinde ilk sırada yer aldı"
-},
-"https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": {
-"title_tr": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor",
-"text": "Belçika, artan siber saldırılarla mücadele kapsamında Siber Güvenlik Merkezine ek bütçe tahsis ediyor ve kurumlar arası koordinasyonu güçlendiriyor. Ülkede son dönemde finans, ulaşım ve kamu dahil pek çok sektör siber saldırıların hedefi oldu.",
-"facts": [
-"Belçika Siber Güvenlik Merkezine ek bütçe: 5 milyon avro",
-"Siber suçlarla mücadele birimi için talep edilen ek uzman savcı: 2"
-],
-"impact": "Finans, ulaşım, sağlık ve telekomünikasyon dahil birçok sektör siber saldırılardan olumsuz etkilenmektedir.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor"
-},
-"https://www.sozcu.com.tr/bakan-fidan-arap-birligi-genel-sekreteri-ile-gorustu-p394997": {
-"title_tr": "Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü",
-"text": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile telefon görüşmesi gerçekleştirdi. Görüşmede bölgesel gelişmeler ve Türkiye ile Arap Ligi arasındaki ilişkiler ele alındı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "NTV",
-"head": "Bakan Fidan, Arap Birliği Genel Sekreteri ile görüştü"
-},
 "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646": {
 "title_tr": "Borsa günü yükselişle kapattı",
 "text": "BIST 100 endeksi önceki kapanışa göre 40,94 puan artış kaydetti ve toplam işlem hacmi 109,9 milyar lira oldu. Sektörler arasında en çok kazandıran finansal kiralama faktoring olurken, turizm en çok kaybettiren sektör olarak kayda geçti.",
@@ -11447,6 +11366,77 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında"
+"head": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
+"tries": 1,
+"tried": 1798802433
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html": {
+"title_tr": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+"text": "Cumhurbaşkanı Erdoğan, ailesiyle vakit geçirmek ve istirahat etmek üzere memleketi Rize'nin Güneysu ilçesine gitti. Cuma namazını Sahil Camii'nde kılan Erdoğan, ardından Rize Valiliği'nde İl Koordinasyon Toplantısı'na başkanlık etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Erdoğan memleketi Rize'de"
+},
+"https://www.aa.com.tr/tr/dunya/fransada-2026da-talepleri-sokaga-tasan-halk-bu-yil-kritik-cumhurbaskani-secimleri-icin-sandiga-gidecek/4177771": {
+"title_tr": "Fransa'da 2026'da talepleri sokağa taşan halk, bu yıl kritik cumhurbaşkanı seçimleri için sandığa gidecek",
+"text": "Fransa, 2026 yılında çiftçi, öğrenci, işçi eylemleri ve hayat pahalılığına karşı Sarı Yelekliler'in protestolarıyla sarsıldı. Ülke ekonomisi üçüncü çeyrekte yüzde 0,2 daralırken kamu borcu GSYH'nin yüzde 119'una ulaştı. Halk, sosyoekonomik taleplerine yanıt aranan nisandaki kritik cumhurbaşkanı seçimleri için gün sayıyor.",
+"facts": [
+"Kamu borcu / GSYH: %119",
+"Üçüncü çeyrek GSYH daralması: %0,2"
+],
+"impact": "Yaşanan toplumsal eylemler ve ekonomik daralma, yaklaşan cumhurbaşkanı seçimleri öncesinde siyasi ve ekonomik belirsizliği artırıyor.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"GSYH"
+],
+"scale": 2,
+"from": "AA",
+"head": "Fransa'da 2026'da talepleri sokağa taşan halk, bu yıl \"kritik\" cumhurbaşkanı seçimleri için sandığa gidecek"
+},
+"https://www.aa.com.tr/tr/dunya/abdde-bir-hastanenin-yabanci-hastalara-organ-nakli-icin-yuksek-ucretli-anlasma-yaptigi-ortaya-cikti/4177838": {
+"title_tr": "ABD'de bir hastanenin yabancı hastalara organ nakli için yüksek ücretli anlaşma yaptığı ortaya çıktı",
+"text": "ABD Kongresinde hazırlanan bir rapora göre, Montefiore adlı hastane 2019 yılında Abu Dabi ile yabancı hastalara organ nakli için anlaşma imzaladı. Anlaşmada yabancı hastaların Medicare ücretlerinin 4 katına kadar ödeme yapması kararlaştırıldı. Kongre, ülkede organ nakli bekleyen binlerce kişi varken yabancı hastalara yönelik bu faaliyetler üzerine soruşturma başlattı.",
+"facts": [
+"Organ nakli bekleyen kişi sayısı: 100 bini aşkın",
+"Yabancı hastalar için ödeme katı: Medicare ücretlerinin 4 katına kadar"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'de bir hastanenin yabancı hastalara organ nakli için yüksek ücretli anlaşma yaptığı ortaya çıktı"
+},
+"https://www.borsagundem.com.tr/bank-of-america-ve-hsbcnin-2026da-borsa-istanbulda-en-cok-islem-yaptigi-hisseler": {
+"title_tr": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler",
+"text": "Bank of America ve HSBC'nin 2026 yılında Borsa İstanbul'da en yüksek alım ve satım hacmine ulaştığı hisseler belirlendi. İki kurumun yıl boyunca en çok işlem yaptığı hisseler ve hacimleri netlik kazandı.",
+"facts": [],
+"impact": "Yabancı kurumların işlem hacimleri Borsa İstanbul'daki piyasa hareketliliğini ve ilgi gösterilen hisseleri yansıtıyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Bank of America",
+""
+],
+[
+"HSBC",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler"
 }
 }
