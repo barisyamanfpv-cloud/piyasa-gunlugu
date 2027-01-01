@@ -1,47 +1,4 @@
 {
-"https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Almanya'da Bina Çökmesi Sonucu Sekiz Kişi Hayatını Kaybetti, Soruşturma Sürüyor",
-"text": "Almanya'nın Leverkusen kentinde bir binanın çökmesi sonucu yedi yaşında bir çocuk dahil sekiz kişi yaşamını yitirdi. Alman polisi, patlamaya bir bin sakininin neden olup olmadığını araştırıyor. Arama kurtarma çalışmalarının tamamlanmasının ardından yetkililer olayla ilgili dijital materyalleri incelemeye aldı.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"scale": 2,
-"from": "BBC"
-},
-"https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727": {
-"title_tr": "Gelir ve Kurum Geçici Vergi Beyannameleri 1 Ocak'tan İtibaren e-Beyan Üzerinden Alınacak",
-"text": "Gelir İdaresi Başkanlığı, mükelleflere daha kaliteli ve hızlı hizmet sunmak amacıyla Elektronik Beyanname Uygulaması'nı yenileyerek e-Beyan sistemini başlattı. Ekim-Aralık 2026 dönemi ve sonrasına ait gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren bu sistem üzerinden verilecek. Mükellefler Dijital Vergi Dairesi veya entegre muhasebe programları aracılığıyla sisteme erişebilecek.",
-"facts": [
-"Uygulama başlangıç tarihi: 1 Ocak",
-"Vergilendirme dönemi: Ekim-Aralık 2026 ve takip eden dönemler"
-],
-"impact": "Mükellefler ve mali müşavirler için beyanname süreçlerinde dijital entegrasyon ve işlem kolaylığı sağlayacak.",
-"importance": 2,
-"scale": 2,
-"from": "AA",
-"head": "Gelir ve Kurum Geçici Vergi Beyannameleri 1 Ocak'tan İtibaren e-Beyan Üzerinden Alınacak"
-},
-"https://www.ekonomim.com/ekonomi/bakan-bolattan-emekliler-icin-dikkat-ceken-mesaj-onumuzdeki-haftaya-isaret-etti-haberi-940717": {
-"title_tr": "Bakan Bolat'tan Emekliler İçin Önümüzdeki Hafta İşareti",
-"text": "Ticaret Bakanı Ömer Bolat, bütçedeki deprem harcamalarının payının minimuma düşmesiyle birlikte bu yıl emekliler ve diğer toplumsal kesimlerin finansal olarak rahatlatılacağını belirtti. Bakan Bolat, bu konuda yeni gelişmelerin önümüzdeki hafta takip edileceğini ifade etti.",
-"facts": [],
-"impact": "Emekliler ve toplumsal kesimlere yönelik olası mali destek paketleri ilgili tüketim ve perakende sektörlerinde hareketlilik getirebilir.",
-"importance": 5,
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Bakan Bolat'tan emekliler için dikkat çeken mesaj: Önümüzdeki haftaya işaret etti"
-},
-"https://www.sozcu.com.tr/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-p394963": {
-"title_tr": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı",
-"text": "İçişleri Bakanlığı, üç aylar ve ramazan dönemi boyunca gösterişli programlar yerine dar gelirli vatandaşlara ve şehit ailelerine yönelik hane ziyaretlerinin ve sosyal yardımların artırılmasını istedi. Yardımların recep ve şaban aylarından başlayarak yıl geneline yayılması ve ramazan ayında tüm sürece entegre edilmesi hedefleniyor. Ayrıca camiler, meydanlar ve alışveriş merkezleri gibi toplu alanlarda güvenlik ve trafik tedbirlerinin eksiksiz alınması talep edildi.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "Sözcü",
-"head": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı"
-},
 "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftci-vandaki-depremlerden-sonra-bolgeye-190-milyon-lira-yardim-aktarildi-43432111": {
 "title_tr": "İçişleri Bakanı Çiftçi: Van'daki depremlerden sonra bölgeye 190 milyon lira yardım aktarıldı",
 "text": "İçişleri Bakanı Mustafa Çiftçi, Van'da meydana gelen depremlerin ardından can kaybı yaşanmadığını, bölgeye toplam 190 milyon lira yardım aktarıldığını açıkladı. Hasar tespit çalışmalarının tamamlandığını belirten Çiftçi, 1336 bağımsız bölümün orta veya ağır hasarlı olduğunu ve 'Evini Yapana Yardım' kapsamında hak sahiplerine eylül ayında evlerinin teslim edilmesinin planlandığını bildirdi. Ayrıca barınma ve beslenme ihtiyaçları için konteyner, ahır çadır ve düzenli gıda desteğinin sağlandığı ifade edildi.",
@@ -10886,8 +10843,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayici 2027’de büyümekten önce ayakta kalmayı hesaplıyor",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798772584
 },
 "https://www.ekonomim.com/kose-yazisi/2027nin-ilk-moda-dalgasi-git-kendini-roastlat/941016": {
 "title_tr": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
@@ -10901,8 +10858,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
-"tries": 2,
-"tried": 1798766811
+"tries": 3,
+"tried": 1798772584
 },
 "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": {
 "title_tr": "Trump, Kanada otomobil tarifelerini yüzde 35'e yükseltti",
@@ -11146,5 +11103,68 @@
 "scale": 2,
 "from": "AA",
 "head": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak"
+},
+"https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main": {
+"title_tr": "Küresel Ekonomi Tarihi Bir Petrol Şokunu Nasıl Atlattı?",
+"text": "On yıllar süren verimlilik artışları, şirketleri ve tüketicileri tarihin en büyük petrol şokundan korudu. Metin, küresel ekonominin bu şokun etkilerini nasıl savuşturduğunu ele alıyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "How the Global Economy Powered Right Through a Historic Oil Shock"
+},
+"https://www.aa.com.tr/tr/ekonomi/ulastirma-ve-altyapi-bakani-uraloglu-2026da-toplam-584-3-milyar-lira-yatirim-bedeline-sahip-148-projeyi-tamamladik/4177613": {
+"title_tr": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
+"text": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 584,3 milyar lira yatırım bedeline sahip 148 projenin tamamlandığını açıkladı. Açıklamada Kalkınma Yolu Projesi, bölünmüş yol ağları, hızlı tren hatları ve Türksat 7A çalışmaları gibi önemli altyapı adımlarına vurgu yapıldı.",
+"facts": [
+"2026 yılı tamamlanan proje sayısı: 148",
+"Toplam yatırım bedeli: 584,3 milyar lira"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık"
+},
+"https://www.aa.com.tr/tr/bilim-teknoloji/abdden-starcloud-sirketine-yorungede-88-bin-veri-merkezi-isletme-izni/4177611": {
+"title_tr": "ABD'den Starcloud şirketine yörüngede 88 bin veri merkezi işletme izni",
+"text": "FCC, Starcloud'un alçak Dünya yörüngesinde 88 bine kadar veri merkezinden oluşan bir uydu ağını işletmesine yönelik başvurusunu onayladı. Karar, süper zeka alanındaki bilgi işlem kapasitesi talebini karşılamak amacıyla alındı.",
+"facts": [
+"Veri merkezi kapasitesi: 88 bine kadar",
+"İşletmeye başlama son tarih: 30 Aralık 2033",
+"Sürecin tamamlanma son tarih: 30 Aralık 2040"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'den Starcloud şirketine yörüngede 88 bin veri merkezi işletme izni"
+},
+"https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "California'da Şiddetli Fırtına ve Yılbaşı Kutlamalarını Aksatan Tornado",
+"text": "Los Angeles bölgesinde etkili olan şiddetli fırtına ve Altadena'da meydana gelen tornado, yılbaşı kutlamalarının iptal edilmesine yol açtı. Hava durumu yetkilileri tehlikeli taşkınlar, heyelanlar ve aşırı yağışlar konusunda uyarıda bulundu.",
+"facts": [
+"Tornado hızı: En az 75mph (120km/h)",
+"Tornado derecesi: F0",
+"Sierra Nevada kar yağışı: Son bir haftada 7ft (2m) üzeri"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Tornado hits LA as powerful storm upends California New Year celebrations"
 }
 }
