@@ -1,44 +1,4 @@
 {
-"https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main": {
-"title_tr": "Hong Kong'un Halka Arz Piyasası Başarılı Bir Yılı Geride Bıraktı, 2027'de Tekrarı Daha Zor Görünüyor",
-"text": "Hong Kong finans merkezi, zorlaşan düzenleyici ortam ve artan piyasa volatilitesi nedeniyle engellerle karşılaşıyor. Bu durum 2027 yılında benzer bir halka arz başarısının tekrarlanmasını zorlaştırıyor.",
-"facts": [],
-"impact": "Hong Kong'un halka arz piyasasında zorlukların sürmesi bekleniyor.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder"
-},
-"https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html": {
-"title_tr": "Kripto Hack Kayıpları 2026'da Üç Katından Fazla Artarak 10 Milyar Dolar İle Rekor Seviyeye Ulaştı",
-"text": "2026 yılında kripto para birimi hırsızlıkları ve hack olayları, siber saldırıların artmasıyla rekor seviyelere yükseldi. DefiLlama kayıpları 9,06 milyar dolar olarak bildirirken, Chainalysis tahminleri toplam hırsızlığın 10 milyar doları aştığını gösterdi. Bu durum, yüksek faiz oranları ve yapay zeka tehditleriyle baskı altında olan kripto piyasasındaki hissiyatı daha da kötüleştirdi.",
-"facts": [
-"DefiLlama 2026 kayıpları: $9,06 milyar (önceki yıl $2,72 milyar)",
-"Chainalysis 2026 hırsızlık tahmini: $10 milyar (2025'te $4,34 milyar)",
-"Kripto hizmetleri saldırı kayıpları: Yaklaşık $9 milyar",
-"Kişisel cüzdan hırsızlıkları: $1,3 milyar",
-"Bitcoin düşüşü: %42",
-"Bitcoin son işlem fiyatı: $51.010,50",
-"Tek bir erken madenciye izlenen transfer: Yaklaşık $714 milyon",
-"TRM Labs medyan olay başına kayıp: $125.000 (önceki yıl $640.000)"
-],
-"impact": "Artan siber saldırılar ve rekor düzeydeki kripto kayıpları, makroekonomik faktörlerle baskı altında olan kripto para piyasasındaki olumsuz hissiyatı derinleştirdi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Binance",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
-},
 "https://www.hurriyet.com.tr/gundem/2026-boyle-gecti-protestolar-secimler-savaslar-43432553": {
 "title_tr": "2026 Böyle Geçti! Protestolar, Seçimler, Savaşlar",
 "text": "2026 yılı, NATO'nun Ankara zirvesi, ABD, Rusya ve Çin liderlerinin buluşması gibi diplomatik gelişmelere sahne oldu. Gazze ve Ukrayna'da barış sağlanamazken, İran savaşı ve yapay zekâdaki gelişmeler küresel gündemi belirledi. Sırbistan'daki öğrenci hareketleri ve ABD ara seçimlerindeki Demokrat zafer siyasi dengeleri değiştirdi.",
@@ -8881,8 +8841,8 @@
 "scale": 2,
 "from": null,
 "head": "Anthropic'te veri gizliliği krizi: Şirket özür diledi",
-"tries": 2,
-"tried": 1798799732
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.dunya.com/ekonomi/ingden-2027-tahmini-enflasyon-yuzde-26-buyume-yuzde-4-45-haberi-852834": {
 "title_tr": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
@@ -10340,23 +10300,6 @@
 "head": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
 "tries": 3
 },
-"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "İsrail saldırıları Gazze'de 18 Filistinliyi öldürdü, sağlık görevlileri ve tanıklar belirtiyor",
-"text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 18 Filistinli yaşamını yitirdi. Sağlık kaynakları ve tanıklar, Gazze Şehri'nin yanı sıra Jabalia, Zawayda ve Deir al-Balah bölgelerinin hedef alındığını aktardı.",
-"facts": [
-"Ölen Filistinli sayısı: 18 kişi",
-"Toplam can kaybı (Gazze sağlık bakanlığı): 75.000'den fazla",
-"Ateşkes sonrası ölenler: 1.800'den fazla"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
-},
 "https://www.ekonomim.com/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altindayiz-haberi-941119": {
 "title_tr": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
 "text": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin 28 Aralık tarihindeki saldırısının ardından ülkesinin en ağır tehdit ve riskler altında olduğunu ifade etti. Diaz-Canel, bu açıklamayı Devrim'in 68'inci yıl dönümü kutlamaları sırasında yaptı.",
@@ -10658,8 +10601,8 @@
 "scale": 2,
 "from": null,
 "head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -10675,8 +10618,8 @@
 "scale": 2,
 "from": null,
 "head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -10693,8 +10636,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 iklim bilançosu",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/borc-iqyu-13e-dusuruyor-yapilandirma-dogru-yol-gorunuyor-otomasyon-isci-verimini-3e-katliyor/940795": {
 "title_tr": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
@@ -10710,8 +10653,8 @@
 "scale": 2,
 "from": null,
 "head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.hurriyet.com.tr/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi-43434798": {
 "title_tr": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
@@ -10789,8 +10732,8 @@
 "scale": 2,
 "from": null,
 "head": "Quo Vadis S-400?",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -10808,8 +10751,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "'İlkesiz gizlilik' ve 'veri özensizliği' 'malumat işportacılığını' besliyor",
@@ -10823,8 +10766,8 @@
 "scale": 2,
 "from": null,
 "head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -10843,8 +10786,8 @@
 "scale": 2,
 "from": null,
 "head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -10861,8 +10804,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -10878,8 +10821,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de Türkiye ekonomisi (2)",
-"tries": 2,
-"tried": 1798840191
+"tries": 3,
+"tried": 1798843842
 },
 "https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986": {
 "title_tr": "Özel: 2027 seçim yılı olmalıdır",
@@ -10914,8 +10857,8 @@
 "scale": 2,
 "from": null,
 "head": "Asgari ücret ve dezenflasyon programı",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -10929,8 +10872,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -10944,8 +10887,8 @@
 "scale": 2,
 "from": null,
 "head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -10980,8 +10923,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -10995,8 +10938,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/evden-cikan-genc-kafeye-degil-fabrikaya-kosunca/852689": {
 "title_tr": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
@@ -11013,8 +10956,8 @@
 "scale": 2,
 "from": null,
 "head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"tries": 1,
-"tried": 1798840191
+"tries": 2,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/eataly-kurgulanirken-eat-turkish-hayali-kurdu/941128": {
 "title_tr": "Eataly kurgulanırken, Eat Turkish hayali kurdu",
@@ -11036,7 +10979,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "‘Eataly’ kurgulanırken, ‘Eat Turkish’ hayali kurdu"
+"head": "‘Eataly’ kurgulanırken, ‘Eat Turkish’ hayali kurdu",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/soru-cevabi-sekillendirendir/941130": {
 "title_tr": "Soru, cevabı şekillendirendir",
@@ -11049,7 +10994,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Soru, cevabı şekillendirendir"
+"head": "Soru, cevabı şekillendirendir",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137": {
 "title_tr": "Yatırım cephesinde durum iyiye gitmiyor",
@@ -11062,7 +11009,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yatırım cephesinde durum iyiye gitmiyor"
+"head": "Yatırım cephesinde durum iyiye gitmiyor",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/kose-yazisi/2027-aklimizin-yetismedigi-bir-yila-girerken/941136": {
 "title_tr": "2027: Aklımızın yetişmediği bir yıla girerken",
@@ -11075,7 +11024,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027: Aklımızın yetişmediği bir yıla girerken"
+"head": "2027: Aklımızın yetişmediği bir yıla girerken",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/iyimserligin-ekonomisi/852868": {
 "title_tr": "İyimserliğin ekonomisi",
@@ -11088,7 +11039,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İyimserliğin ekonomisi"
+"head": "İyimserliğin ekonomisi",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/dunya-gidayi-bloklara-ayiriyor/852872": {
 "title_tr": "Dünya gıdayı bloklara ayırıyor",
@@ -11101,7 +11054,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Dünya gıdayı bloklara ayırıyor"
+"head": "Dünya gıdayı bloklara ayırıyor",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/kalbin-mumkunleri-insan-neden-yasamadigi-bir-hikayenin-yasini-tutar/852875": {
 "title_tr": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
@@ -11114,7 +11069,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?"
+"head": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Los Angeles'ı vuran tornado ve şiddetli yağış nedeniyle Rose Bowl ilk kez ertelendi",
@@ -11151,7 +11108,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor"
+"head": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/turk-dunyasinin-ekonomik-birligi-hukuka-donusur-mu-bir-romantik-turan-hukuk-hikayesi/852882": {
 "title_tr": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
@@ -11164,7 +11123,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi"
+"head": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132": {
 "title_tr": "Büyük bilanço, ucuz etiket, zorlu sınav",
@@ -11177,7 +11138,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Büyük bilanço, ucuz etiket, zorlu sınav"
+"head": "Büyük bilanço, ucuz etiket, zorlu sınav",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/mali-tablolarda-gerilim-hatti-2026-yil-sonunda-stratejik-denge/852864": {
 "title_tr": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
@@ -11190,7 +11153,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge"
+"head": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885": {
 "title_tr": "Türkiye yollarında 150 binden fazla Togg var",
@@ -11210,7 +11175,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türkiye yollarında 150 binden fazla Togg var"
+"head": "Türkiye yollarında 150 binden fazla Togg var",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/2027nin-yapilmayacaklar-listesi/852866": {
 "title_tr": "2027'nin yapılmayacaklar listesi",
@@ -11223,7 +11190,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027'nin yapılmayacaklar listesi"
+"head": "2027'nin yapılmayacaklar listesi",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428": {
 "title_tr": "Trump ve Eisenkot İran'ı görüştü",
@@ -11259,23 +11228,6 @@
 "from": "Hürriyet",
 "head": "Yıpranmadan dolayı erken emekli olunamayacak mı?"
 },
-"https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138": {
-"title_tr": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
-"text": "Türkiye Cumhuriyet Merkez Bankası, ticari mal ve hizmet tedarikinde geç ödemelere uygulanacak yeni temerrüt faiz oranını ve asgari giderim tutarını kararlaştırdı. İlgili karar Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-"facts": [
-"Karar: Resmi Gazete'de yayımlandı"
-],
-"impact": "Ticari işlemlerde nakit akışı ve geç ödeme maliyetleri etkilenecek.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [
-"TCMB"
-],
-"scale": 2,
-"from": null,
-"head": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi"
-},
 "https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
 "title_tr": "Gümrük Birliği var, Made in EU hakkı yok!",
 "text": "Yazara göre, AB'nin sanayisini korumak amacıyla oluşturduğu Made in EU şartı Türkiye için tarife dışı engel riski doğuruyor. 233 milyar dolarlık Türkiye-AB ticaret hacmi çerçevesinde bu risk aşılmaya çalışılıyor.",
@@ -11289,7 +11241,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Gümrük Birliği var, “Made in EU” hakkı yok!"
+"head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -11304,7 +11258,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok"
+"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141": {
 "title_tr": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
@@ -11320,7 +11276,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)"
+"head": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134": {
 "title_tr": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
@@ -11336,7 +11294,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yeni yılın vergi ve ceza ödeme tutarları netleşti"
+"head": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
+"tries": 1,
+"tried": 1798843842
 },
 "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884": {
 "title_tr": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
@@ -11351,6 +11311,68 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı"
+"head": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+"tries": 1,
+"tried": 1798843842
+},
+"https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861": {
+"title_tr": "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki",
+"text": "Adalet Bakanı Gürlek, Fatma Betül Sayan Kaya'nın adli kontrol tedbirini ihlal ettiği iddialarını yalanlayan İstanbul Cumhuriyet Başsavcılığı açıklamasını paylaştı. Gürlek, gerçeği yansıtmayan iddiaların provokasyon olduğunu belirterek hukuki sürecin takipçisi olacaklarını ifade etti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki"
+},
+"https://www.aa.com.tr/tr/dunya/suriyenin-guneyinde-dera-semalarinda-insansiz-hava-araci-engellendi/4178363": {
+"title_tr": "Suriye'nin güneyinde Dera semalarında insansız hava aracı engellendi",
+"text": "Suriye'nin Dera hava sahasında bir insansız hava aracı engellendi ve düşen parçalar Neva'nın kuzeyine isabet etti. Olayda can kaybı veya yaralanmaya ilişkin henüz resmi bir bilgi bulunmuyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Suriye'nin güneyinde Dera semalarında insansız hava aracı engellendi"
+},
+"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İsrail saldırılarında Gazze'de 20 Filistinli öldü, sağlıkçılar ve tanıklar bildiriyor",
+"text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 20 Filistinli hayatını kaybetti. İsrail ordusu Hamas'ın askeri kanadından kişileri hedef aldığını belirtirken, Filistinli yetkililer sivil kayıpların arttığını ifade ediyor.",
+"facts": [
+"Ölen Filistinli sayısı: 20",
+"Toplam can kaybı: 75.000+",
+"Ateşkes sonrası ölenler: 1.800+"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+},
+"https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138": {
+"title_tr": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+"text": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranını 2027 yılı için yüzde 41 olarak açıkladı. Alacaklının masrafları için talep edebileceği asgari giderim tutarı ise 2.190,00 Türk lirası olarak belirlendi.",
+"facts": [
+"Temerrüt faiz oranı: %41",
+"Asgari giderim tutarı: 2.190,00 Türk lirası",
+"Yürürlük yılı: 2027"
+],
+"impact": "Ticari işlemlerde geciken ödemelerin maliyeti artarak şirketlerin nakit akışı yönetimini etkileyecek.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu"
 }
 }
