@@ -1,98 +1,4 @@
 {
-"https://www.hurriyet.com.tr/gundem/2026-boyle-gecti-protestolar-secimler-savaslar-43432553": {
-"title_tr": "2026 Böyle Geçti! Protestolar, Seçimler, Savaşlar",
-"text": "2026 yılı, NATO'nun Ankara zirvesi, ABD, Rusya ve Çin liderlerinin buluşması gibi diplomatik gelişmelere sahne oldu. Gazze ve Ukrayna'da barış sağlanamazken, İran savaşı ve yapay zekâdaki gelişmeler küresel gündemi belirledi. Sırbistan'daki öğrenci hareketleri ve ABD ara seçimlerindeki Demokrat zafer siyasi dengeleri değiştirdi.",
-"facts": [
-"Gazze Barış Kurulu: 7 milyar dolar yardım taahhüdü alındı ancak ilerleme sağlanamadı",
-"Sırbistan erken genel seçim: 25 Ekim",
-"ABD ara seçimleri: 3 Kasım"
-],
-"impact": "",
-"importance": 4,
-"area": "piyasa",
-"companies": [
-[
-"Nvidia",
-"NVDA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "2026 böyle geçti! Protestolar, seçimler, savaşlar"
-},
-"https://www.hurriyet.com.tr/gundem/ozelden-af-mesaji-43432601": {
-"title_tr": "Özel'den Af Mesajı",
-"text": "YENİ Parti Genel Başkanı Özgür Özel, İzmir Buca Cezaevindeki belediye başkanlarını ziyaret ederek tutuksuz yargılamanın esas olması gerektiğini belirtti. Türkiye cezaevlerindeki doluluk oranına dikkat çeken Özel, toplumsal mutabakata dayalı bir af ve 2027'de erken seçim çağrısında bulundu.",
-"facts": [
-"Cezaevlerindeki tutuklu ve hükümlü sayısı: 465 bin",
-"Kapasite doluluk oranı: Yüzde 150"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Özel’den af mesajı"
-},
-"https://www.foreks.com/haber/detay/6b35cd6e40c5af52fdc4966f/PICNEWS/tr/wall-street-ten-2027-fed-faiz-tahmini-iki-buyuk-banka-artirim-beklentisini-acikladi-31-12-26/": {
-"title_tr": "Wall Street'ten 2027 Fed Faiz Tahmini: İki Büyük Banka Artırım Beklentisini Açıkladı",
-"text": "Fed'in şahin tutanaklarının ardından Wall Street kurumları 2027 faiz beklentilerini paylaştı. Barclays iki, Wells Fargo ise üç faiz artırımı beklerken piyasalar ocak ayında 25 baz puanlık artırım olasılığını yaklaşık yüzde 85 olarak fiyatlıyor. Çekirdek PCE enflasyonundaki yükseliş ve yapay zeka yatırımlarındaki gelişmeler para politikasının yönünde belirleyici oluyor.",
-"facts": [
-"Barclays beklentisi: Ocak ve martta 25'er baz puan artışla politika faizi %4,50-4,75 aralığına yükselecek",
-"Wells Fargo beklentisi: 2027'de 3 kez 25 baz puan artışla politika faizi %4,75-5,00 seviyesine yükselecek",
-"Fed mevcut politika faizi: %4,00-4,25 aralığı",
-"CME FedWatch ocak ayı faiz artırım olasılığı: Yaklaşık %85",
-"Kasım ayı çekirdek PCE yıllık artışı: %3,4"
-],
-"impact": "Şahin para politikası ve sıkılaşan finansal koşullar piyasalar üzerindeki baskısını sürdürüyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Wall Street'ten 2027 Fed faiz tahmini: İki büyük banka artırım beklentisini açıkladı"
-},
-"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288": {
-"title_tr": "Akaryakıtta ÖTV ilk 6 ayda otomatik değişmeyecek",
-"text": "Resmî Gazete'de yayımlanan karara göre benzin, motorin ve LPG'de Ocak-Haziran 2027 döneminde Yİ-ÜFE'ye bağlı otomatik ÖTV artışı yapılmayacak. Aynı dönem için sigara ve bazı tütün ürünlerinde de maktu vergi tutarlarına otomatik artış uygulanmayacak ve ÖTV oranı yüzde 40 olarak belirlendi. Bu düzenlemeler enflasyon beklentileri ve akaryakıt fiyatları açısından önem taşımaktadır.",
-"facts": [
-"Vergi dönemi: Ocak-Haziran 2027",
-"Yİ-ÜFE'ye bağlı otomatik ÖTV artışı: Uygulanmayacak",
-"Sigara ve tütün ürünleri ÖTV oranı: %40",
-"Maktu vergi tutarı: 28,05 TL",
-"Yürürlük tarihi: 4 Ocak 2027"
-],
-"impact": "Akaryakıt ve tütün ürünlerinde maliyet baskısını ve kısa vadeli fiyat artışlarını sınırlaması bekleniyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Akaryakıtta ÖTV ilk 6 ayda otomatik değişmeyecek"
-},
-"https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287": {
-"title_tr": "Devlet tahvili ve kira sertifikalarında %0 stopaj 1 yıl uzatıldı",
-"text": "Resmî Gazete'de yayımlanan düzenleme ile devlet tahvili ve kira sertifikalarındaki yüzde 0 stopaj uygulaması 31 Aralık 2027 tarihine kadar uzatıldı. Karar, 1 Ocak 2027 tarihinden itibaren iktisap edilen varlıkları kapsayacak şekilde yürürlüğe girdi. Bu gelişme, yatırımcıların sabit getirili enstrümanlara olan ilgisini desteklemek açısından önemlidir.",
-"facts": [
-"Stopaj oranı: %0",
-"Uzatılan tarih: 31 Aralık 2027",
-"Geçerlilik başlangıcı: 1 Ocak 2027",
-"Kapsam: Devlet tahvili, Hazine bonoları ve kira sertifikaları"
-],
-"impact": "Sabit getirili menkul kıymetlere yatırımın cazibesini korumasını sağlayacak.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Devlet tahvili ve kira sertifikalarında %0 stopaj 1 yıl uzatıldı"
-},
 "https://www.dunya.com/enerji/petrolde-yilin-son-gununde-sert-yukselis-orta-doguda-gerilim-tirmaniyor-haberi-852710": {
 "title_tr": "Petrolde yılın son gününde sert yükseliş! Orta Doğu'da gerilim tırmanıyor",
 "text": "Husilerin Suudi Arabistan'a yönelik saldırılarını artırması ve enerji tesislerinin hedef alınması sonrasında petrol fiyatları yılın son işlem gününde yüzde 2'nin üzerinde yükseldi. Bu durum küresel petrol arzına ilişkin endişeleri tırmandırdı. Gelişme, enerji piyasalarında dalgalanmalara yol açabilecek riskler barındırmaktadır.",
@@ -10558,21 +10464,6 @@
 "from": "BBC",
 "head": "Truck explosion in New York City injures eight people"
 },
-"https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "İngiltere Dışişleri Bakanlığı, İran'daki büyükelçilik personelinin geçici olarak çekildiğini açıkladı",
-"text": "İngiltere Dışişleri Bakanlığı, güvenlik gerekçesiyle İran'daki büyükelçilik personelinin ihtiyati tedbir olarak geçici olarak geri çekildiğini bildirdi. Bölgedeki gerilim ve ani tırmanış riski yüksek kalmaya devam ediyor. ABD Başkanı Donald Trump ise İran'a karşı yakın zamanda planlanmış bir eylem olmadığını belirtti.",
-"facts": [
-"Bölgesel risk: Orta Doğu'da ani tırmanış riski yüksek"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
-},
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-rizede-taksiyle-hastaneye-gittigi-anlari-paylasti/4178276": {
 "title_tr": "Bakan Memişoğlu, Rize'de taksiyle hastaneye gittiği anları paylaştı",
 "text": "Sağlık Bakanı Kemal Memişoğlu, Rize'de ziyaret ettiği taksi durağında günün ilk siftahını yaparak hastaneye taksiyle gitti. Yolculuk sırasında hastanenin kapasitesi ve projeleri hakkında bilgi verdi. Recep Tayyip Erdoğan Üniversitesi Eğitim ve Araştırma Hastanesi'nin 1053 yatak kapasitesine sahip olduğunu belirtti.",
@@ -10857,8 +10748,8 @@
 "scale": 2,
 "from": null,
 "head": "Asgari ücret ve dezenflasyon programı",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -10872,8 +10763,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -10887,8 +10778,8 @@
 "scale": 2,
 "from": null,
 "head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -10923,8 +10814,8 @@
 "scale": 2,
 "from": null,
 "head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -10938,8 +10829,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 yılı vergi ajandası ve 2027 yansımaları",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/evden-cikan-genc-kafeye-degil-fabrikaya-kosunca/852689": {
 "title_tr": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
@@ -10956,8 +10847,8 @@
 "scale": 2,
 "from": null,
 "head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
-"tries": 2,
-"tried": 1798843842
+"tries": 3,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/eataly-kurgulanirken-eat-turkish-hayali-kurdu/941128": {
 "title_tr": "Eataly kurgulanırken, Eat Turkish hayali kurdu",
@@ -10980,8 +10871,8 @@
 "scale": 2,
 "from": null,
 "head": "‘Eataly’ kurgulanırken, ‘Eat Turkish’ hayali kurdu",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/soru-cevabi-sekillendirendir/941130": {
 "title_tr": "Soru, cevabı şekillendirendir",
@@ -10995,8 +10886,8 @@
 "scale": 2,
 "from": null,
 "head": "Soru, cevabı şekillendirendir",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137": {
 "title_tr": "Yatırım cephesinde durum iyiye gitmiyor",
@@ -11010,8 +10901,8 @@
 "scale": 2,
 "from": null,
 "head": "Yatırım cephesinde durum iyiye gitmiyor",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/kose-yazisi/2027-aklimizin-yetismedigi-bir-yila-girerken/941136": {
 "title_tr": "2027: Aklımızın yetişmediği bir yıla girerken",
@@ -11025,8 +10916,8 @@
 "scale": 2,
 "from": null,
 "head": "2027: Aklımızın yetişmediği bir yıla girerken",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/iyimserligin-ekonomisi/852868": {
 "title_tr": "İyimserliğin ekonomisi",
@@ -11040,8 +10931,8 @@
 "scale": 2,
 "from": null,
 "head": "İyimserliğin ekonomisi",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/dunya-gidayi-bloklara-ayiriyor/852872": {
 "title_tr": "Dünya gıdayı bloklara ayırıyor",
@@ -11055,8 +10946,8 @@
 "scale": 2,
 "from": null,
 "head": "Dünya gıdayı bloklara ayırıyor",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/kalbin-mumkunleri-insan-neden-yasamadigi-bir-hikayenin-yasini-tutar/852875": {
 "title_tr": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
@@ -11070,8 +10961,8 @@
 "scale": 2,
 "from": null,
 "head": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Los Angeles'ı vuran tornado ve şiddetli yağış nedeniyle Rose Bowl ilk kez ertelendi",
@@ -11109,8 +11000,8 @@
 "scale": 2,
 "from": null,
 "head": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/turk-dunyasinin-ekonomik-birligi-hukuka-donusur-mu-bir-romantik-turan-hukuk-hikayesi/852882": {
 "title_tr": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
@@ -11124,8 +11015,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132": {
 "title_tr": "Büyük bilanço, ucuz etiket, zorlu sınav",
@@ -11139,8 +11030,8 @@
 "scale": 2,
 "from": null,
 "head": "Büyük bilanço, ucuz etiket, zorlu sınav",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/mali-tablolarda-gerilim-hatti-2026-yil-sonunda-stratejik-denge/852864": {
 "title_tr": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
@@ -11154,8 +11045,8 @@
 "scale": 2,
 "from": null,
 "head": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885": {
 "title_tr": "Türkiye yollarında 150 binden fazla Togg var",
@@ -11176,8 +11067,8 @@
 "scale": 2,
 "from": null,
 "head": "Türkiye yollarında 150 binden fazla Togg var",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/2027nin-yapilmayacaklar-listesi/852866": {
 "title_tr": "2027'nin yapılmayacaklar listesi",
@@ -11191,8 +11082,8 @@
 "scale": 2,
 "from": null,
 "head": "2027'nin yapılmayacaklar listesi",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428": {
 "title_tr": "Trump ve Eisenkot İran'ı görüştü",
@@ -11242,8 +11133,8 @@
 "scale": 2,
 "from": null,
 "head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -11259,8 +11150,8 @@
 "scale": 2,
 "from": null,
 "head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141": {
 "title_tr": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
@@ -11277,8 +11168,8 @@
 "scale": 2,
 "from": null,
 "head": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134": {
 "title_tr": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
@@ -11295,8 +11186,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884": {
 "title_tr": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
@@ -11312,8 +11203,8 @@
 "scale": 2,
 "from": null,
 "head": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
-"tries": 1,
-"tried": 1798843842
+"tries": 2,
+"tried": 1798847305
 },
 "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861": {
 "title_tr": "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki",
@@ -11373,6 +11264,92 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu"
+"head": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+"tries": 1,
+"tried": 1798847305
+},
+"https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329": {
+"title_tr": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret ederek incelemelerde bulundu. Merkezdeki atölyeleri gezen ve kadınların üretimleri hakkında bilgi alan Emine Erdoğan, emeği geçenlere teşekkür etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret"
+},
+"https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Burnham, Trump görüşmesinde İran saldırılarına alternatif çağrısında bulundu, 10 Numara açıkladı",
+"text": "Başbakan Andy Burnham, Donald Trump ile yaptığı telefon görüşmesinde Orta Doğu'daki askeri eylemlere tüm alternatiflerin değerlendirilmesini istedi. ABD Başkanı Trump, Amerika'nın İran'a füze, hava ve drone saldırısı düzenlediğini doğruladı. İngiltere, güvenlik gerekçesiyle İran'daki büyükelçilik personelini geçici olarak geri çekti.",
+"facts": [
+"Saldırı türü: Füze, hava ve drone saldırısı"
+],
+"impact": "Orta Doğu'daki çatışmaların tırmanması ve jeopolitik risklerin artması beklenmektedir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
+"title_tr": "ABD İran'a yeni saldırılar başlattı",
+"text": "Donald Trump, Washington'ın İran'a karşı füze, hava ve drone saldırıları başlattığını duyurdu.",
+"facts": [
+"Saldırı türü: Füze, hava ve drone saldırıları"
+],
+"impact": "Bölgesel gerilimin tırmanması piyasalarda jeopolitik risk fiyatlamalarına yol açabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US launches new strikes on Iran"
+},
+"https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178403": {
+"title_tr": "İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi",
+"text": "İsrail basınına göre ABD, Orta Doğu'daki askeri üslerinden İsrail'e çok sayıda yakıt ikmal uçağı sevk etti. Tel Aviv yönetimi, Trump'ın İran'a yönelik olası yeni saldırı kararına karşı savunma ve taarruz hazırlıklarını artırdı. İran ise olası bir saldırıya yeni kapasiteyle karşılık vereceğini ve bunun küresel ekonomik krize yol açabileceğini uyardı.",
+"facts": [
+"Sevk edilen uçaklar: KC-135 Stratotanker tipi yakıt ikmal uçakları (kuyruk numaraları: 62-3509 ve 59-1500)"
+],
+"impact": "Askeri hareketlilik ve olası geniş çaplı çatışma riskleri küresel piyasalarda güvenli liman talebini artırabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi"
+},
+"https://www.aa.com.tr/tr/live-blog/abd-israil-irana-ortak-hava-saldirisi-baslatti/7622": {
+"title_tr": "ABD - İsrail, İran'a ortak hava saldırısı başlattı",
+"text": "ABD ve İsrail, İran'a ortak hava saldırısı başlattı ve başkent Tahran dahil birçok kentte patlama sesleri duyuldu. Saldırıların ardından Kudüs'te uyarı sirenleri çalmaya başladı. Bu gelişme bölgesel çatışma riskini artırması nedeniyle piyasalar açısından kritik önem taşıyor.",
+"facts": [],
+"impact": "Bölgesel gerilimin tırmanmasıyla güvenli liman varlıklarında hareketlilik beklenmektedir.",
+"importance": 9,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD - İsrail, İran'a ortak hava saldırısı başlattı"
+},
+"https://www.ekonomim.com/gundem/hulusi-akarin-avukati-acikladi-fon-yatirimi-iddialara-iliskin-hukuki-yollara-basvurulacak-haberi-941145": {
+"title_tr": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
+"text": "AK Parti Milletvekili Hulusi Akar ve yakın akrabalarının fon yatırımı yaptığı iddiaları avukatı tarafından yalanlandı. Avukat Samet Can Olgaç, iddiaların gerçeğe aykırı olduğunu belirterek yasal yollara başvurulacağını duyurdu.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak"
 }
 }
