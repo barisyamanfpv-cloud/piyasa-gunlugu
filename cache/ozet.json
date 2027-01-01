@@ -1,169 +1,4 @@
 {
-"https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761": {
-"title_tr": "Sanayicinin Antibiyotik Uyarısına Mehmet Şimşek'in Yanıtı",
-"text": "Vahap Munyar, rekabet gücü kaybı ve finansman sorunları yaşayan sanayicilerin Hazine ve Maliye Bakanı Mehmet Şimşek ile görüşmesini ve zirvedeki diyaloğu aktarıyor. Yazara göre iş dünyası ekonomi yönetiminden yeni beklentiler içinde.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Sanayicinin \"antibiyotik\" uyarısına Mehmet Şimşek ne yanıt verdi? Vahap Munyar anlattı"
-},
-"https://www.borsagundem.com.tr/papilon-savunma-paylari-yakin-izleme-pazarina-alindi": {
-"title_tr": "PAPİLON Savunma Payları Yakın İzleme Pazarı'na Alındı",
-"text": "Borsa İstanbul, PAPIL paylarını Kotasyon Yönergesi kapsamında Yakın İzleme Pazarı'na taşıdı. Kararın arkasında şirketin finansman sıkıntısına işaret eden vadesi geçmiş borçları ve icra takibi riskleri bulunuyor.",
-"facts": [
-"Kotasyon Yönergesi: Madde 35/1-d",
-"Alındığı Pazar: Yakın İzleme Pazarı",
-"İlgili Şirket: PAPIL"
-],
-"impact": "PAPIL paylarında yakın izleme pazarına geçiş nedeniyle olumsuz fiyat baskısı görülebilir.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Papilon Savunma",
-"PAPIL"
-]
-],
-"codes": [
-"PAPIL"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "PAPİLON Savunma Payları Yakın İzleme Pazarı’na Alındı"
-},
-"https://www.foreks.com/haber/detay/6b3528d840c5af52fdc4924e/PICNEWS/tr/musk-in-yapay-zeka-sirketi-grok-u-egitmek-icin-claude-u-gizlice-kullanmis-30-12-26/": {
-"title_tr": "Musk'ın Yapay Zeka Şirketi Grok'u Eğitmek İçin Claude'u Gizlice Kullandığı Ortaya Çıktı",
-"text": "SpaceX mühendislerinin Grok modelini geliştirmek için rakip Anthropic'in Claude modellerini gizlice kullandığı belirlendi. Anthropic'in tespiti sonrası erişimler kesilirken, milyarlarca dolarlık iş ilişkileri belirsizliğe girdi.",
-"facts": [
-"Hedeflenen örnek sayısı: 1 milyon",
-"Hedeflenen token: 500 milyar",
-"Durdurulan örnek sayısı: 100 bin",
-"SpaceX veri merkezi öngörülen ödeme: Aylık 3 milyar dolar"
-],
-"impact": "Yapay zeka sektöründe veri damıtma ve telif/kullanım koşulları tartışmalarını alevlendirerek ilgili şirketlerin hisselerinde dalgalanma yaratabilir.",
-"importance": 4,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Musk'ın yapay zeka şirketi Grok'u eğitmek için Claude'u gizlice kullanmış"
-},
-"https://www.foreks.com/haber/detay/6b3526848e9c85447698345c/PICNEWS/tr/kristal-kola-su-ve-maden-suyu-uretimini-sonlandiriyor-30-12-26/": {
-"title_tr": "Kristal Kola, Su ve Maden Suyu Üretimini Sonlandırıyor",
-"text": "Kristal Kola, ana faaliyet alanı olan meşrubata odaklanmak amacıyla su ve maden suyu üretimini bitirme kararı aldı. Şirket, bu kararın ciro ve kârlılık üzerinde olumsuz bir etki yaratmasını beklemiyor.",
-"facts": [
-"Su ve maden suyunun satış hacmindeki payı (2021): %2,96",
-"Su ve maden suyunun satış hacmindeki payı (2025): %0,09",
-"Su ve maden suyunun satış hacmindeki payı (2026/3Ç): %0,02",
-"Meşrubat satış artış beklentisi (2025): %134,7",
-"Meşrubat satış hacmi beklentisi (2026 yıl sonu): Yaklaşık 235 milyon litre",
-"Meşrubat satış hacmi yıllık artış beklentisi: %13",
-"Meşrubat satış hacmi 2021'e göre artış beklentisi: %165,8"
-],
-"impact": "Şirketin ana faaliyet alanına odaklanması operasyonel verimlilik açısından olumlu karşılanabilir.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kristal Kola",
-"KRSTL"
-]
-],
-"codes": [
-"KRSTL"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Kristal Kola, su ve maden suyu üretimini sonlandırıyor"
-},
-"https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061": {
-"title_tr": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
-"text": "Meteksan Savunma, Türk Silahlı Kuvvetleri envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı ismi açıklanmayan bir Afrika ülkesine ihraç etti. 2026 yılında imzalanan sözleşme kapsamındaki teslimatlarla şirket, çözümlerini ilk kez Afrika pazarına taşıdı.",
-"facts": [
-"Sözleşme yılı: 2026",
-"İhracat yapılan toplam ülke sayısı: 25'in üzerinde"
-],
-"impact": "",
-"importance": 3,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti"
-},
-"https://www.ekonomim.com/ekonomi/spot-bitcoin-etflerinde-bir-ilk-yatirimcilar-milyarlarca-dolar-cekti-haberi-940755": {
-"title_tr": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
-"text": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonları (ETF), ilk kez yıllık bazda net para çıkışı kaydetti. Bu gelişme, yatırımcıların bu fonlardan milyarlarca dolar çektiğini gösteriyor.",
-"facts": [
-"Spot Bitcoin ETF'leri yıllık bazda ilk kez net para çıkışı kaydetti"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"tries": 3,
-"head": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti"
-},
-"https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": {
-"title_tr": "Borsa güne 11.503,99 puandan başladı",
-"text": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,24 artışla 11.503,99 puandan başlarken, bankacılık ve holding endeksleri yükseliş kaydetti. Piyasalar yurtiçinde işsizlik oranını, yurtdışında ise Fed FOMC toplantı tutanaklarını takip ediyor.",
-"facts": [
-"BIST 100 açılış: 11.503,99 puan",
-"Önceki kapanış: 11.475,92 puan",
-"Günlük değişim: 28,07 puan, yüzde 0,24",
-"Önceki gün değer kazancı: Yüzde 3,92",
-"Bankacılık endeksi değişim: Yüzde 0,34",
-"Holding endeksi değişim: Yüzde 0,41",
-"En çok kazandıran sektör: Ulaştırma (yüzde 1,52)",
-"En çok kaybettiren sektör: Turizm (yüzde 1,57)"
-],
-"impact": "Küresel piyasalarda artan jeopolitik ve ticari gerilimler, siber saldırı girişimlerinin yapay zeka sektörüne etkilerine dair endişeler ve tahvil piyasalarındaki satış baskısı dalgalı bir seyre neden olmaktadır.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"FOMC"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Borsa güne 11.503,99 puandan başladı"
-},
-"https://www.foreks.com/haber/detay/6b3526d38e9c854476983467/PICNEWS/tr/kalekim-irak-taki-12-milyon-dolarlik-hisse-devir-islemini-tamamladi-30-12-26/": {
-"title_tr": "Kalekim, Irak'taki 12 Milyon Dolarlık Hisse Devir İşlemini Tamamladı",
-"text": "Kalekim, Irak'taki operasyonel yapılanması çerçevesinde LLC Qalaat Al-Inshaa şirketindeki yüzde 51'lik payını 12 milyon dolara devretti. İştirak oranı yüzde 49'a gerileyen şirket, tam konsolidasyon kapsamını korurken Duhok fabrikası için gümrük vergisi muafiyeti lisansını ocak sonuna almayı bekliyor.",
-"facts": [
-"İşlem tutarı: 12 milyon dolar",
-"Devredilen pay: Yüzde 51",
-"Kalan iştirak oranı: Yüzde 49",
-"Lisans onay beklentisi: Ocak 2027 sonu"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kalekim",
-"KLKIM"
-]
-],
-"codes": [
-"KLKIM"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Kalekim, Irak'taki 12 milyon dolarlık hisse devir işlemini tamamladı"
-},
 "https://www.foreks.com/haber/detay/6b35154a8e9c8544769832df/PICNEWS/tr/kirac-galvaniz-450-milyon-tl-harcanan-yeni-tesisin-insaatini-tamamladi-30-12-26/": {
 "title_tr": "Kıraç Galvaniz, 450 Milyon TL Harcanan Yeni Tesisin İnşaatını Tamamladı",
 "text": "Kıraç Galvaniz, Bursa'da enerji ve savunma sanayi alanındaki üretim altyapısını güçlendirmek amacıyla planladığı yeni tesisin inşaatını tamamladı. Yaklaşık 450 milyon TL harcanan yatırımda sonraki aşamada makine ve ekipman tedariki ile kurulum faaliyetleri yürütülecek.",
@@ -10144,22 +9979,6 @@
 "from": "AA",
 "head": "Eski Küba lideri Castro ABD'nin saldırısını değerlendirdi: Bu durumun üstesinden geleceğiz ve tüm engelleri aşacağız"
 },
-"https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1": {
-"title_tr": "FT anketine göre büyük ekonomiler 2027'de yapay zeka istihdam kesintilerine dayanacak",
-"text": "Financial Times anketine katılan ekonomistler, büyük ekonomilerin 2027 yılında yapay zeka kaynaklı istihdam kesintilerine direneceğini öngörüyor. Ankette genç çalışanların savunmasız olduğu, yapay zeka aşırı yatırımları ile siber saldırıların küresel büyüme açısından risk oluşturduğu vurgulandı.",
-"facts": [
-"Hedef yıl: 2027",
-"Risk faktörleri: Yapay zeka aşırı yatırımları, siber saldırılar, genç çalışanların kırılganlığı"
-],
-"impact": "Yapay zeka yatırımları ve siber saldırı riskleri küresel büyüme üzerinde baskı yaratabilir.",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds"
-},
 "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1": {
 "title_tr": "İsviçre'nin fazlalık bankerleri: Sektörde işsizlik rekor seviyeye ulaştı",
 "text": "Küresel finans merkezlerinden İsviçre'de bankacılık sektöründe işsizlik rekor seviyeye yükseldi. Credit Suisse'in çöküşü ve yapay zekanın benimsenmesi ülkedeki finans istihdam piyasasını yeniden şekillendiriyor.",
@@ -10694,8 +10513,8 @@
 "scale": 2,
 "from": null,
 "head": "Nvidia 1,2 trilyon dolar kaybetti: Geçmişte zirveden düşen dört devin başına ne geldi?",
-"tries": 2,
-"tried": 1798797009
+"tries": 3,
+"tried": 1798799732
 },
 "https://www.dunya.com/finans/altin/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-1-ocak-2027-haberi-852831": {
 "title_tr": "ALTINDA SON DURUM: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (1 Ocak 2027)",
@@ -10735,8 +10554,8 @@
 "scale": 2,
 "from": null,
 "head": "Japon bankacılık devinden altın tahmini: 2027'de güçlü yükseliş bekleniyor mu?",
-"tries": 2,
-"tried": 1798797009
+"tries": 3,
+"tried": 1798799732
 },
 "https://www.dunya.com/foto-galeri/ekonomi/100-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852829": {
 "title_tr": "100 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
@@ -10755,8 +10574,8 @@
 "scale": 2,
 "from": null,
 "head": "100 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-"tries": 2,
-"tried": 1798797009
+"tries": 3,
+"tried": 1798799732
 },
 "https://www.ekonomim.com/sehirler/denib-baskani-osman-ugurlu-2027de-ihracat-pazarlarimizi-cesitlendirecegiz-haberi-941039": {
 "title_tr": "DENİB Başkanı Osman Uğurlu: 2027'de ihracat pazarlarımızı çeşitlendireceğiz",
@@ -11024,8 +10843,8 @@
 "scale": 2,
 "from": null,
 "head": "Avrupa havacılığında iflas dalgası: 2027'de uçak bileti fiyatları ne olacak?",
-"tries": 1,
-"tried": 1798797009
+"tries": 2,
+"tried": 1798799732
 },
 "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek-968749.html": {
 "title_tr": "Kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
@@ -11153,8 +10972,8 @@
 "scale": 2,
 "from": null,
 "head": "Anthropic'te veri gizliliği krizi: Şirket özür diledi",
-"tries": 1,
-"tried": 1798797009
+"tries": 2,
+"tried": 1798799732
 },
 "https://www.dunya.com/ekonomi/ingden-2027-tahmini-enflasyon-yuzde-26-buyume-yuzde-4-45-haberi-852834": {
 "title_tr": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
@@ -11173,8 +10992,8 @@
 "scale": 2,
 "from": null,
 "head": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
-"tries": 1,
-"tried": 1798797009
+"tries": 2,
+"tried": 1798799732
 },
 "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html": {
 "title_tr": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
@@ -11289,7 +11108,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İstanbul'da aralık ayı enflasyonu belli oldu"
+"head": "İstanbul'da aralık ayı enflasyonu belli oldu",
+"tries": 1,
+"tried": 1798799732
 },
 "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845": {
 "title_tr": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
@@ -11306,7 +11127,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim"
+"head": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
+"tries": 1,
+"tried": 1798799732
 },
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-ar-ge-ve-teknoloji-amacli-ithalatta-gumruk-kolayligi-968752.html": {
 "title_tr": "Ticaret Bakanlığından ArGe ve teknoloji amaçlı ithalatta gümrük kolaylığı",
@@ -11490,5 +11313,140 @@
 "scale": 2,
 "from": "Borsa Gündem",
 "head": "Borsa İstanbul'da geçen yılın öne çıkan hisseleri!"
+},
+"https://www.sozcu.com.tr/nafaka-infaz-ve-sigara-duzenlemesinde-neler-degisecek-13-yargi-paketi-meclis-e-geliyor-p395441": {
+"title_tr": "Nafaka, infaz ve sigara düzenlemesinde neler değişecek? 13. Yargı paketi Meclis’e geliyor",
+"text": "TBMM, 5 Ocak'ta başlayacak yeni yasama döneminde nafaka, infaz sistemi, sigara kısıtlamaları ve Hal Kanunu gibi kritik düzenlemeleri ele alacak. Sekiz maddelik dijital telif tasarısıyla platformların medya kuruluşlarına telif ödemesi öngörülüyor. Ayrıca piyasa manipülasyonuna yönelik cezaların artırılması da Meclis gündeminde yer alıyor.",
+"facts": [
+"13. Yargı paketi Meclis gündemi başlangıç tarihi: 5 Ocak",
+"Nafaka düzenlemesi: En az 3 yıllık süre esas alınması, uzun süreli evliliklerde evliliğin yarısı kadar ödeme süresi",
+"Dijital telif taslağı: 8 maddeden oluşuyor",
+"Piyasa manipülasyonu: Cezaların artırılması planlanıyor"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"TBMM"
+],
+"scale": 2,
+"from": "Sözcü",
+"head": "Nafaka, infaz ve sigara düzenlemesinde neler değişecek? 13. Yargı paketi Meclis’e geliyor"
+},
+"https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1": {
+"title_tr": "Büyük ekonomilerin 2027'de yapay zeka istihdam kesintilerine dayanması bekleniyor, FT anketi gösteriyor",
+"text": "Financial Times anketine göre ekonomistler, büyük ekonomilerin 2027 yılında yapay zeka kaynaklı istihdam aksamalarına dayanabileceğini öngörüyor. Genç çalışanların savunmasız olduğu belirtilirken, aşırı yapay zeka yatırımları ve siber saldırılar küresel büyüme riskleri arasında yer alıyor.",
+"facts": [
+"Hedef yıl: 2027",
+"Risk faktörleri: Yapay zeka aşırı yatırımları ve siber saldırılar"
+],
+"impact": "Yapay zeka aşırı yatırımları ve siber saldırılar küresel büyüme için risk oluşturuyor.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds"
+},
+"https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-adaletin-cografyasi-insan-onurunun-milliyeti-olmaz-968775.html": {
+"title_tr": "Adalet Bakanı Gürlek: Adaletin coğrafyası, insan onurunun milliyeti olmaz",
+"text": "Adalet Bakanı Akın Gürlek, Mirasımız Kudüs Derneği heyetini kabulünde Türkiye'nin Filistin davasına ve uluslararası davalara desteğini vurguladı. Bakan Gürlek, İstanbul'da düzenlenecek Gazze'ye destek yürüyüşüne katılım çağrısında bulundu.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Adalet Bakanı Gürlek: Adaletin coğrafyası, insan onurunun milliyeti olmaz"
+},
+"https://www.trthaber.com/haber/gundem/abdli-eski-basketbolcu-childresstan-hidayet-turkogluna-ovgu-968771.html": {
+"title_tr": "ABD'li eski basketbolcu Childress'tan Hidayet Türkoğlu'na övgü",
+"text": "Eski NBA oyuncusu Childress, TBF Başkanı Hidayet Türkoğlu ve milli basketbolcu Alperen Şengün'ün oyun tarzlarını övdü. Childress, Türk basketbolunun güçlü kadrolara sahip olduğunu ve Türk takımlarının kalitesine saygı duyduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "ABD'li eski basketbolcu Childress'tan Hidayet Türkoğlu'na övgü"
+},
+"https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main": {
+"title_tr": "Amerika Çapındaki Yerel Bankalar Yeni CEO'larını Bulmakta Zorlanıyor",
+"text": "Amerika genelindeki bölgesel ve yerel bankalar, en üst düzey yönetici pozisyonları için aday bulmakta zorlanmaktadır. Eskiden popüler olan bu prestijli pozisyonlar, finans sektörünün daha cazip alanlarına aday kaptırmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO"
+},
+"https://www.aa.com.tr/tr/dunya/afrika-ulkeleri-2027de-siyasi-ekonomik-ve-diplomatik-onceliklerine-odaklanacak/4177770": {
+"title_tr": "Afrika Ülkeleri 2027'de Siyasi, Ekonomik ve Diplomatik Önceliklerine Odaklanacak",
+"text": "Afrika ülkeleri 2027 yılında seçim süreçleri, kamu borçlarının sürdürülebilirliği ve genç nüfusa istihdam sağlanması gibi konulara odaklanacaktır. IMF raporuna göre Sahra Altı Afrika ekonomilerinin 2027'de yüzde 4,5 büyümesi beklenirken, yüksek faiz giderleri ve dış finansman koşulları risk oluşturmaktadır.",
+"facts": [
+"IMF Sahra Altı Afrika 2027 büyüme tahmini: %4,5"
+],
+"impact": "Yüksek faiz giderleri ve dış finansman belirsizlikleri ülkelerin ekonomik görünümünü etkileyebilecektir.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Afrika ülkeleri 2027'de siyasi, ekonomik ve diplomatik önceliklerine odaklanacak"
+},
+"https://www.trthaber.com/haber/ekonomi/enerjide-siber-guvenlik-ihtiyaci-artiyor-968770.html": {
+"title_tr": "Enerjide Siber Güvenlik İhtiyacı Artıyor",
+"text": "Enerji sektöründe dijital teknolojilerin yaygınlaşması, altyapıların siber saldırılara karşı korunması ihtiyacını artırmaktadır. Akıllı şebekeler ve yenilenebilir enerji tesislerinin internete daha fazla bağlanması yeni güvenlik açıkları doğurmaktadır.",
+"facts": [],
+"impact": "Siber riskler enerji sektöründe operasyonel sürekliliği etkileyebilmektedir.",
+"importance": 4,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Enerjide siber güvenlik ihtiyacı artıyor"
+},
+"https://www.aa.com.tr/tr/dunya/orta-koridor-abd-ve-cinin-yapay-zeka-rekabetinde-stratejik-onem-kazaniyor/4177729": {
+"title_tr": "Orta Koridor, ABD ve Çin'in Yapay Zeka Rekabetinde Stratejik Önem Kazanıyor",
+"text": "Yapay zeka teknolojilerine yönelik küresel rekabet, Orta Asya ve Güney Kafkasya'yı yatırımlar açısından önemli hale getirmektedir. ABD ve Çin'in bölgedeki teknolojik ortaklık arayışları, Orta Koridor üzerindeki ülkelerin ekonomik işbirliğini teşvik etmektedir.",
+"facts": [],
+"impact": "Bölgeye yönelik doğrudan yabancı yatırımların artması beklenmektedir.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"CSIS",
+"TRIPP"
+],
+"scale": 2,
+"from": "AA",
+"head": "Orta Koridor, ABD ve Çin'in yapay zeka rekabetinde stratejik önem kazanıyor"
+},
+"https://www.dunya.com/ekonomi/193-ekonomiste-yapay-zekanin-istihdama-etkisi-soruldu-genc-calisanlar-daha-buyuk-risk-altinda-haberi-852847": {
+"title_tr": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
+"text": "Financial Times'ın 193 ekonomistle yaptığı ankete göre, yapay zekanın büyük ekonomilerde ciddi istihdam kayıpları yaratmasını bekleyenlerin oranı yüzde 3'te kaldı. Ancak araştırmalar, yeni mezunlar ile kariyerinin başındaki beyaz yakalıların daha büyük risk altında olduğunu gösteriyor. OECD verileri ise şirketlerin işten çıkarma yerine işe alımları durdurmayı tercih ettiğini ortaya koyuyor.",
+"facts": [
+"Ankete katılan ekonomist sayısı: 193",
+"Büyük ekonomilerde ciddi istihdam kaybı bekleyenlerin oranı: %3"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında"
 }
 }

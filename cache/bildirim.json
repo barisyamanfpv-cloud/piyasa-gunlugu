@@ -1,8 +1,15 @@
 {
 "day": "2027-01-01",
 "morning": true,
-"count": 2,
+"count": 3,
 "list": [
+{
+"id": "2027-01-01T10:35:21+00:00",
+"time": "2027-01-01T10:35:21+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "Demir yollarında 294 milyon yolcu taşındı\nTCDD Taşımacılık AŞ, 2026 yılında yüksek hızlı, anahat, bölgesel ve kent içi tren hatlarıyla toplamda yaklaşık 294 milyon yolcuya hizmet verdi. Yüksek hızlı…",
+"link": "https://www.dunya.com/ekonomi/demir-yollarinda-294-milyon-yolcu-tasindi-haberi-852842"
+},
 {
 "id": "2027-01-01T09:49:57+00:00",
 "time": "2027-01-01T09:49:57+00:00",
@@ -16,37 +23,9 @@
 "title": "Önemli gelişme · 3 kaynakta",
 "body": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı\nAzami hızı saatte 45 kilometreyi geçmeyen 50 cc ve altındaki benzinli araçlar ile 4 kilovata kadar elektrikli motorlu bisikletler zorunlu trafik sigortası…",
 "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html"
-},
-{
-"id": "2027-01-01T05:55:20+00:00",
-"time": "2027-01-01T05:55:20+00:00",
-"title": "Günün öne çıkanları",
-"body": "• Trump, Kanada otomobil tarifelerini %35'e yükseltti\n• Milyonları ilgilendiriyor: 2027 gelir vergisi dilimleri belli oldu\n• Eski Küba lideri Castro ABD'nin saldırısını değerlendirdi: Bu durumun üstesinden…",
-"link": ""
 }
 ],
 "sent": [
-{
-"time": "2026-12-30T10:00:31+00:00",
-"link": "https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671",
-"topic": null,
-"words": [
-"adıml",
-"başka",
-"dei",
-"dışın",
-"farkl",
-"geleb",
-"günde",
-"kalır",
-"kapsa",
-"made",
-"mesaj",
-"olpak",
-"tan",
-"türki"
-]
-},
 {
 "time": "2026-12-31T05:51:59+00:00",
 "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
@@ -213,6 +192,19 @@
 "ticar",
 "trily",
 "türki"
+]
+},
+{
+"time": "2027-01-01T10:35:21+00:00",
+"link": "https://www.dunya.com/ekonomi/demir-yollarinda-294-milyon-yolcu-tasindi-haberi-852842",
+"topic": null,
+"words": [
+"294",
+"demir",
+"milyo",
+"taşın",
+"yolcu",
+"yolla"
 ]
 }
 ],
