@@ -1,132 +1,4 @@
 {
-"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
-"title_tr": "Fed yetkilileri daha fazla faiz artışı sinyali verdi",
-"text": "Fed tutanakları yetkililerin enflasyonun kalıcılığından endişe duyduğunu ve ek faiz artışlarının gerekebileceğini gösterdi. Bazı yetkililer daha agresif adımlara açık olurken, nötr faiz oranı tahmini yukarı revize edildi.",
-"facts": [
-"Federal funds rate aralığı: %4-%4,25",
-"Dot plot öngörüsü: 2027'de en az iki ek artış",
-"Nötr faiz oranı tahmini: %3,4",
-"Nötr oran artışı: Eylül tahminine göre 0,2 yüzde puan, bir yıl öncesine göre 0,4 yüzde puan",
-"Enflasyon hedefi: %2"
-],
-"impact": "Fed tutanaklarının ardından piyasalarda temkinli bir seyir izlenirken, yatırımcılar 26-27 Ocak FOMC toplantısında çeyrek puanlık yeni bir faiz artışı ihtimalini fiyatlıyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/borsada-yilbasi-duzenlemesi-takas-tarihleri-belli-oldu-haberi-940665": {
-"title_tr": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
-"text": "Borsa İstanbul'da yılbaşı tatili nedeniyle pay piyasalarında takas takvimi değişti. Bugün gerçekleştirilen işlemlerin takası 4 Ocak'ta, yarınki işlemlerin takası ise 5 Ocak'ta gerçekleştirilecek.",
-"facts": [
-"Bugünkü işlemlerin takas tarihi: 4 Ocak",
-"Yarınki işlemlerin takas tarihi: 5 Ocak"
-],
-"impact": "",
-"importance": 2,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
-"tries": 3,
-"tried": 1798664227
-},
-"https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1": {
-"title_tr": "Petrol şokları, yapay zeka endişeleri ve kripto çöküşü: 2026 grafiklerle",
-"text": "Yazı, 2026 yılında yaşanan petrol şokları, yapay zeka endişeleri ve kripto çöküşünü grafiklerle ele alıyor. İran'daki savaş tahvilleri, altını ve para birimlerini alt üst ederken, yatırımcılar yapay zeka patlaması konusunda gerginleşti.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil shocks, AI jitters and a crypto crash — 2026 in charts"
-},
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
-"title_tr": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
-"text": "Federal Reserve, 8-9 Aralık 2026 tarihlerinde gerçekleştirilen Federal Açık Piyasa Komitesi toplantısının tutanaklarını kamuoyu ile paylaştı. Bu tutanaklar, komitenin politika kararı aldığı dönemdeki ekonomik ve finansal koşullara dair değerlendirmelerini içermektedir.",
-"facts": [],
-"impact": "",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Fed",
-"head": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
-},
-"https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories": {
-"title_tr": "Fed yetkilileri, enflasyon mücadelesinin duraksamasının ardından 2027'de daha agresif rate hikes desteği verdi",
-"text": "Fed yetkilileri, ABD'de enflasyon mücadelesinin duraksaması nedeniyle aralık başında endişe duyduklarını belirtti. Fiyat artışlarını yavaşlatma kararlılıklarını göstermek için 2027'de daha agresif rate hikes yapmaya istekli olduklarını sinyalini verdiler.",
-"facts": [
-"Dönem: Aralık başı",
-"Hedef dönem: 2027",
-"Politika: Daha agresif rate hikes"
-],
-"impact": "Piyasalarda sıkı para politikası beklentilerini güçlendirdi.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’"
-},
-"https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories": {
-"title_tr": "69 yaşında 4.000 dolar aylık gelir ve 146.000 dolar borç durumu",
-"text": "69 yaşında tam zamanlı çalışan bir birey, aylık 4.000 dolar geliri ve 146.000 dolar borcu olduğunu belirtti. Evinde 164.000 dolar özkaynağı ve 60.000 dolar değerinde arazisi bulunduğunu ifade etti.",
-"facts": [
-"Yaş: 69",
-"Aylık gelir: 4.000 dolar",
-"Borç: 146.000 dolar",
-"Ev özkaynağı: 164.000 dolar",
-"Arazi değeri: 60.000 dolar"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-},
-"https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main": {
-"title_tr": "Asya Borsaları Fed Tutanakları Öncesinde Karışık Seyretti",
-"text": "Asya hisse senetleri, tatil nedeniyle düşük hacimli işlemlerde karışık bir seyir izledi. Yatırımcılar, Federal Reserve'ün bir sonraki adımlarına dair ipuçları bulmak için en son toplantı tutanaklarını bekliyor.",
-"facts": [],
-"impact": "Yatırımcılar Fed tutanakları öncesinde temkinli ve karışık bir seyir izledi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes"
-},
-"https://www.bloomberght.com/istatistik-pozisyonlarina-bolunmus-turk-gumruk-tarife-cetveli-yayimlandi-3799282": {
-"title_tr": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli yayımlandı",
-"text": "Yeni yıla ilişkin İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli'ndeki ürünlerin ithalatında uygulanacak vergi hadleri belirlendi. Resmi Gazete'nin mükerrer sayısında yayımlanan Cumhurbaşkanlığı Kararı kapsamındaki tarife cetveli 1 Ocak 2027'de yürürlüğe girecek.",
-"facts": [
-"Karar Sayısı: 12174",
-"Yürürlük tarihi: 1 Ocak 2027"
-],
-"impact": "İthalatta uygulanacak vergi hadleri belirlenmiş oldu.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli yayımlandı"
-},
 "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
 "title_tr": "Yatırımcılar Fed tutanaklarını değerlendirirken kısa vadeli Treasury yield'leri geriledi",
 "text": "Fed'in aralık ayı toplantı tutanakları, yetkililerin enflasyon risklerinin yüksek olduğu konusunda hemfikir olduğunu ve yeni faiz artışlarının masada olduğunu gösterdi. Bu gelişmelerin ardından yatırımcılar Fed'in sonraki toplantısında faiz artırımı ihtimalini fiyatlarken, kısa vadeli Treasury yield'leri hafif geriledi. Açıklanan tutanaklar piyasalarda para politikasının sıkı kalmaya devam edeceğine işaret etti.",
@@ -8722,19 +8594,6 @@
 "from": "AA",
 "head": "Siyasilerden yeni yıl mesajları"
 },
-"https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Trump ABD'nin Küba'da mahsur kalan Amerikalıları kurtarmaya çalıştığını söylüyor",
-"text": "ABD Başkanı Donald Trump, ülkesinin Küba'ya düzenlediği askeri saldırının ardından Küba'da mahsur kalan Amerikalıları tahliye etmek için çalıştıklarını açıkladı. Saldırının Küba'nın ABD'ye tehdit oluşturan drone ve füzelerini hedef aldığını belirten Trump, istihbarat raporlarını ve iddiaları savunurken Küba yönetimi saldırıyı ve suçlamaları yalanladı.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Trump says US working to get stranded Americans out of Cuba"
-},
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-2026-boyunca-yogun-diplomatik-temaslarda-bulundu/4177570": {
 "title_tr": "İletişim Başkanı Duran: Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan, 2026 boyunca yoğun diplomatik temaslarda bulundu",
 "text": "İletişim Başkanı Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 2026 yılı boyunca gerçekleştirdiği yurt içi ve yurt dışı temasları ile diplomatik faaliyetlerini paylaştı. Erdoğan yıl boyunca 9 ülkeye 11 ziyaret gerçekleştirirken, çok sayıda liderle görüşme ve uluslararası zirve düzenledi. Bu çalışmalar, Türkiye'nin bölgesel ve küresel barış vizyonu doğrultusunda yürütüldü.",
@@ -11271,8 +11130,8 @@
 "scale": 2,
 "from": null,
 "head": "Garanti BBVA, veri sızıntısı iddialarını yalanladı",
-"tries": 1,
-"tried": 1798817144
+"tries": 2,
+"tried": 1798820342
 },
 "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
 "title_tr": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
@@ -11350,7 +11209,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı"
+"head": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
+"tries": 1,
+"tried": 1798820342
 },
 "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Savaş sürerken Rusların 2027 için umutları ve korkuları neler?",
@@ -11382,5 +11243,163 @@
 "scale": 2,
 "from": null,
 "head": "Trump, Cuba and a recipe for global conflict"
+},
+"https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427": {
+"title_tr": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+"text": "Tarım Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretim durdurma kararının arzda kesintiye yol açmasının beklenmediğini açıkladı. Açıklamada, birliğin payının toplam işletmelerin yüzde 7,6'sına karşılık geldiği ve kesim miktarlarının geçen yıla göre yüzde 1 yüksek olduğu belirtildi. Bakanlık, haksız fiyat artışlarına karşı gerekli tedbirlerin alındığını vurguladı.",
+"facts": [
+"Birliğe üye işletme oranı: %7,6",
+"Birliğe üye yetiştiricilerin işletme kapasitesi payı: %1,1",
+"Kümeslerdeki mevcut hayvan varlığı payı: %2,6",
+"Aralık ayı itibarıyla ticari etlik tavuk işletmelerindeki hayvan varlığı: 155,5 milyon",
+"Civciv girişleri ve kesim miktarları değişim oranı: Geçen yılın aynı dönemine göre %1 daha yüksek"
+],
+"impact": "Beyaz et arzında kesinti beklenmediği ve haksız fiyat artışlarına karşı tedbir alınacağı belirtildi.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama"
+},
+"https://www.sozcu.com.tr/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-p395520": {
+"title_tr": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+"text": "Tarım ve Orman Bakanlığı, üretimi durdurma kararının beyaz et arzında bir daralmaya yol açmasının beklenmediğini bildirdi. Ticari etlik tavuk işletmelerinde 155,5 milyon hayvan bulunduğunu belirten bakanlık, haksız fiyat artışlarına karşı piyasa gelişmelerinin takip edildiğini ifade etti. Tüketicilerin makul fiyatlarla erişiminin sağlanmasının öncelik olduğu vurgulandı.",
+"facts": [
+"Birlik işletmelerinin toplam işletmeler içindeki payı: %7,6",
+"Birlik üyelerinin işletme kapasitesi payı: %1,1",
+"Kümeslerdeki mevcut hayvan varlığı payı: %2,6",
+"Aralık ayı ticari etlik tavuk varlığı: 155,5 milyon",
+"Civciv girişleri ve kesim miktarları: Geçen yıla göre %1 daha yüksek"
+],
+"impact": "Beyaz et arzında daralma beklenmediği ve fiyat artışlarına karşı tedbir alındığı açıklandı.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması"
+},
+"https://www.aa.com.tr/tr/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti/4178172": {
+"title_tr": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret etti. Merkezi gezerek yürütülen faaliyetler hakkında bilgi alan Emine Erdoğan, atölyeleri inceleyip kadın emeğiyle yapılan üretimler ve dinletiler hakkında bilgi aldı. Ziyarette yöresel sanatların yaşatılmasına vurgu yapıldı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti"
+},
+"https://www.ekonomim.com/sirketler/roketsandan-2026da-ihracat-rekoru-1-milyar-dolar-asildi-haberi-941110": {
+"title_tr": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
+"text": "ROKETSAN, 2026 yılında ihracatını 1 milyar doların üzerine çıkararak rekor kırdı. Şirket, 3 milyar dolarlık yatırım programı başlatırken TAYFUN Blok-3'ü TSK envanterine kazandırdı ve 20 farklı savunma sisteminin seri üretim teslimatını gerçekleştirdi.",
+"facts": [
+"İhracat: 1 milyar doların üzerinde (2026)",
+"Yatırım programı: 3 milyar dolar",
+"Yeni envanter: TAYFUN Blok-3",
+"Teslimat: 20 farklı savunma sistemi"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"ROKETSAN",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı"
+},
+"https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Raúl Castro Küba'nın engelleri aşacağını söylüyor, Trump ise Castro'ların ülkeden ayrabileceğini belirtiyor",
+"text": "Eski Küba Devlet Başkanı Raúl Castro, ABD'nin askeri saldırısının ardından ülkenin tüm engelleri aşacağını ifade etti. ABD Başkanı Donald Trump ise Castro ailesinin ülkeden ayrılmasını beklediğini ve tüm seçeneklerin masada olduğunu söyledi. Küba yönetimi ABD iddialarını yalanlarken, saldırılar uluslararası alanda eleştirilere yol açtı.",
+"facts": [
+"Hedef: Havana deniz üssü",
+"ABD Başkanı: Donald Trump",
+"Eski Küba Devlet Başkanı: Raúl Castro"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
+},
+"https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1": {
+"title_tr": "Hakeem Jeffries gelişmiş yapay zeka modellerine ara verilmesini istedi",
+"text": "ABD Temsilciler Meclisi'nin yeni çoğunluk lideri Hakeem Jeffries, Financial Times'a yaptığı açıklamada önceliğin Amerikan halkının ve insanlığın güvenliği olması gerektiğini belirterek gelişmiş yapay zeka modellerine ara verilmesi çağrısında bulundu.",
+"facts": [
+"Öncelik: Amerikan halkının ve insanlığın güvenliği"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Hakeem Jeffries calls for pause of advanced AI models"
+},
+"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İsrail saldırıları Gazze'de 14 Filistinliyi öldürdü, sağlık görevlileri ve tanıklar bildiriyor",
+"text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 14 Filistinli hayatını kaybetti. İsrail ordusu saldırıların 'teröristleri' hedef aldığını belirtirken, BM verilerine göre savaşın başlangıcından bu yana 75.000'den fazla Filistinli yaşamını yitirdi.",
+"facts": [
+"Ölü sayısı: 14 Filistinli",
+"Toplam can kaybı (BM verisi): 75.000'den fazla"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say"
+},
+"https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426": {
+"title_tr": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
+"text": "BIST 100 endeksi günü yüzde 2,13 yükselişle 11.762,39 puandan tamamladı. Dolar/TL kuru 51,80 TL, ons altın 3.578 dolar ve Brent petrol 90,33 dolar seviyesinde işlem gördü. Günün verileri piyasalardaki hareketliliği yansıttı.",
+"facts": [
+"BIST 100 kapanış: 11.762,39 puan, %2,13 artış",
+"BIST 100 en yüksek: 11.790,88 puan",
+"BIST 100 en düşük: 11.528,31 puan",
+"Dolar/TL: 51,80 TL, %-0,06",
+"Euro/TL: 54,68 TL, %-0,01",
+"Ons altın: 3.578 dolar, %1,49",
+"Gram altın: 5.963,96 TL, %0,21",
+"Brent petrol: 90,33 dolar"
+],
+"impact": "Borsa günü yükselişle tamamlarken döviz kurlarında sınırlı düşüş, altın ve petrolde ise artış görüldü.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları"
+},
+"https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Atılan her adım bir zafer: Ölümcül İsviçre kayak merkezi yangınının üzerinden bir yıl geçti",
+"text": "Crans-Montana, hayatını kaybeden 41 kişiyi anarken, hayatta kalanlar yaşamı değiştiren yaralarla mücadele etmeye devam ediyor. Yangının üzerinden bir yıl geçti.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+"tries": 3
 }
 }
