@@ -1,14 +1,4 @@
 {
-"https://www.sozcu.com.tr/chp-li-meclis-uyesi-avukat-engin-yagcilar-yeniden-tutuklandi-p394943": {
-"title_tr": "CHP'li Meclis Üyesi Avukat Engin Yağcılar Yeniden Tutuklandı",
-"text": "Edirne'de rüşvet almaya teşebbüs suçlamasıyla yargılanan CHP'li belediye meclis üyesi Engin Yağcılar, tahliyesine yapılan itiraz üzerine mahkeme kararıyla yeniden tutuklandı. Sanık kaçma şüphesinin olmadığını savunurken, mahkeme kuvvetli suç şüphesini dikkate alarak tutuklama kararını onayladı.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"scale": 2,
-"from": "Sözcü",
-"head": "CHP'li meclis üyesi Avukat Engin Yağcılar yeniden tutuklandı"
-},
 "https://www.aa.com.tr/tr/dunya/belcika-savunma-bakani-ulkesinin-natonun-yuzde-2lik-savunma-harcamasi-hedefine-ulastigini-duyurdu/4175782": {
 "title_tr": "Belçika Savunma Bakanı Ülkesinin NATO'nun Yüzde 2'lik Savunma Harcaması Hedefine Ulaştığını Duyurdu",
 "text": "Belçika, 2025 ve 2026 yıllarında GSYH'sinin yüzde 2'sini savunmaya ayırarak NATO hedefine ulaştı. Ancak koalisyon hükümetinin dağılması ve yeni yatırımlardaki gecikmeler nedeniyle müttefikler arasında eleştiriler devam ediyor.",
@@ -3206,19 +3196,6 @@
 "scale": 2,
 "from": null,
 "head": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy."
-},
-"https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main": {
-"title_tr": "Petrol Fiyatları Yeni ABD Saldırı Endişeleriyle Toparlandı",
-"text": "Beklenenden yüksek gelen ABD ham petrol stok artışı raporunun ardından düşüş yaşayan petrol fiyatları toparlandı. Asya seansının erken saatlerinde fiyatlar yeni ABD saldırı endişeleriyle yükseliş kaydetti.",
-"facts": [],
-"impact": "Petrol fiyatları jeopolitik saldırı endişeleri ve stok verileri doğrultusunda dalgalanıyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes"
 },
 "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main": {
 "title_tr": "Yapay Zeka Ticaretindeki Çalkantı Wall Street'in İyimser Görünümünü Neredeyse Hiç Zedelemedi",
@@ -11181,5 +11158,40 @@
 "scale": 2,
 "from": null,
 "head": "Trump says ‘nothing imminent’ on Iran"
+},
+"https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main": {
+"title_tr": "Donald Trump'ın İran'a Yeni Saldırılar Değerlendirdiği Haberleriyle Oil Futures Yükseldi",
+"text": "ABD Başkanı Donald Trump'ın İran'a karşı yeni askeri saldırılar değerlendirdiğine yönelik haberler sonrasında oil prices sert yükseliş kaydetti. Brent crude oil futures %7 artışla $90.33 seviyesinden kapanırken, WTI futures %5.9 kazançla $80.87 seviyesine yükseldi. Bu gelişme, Hürmüz Boğazı'ndaki arz kesintileri ve jeopolitik risklerin piyasalarda yeniden fiyatlanmasına yol açtı.",
+"facts": [
+"Front-month Brent crude oil futures: artış %7, kapanış $90.33 a barrel",
+"U.S. West Texas Intermediate futures: artış %5.9, kapanış $80.87 a barrel",
+"WTI yıllık kazanç: yaklaşık %41",
+"Brent yıllık kazanç: %48"
+],
+"impact": "Jeopolitik risklerin ve olası askeri hareketlilik beklentisinin artmasıyla birlikte oil futures yukarı yönlü hareket etti.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/kopru-ve-otoyol-gecis-ucretlerine-zam-iste-2027-yili-yeni-tarifeleri-galeri-852813": {
+"title_tr": "Köprü ve otoyol geçiş ücretlerine zam: İşte 2027 yılı yeni tarifeleri",
+"text": "Karayolları Genel Müdürlüğü (KGM) tarafından köprü ve otoyol geçiş ücretleri 1 Ocak 2027 tarihi itibarıyla yeniden düzenlendi. Yeni tarife kapsamında 15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinde otomobil geçiş ücreti 75 liraya, Osmangazi ve 1915 Çanakkale köprülerinde ise 1.290 liraya çıkarıldı.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak 2027",
+"15 Temmuz Şehitler ve Fatih Sultan Mehmet köprüleri otomobil geçiş ücreti: 75 lira",
+"Osmangazi ve 1915 Çanakkale köprüleri otomobil geçiş ücreti: 1.290 lira"
+],
+"impact": "Ulaşım maliyetlerindeki artış genel enflasyon ve lojistik giderleri üzerinde yukarı yönlü baskı oluşturabilir.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Köprü ve otoyol geçiş ücretlerine zam: İşte 2027 yılı yeni tarifeleri"
 }
 }
