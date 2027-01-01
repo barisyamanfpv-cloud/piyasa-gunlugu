@@ -1,106 +1,4 @@
 {
-"https://www.ekonomim.com/ekonomi/issizlik-cift-haneye-goz-kirpti-yuzde-93-haberi-940780": {
-"title_tr": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
-"text": "Talebi kısmaya yönelik önlemlerin etkisiyle sanayi üretimindeki daralma ekonomik göstergelere yansımaya başladı. Açıklanan son verilere göre işsizlik oranı yüzde 9.3 seviyesinde gerçekleşti.",
-"facts": [
-"İşsizlik oranı: %9,3",
-"Etken: Talebi kısmaya yönelik önlemler ve sanayi üretimindeki daralma"
-],
-"impact": "",
-"importance": 8,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "İşsizlik çift haneye göz kırptı: Yüzde 9.3",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
-"title_tr": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"text": "Yazara göre, AB'nin sanayisini korumak için getirdiği “Made in EU” şartı Türkiye için tarife dışı engel riski oluşturmaktadır. Bu riskin aşılması için çalışmalar yürütülmektedir. Yazara göre Türkiye ile AB arasındaki ticaret hacmi 233 milyar dolar seviyesindedir.",
-"facts": [
-"Türkiye-AB ticaret hacmi: 233 milyar dolar"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
-"title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"text": "Yazara göre kripto para yatırımcılarını zorlu bir sürecin beklediği ve fiyatların yönünü Fed’in faiz politikası ile kurumsal yatırımcıların tercihlerinin belirleyeceği ifade edilmektedir. 2026 yılından umduklarını bulamayan yatırımcılar için 2027 yılı da zor geçecektir.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"tries": 3,
-"tried": 1798679904
-},
-"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": {
-"title_tr": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu",
-"text": "ABD Başkanı Trump, 28 Aralık'ta Küba'ya düzenlenen saldırılar hakkında Kongre’ye resmi bildirimde bulundu. Operasyonun Küba'nın insansız silah sistemlerinden kaynaklanan tehditlere karşı ve ulusal güvenliği korumak amacıyla sınırlı kapsamda yapıldığı belirtildi. Bildirim, operasyon öncesi Kongre'nin bilgilendirilmediği yönündeki eleştirilerin ardından geldi.",
-"facts": [
-"Saldırı tarihi: 28 Aralık",
-"Bildirim tarihi: 29 Aralık Salı"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu"
-},
-"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/yipranmadan-dolayi-erken-emekli-olunamayacak-mi-43432571": {
-"title_tr": "Yıpranmadan dolayı erken emekli olunamayacak mı?",
-"text": "Yazara göre, yıpranma hakkı olarak bilinen fiili hizmet süresi zammı riskli mesleklerde çalışanlar için kalkmamıştır ve bu çalışanlar erken emekli olmaya devam edebilecektir. SGK’nın yayımladığı listede yer alan genel müdür, rektör, finans müdürü gibi 4 binden fazla meslek ise bu haktan yararlanamayacaktır. Ayrıca okurun sorusuna istinaden, emeklilik dilekçesinin 2026 sonunda verilmesi halinde 2026 zamlarından yararlanılacağı, emekliliğin 2027'ye ertelenmesi durumunda ise bu zamlardan yararlanılmayacağı, ancak her iki durumda da sene başındaki seyyanen zam ve refah payı iyileştirmelerinin maaşa yansıyacağı belirtilmektedir.",
-"facts": [
-"Fiili hizmet süresi zammı ilave hizmet süresi: en fazla 5 yıl",
-"Emeklilik yaşından indirilen süre: en fazla 3 yıl",
-"SGK listesinde yer alan ve yıpranma hakkı olmayan meslek sayısı: 4 binden fazla",
-"Okurun prim gün sayısı: 9861",
-"Okurun e-devlette görünen maaşı: 100 bin 680 TL",
-"2026 yılı toplam zam oranı: yüzde 29.95"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Yıpranmadan dolayı erken emekli olunamayacak mı?"
-},
-"https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333": {
-"title_tr": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
-"text": "ABD Başkanı Donald Trump, Mar-a-Lago'da ulusal güvenlik ekibi ve kabine üyeleriyle basına kapalı bir toplantı gerçekleştirerek İran konusunu değerlendirdi. Toplantıya ABD Savunma Bakanı Pete Hegseth ile Genelkurmay Başkanı Dan Caine de katıldı. Beyaz Saray'dan toplantıya ilişkin resmi bir açıklama yapılmadı.",
-"facts": [
-"Toplantının yapıldığı yer: Mar-a-Lago",
-"Katılan yetkililer: ABD Savunma Bakanı Pete Hegseth, Genelkurmay Başkanı Dan Caine"
-],
-"impact": "",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor"
-},
 "https://www.ekonomim.com/sirketler/dogan-holdingden-3-milyar-660-milyon-tllik-karel-hamlesi-haberi-940805": {
 "title_tr": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
 "text": "Doğan Holding'in bağlı ortaklığı Öncü GSYO, Karel Elektronik'in tahsisli sermaye artırımına büyük bir fonla katılma kararı aldı. Bu hamleyle şirket, Karel Elektronik'in finansmanına 3 milyar 660 milyon TL katkı sağlayacak.",
@@ -11120,8 +11018,8 @@
 "scale": 2,
 "from": null,
 "head": "Gebze müteahhitlerinden ortak üretim modeli",
-"tries": 1,
-"tried": 1798832634
+"tries": 2,
+"tried": 1798836877
 },
 "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "New York'ta kamyon patlaması sekiz kişiyi yaraladı",
@@ -11314,7 +11212,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Quo Vadis S-400?"
+"head": "Quo Vadis S-400?",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -11331,7 +11231,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?"
+"head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "'İlkesiz gizlilik' ve 'veri özensizliği' 'malumat işportacılığını' besliyor",
@@ -11344,7 +11246,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor"
+"head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -11362,7 +11266,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!"
+"head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -11378,7 +11284,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türk lirası 2027’de nasıl bir yol izlemeli?"
+"head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -11393,7 +11301,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2027’de Türkiye ekonomisi (2)"
+"head": "2027’de Türkiye ekonomisi (2)",
+"tries": 1,
+"tried": 1798836877
 },
 "https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986": {
 "title_tr": "Özel: 2027 seçim yılı olmalıdır",
@@ -11409,5 +11319,113 @@
 "scale": 2,
 "from": "Hürriyet",
 "head": "Özel: 2027 seçim yılı olmalıdır"
+},
+"https://www.ekonomim.com/kose-yazisi/asgari-ucret-ve-dezenflasyon-programi/940793": {
+"title_tr": "Asgari ücret ve dezenflasyon programı",
+"text": "Yazara göre 2027 yılı için asgari ücret %30 oranında artırılarak 36.521 TL'ye yükseltildi. 2027 başındaki dolar kuru 51,75 TL alınarak yapılan hesaplamada asgari ücret yaklaşık 706 dolara denk geliyor. 2026 başında bu rakamın 654 dolar olduğu belirtiliyor.",
+"facts": [
+"2027 asgari ücret artış oranı: %30",
+"2027 asgari ücret: 36.521 TL",
+"2027 başı dolar kuru tahmini: 51,75 TL",
+"2027 dolar bazında asgari ücret: ~706 dolar",
+"2026 dolar bazında asgari ücret: 654 dolar"
+],
+"impact": "Yazar, asgari ücret artışının dezenflasyon programı üzerindeki etkilerine dikkat çekiyor.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Asgari ücret ve dezenflasyon programı"
+},
+"https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
+"title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
+"text": "Yazara göre PAGDER Yönetim Kurulu Başkanı Kenan Benliler'den Türk plastik sektörünün 2026 yılı değerlendirmesi ve 2027 yılı beklentileri ele alındı. Sektörün üretim gücü ve rekabet koşulları üzerine öngörüler paylaşıldı.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri"
+},
+"https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
+"title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
+"text": "Yazara göre küreselleşme ve dijitalleşmenin getirdiği uzaktan çalışma imkânlarıyla birlikte, yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda vergi istisnası sağlanması süreci değerlendiriliyor. Sermaye hareketleri ve uzaktan çalışanların vergilendirilmesi ele alınıyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması"
+},
+"https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
+"title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
+"text": "Yazara göre borsada nakit çevirme süresi 135 günü aşan 15 şirketin yedisinde süre 200 günün üzerine çıktı. Savunma, gıda ve otomotiv sektörlerinde tahsilat döngüsü uzarken, bazı büyük şirketler güçlü nakit rezervleriyle bilançolarında denge kuruyor.",
+"facts": [
+"Borsada nakit çevirme süresi 135 günü aşan şirket sayısı: 15",
+"Tukaş, Aselsan ve Otokar: Uzun tahsilat döngüsü",
+"Şişe Cam ve Rönesans Gayrimenkul: Güçlü nakit rezervleri"
+],
+"impact": "Uzun tahsilat döngüsüne sahip şirketlerin güçlü nakit rezervleriyle bilanço dengesi sağladığı belirtiliyor.",
+"importance": 0,
+"area": "yok",
+"companies": [
+[
+"Tukaş",
+"TUKAS"
+],
+[
+"Aselsan",
+"ASELS"
+],
+[
+"Otokar",
+"OTKAR"
+],
+[
+"Şişe Cam",
+"SISE"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor"
+},
+"https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
+"title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
+"text": "Yazara göre 2026 yılı vergi politikaları mükellefin üzerindeki enflasyonist baskıyı sınırlamayı ve kayıt dışılıkla mücadeleyi hedefliyor. Yazar, bu düzenlemelerin 2027 yılına yansımalarının dijitalleşme ekseninde şekilleneceğini öngörüyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2026 yılı vergi ajandası ve 2027 yansımaları"
+},
+"https://www.dunya.com/kose-yazisi/evden-cikan-genc-kafeye-degil-fabrikaya-kosunca/852689": {
+"title_tr": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
+"text": "Yazara göre 2017 yılında kahve zincirlerindeki uygun fiyatlı kahve ve sosyal ortam kafe kültürünün temellerini attı. Yazar, gençlerin tüketim ve çalışma alışkanlıklarındaki değişimleri irdeliyor.",
+"facts": [
+"2017 yılı 1 fincan kahve fiyatı: 5 lira",
+"2017 yılı 1 fincan kahve dolar karşılığı: 1.2 dolar"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…"
 }
 }
