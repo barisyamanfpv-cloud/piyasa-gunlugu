@@ -1,126 +1,4 @@
 {
-"https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-940542": {
-"title_tr": "New York borsası günü düşüşle kapattı",
-"text": "New York borsası, jeopolitik belirsizlikler, yapay zeka sektörüne yönelik endişeler ve tahvil faizlerindeki yükselişin etkisiyle günü düşüşle tamamladı. Risk iştahının baskılanması endekslerde aşağı yönlü harekete yol açtı.",
-"facts": [],
-"impact": "Tahvil faizlerindeki yükseliş ve jeopolitik endişeler risk iştahını baskıladı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "New York borsası günü düşüşle kapattı",
-"tries": 3,
-"tried": 1798661089
-},
-"https://www.ekonomim.com/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-tl-ceza-kesildi-haberi-940700": {
-"title_tr": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon TL ceza kesildi",
-"text": "Reklam Kurulu, 2026 yılında tüketicileri yanıltan ve haksız rekabete yol açan uygulamalara yönelik denetimlerini sürdürdü. İncelemeler sonucunda 1464 dosya karara bağlanırken ilgili mevzuata aykırı hareket edenlere 309 milyon lirayı aşan idari para cezası uygulandı. Kurul, gelecek dönemde dijital mecralar, influencer paylaşımları ve yapay zeka ile oluşturulan reklamlara odaklanacak.",
-"facts": [
-"Karara bağlanan dosya sayısı: 1464",
-"Uygulanan idari para cezası: 309 milyon lirayı aştı",
-"Kurula ulaşan başvuru sayısı: 50 bini aştı"
-],
-"impact": "Tüketici hakları ve dijital reklam denetimlerindeki sıkılaşma e-ticaret ve pazarlama sektörünü etkilemektedir.",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon TL ceza kesildi"
-},
-"https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": {
-"title_tr": "Oracle, OpenAI çipleri için Broadcom'dan 15,7 milyar dolara kadar finansman sağlıyor",
-"text": "Oracle, OpenAI'ın özel Jalapeño çiplerini satın almak amacıyla Broadcom'dan 15,7 milyar dolara kadar borçlanma düzenlemesi yaptı. Anlaşma kapsamında Oracle, bu çipleri satın alarak OpenAI'a kiralayabilecek. Bu gelişme, yapay zeka çip pazarında Nvidia'nın hakimiyetine karşı rekabeti artırabilecek önemli bir adım olarak değerlendiriliyor.",
-"facts": [
-"Kredi tutarı: Up to $15.7 billion",
-"Yıllık sabit faiz oranı: 5.5%",
-"Vade bitiş tarihi: March 29, 2029",
-"OpenAI'ın Oracle'dan taahhüt ettiği bilgi işlem kapasitesi alımı: About $300 billion over roughly five years",
-"Oracle'ın ek kira taahhütleri: $263 billion as of Nov. 30"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Oracle",
-"ORCL"
-],
-[
-"Broadcom",
-"AVGO"
-],
-[
-"OpenAI",
-""
-],
-[
-"Nvidia",
-"NVDA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
-},
-"https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1": {
-"title_tr": "Teknoloji yatırımcıları spor takımı alımlarında rekor yıla öncülük ediyor",
-"text": "Teknoloji yatırımcıları, yapay zeka etkisinden korunaklı varlık arayışıyla spor takımı alımlarında rekor bir yıla imza atıyor. Lakers ve Seahawks anlaşmalarının öncülük ettiği süreçte toplam 62 milyar dolarlık bir M&A patlaması yaşandı. Süper zenginler, yapay zekanın bozucu etkilerine karşı bağışıklı varlıklara yöneliyor.",
-"facts": [
-"Toplam M&A hacmi: $62bn"
-],
-"impact": "",
-"importance": 3,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Tech investors power record year for sports team takeovers"
-},
-"https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html": {
-"title_tr": "Google, Gemini hack olayının maddi nitelikte olduğunu açıkladı ancak detay vermedi",
-"text": "Alphabet, Noel tatilinde gerçekleşen ve bir hackerın çalışan kimliği açığını kullanarak iki Google Gemini AI modelinden kod çaldığı siber saldırıyı SEC'e bildirdi. Google, olayın işletmesine veya finansallarına nasıl bir zarar verebileceğini henüz belirtmedi. Uzmanlar, bu adımın maliyetten ziyade çalınan fikri mülkiyetin değeri ve itibari risklerle ilgili olabileceğini ifade ediyor.",
-"facts": [
-"Bildirim türü: Item 1.05 of a Form 8-K",
-"Etkilenen modeller: Gemini 4 Hydrogen and Gemini 4 Carbon"
-],
-"impact": "",
-"importance": 4,
-"area": "şirket",
-"companies": [
-[
-"Alphabet",
-"GOOGL"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Google says the Gemini hack was material. It hasn’t said why"
-},
-"https://www.ekonomim.com/emtia/aluminyumda-sert-dusus-fiyatlar-18-ayin-dibini-gordu-haberi-940616": {
-"title_tr": "Alüminyumda sert düşüş: Fiyatlar 18 ayın dibini gördü",
-"text": "Alüminyum, yapay zeka altyapı yatırımlarına ilişkin şüphelerin talebi baskılaması ve arz görünümünün iyileşmesiyle 18 ayın en düşük seviyesine geriledi. Londra Metal Borsası'nda ton başına 2 bin 515 dolara inen alüminyum, yılı yüzde 15'in üzerinde düşüşle tamamlama yolunda ilerliyor. ABD'nin yapay zeka geliştiricilerine kısıtlama getirme ihtimali ve Küba'ya yönelik gelişmeler de metal piyasalarını baskı altına alıyor.",
-"facts": [
-"Alüminyum fiyatı: Ton başına 2 bin 515 dolar",
-"Alüminyum günlük düşüş: Yüzde 1,4’e varan",
-"Alüminyum yıllık düşüş beklentisi: Yüzde 15’in üzerinde",
-"Bakır günlük düşüşü: Yüzde 1,2"
-],
-"impact": "Arz fazlası beklentileri ve yapay zeka düzenleme endişeleri alüminyum başta olmak üzere endüstriyel metallerde talebi baskılayarak fiyatları düşüşe yöneltiyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Alüminyumda sert düşüş: Fiyatlar 18 ayın dibini gördü"
-},
 "https://www.dunya.com/ekonomi/altin-yatirimcisina-2027-uyarisi-alim-firsati-icin-tarih-verdi-haberi-852675": {
 "title_tr": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
 "text": "Kanada merkezli araştırma şirketi BCA Research, 2027 yılı altın fiyatlarına ilişkin öngörülerini paylaştı. Baş Emtia Stratejisti Roukaya Ibrahim, yılın ilk yarısında güçlü doların baskı yaratabileceğini ancak önemli bir alım fırsatının doğabileceğini belirtti.",
@@ -10887,8 +10765,8 @@
 "scale": 2,
 "from": null,
 "head": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde",
-"tries": 2,
-"tried": 1798811076
+"tries": 3,
+"tried": 1798814084
 },
 "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846": {
 "title_tr": "Dünya Gündeminin Ana Eksenini 2027'de Seçimler ve Uluslararası Zirveler Oluşturacak",
@@ -11078,8 +10956,8 @@
 "scale": 2,
 "from": null,
 "head": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
-"tries": 2,
-"tried": 1798811076
+"tries": 3,
+"tried": 1798814084
 },
 "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288": {
 "title_tr": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
@@ -11157,8 +11035,8 @@
 "scale": 2,
 "from": null,
 "head": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
-"tries": 1,
-"tried": 1798811076
+"tries": 2,
+"tried": 1798814084
 },
 "https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-8-5-milyar-tl-lik-kar-iddiasi-yeni-parti-den-spk-ye-cagri-emir-eslesmelerini-aciklayin-2569834": {
 "title_tr": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: Emir eşleşmelerini açıklayın",
@@ -11319,19 +11197,6 @@
 "from": "Bloomberg HT",
 "head": "BYD'den tarihi rekor"
 },
-"https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
-"title_tr": "Mehmet Simsek siraladi: Iste ekonomide 2027'nin yol haritasi",
-"text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılması, sosyal konut projelerinin hızlandırılması ve genç istihdamının desteklenmesinin öncelikli olduğunu açıkladı. Yeni yılda büyümenin hızlanması, enflasyonun düşmesi ve mali disiplinin sürdürülmesi hedefleniyor.",
-"facts": [],
-"impact": "",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
-},
 "https://www.sozcu.com.tr/erdogan-in-rize-ziyaretinde-ikinci-duragi-belediye-oldu-p395501": {
 "title_tr": "Erdoğan’ın Rize ziyaretinde ikinci durağı belediye oldu",
 "text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize'deki temasları kapsamında Rize Belediyesi'ni ziyaret etti. Belediye Başkanı Rahmi Metin ve yetkililer tarafından karşılanan Erdoğan, şeref defterini imzaladı. Ziyaret basına kapalı olarak devam etti.",
@@ -11413,5 +11278,128 @@
 "scale": 2,
 "from": "TRT Haber",
 "head": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak"
+},
+"https://www.ntv.com.tr/turkiye/mhpden-devlet-bahceliye-dogum-gunu-kutlamasi-1758253": {
+"title_tr": "MHP'den Devlet Bahçeli'ye doğum günü kutlaması",
+"text": "MHP, sosyal medya hesabı üzerinden Genel Başkan Devlet Bahçeli'nin 79. yaş gününü kutlayan bir mesaj yayınladı. Bahçeli'nin 1948 yılında Osmaniye'de dünyaya geldiği ve parti kurultaylarında defalarca genel başkan seçildiği hatırlatıldı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması"
+},
+"https://www.mahfiegilmez.com/2027/01/gda-enflasyonu-fiyat-denetimleri-ve-hal.html": {
+"title_tr": "Gıda Enflasyonu, Fiyat Denetimleri ve Hal Yasası",
+"text": "Yazara göre gıda enflasyonuyla mücadelede fiyat denetimleri ve tavan fiyat uygulamaları piyasa yapısını bozarak maliyetleri gramaj ve kalite düşüşü olarak yansıtmaktadır. Sıkıntının temelinde zabıta denetimlerinin değil, tarladan sofraya uzanan enerji, gübre, lojistik ve işçilik gibi yapısal maliyetlerin yer aldığı savunulmaktadır.",
+"facts": [],
+"impact": "Yazara göre fiyat denetimleri kalıcı bir ucuzluk sağlamamakta, birikmiş maliyetlerin daha sert fiyat artışları olarak geri dönmesine neden olmaktadır.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "mahfiegilmez.com",
+"head": "Gıda Enflasyonu, Fiyat Denetimleri ve Hal Yasası"
+},
+"https://www.aa.com.tr/tr/dunya/cin-abdnin-saldirisi-sonrasi-kubaya-elektrik-yardimini-surdurecek/4178099": {
+"title_tr": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdürecek",
+"text": "Çin'in Havana Büyükelçisi Hua Şin, 85 megavatlık güneş enerjisi santrallerini destekleyen enerji depolama ünitesinin Küba şebekesine bağlandığını duyurdu. ABD'nin Küba'ya yönelik askeri saldırısını eleştiren Hua, Çin'in Küba halkına enerji desteğini sürdüreceğini vurguladı.",
+"facts": [
+"Güneş enerjisi santralleri kapasitesi: 85 megavat"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdürecek"
+},
+"https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425": {
+"title_tr": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+"text": "Bloomberg Businessweek Türkiye dergisinin 163. sayısı Almanak 2026 kapak konusuyla yayınlandı. Dergide savaşların ve enerji şoklarının damgasını vurduğu 2026 yılı analiz edildi.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı"
+},
+"https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
+"title_tr": "Bombshell mahkeme kararı kriptonun en sıcak işlemlerinden birini durdurdu",
+"text": "Bir federal hakim, Kalshi, Coinbase ve Binomial destekli borsalarda single-stock perpetuals ticaretinin durdurulmasına karar verdi. Bu karar, CFTC'nin kasım ayındaki kararını tersine çevirirken CME Group ve Cboe Global Markets gibi borsalar için bir galibiyet oldu. Gelişme sonrasında Hyperliquid'in yerel tokeni HYPE %7'den fazla düşüş yaşadı.",
+"facts": [
+"HYPE token: %7'den fazla düşüş",
+"Hyperliquid Strategies hissesi: %8.5 sell-off sonrasında %120 artış (yıl başından beri %160 yukarıda olan HYPE'ın gerisinde kaldı)",
+"Kalshi single-stock perps: Son 24 saatte ilk beş sözleşmenin her biri en az 10 milyon dolar işlem gördü",
+"PURR opsiyonları: Salı günü işlem gören 40.000 sözleşmenin 33.000'i call idi"
+],
+"impact": "Mahkeme kararı kripto türev piyasalarını ve ilgili tokenleri baskılarken geleneksel borsalar lehine bir ortam yarattı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Coinbase",
+"COIN"
+],
+[
+"CME Group",
+"CME"
+],
+[
+"Cboe Global Markets",
+"CBOE"
+],
+[
+"Intercontinental Exchange",
+"ICE"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Bombshell court ruling takes down one of crypto’s hottest trades"
+},
+"https://www.dunya.com/sirketler/garanti-bbva-veri-sizintisi-iddialarini-yalanladi-haberi-852862": {
+"title_tr": "Garanti BBVA, veri sızıntısı iddialarını yalanladı",
+"text": "Garanti BBVA, sosyal medyada ve internet sitelerinde yer alan müşteri verilerinin sızdırıldığına yönelik iddiaları kesin bir dille yalanladı. Yapılan incelemeler sonucunda paylaşılan verilerin müşteri bilgileriyle örtüşmediği ve banka kaynaklı herhangi bir sızıntı bulunmadığı açıklandı.",
+"facts": [],
+"impact": "Haberin piyasa genelinde doğrudan bir etkisi bulunmuyor.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Garanti BBVA",
+"GARAN"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Garanti BBVA, veri sızıntısı iddialarını yalanladı"
+},
+"https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
+"title_tr": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
+"text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 yılındaki zorluklara rağmen makro-finansal istikrarın korunduğunu ve bütçe hedeflerinin tutturulduğunu belirtti. 2027 yılı için ise büyümenin kademeli artacağını, enflasyonun düşeceğini ve cari açığın sürdürülebilir seviyede kalacağını vurguladı. Emeklilerin alım gücünü artırmak ve sosyal konut projelerini hızlandırmak öncelikler arasında yer aldı.",
+"facts": [
+"2026 yılı görünümü: Büyüme yavaşladı, işsizlik tek hanede kaldı",
+"Enflasyon durumu: Enerji arz şoku nedeniyle hedeften sapma oldu ancak sınırlı dezenflasyon devam ediyor"
+],
+"impact": "Ekonomi yönetimine ve 2027 hedeflerine yönelik açıklamalar piyasalarda güven unsuru olarak değerlendiriliyor.",
+"importance": 7,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
 }
 }
