@@ -1,207 +1,4 @@
 {
-"https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": {
-"title_tr": "Çin borsası 2022'den bu yana en kötü yılına hazırlanıyor. İşte 2027 beklentileri",
-"text": "Çin hisse senedi piyasaları, teknoloji odaklı küresel ralliden uzaklaşarak 2022'den bu yana en kötü yıllık performansına doğru ilerliyor. MSCI China Index bu yıl %22.2 düşerken, CSI 300 endeksi %15.51 geriledi. Analistler, gayrimenkul krizinin ve zayıf iç talebin şirket kârlılıklarını baskıladığını belirtiyor.",
-"facts": [
-"MSCI China Index düşüş: %22.2",
-"CSI 300 düşüş: %15.51",
-"Hang Seng Tech Index yıllık düşüş: %36",
-"Yeni konut başlangıçları düşüş (ilk 10 ay): %25",
-"Yeni konut satışları düşüş (ilk 10 ay): %14",
-"Çin'in AI adreslenebilir pazar tahmini (2030): $3 trilyon - $4 trilyon"
-],
-"impact": "Düşük değerlemeler ve olası ek politika destekleri Çin hisselerini destekleyebilir ancak iç tüketimdeki toparlanma anahtar rol oynamaya devam edecek.",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
-},
-"https://www.ekonomim.com/ekonomi/deik-baskani-olpaktan-made-in-eu-mesaji-turkiye-kapsam-disinda-kalirsa-farkli-adimlar-gundeme-gelebilir-haberi-940671": {
-"title_tr": "DEİK Başkanı Olpak'tan \"Made in EU\" mesajı: Türkiye kapsam dışında kalırsa farklı adımlar gündeme gelebilir",
-"text": "Ticaret Bakanı Ömer Bolat başkanlığında, AB'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası Ankara'da değerlendirildi. DEİK Başkanı Nail Olpak, Türkiye'nin Gümrük Birliği haklarının korunmasını istediklerini belirterek, kapsam dışı kalındığı takdirde mütekabiliyet temelinde \"Made in Türkiye\" yaklaşımı dahil farklı adımların atılabileceğini ifade etti.",
-"facts": [],
-"impact": "Türkiye'nin kapsam dışında bırakılması yeni sanayi yatırımları, teknoloji, istihdam ve rekabet gücü bakımından uzun vadeli riskler barındırıyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "DEİK Başkanı Olpak'tan \"Made in EU\" mesajı: Türkiye kapsam dışında kalırsa farklı adımlar gündeme gelebilir"
-},
-"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990": {
-"title_tr": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-"text": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı Ahmet Özer hakkındaki görevden uzaklaştırma tedbir kararını iki ay daha uzattı. MHP Genel Başkan Yardımcısı Feti Yıldız karara tepki göstererek durumun Terörsüz Türkiye sürecinin siyasal iklimine uyumlu olmadığını belirtti.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "NTV",
-"head": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi"
-},
-"https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main": {
-"title_tr": "Avrupa Borsa Endeksleri Açılışta Yükseldi",
-"text": "Avrupa'nın borsa endeksleri güne alıcılı bir başlangıç yaptı. Düşük petrol fiyatları enerji yoğun hisseleri desteklerken Stoxx 600 endeksi %0.3 yükseldi.",
-"facts": [
-"Stoxx 600 değişim: %0.3"
-],
-"impact": "Düşük petrol fiyatları enerji yoğun hisseleri destekledi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "European Stock Indexes Rise at Open"
-},
-"https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates": {
-"title_tr": "Lüks grup Kering'in CEO'su, en üst düzey Gucci müşterilerinin inekler gibi sağlandığını söylemesinin ardından \"gerçekten üzgün\" olduğunu belirtti",
-"text": "Kering CEO'su Luca de Meo, Gucci çalışanlarıyla yaptığı toplantıda büyük harcama yapan lüks tüketici kitlesi için sarf ettiği talihsiz sözler nedeniyle özür diledi. Söz konusu toplantıda yıllık 100.000 avrodan fazla harcama yapan müşterileri eleştiren de Meo'nun ifadeleri sızdırılmıştı. Yaşanan gelişmelerin ardından Kering hisseleri %2 oranında değer kaybetti.",
-"facts": [
-"Kering hisse değişimi: -%2"
-],
-"impact": "Kering hisseleri yapılan talihsiz açıklamaların ardından %2 geriledi.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kering",
-"KER"
-],
-[
-"Meta",
-"META"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Guardian",
-"head": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live"
-},
-"https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories": {
-"title_tr": "35 yaşında bir seyyar ev alınmalı mı? Asansörü tamir etmeyen ev sahibine dava açılabilir mi? Bunlar 2026'daki en çok okunan Dollar Signs köşe yazılarımızdı.",
-"text": "Yazara göre, yüksek konut maliyetleriyle başa çıkmak ve sinir bozucu iş arkadaşları 2026 yılındaki okuyucu sorularının öne çıkan temaları oldu. Yazıda, bu konuların tüketiciler için yıl boyunca en çok merak edilen başlıklar arasında yer aldığına dikkat çekiliyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026."
-},
-"https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Bite Club'da Kaynaşmak: Asla katılmayı ummayacağınız köpekbalığı saldırısı kurtulanlar grubu",
-"text": "Köpekbalığı saldırısından sağ kurtulan Dave Pearson, yaşadığı travmatik deneyimin ardından benzer olaylar yaşayan mağdurlar için Bite Club destek grubunu kurdu. Küresel bir boyuta ulaşan bu topluluk, yalnızca köpekbalığı değil timsah ve aslan gibi vahşi hayvan saldırısına uğrayan kişileri de bir araya getiriyor. Üyeler, fiziksel iyileşme sürecinin yanı sıra psikolojik dayanışma ve ortak tecrübe paylaşımıyla birbirine destek oluyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Bonding at Bite Club: The shark attack survivor group you hope to never join"
-},
-"https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html": {
-"title_tr": "Restoran iflasları 2026'da rekor seviyeye ulaştı",
-"text": "Tüketicilerin dışarıda daha az yemek yemesi ve borçlanma maliyetlerinin artması nedeniyle 2026 yılında restoran iflasları rekor kırdı. 16 Aralık itibarıyla en az 790 restoran iflas koruması için başvururken, büyük ölçekli franchise işletmeleri de bu süreçten olumsuz etkilendi. Yüksek faiz oranları, artan iş gücü ve gıda maliyetleri ile daralan marjlar, sektördeki sıkıntıların 2027'nin ilk yarısında da devam edeceğine işaret ediyor.",
-"facts": [
-"İflas eden restoran sayısı (16 Aralık itibarıyla): 790",
-"Yılın ilk yarısında kalıcı olarak kapanan ABD restoran lokasyonu: yaklaşık 7.600",
-"Fed hedef faiz aralığı: %4 - %4,25",
-"Kârlı olmayan restoran operatörleri oranı (2025): %42",
-"Kârlı olmayan franchise restoran oranı (2026): %16"
-],
-"impact": "Yüksek borçlanma maliyetleri, artan maliyetler ve düşen müşteri trafiği restoran sektöründe iflas dalgasını tetiklerken, bu trendin 2027'nin ilk yarısında da sürmesi bekleniyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [
-[
-"Tasty Chick'n LLC",
-""
-],
-[
-"Meritage Hospitality",
-""
-],
-[
-"Sailormen Inc.",
-""
-],
-[
-"Fat Brands",
-"FAT"
-],
-[
-"Domino's Pizza",
-"DPZ"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Restaurant bankruptcies hit record high in 2026"
-},
-"https://www.borsagundem.com.tr/peker-gyodan-digh-maslak-ile-birlesme-islemine-spk-onayi": {
-"title_tr": "Peker GYO’dan DIGH Maslak ile Birleşme İşlemine SPK Onayı",
-"text": "Peker GYO'nun DIGH Maslak’ı devralmak suretiyle gerçekleştireceği birleşme işlemine ilişkin duyuru metni SPK tarafından 29 Aralık 2026 tarihli toplantıda onaylandı. İşlemde 30 Haziran 2026 tarihli finansal tablolar esas alınacak olup, birleşme nedeniyle şirket sermayesinde artırım yapılmayacak.",
-"facts": [
-"SPK Onay Tarihi: 29 Aralık 2026",
-"İlk Yönetim Kurulu Karar Tarihi: 31 Aralık 2025",
-"Yenilenen Yönetim Kurulu Karar Tarihi: 21 Aralık 2026",
-"Esas Alınan Finansal Tablo Tarihi: 30 Haziran 2026",
-"Sermaye Artışı: Yok"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Peker Gayrimenkul Yatırım Ortaklığı A.Ş.",
-"PEKGY"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Peker GYO’dan DIGH Maslak ile Birleşme İşlemine SPK Onayı"
-},
-"https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main": {
-"title_tr": "Yükselen Treasury Yield ve Düşük İşlem Hacmi Ortasında ABD Hisseleri Düştü",
-"text": "Yılın son haftasında trading hacminin düşük seyretmesi ve Treasury yield oranlarının yükselmesiyle ABD hisseleri geriledi.",
-"facts": [],
-"impact": "Yüksek Treasury yield oranları ve düşük trading hacmi ABD hisselerinde düşüşe yol açtı.",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading"
-},
-"https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories": {
-"title_tr": "VIX Ekim Ayından Bu Yana En Düşük Seviyesinde",
-"text": "Wall Street'in korku endeksi olarak bilinen VIX, ekim ayından bu yana en düşük seviyesine geriledi. Yoğun ekonomik veri akışı yaklaşırken bu durum piyasalarda rehavete işaret ediyor.",
-"facts": [
-"VIX Seviyesi: Ekim ayından bu yana en düşük seviye"
-],
-"impact": "Düşük VIX seviyesi yeni yılda hisse senedi piyasaları için risk sinyali verebilir.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year"
-},
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": {
 "title_tr": "Yemen hükümeti: Husilerin Taiz'de düzenlediği balistik füze saldırısında 1 kişi öldü, 52 kişi yaralandı",
 "text": "Yemen hükümetine göre Husilerin Taiz kentindeki bir mahalleye düzenlediği balistik füze saldırısında 1 kişi hayatını kaybetti, 52 sivil yaralandı. Saldırı, bölgedeki insani koşulları ağırlaştırırken hükümet uluslararası topluma acil adım çağrısında bulundu.",
@@ -10826,8 +10623,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul'da aralık ayı enflasyonu belli oldu",
-"tries": 2,
-"tried": 1798804681
+"tries": 3,
+"tried": 1798807792
 },
 "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845": {
 "title_tr": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
@@ -10845,8 +10642,8 @@
 "scale": 2,
 "from": null,
 "head": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
-"tries": 2,
-"tried": 1798804681
+"tries": 3,
+"tried": 1798807792
 },
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-ar-ge-ve-teknoloji-amacli-ithalatta-gumruk-kolayligi-968752.html": {
 "title_tr": "Ticaret Bakanlığından ArGe ve teknoloji amaçlı ithalatta gümrük kolaylığı",
@@ -11165,8 +10962,8 @@
 "scale": 2,
 "from": null,
 "head": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
-"tries": 1,
-"tried": 1798802433
+"tries": 2,
+"tried": 1798807792
 },
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html": {
 "title_tr": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
@@ -11236,8 +11033,8 @@
 "scale": 2,
 "from": null,
 "head": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler",
-"tries": 1,
-"tried": 1798804681
+"tries": 2,
+"tried": 1798807792
 },
 "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Trump, Ticaret Savaşının Tırmanmasıyla Kanada'ya Yönelik ABD Otomobil Tarifelerini Artırdı",
@@ -11285,7 +11082,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde"
+"head": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde",
+"tries": 1,
+"tried": 1798807792
 },
 "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846": {
 "title_tr": "Dünya Gündeminin Ana Eksenini 2027'de Seçimler ve Uluslararası Zirveler Oluşturacak",
@@ -11474,6 +11273,194 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu"
+"head": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
+"tries": 1,
+"tried": 1798807792
+},
+"https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288": {
+"title_tr": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin 79'uncu yaş günü dolayısıyla kendisine 79 adet kırmızı gül gönderdi. İki lider gerçekleştirdikleri telefon görüşmesinde 2027 yılının barış, huzur ve esenlik getirmesi temennisinde bulundu.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül"
+},
+"https://www.sozcu.com.tr/cumhurbaskani-erdogan-cuma-namazini-rize-de-sahil-camii-nde-kildi-p395453": {
+"title_tr": "Cumhurbaşkanı Erdoğan cuma namazını Rize'de Sahil Camii'nde kıldı",
+"text": "Memleketi Rize'de bulunan Cumhurbaşkanı Recep Tayyip Erdoğan cuma namazını Sahil Camii'nde kıldı. Namaz sonrası vatandaşlarla sohbet eden Erdoğan çocuklara harçlık verdikten sonra Rize Valiliği'ne geçti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Cumhurbaşkanı Erdoğan cuma namazını Rize'de Sahil Camii'nde kıldı"
+},
+"https://www.bloomberght.com/pekin-den-abd-nin-cin-otomobillerini-yasak-yasasina-karsi-hamle-3799421": {
+"title_tr": "Pekin'den ABD'nin Çin otomobillerini yasak kararına tedbir açıklaması",
+"text": "Çin Ticaret Bakanlığı, ABD'nin Çin menşeli otomobillerin ithalatını, üretimini ve satışını yasaklayan kararını kınadı. Bakanlık, Çinli şirketlerin haklarını korumak için kararlı karşı tedbirler alacaklarını açıkladı.",
+"facts": [
+"Yürürlük tarihi: 17 Aralık",
+"Hedef: Çin menşeli otomobiller",
+"Yasak bitiş yılı: 2042"
+],
+"impact": "Çinli şirketlerin haklarını korumak için kararlı karşı tedbirler alınacağı belirtildi.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Pekin'den ABD'nin Çin otomobillerini yasak kararına tedbir açıklaması"
+},
+"https://www.ntv.com.tr/turkiye/belediye-baskani-tarih-verdi-bir-ile-daha-metro-geliyor-1758286": {
+"title_tr": "Belediye başkanı tarih verdi. Bir ile daha metro geliyor",
+"text": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı'nın bahar aylarında hizmete açılmasının hedeflendiğini açıkladı. Projenin hayata geçmesiyle yaklaşık 50-55 bin aracın trafikten çekilmesi bekleniyor.",
+"facts": [
+"Hedeflenen açılış dönemi: Bahar ayları",
+"Trafikten çekilmesi beklenen araç sayısı: 50-55 bin"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Belediye başkanı tarih verdi. Bir ile daha metro geliyor"
+},
+"https://www.ekonomim.com/sirketler/borclari-servetini-katladi-patrona-muebbet-hapis-sirkete-iflas-haberi-941080": {
+"title_tr": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
+"text": "Çin mahkemesi, emlak devi Evergrande'nin ana kuruluşu Hengda hakkında iflas kararı aldı. Şirketin devasa borçlarına karşılık nakit varlığının çok yetersiz olduğu belirtilirken, kurucusu hakkında müebbet hapis cezası verildiği açıklandı.",
+"facts": [
+"Şirket: Evergrande (Hengda)",
+"Borç: 1,2 trilyon yuan",
+"Nakit: 380 milyon yuan",
+"Kurucu cezası: Ağustos 2026'da müebbet hapis"
+],
+"impact": "",
+"importance": 5,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!"
+},
+"https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-8-5-milyar-tl-lik-kar-iddiasi-yeni-parti-den-spk-ye-cagri-emir-eslesmelerini-aciklayin-2569834": {
+"title_tr": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: Emir eşleşmelerini açıklayın",
+"text": "YENİ Parti Milletvekili Ümit Özlale, Işıklar Enerji ve Yapı Holding AŞ hisselerindeki işlemlere ilişkin toplam 8,5 milyar TL'lik kâr iddialarını gündeme getirdi. Özlale, Sermaye Piyasası Kurulu'na seslenerek emir eşleşmelerinin ve fon işlemlerinin açıklanmasını istedi.",
+"facts": [
+"Hisse: Işıklar Enerji ve Yapı Holding AŞ (IEYHO)",
+"Toplam pozitif kâr: 8,5 milyar TL",
+"Gerçekleşmiş kâr: 2,82 milyar TL",
+"Kâğıt üzerindeki kâr: 5,68 milyar TL",
+"Pay oranı: %55 (Nusret Altınbaş ve Alnus Yatırım)"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Işıklar Enerji ve Yapı Holding AŞ",
+"IEYHO"
+]
+],
+"codes": [
+"IEYHO"
+],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: 'Emir eşleşmelerini açıklayın'"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-parti-den-kopru-ve-otoyol-zamlarina-tepki-30-yillik-ozellestirme-surecine-dikkat-cekti-muflis-tuccar-2569832": {
+"title_tr": "YENİ Parti'den köprü ve otoyol zamlarına tepki! 30 yıllık özelleştirme sürecine dikkat çekti: Müflis tüccar...",
+"text": "1 Ocak 2027 tarihi itibarıyla köprü ve otoyol geçiş ücretlerinde artışa gidildi. YENİ Parti Grup Başkanvekili Gökhan Günaydın, yeni tarifelere ve Hazine ödemelerine tepki göstererek özelleştirme politikalarını eleştirdi.",
+"facts": [
+"Gebze-İzmir Otoyolu geçiş ücreti: 3.280 TL",
+"Osmangazi ve 1915 Çanakkale köprüleri geçiş ücreti: 1.290 TL",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "YENİ Parti'den köprü ve otoyol zamlarına tepki! 30 yıllık özelleştirme sürecine dikkat çekti: 'Müflis tüccar...'"
+},
+"https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Ölümcül İsviçre kayak merkezi yangınının üzerinden bir yıl geçti",
+"text": "Kazazedeler ve aileleri olay yerinde sessiz anma gerçekleştirirken, programa İsviçre'nin yeni başkanı Ignazio Cassis katıldı.",
+"facts": [
+"Yaralılar: En az 100 kişi",
+"Anma saati: 01.26"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
+},
+"https://www.aa.com.tr/tr/dunya/gazzedeki-egitim-bakanligi-israil-gazzeli-cocuklari-yasam-ve-egitim-haklarindan-mahrum-birakmayi-surduruyor/4177931": {
+"title_tr": "Gazze'deki Eğitim Bakanlığı: İsrail, Gazzeli çocukları yaşam ve eğitim haklarından mahrum bırakmayı sürdürüyor",
+"text": "İsrail'in Gazze'ye düzenlediği saldırılarda çok sayıda sivil ve çocuk hayatını kaybetti. Eğitim Bakanlığı, uluslararası toplumun yaşanan trajedi karşısında sessiz kalmasını kınadı. Saldırıların bölgedeki altyapının yüzde 90'ını tahrip ettiği ve temel ihtiyaçların girişinin engellendiği belirtildi.",
+"facts": [
+"Ölen Filistinli sayısı: 75 binden fazla",
+"Yaralı sayısı: 176 binden fazla",
+"Altyapı tahribat oranı: yaklaşık yüzde 90",
+"Bölgedeki nüfus: yaklaşık 2,4 milyon"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Gazze'deki Eğitim Bakanlığı: İsrail, Gazzeli çocukları yaşam ve eğitim haklarından mahrum bırakmayı sürdürüyor"
+},
+"https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html": {
+"title_tr": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+"text": "Türkiye Elektrik İletim AŞ (TEİAŞ), kapasite mekanizması kapsamında 14 elektrik üretim santraline kasım ayı için toplam 1 milyar 87 milyon 800 bin lira ödeme yapacak. Doğal gaz yakıtlı 14 santralin her birine 77 milyon 700 bin lira ödenecek. Ödemeler elektrikte arz güvenliğini ve sürdürülebilirliği sağlamak amacıyla gerçekleştiriliyor.",
+"facts": [
+"Toplam kapasite ödemesi: 1 milyar 87 milyon 800 bin lira",
+"Yararlanan santral sayısı: 14",
+"Santral başına ödeme: 77 milyon 700 bin lira",
+"Dönem: Kasım ayı",
+"İlgili kurum: TEİAŞ"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Elektrik santrallerine kasımda 1,09 milyar liralık destek"
+},
+"https://www.aa.com.tr/tr/dunya/filistinin-ankara-buyukelcisi-ebu-ceys-tum-dunya-sussa-bile-turkiye-filistinin-yaninda-olmayi-surdurecek/4177840": {
+"title_tr": "Filistin'in Ankara Büyükelçisi Ebu Ceyş: Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek",
+"text": "Filistin'in Ankara Büyükelçisi Ebu Ceyş, Galata Köprüsü'nde düzenlenen eylemde katılımcılara hitap etti. Türk halkına ve yetkililere Filistin'e verdikleri destekten ötürü teşekkür etti. Filistin halkının topraklarında direnmeye devam edeceğini vurguladı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Filistin'in Ankara Büyükelçisi Ebu Ceyş: Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek"
 }
 }
