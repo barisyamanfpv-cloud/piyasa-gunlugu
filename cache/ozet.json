@@ -1,66 +1,4 @@
 {
-"https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": {
-"title_tr": "Bakan Çiftçi: Vatandaşımızı eylül ayı itibarıyla evlerine kavuşturacağız",
-"text": "Van'da meydana gelen depremlerin ardından yürütülen iyileştirme ve barınma çalışmaları hakkında açıklama yapan yetkililer, 1 Eylül itibarıyla evlerin hak sahiplerine teslim edilmesinin planlandığını bildirdi. Açıklamada depremzedelere yönelik 2,5 milyon lira tutarında Evini Yapana Yardım desteği sağlanacağı ifade edildi.",
-"facts": [
-"Afet bölgesi toplam yardım tutarı: 190 milyon lira",
-"AFAD yardımı: 100 milyon lira",
-"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı yardımı: 50 milyon lira",
-"Aile ve Sosyal Hizmetler Bakanlığı yardımı: 40 milyon lira",
-"Evini Yapana Yardım desteği: 2,5 milyon lira",
-"Evini Yapana Yardım ödemesiz dönem: 2 yıl",
-"Evini Yapana Yardım vade: 18 yıl sıfır faizli eşit taksit"
-],
-"impact": "",
-"importance": 2,
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Çiftçi: Vatandaşımızı eylül ayı itibarıyla evlerine kavuşturacağız"
-},
-"https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": {
-"title_tr": "İsrail basını: ABD, Tel Aviv ve Şam yönetimlerine iletişim kanalı kurulması için baskı uyguluyor",
-"text": "ABD yönetimi, İsrail ve Suriye'nin Lübnan-İsrail benzeri resmi ve doğrudan bir iletişim kanalı kurması için baskı yapıyor. Şam yönetimi ise olası müzakereler için işgalin sonlandırılması ve Dürzi gruplara destek gibi konularda somut adımlar atılmasını bekliyor.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"scale": 2,
-"from": "AA",
-"head": "İsrail basını: ABD, Tel Aviv ve Şam yönetimlerine iletişim kanalı kurulması için baskı uyguluyor"
-},
-"https://www.bloomberght.com/stellantis-abd-deki-batarya-girisimindeki-hissesini-samsung-sdi-ya-satiyor-3799248": {
-"title_tr": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
-"text": "Stellantis, StarPlus Energy'deki yüzde 49'luk hissesini 812 milyon dolara Samsung SDI'ya devredeceğini açıkladı. Anlaşmanın 2027'de tamamlanması beklenirken, Samsung SDI tesisin tek sahibi konumuna gelecektir.",
-"facts": [
-"Hisse devir oranı: Yüzde 49",
-"Devir bedeli: 812 milyon dolar",
-"İşlemin tamamlanma hedefi: 2027",
-"StarPlus Energy ilk yatırım planı: 6,3 milyar doları aşkın"
-],
-"impact": "Stellantis hisseleri bu yıl yaklaşık yüzde 70 değer kaybetti.",
-"importance": 5,
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor"
-},
-"https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-2027de-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak/4175688": {
-"title_tr": "Ticaret Bakanı Bolat: 2027'de Emekliler Başta Olmak Üzere Toplumsal Kesimler Rahatlatılacak",
-"text": "Ticaret Bakanı Ömer Bolat, Türkiye ekonomisinin son 24 yılda kesintisiz büyüdüğünü ve ihracatın güçlü seyrini sürdürdüğünü belirtti. Bütçedeki deprem harcamalarının payının azalmasıyla birlikte yeni yılda emekliler başta olmak üzere toplumsal kesimlerin refahını artıracak adımlar atılacağını duyurdu. Ayrıca ihracatçılara yönelik finansman destekleri ve piyasayı canlandıracak yeni tedbirlerin yakında hayata geçirileceğini açıkladı.",
-"facts": [
-"Milli gelir: 1 trilyon 762 milyar dolar",
-"Ortalama büyüme oranı (9 ay): %2,6",
-"Üçüncü çeyrek büyüme oranı: %3",
-"İstihdam: 32,5 milyon kişi",
-"İşsizlik oranı: 42 aydır tek hanede",
-"2027-2029 dönemi büyüme hedefi: %4,2",
-"Deprem harcamaları toplamı: Yaklaşık 5,4 trilyon lira (105 milyar dolar)",
-"Cari işlemler açığının milli gelire oranı (2026 3. çeyrek): %2,2"
-],
-"impact": "Bütçe imkanlarının genişlemesi ve finansman desteklerinin artırılması, iç piyasada canlanma beklentilerini desteklerken ihracatçı sektörlere olumlu yansıyacak.",
-"importance": 6,
-"scale": 2,
-"from": "AA",
-"head": "Ticaret Bakanı Bolat: 2027'de başta emekliler olmak üzere toplumsal kesimler rahatlatılacak"
-},
 "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Almanya'da Bina Çökmesi Sonucu Sekiz Kişi Hayatını Kaybetti, Soruşturma Sürüyor",
 "text": "Almanya'nın Leverkusen kentinde bir binanın çökmesi sonucu yedi yaşında bir çocuk dahil sekiz kişi yaşamını yitirdi. Alman polisi, patlamaya bir bin sakininin neden olup olmadığını araştırıyor. Arama kurtarma çalışmalarının tamamlanmasının ardından yetkililer olayla ilgili dijital materyalleri incelemeye aldı.",
@@ -8352,21 +8290,6 @@
 "from": "AA",
 "head": "Siyasette 2026'da öne çıkan gelişmeler"
 },
-"https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main": {
-"title_tr": "Yen Zayıflığı Olası BOJ Müdahale Beklentilerini Canlı Tutuyor",
-"text": "Dolar yen karşısında 162.47 seviyesinde yatay seyretti. Japon para birimindeki zayıflık, trader'ların BOJ'un döviz piyasalarına olası bir müdahalede bulunabileceği yönündeki beklentilerini artırdı.",
-"facts": [
-"Dolar/Yen: 162.47"
-],
-"impact": "Japon yenindeki zayıflık, piyasalarda BOJ müdahale beklentilerini canlı tutuyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive"
-},
 "https://www.dunya.com/ekonomi/abdde-issizlik-maasi-basvurulari-188-bine-yukseldi-haberi-852773": {
 "title_tr": "ABD'de işsizlik maaşı başvuruları 188 bine yükseldi",
 "text": "ABD'de ilk kez işsizlik maaşı başvurusunda bulunanların sayısı 26 Aralık ile sona eren haftada 188 bine yükseldi. Veri piyasa beklentilerine paralel gerçekleşirken, devam eden başvurular ise 1 milyon 637 bine geriledi.",
@@ -10710,8 +10633,8 @@
 "scale": 2,
 "from": null,
 "head": "Fırtınalı 2026’nın mirası, 2027’nin zorlu yol haritası",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.dunya.com/kose-yazisi/yuzde-30-artirilan-ve-pas-gecilen-vergilerin-anlami/852779": {
 "title_tr": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
@@ -10728,8 +10651,8 @@
 "scale": 2,
 "from": null,
 "head": "Yüzde 30 artırılan ve pas geçilen vergilerin anlamı…",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1": {
 "title_tr": "ABD hisseleri 2022'den bu yana en kötü yılda sınırlı kazanç elde etti",
@@ -10758,8 +10681,8 @@
 "scale": 2,
 "from": null,
 "head": "Öngörülemeyeni öngörebileceğimiz bir yeni yıl",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.dunya.com/kose-yazisi/yeni-yildan-ilk-beklenti-hatirlamak-mi-hatirlanmak-mi/852781": {
 "title_tr": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
@@ -10773,8 +10696,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yıldan ilk beklenti: Hatırlamak mı, hatırlanmak mı?",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.dunya.com/kose-yazisi/2027-yilinda-konut-aliminda-beklemenin-maliyeti/852797": {
 "title_tr": "2027 yılında konut alımında beklemenin maliyeti",
@@ -10788,8 +10711,8 @@
 "scale": 2,
 "from": null,
 "head": "2027 yılında konut alımında beklemenin maliyeti",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": {
 "title_tr": "Suudi ordusuna göre Husiler güney Kızıldeniz'deki petrol geçiş noktasına mayın yerleştirdi",
@@ -10819,8 +10742,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yıla girerken",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.dunya.com/kose-yazisi/ingiltere-ile-serbest-ticaret-anlasmasi-sta-ve-otomotiv-sektorune-etkisi/852782": {
 "title_tr": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
@@ -10834,8 +10757,8 @@
 "scale": 2,
 "from": null,
 "head": "İngiltere ile Serbest Ticaret Anlaşması (STA) ve otomotiv sektörüne etkisi",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main": {
 "title_tr": "Artan İran Gerilimiyle ABD Hisseleri Yılın Son Gününü Düşüşle Kapattı",
@@ -10869,8 +10792,8 @@
 "scale": 2,
 "from": null,
 "head": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
-"tries": 2,
-"tried": 1798760955
+"tries": 3,
+"tried": 1798766811
 },
 "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Kübalılar ABD saldırılarının ardından değişim çağrısı yapıyor",
@@ -10978,8 +10901,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’nin ilk moda dalgası: “Git kendini roastlat”",
-"tries": 1,
-"tried": 1798760955
+"tries": 2,
+"tried": 1798766811
 },
 "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": {
 "title_tr": "Trump, Kanada otomobil tarifelerini yüzde 35'e yükseltti",
@@ -11135,5 +11058,93 @@
 "scale": 2,
 "from": "AA",
 "head": "İçişleri Bakanı Çiftçi: Halkımızın 2027 yılına huzurla, güvenle girebilmesi için tüm tedbirleri planladık"
+},
+"https://www.cumhuriyet.com.tr/yazarlar/nergis-simsek/maden-yeralti-ve-yerustu-calismalarim-var-ne-zaman-emekli-olurum-2569705": {
+"title_tr": "Maden yeraltı ve yerüstü çalışmalarım var ne zaman emekli olurum?",
+"text": "Yazara göre, 2008 Ekim sonrası yeraltı maden işlerinde çalışmaya başlayanların emekliliği için en az 4800 gün yeraltı çalışması ve toplamda 7200 prim günü gerekiyor. Fiili hizmet süresi zammı hem prim günlerine ekleniyor hem de emeklilik yaş haddinden düşülüyor. Yazar, farklı sektörlerde çalışılması durumunda ise koşulların değiştiğini belirtiyor.",
+"facts": [
+"Sigortalılık başlangıcı: 2008 Ekim sonrası",
+"Gerekli yeraltı çalışma süresi: en az 4800 gün",
+"Fiili hizmet süresi zammı: her 360 gün için 180 gün",
+"Toplam prim ödeme gün sayısı: 7200 gün",
+"Normal emeklilik şartı (farklı sektörler): 60 yaş ve en az 7200 gün"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Maden yeraltı ve yerüstü çalışmalarım var ne zaman emekli olurum?"
+},
+"https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main": {
+"title_tr": "WSJ Dolar Endeksi Bu Yıl Yüzde 5,50 Artışla 101,20 Seviyesine Yükseldi",
+"text": "WSJ Dollar Index, yıl başından bu yana yüzde 5,50 oranında artış kaydederek 101,20 seviyesine ulaştı. Endeks, son işlem gününde yüzde 0,3'lük bir yükseliş göstererek art arda dördüncü işlem gününde de kazanç sağladı.",
+"facts": [
+"WSJ Dollar Index: 101,20",
+"Yıllık değişim: %5,50 artış",
+"Günlük değişim: %0,3 artış",
+"Seri: 4 işlem günü aralıksız artış"
+],
+"impact": "Dolar endeksindeki artış ve dört günlük yükseliş serisi piyasalarda doların güçlendiğini gösteriyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "WSJ Dollar Index Rises 5.50% This Year to 101.20"
+},
+"https://www.trthaber.com/haber/gundem/bakan-goktastan-darulacezeye-yeni-yil-ziyareti-968707.html": {
+"title_tr": "Bakan Göktaş'tan Darülaceze'ye Yeni Yıl Ziyareti",
+"text": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, İstanbul Valisi Davut Gül ile birlikte Darülaceze sakinlerini ziyaret ederek yeni yıllarını kutladı ve taleplerini dinledi. Bakan Göktaş, aile dostu ekosistemini tüm Türkiye'de yaygınlaştırmak istediklerini ve İstanbul'da 100'den fazla kreşi hayata geçirdiklerini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Göktaş'tan Darülaceze'ye yeni yıl ziyareti"
+},
+"https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1": {
+"title_tr": "Çin Neden Yapay Zekanın Şifreleme Tehdidinden Endişe Duyuyor?",
+"text": "Pekin'de çalınan alarm zilleri, MiniMax'in son modelinin kriptografik araştırmalarda gösterdiği beklenmedik gücü takip ediyor. Bu durum yapay zeka ve şifreleme güvenliği konularında endişeleri artırıyor.",
+"facts": [
+"MiniMax'in son modeli kriptografik araştırmalarda beklenmedik güç gösterdi."
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Why China is worried about AI’s encryption threat"
+},
+"https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593": {
+"title_tr": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
+"text": "ABD Başkanı Trump, Kanada'dan ithal edilen binek araçlar ve temel otomobil parçalarına uygulanan gümrük vergilerini yüzde 25'ten yüzde 35'e çıkaracak bildiriyi imzaladı. Düzenleme, ABD Ticaret Bakanlığının bildirim yayımlamasından itibaren bir hafta içinde yürürlüğe girecek. Ayrıca ABD'de üretim kapasitesini artırmayı taahhüt eden şirketler için yüzde 10 gibi tercihli gümrük vergisi oranı içeren bir teşvik programı oluşturulacak.",
+"facts": [
+"Kanada menşeli binek araçlar gümrük vergisi: %35",
+"Kanada menşeli temel otomobil parçaları gümrük vergisi: %35",
+"Eski oran: %25",
+"Yürürlük tarihi: Ticaret Bakanlığı bildiriminden itibaren 1 hafta içinde",
+"Teşvik programı kapsamında uygun bulunan ithalat için gümrük vergisi oranı: %10",
+"USMCA kapsamındaki otomobiller için ABD dışı içerik üzerinden gümrük vergisi: %20",
+"Teşvik için inşaat veya genişletme faaliyetlerine başlama son tarihi: 2027 sonu"
+],
+"impact": "ABD ile Kanada arasındaki ticaret ilişkilerini ve otomotiv sektörünü etkilemesi bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"USMCA"
+],
+"scale": 2,
+"from": "AA",
+"head": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak"
 }
 }

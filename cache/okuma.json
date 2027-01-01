@@ -3,6 +3,10 @@
 "hata": null,
 "ok": 2
 },
+"www.cumhuriyet.com.tr": {
+"hata": null,
+"ok": 1
+},
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
@@ -14,5 +18,9 @@
 "www.hurriyet.com.tr": {
 "hata": "metin bulunamadı",
 "ok": 0
+},
+"www.trthaber.com": {
+"hata": null,
+"ok": 1
 }
 }
