@@ -1,118 +1,4 @@
 {
-"https://www.dunya.com/ekonomi/altin-yatirimcisina-2027-uyarisi-alim-firsati-icin-tarih-verdi-haberi-852675": {
-"title_tr": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
-"text": "Kanada merkezli araştırma şirketi BCA Research, 2027 yılı altın fiyatlarına ilişkin öngörülerini paylaştı. Baş Emtia Stratejisti Roukaya Ibrahim, yılın ilk yarısında güçlü doların baskı yaratabileceğini ancak önemli bir alım fırsatının doğabileceğini belirtti.",
-"facts": [
-"BCA Research 2027 altın fiyatları beklentilerini açıkladı",
-"Yılın ilk yarısında güçlü dolar değerli metal üzerinde baskı oluşturabilir"
-],
-"impact": "Güçlü doların etkisiyle altın fiyatlarında yılın ilk yarısında baskı beklenirken, sonrasında alım fırsatı doğabilir.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
-"tries": 3,
-"tried": 1798661089
-},
-"https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554": {
-"title_tr": "Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
-"text": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında Hazine ve Maliye Bakanı Mehmet Şimşek tarafından verilen soruşturma iznine yönelik itirazları oybirliğiyle reddetti. Bu kararla soruşturma izni kesinleşti.",
-"facts": [
-"Danıştay 1. Dairesi itirazları oybirliğiyle reddetti",
-"Eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında soruşturma izni kesinleşti"
-],
-"impact": "",
-"importance": 5,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
-"tries": 3,
-"tried": 1798661089
-},
-"https://www.borsagundem.com.tr/avrupa-borsalari-yukselisle-kapandi-37": {
-"title_tr": "Avrupa borsaları yükselişle kapandı",
-"text": "Avrupa borsaları yıl sonu öncesindeki seansı pozitif bir seyirle tamamladı. Düşük işlem hacimlerinin etkili olduğu günde endeksler sınırlı oranlarda değer kazandı.",
-"facts": [
-"Stoxx Europe 600: %0,16 artışla 663,04 puan",
-"FTSE 100: %0,03 artışla 10.948,63 puan",
-"CAC 40: %0,11 primle 8.405,01 puan",
-"DAX 40: %0,35 yükselişle 26.585,06 puan",
-"FTSE MIB: %0,19 artışla 51.683,41 puan",
-"Reckitt bebek maması davalarını 425 milyon dolara uzlaşmayla sonuçlandırmayı planlıyor",
-"Avro/dolar paritesi: %0,254 düşüşle 1,06 seviyesi",
-"Brent türü ham petrol futures: %2'yi aşkın düşüşle 88 doların altında"
-],
-"impact": "Düşük işlem hacimli piyasada alım tarafı ağırlıklı seyir izlenirken, avro/dolar paritesi ve emtia fiyatlarında satıcılı bir görünüm hakim oldu.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Kering",
-""
-],
-[
-"Reckitt",
-""
-],
-[
-"Stellantis",
-""
-],
-[
-"Samsung SDI",
-""
-]
-],
-"codes": [
-"DIHK"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Avrupa borsaları yükselişle kapandı"
-},
-"https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main": {
-"title_tr": "Gold Futures Doların Güçlenmesiyle Düşüşle Kapandı",
-"text": "ABD dolarının üst üste üçüncü seans değer kazanmasının ardından altın vadeli işlemleri geriledi. Bu hareket piyasalarda doların güçlenmesinin kıymetli madenler üzerindeki baskısını yansıttı.",
-"facts": [],
-"impact": "Doların değer kazanması altın vadeli işlemlerinde aşağı yönlü baskı yarattı.",
-"importance": 3,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Gold Futures Settle Lower as Dollar Gains"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/borsada-alimlar-hizlandi-yukselis-yuzde-3u-asti-haberi-940395": {
-"title_tr": "Borsa günü yükselişle kapattı",
-"text": "BIST 100 endeksi önceki kapanışa göre 432,58 puan artışla tamamlarken toplam işlem hacmi 138,3 milyar lira oldu. Bankacılık ve holding endeksleri değer kazanırken, analistler direnç ve destek seviyelerine dikkat çekti.",
-"facts": [
-"BIST 100 artış: 432,58 puan",
-"Toplam işlem hacmi: 138,3 milyar lira",
-"Bankacılık endeksi değişim: %2,84",
-"Holding endeksi değişim: %2,87",
-"Turizm sektörü değişim: %5,66",
-"Menkul kıymet yatırım ortaklığı değişim: %-%0,13",
-"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
-"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
-],
-"impact": "Borsa İstanbul'da BIST 100 endeksi yükseliş kaydederken işlem hacmi 12 Kasım'dan bu yana en yüksek seviyeye ulaştı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"FOMC"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Borsa günü yükselişle kapattı"
-},
 "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html": {
 "title_tr": "Fed yetkilileri daha fazla faiz artışı sinyali verdi",
 "text": "Fed tutanakları yetkililerin enflasyonun kalıcılığından endişe duyduğunu ve ek faiz artışlarının gerekebileceğini gösterdi. Bazı yetkililer daha agresif adımlara açık olurken, nötr faiz oranı tahmini yukarı revize edildi.",
@@ -11035,8 +10921,8 @@
 "scale": 2,
 "from": null,
 "head": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
-"tries": 2,
-"tried": 1798814084
+"tries": 3,
+"tried": 1798817144
 },
 "https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-8-5-milyar-tl-lik-kar-iddiasi-yeni-parti-den-spk-ye-cagri-emir-eslesmelerini-aciklayin-2569834": {
 "title_tr": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: Emir eşleşmelerini açıklayın",
@@ -11384,7 +11270,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Garanti BBVA, veri sızıntısı iddialarını yalanladı"
+"head": "Garanti BBVA, veri sızıntısı iddialarını yalanladı",
+"tries": 1,
+"tried": 1798817144
 },
 "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
 "title_tr": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
@@ -11401,5 +11289,98 @@
 "scale": 2,
 "from": "Bloomberg HT",
 "head": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
+},
+"https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152": {
+"title_tr": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
+"text": "CENTCOM, Orta Doğu bölgesinde 20'den fazla ABD Donanma gemisinin görev yaptığını ve bunlar arasında İran'a karşı deniz ablukasının da bulunduğunu açıkladı. Açıklamada ayrıca 2026 yılında abluka kapsamında 323 ticari geminin rotasının değiştirildiği bilgisi paylaşıldı.",
+"facts": [
+"Görevdeki ABD Donanması gemi sayısı: 20'den fazla",
+"Umman Denizi'nde konuşlu gemiler: USS Theodore Roosevelt ve USS Donald Cook",
+"2026'da rotası değiştirilen ticari gemi sayısı: 323",
+"2026'da devre dışı bırakılan ticari gemi sayısı: 17"
+],
+"impact": "Bölgesel jeopolitik risklerin artması piyasalarda güvenli liman talebini destekleyebilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
+},
+"https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148": {
+"title_tr": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+"text": "ROKETSAN 2026 yılında 1 milyar doların üzerinde ihracat gerçekleştirerek önemli bir eşiği geride bıraktı ve 3 milyar dolarlık altyapı yatırım programını başlattı. Şirket ayrıca TAYFUN Blok-3 dahil 20 farklı savunma sisteminin seri üretim teslimatını gerçekleştirdi ve SIPRI listesinde 69'uncu sıraya yükseldi.",
+"facts": [
+"2026 yılı ihracat tutarı: 1 milyar doların üzerinde",
+"Altyapı yatırım programı toplam tutarı: 3 milyar dolar",
+"SIPRI 2026 sıralaması: 69'uncu sıra (18 basamak yükseliş)",
+"Silah gelirleri: 2,37 milyar dolar (yüzde 39 artış)",
+"İSO 500 üretimden net satışlar: 81,37 milyar lira (22'nci sıra)",
+"AR-GE harcamaları: 21,4 milyar lira"
+],
+"impact": "Savunma sanayi sektöründeki büyüme ve ihracat artışı şirketin ve ilgili endüstrinin ekonomik katkısını güçlendirmektedir.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [
+"SIPRI",
+"KUBBE"
+],
+"scale": 2,
+"from": "AA",
+"head": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı"
+},
+"https://www.ekonomim.com/dunya/35-dolara-nikein-logosunu-tasarladi-aldigi-hediyelerin-degeri-yillar-sonra-dudak-ucuklatti-haberi-941108": {
+"title_tr": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
+"text": "Carolyn Davidson, 1971 yılında Nike logosunu 35 dolar karşılığında tasarladı. Şirketin yıllar sonra hediye ettiği hisseler, hisse bölünmeleriyle birlikte milyonlarca dolarlık değere ulaştı.",
+"facts": [
+"Logo tasarım ücreti: 35 dolar",
+"Tasarım yılı: 1971"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Nike",
+"NKE"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı"
+},
+"https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Savaş sürerken Rusların 2027 için umutları ve korkuları neler?",
+"text": "BBC'den Steve Rosenberg, devam eden savaş gölgesinde Moskova'daki halkla görüşerek 2027 yılına dair beklentilerini ve endişelerini derledi.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "As war drags on, what are Russians' hopes and fears for 2027?"
+},
+"https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1": {
+"title_tr": "Trump, Küba ve küresel çatışma reçetesi",
+"text": "Küba eski başkanı Raul Castro, ABD'nin askeri saldırısı sonrasında ülkenin tüm engellerin üstesinden geleceğini belirtti. ABD Başkanı Trump ise Küba'nın ABD'yi hedef alan drone ve füzelerine karşı saldırı düzenlediklerini ve tüm seçeneklerin masada olduğunu ifade etti. ABD istihbarat değerlendirmeleri Küba silahlarının ABD'ye ulaşma kapasitesinin olmadığını belirtirken, Küba iddiaları yalanladı.",
+"facts": [
+"ABD Başkanı Trump: Küba'nın drone ve füzeleri ABD'ye tehdit oluşturduğu için Havana'daki bir deniz üssünün hedef alındığını belirtti",
+"ABD Başkanı Trump: Castro ailesinin ülkeyi terk edebileceğini ve tüm seçeneklerin masada olduğunu söyledi",
+"İran Dışişleri Bakanlığı Sözcüsü Esmaeil Baqaei: Küba'ya askeri yardım ve drone gönderildiği iddialarını yalanladı",
+"CIA değerlendirmesi: Küba yapımı droneların ABD ana karasına ulaşma kapasitesine sahip olmadığını gösterdi"
+],
+"impact": "ABD ve Küba arasındaki artan jeopolitik gerilim uluslararası alanda endişelere yol açtı.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump, Cuba and a recipe for global conflict"
 }
 }
