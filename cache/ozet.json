@@ -1,408 +1,4 @@
 {
-"https://www.ekonomim.com/sirketler/dogan-holdingden-3-milyar-660-milyon-tllik-karel-hamlesi-haberi-940805": {
-"title_tr": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
-"text": "Doğan Holding'in bağlı ortaklığı Öncü GSYO, Karel Elektronik'in tahsisli sermaye artırımına büyük bir fonla katılma kararı aldı. Bu hamleyle şirket, Karel Elektronik'in finansmanına 3 milyar 660 milyon TL katkı sağlayacak.",
-"facts": [
-"Karel Elektronik tahsisli sermaye artırımı tutarı: 4 milyar 200 milyon TL",
-"Öncü GSYO'nun katılım tutarı: 3 milyar 660 milyon TL",
-"İşlemi gerçekleştiren ortaklık: Öncü GSYO"
-],
-"impact": "Doğan Holding ve Karel Elektronik hisseleri üzerinde doğrudan sermaye ve ortaklık yapısı kaynaklı hareketlilik yaratması beklenmektedir.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Doğan Holding",
-"DOHOL"
-],
-[
-"Karel Elektronik",
-"KAREL"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
-"tries": 3,
-"tried": 1798686244
-},
-"https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main": {
-"title_tr": "WSJ Dollar Index Rises 0.08% to 100.87",
-"text": "WSJ Dollar Index yüzde 0.08 oranında artış kaydederek 100.87 seviyesine yükseldi. Endeks böylece art arda üç işlem gününde de yükseliş kaydetmiş oldu.",
-"facts": [
-"WSJ Dollar Index değişim: yüzde 0.08 artış",
-"WSJ Dollar Index seviye: 100.87",
-"Seri: Art arda üç işlem günü yükseliş"
-],
-"impact": "Dolar endeksindeki artış küresel döviz piyasalarında doların güçlendiğini göstermektedir.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "WSJ Dollar Index Rises 0.08% to 100.87"
-},
-"https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852704": {
-"title_tr": "New York borsası düşüşle kapandı",
-"text": "New York borsası, yapay zeka sektörüne yönelik endişeler ve Fed tutanaklarının ilave faiz artışlarına işaret etmesiyle günü düşüşle tamamladı. Bu gelişme piyasalarda risk iştahını baskıladı.",
-"facts": [
-"Fed tutanakları: Yetkililerin çoğunun ilave faiz artışları öngördüğü belirtildi"
-],
-"impact": "Piyasalarda yapay zeka endişeleri ve şahin Fed beklentileriyle düşüş görüldü.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "New York borsası düşüşle kapandı",
-"tries": 3,
-"tried": 1798686244
-},
-"https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053": {
-"title_tr": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
-"text": "Adalet Bakanlığı, yargı teşkilatının insan kaynağını güçlendirmek amacıyla 1000 hakim ve savcı yardımcısı alacak. Sınav ÖSYM tarafından 20-21 Şubat 2027 tarihlerinde gerçekleştirilecek. Alımlar adli ve idari yargı alanlarında farklı kontenjanlara dağıtılacak.",
-"facts": [
-"Toplam Alım: 1000 hakim ve savcı yardımcısı",
-"Adli Yargı Hakim ve Savcı Yardımcısı: 800 kişi",
-"Avukatlık Mesleğinden Adli Yargı Hakim ve Savcı Yardımcısı: 100 kişi",
-"İdari Yargı Hakim Yardımcısı: 100 kişi",
-"Sınav Tarihi: 20-21 Şubat 2027",
-"Sınav Kurumu: ÖSYM"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak"
-},
-"https://www.ekonomim.com/ekonomi/kurumlar-vergisi-ve-stopajda-yeni-duzenleme-istisna-orani-ve-uygulama-suresi-degisti-haberi-940808": {
-"title_tr": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti",
-"text": "Resmî Gazete'de yayımlanan Cumhurbaşkanı Kararı ile şirketlerin iştirak hisseleri ve belirli yatırım araçlarının satış kazançlarına uygulanan yüzde 50 kurumlar vergisi istisnası kaldırıldı. Söz konusu satış kazançlarının tamamı kurumlar vergisine tabi olacak. Düzenleme 31 Aralık 2026 itibarıyla yürürlüğe girdi.",
-"facts": [
-"Kurumlar Vergisi İstisnası: Yüzde 50'den yüzde sıfıra indirildi",
-"Kapsam: İştirak hisseleri, kurucu senetleri, intifa senetleri, rüçhan hakları ve yatırım fonu katılma payları",
-"Yürürlük Tarihi: 31 Aralık 2026",
-"Karar Sayısı: 12188"
-],
-"impact": "Şirketlerin iştirak ve belirli varlık satışlarındaki vergi yükünü artırarak finansal sonuçlarını olumsuz etkileyebilir.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti"
-},
-"https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583": {
-"title_tr": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
-"text": "ABD'nin Ankara Büyükelçisi Barrack, Türkiye'nin S-400 sistemlerini ülkeden çıkardığını ve bunun memnuniyet verici olduğunu açıkladı. ABD Dışişleri Bakanlığı da bu adımı ulusal güvenlik önceliğinde önemli bir ilerleme olarak nitelendirdi. Süreç sonrasında CAATSA yaptırımlarından muafiyet ve F-35 programına katılım konuları Kongre'nin dahil olduğu ayrı süreçlerle ele alınacak.",
-"facts": [
-"Gelişme: Türkiye S-400 sistemlerini ülkeden çıkardı",
-"İlişkili Programlar: CAATSA yaptırımlarından muafiyet ve F-35 programına katılım süreci"
-],
-"impact": "ABD ile Türkiye arasındaki savunma ve dış ilişkilerde işbirliğinin artmasına ve F-35 programına dönüş ihtimaline kapı aralayabilir.",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı"
-},
-"https://www.sozcu.com.tr/anayasa-mahkemesi-uyeligine-sukran-dogan-secildi-p395052": {
-"title_tr": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Danıştay Genel Kurulunca gösterilen üç aday arasından Şükran Doğan'ı Anayasa Mahkemesi üyeliğine seçti. Karar Resmi Gazete'de yayımlandı. Şükran Doğan daha önce Danıştay üyeliği ve çeşitli kamu kurumlarında hukuk müşavirliği görevlerinde bulunmuştu.",
-"facts": [
-"Seçilen Üye: Şükran Doğan",
-"Kurum: Anayasa Mahkemesi",
-"Aday Gösteren Kurum: Danıştay Genel Kurulu",
-"Danıştay Seçim Oy Dağılımı: Abdullah Aygün 51 oy, Şükran Doğan 24 oy, Gülay Ölmez 12 oy",
-"Yürürlük Tarihi: 31 Aralık 2026"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi"
-},
-"https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html": {
-"title_tr": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-"text": "Adalet Bakanı Gürlek, yargı teşkilatının insan kaynağını güçlendirmek amacıyla toplam 1000 hakim ve savcı yardımcısı alınacağını duyurdu. Alımlar kapsamında 800 adli yargı, 100 avukatlık mesleğinden adli yargı ve 100 idari yargı yardımcısı kadrosu açılacak. Sınavın 20-21 Şubat 2027 tarihlerinde ÖSYM tarafından gerçekleştirileceği belirtildi.",
-"facts": [
-"Toplam kontenjan: 1000 hakim ve savcı yardımcısı",
-"Adli yargı: 800",
-"Avukatlık mesleğinden adli yargı: 100",
-"İdari yargı: 100",
-"Sınav tarihi: 20-21 Şubat 2027"
-],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
-},
-"https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "2026'da iz bırakan 'sessiz' Hint filmleri",
-"text": "2026 yılında Hint sinemasında büyük yapımların yanı sıra mütevazı bütçeli küçük filmler gişede sürpriz başarılar elde etti. Hanuman Ansh ve Bethlehem Kudumba Unit gibi yapımlar, geleneksel kalıpları yıkan hikayeleri ve izleyici ilgisiyle öne çıktı. Bu başarılar, sinemacılara dini temalar ve daha hassas erkek profilleri işleyen projelere yönelme cesareti verdi.",
-"facts": [
-"Hanuman Ansh bütçesi: 20m rupi (213.600 dolar; 167.840 sterlin)",
-"Hanuman Ansh gişesi: 3 milyar rupiden fazla"
-],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "The 'quiet' Indian films that made a mark in 2026"
-},
-"https://www.foreks.com/haber/detay/6b3592368e9c85447698380c/PICNEWS/tr/otomotiv-sektorunde-yeni-denetim-duzenlemesi-geri-cagirma-surecleri-guncellendi-31-12-26/": {
-"title_tr": "Otomotiv sektöründe yeni denetim düzenlemesi: Geri çağırma süreçleri güncellendi",
-"text": "Sanayi ve Teknoloji Bakanlığı, motorlu taşıtlar ve ilgili parçaların piyasa gözetimi ile gönüllü geri çağırma süreçlerine ilişkin usul ve esasları yeniledi. Resmî Gazete'de yayımlanan yönetmeliğe göre üreticiler, geri çağırma başvurularında süre belirterek gerekli bilgi ve belgeleri Sanayi ve Teknoloji İl Müdürlüğüne sunacak. Yeni düzenleme 31 Aralık 2026 itibarıyla yürürlüğe girdi.",
-"facts": [
-"Yürürlük tarihi: 31 Aralık 2026",
-"İlgili kurum: Sanayi ve Teknoloji Bakanlığı"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Otomotiv sektöründe yeni denetim düzenlemesi: Geri çağırma süreçleri güncellendi"
-},
-"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation": {
-"title_tr": "Fed yetkilileri ABD enflasyon endişesiyle yeni faiz artışları öngörüyor, tutanaklar gösteriyor",
-"text": "ABD Merkez Bankası Fed'in Aralık ayı toplantı tutanakları, yetkililerin yüksek kalan enflasyon ve güçlü ekonomik büyüme nedeniyle daha fazla faiz artışına ihtiyaç duyduğunu ortaya koydu. Fed son toplantısında politika faizini yüzde 4-4.25 aralığına yükseltirken, tutanaklar neredeyse tüm yetkililerin önümüzdeki dönemde ek faiz artışlarını uygun gördüğünü gösterdi. Açıklamanın ardından hisse senetleri kayıplarını korurken, S&P 500 endeksi yüzde bir oranında geriledi.",
-"facts": [
-"Federal funds rate: 4-4.25%",
-"10-year Treasury yield: 5.06%",
-"Core PCE (Kasım): Yıllık %3,4",
-"İşsizlik oranı: %4 civarı",
-"Kasım ayı istihdam değişimi: -6.000 iş kaybı",
-"S&P 500: Yaklaşık %1 aşağıda"
-],
-"impact": "Stocks held losses after the minutes were released, with the benchmark S&P 500 down almost a percentage point.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Guardian",
-"head": "Fed officials see further rate hikes amid US inflation concern, minutes show"
-},
-"https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1": {
-"title_tr": "Pentagon'a Göre Çin'in Tayvan'a Saldırı İçin Gelişmiş Seçenekleri Var",
-"text": "Pentagon yayınladığı raporda, Çin Halk Kurtuluş Ordusu'nun ordusunu modernize etme ve adayı güç kullanarak ele geçirme yeteneğini artırma yönünde adımlar attığını belirtti.",
-"facts": [
-"Çin'in askeri modernizasyon çalışmaları vurgulandı",
-"Tayvan'ı güç kullanarak ele alma kapasitesi artırıldı"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "China advanced options to assault Taiwan, says Pentagon"
-},
-"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main": {
-"title_tr": "Hisse Senedi Piyasası Haberleri, 30 Aralık 2026: Yatırımcılar Fed Tutanaklarını Sindirirken Hisseler Düşüşünü Sürdürüyor",
-"text": "Piyasa, 2027 yılında daha fazla faiz artırımı olacağı beklentisine zaten hazırlanıyordu. Fed tutanaklarının ardından hisse senetleri düşüş eğilimini devam ettirdi.",
-"facts": [
-"2027 yılı için daha fazla rate increase bekleniyor"
-],
-"impact": "Hisse senetleri düşüşünü sürdürdü.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes"
-},
-"https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday": {
-"title_tr": "Milyonlarca İşçi Cuma Gününe Kadar Daha Güçlü Haksız İşten Çıkarılma Hakları Kazanacak",
-"text": "İstihdam Hakları Yasası'nın uygulanması kapsamında, İngiltere'deki milyonlarca çalışan iki yıl beklemek yerine altı ay sonra haksız işten çıkarılma iddiasında bulunma hakkı kazanıyor. İş dünyası liderleri ve Muhafazakar Parti maliyetlerin artacağı endişesiyle bu değişikliğe karşı çıkarken, TUC sendikası milyonlarca çalışanın bundan fayda göreceğini belirtti. Tazminat üst sınırının 123.543 sterlin veya 52 haftalık brüt ücret olması kuralı da kaldırıldı.",
-"facts": [
-"Haksız işten çıkarılma koruması için gereken süre 2 yıldan 6 aya indirildi",
-"Yaklaşık 6 milyon işçi etkilenecek",
-"Tazminat üzerindeki 123.543 sterlin veya 52 haftalık brüt ücret kuralı kaldırıldı",
-"Yılda yaklaşık 100.000 işten çıkarılmanın bu değişiklik kapsamına girmesi bekleniyor"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Guardian",
-"head": "Millions of workers to gain stronger unfair dismissal rights from Friday"
-},
-"https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html": {
-"title_tr": "Hindistan bülteni: Altının 2013'ten beri en kötü düşüşü Hindistan'ın hızla büyüyen kredi endüstrisini riske atıyor",
-"text": "Altın fiyatlarındaki sert düşüş, Hindistan'ın 224 milyar dolarlık altın kredisi pazarını baskı altında bırakıyor. Teminat değerlerinin azalması ve borçluların aşırı kaldıraçlı duruma gelmesi, özellikle bazı NBFC'lerin varlık kalitesinde stres yaratıyor. Finans Bakanı ve merkez bankası düzenleyicisi şirketleri uyarıp borçlulara makul süre tanınmasını isterken, hisselerde de düşüşler görülüyor.",
-"facts": [
-"Altın kredisi piyasası büyüklüğü: 21 trilyon rupi (224 milyar dolar)",
-"Sektör konumu: Hindistan'ın konut kredilerinden sonra en büyük ikinci perakende kredi segmenti",
-"Muthoot Finance hisse değişimi: Yılbaşından beri %35 düşüş",
-"Manappuram Finance hisse değişimi: Yılbaşından beri %19 düşüş",
-"IIFL Finance hisse değişimi: Yılbaşından beri %20 düşüş",
-"Nifty MidSmallcap 400 index değişimi: Yılbaşından beri %3 artış",
-"Hanehalkı altın varlığı (Ekim 2025): 34.000 ton",
-"Gecikmedeki krediler (31-90 gün) artış: Özel bankalar için %2,2 y/y, NBFC'ler için %3,9 y/y"
-],
-"impact": "Uzmanlara göre stres seçici kalıp sistemik bir sorun yaratmasa da, uzun süreli sıkıntı kredi daralmasına, likiditenin kısıtlanmasına ve tüketim büyümesinin yavaşlamasına yol açabilir.",
-"importance": 5,
-"area": "sektör",
-"companies": [
-[
-"Muthoot Finance",
-""
-],
-[
-"Manappuram Finance",
-""
-],
-[
-"IIFL Finance",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
-},
-"https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": {
-"title_tr": "Çin'in imalat aktivitesi üst üste üçüncü ayda da daraldı",
-"text": "Çin'in resmi imalat PMI verisi aralık ayında 49,5 olarak gerçekleşti ve beklentilere paralel geldi. İmalat sektörü üst üste üçüncü ayda da daralma bölgesinde kalmaya devam etti. Açıklanan veriler zayıf iç talep ve emlak sektöründeki durgunluğun ekonomiyi baskıladığını gösteriyor.",
-"facts": [
-"Manufacturing PMI: 49,5, önceki 49,4, beklenti 49,5",
-"Large manufacturers PMI: 50,8",
-"Medium-sized manufacturers PMI: 48,1",
-"Small manufacturers PMI: 47",
-"Consumer inflation: Kasım ayında %0,6, ekim ayında %0,7",
-"Producer price inflation: %5,3, önceki %5,7",
-"Non-manufacturing PMI: 50, önceki 49,7",
-"GDP: Üçüncü çeyrekte %4,5"
-],
-"impact": "Zayıf imalat verileri ve daralan talep Çin ekonomisindeki toparlanma süreciyle ilgili endişeleri canlı tutuyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "China's factory activity contracts for a third straight month"
-},
-"https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main": {
-"title_tr": "Weil Gotshal İflas Uzmanıydı, Kendi Tasfiye Süreci Karmaşıklaşıyor",
-"text": "Eski ortaklar, alacaklarının tam olarak ödenmeyeceği endişesiyle avukat tutmaya başladı. Bir dönemin saygın hukuk firmasındaki bu tasfiye süreci hukuki ve finansal anlaşmazlıklara sahne oluyor.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy."
-},
-"https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main": {
-"title_tr": "Yapay Zeka Ticaretindeki Çalkantı Wall Street'in İyimser Görünümünü Neredeyse Hiç Zedelemedi",
-"text": "Yatırımcılar ve analistler, piyasadaki zorlu çeyreğe ve yavaşlayan kazanç büyümesi beklentilerine rağmen 2027 yılında çift haneli stock kazançları öngörüyor. Bu durum, yapay zeka ticaretindeki sarsıntıların Wall Street'in genel iyimserliğini kıramadığını gösteriyor.",
-"facts": [
-"Öngörülen kazanç dönemi: 2027",
-"Beklenti: Çift haneli stock kazançları"
-],
-"impact": "Piyasada yapay zeka odaklı hisselere yönelik iyimserliğin korunduğunu gösteriyor.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook"
-},
-"https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories": {
-"title_tr": "Siber Güvenlik Hisseleri 2027'de Yeniden Yükselişe Geçmeye Hazırlanıyor",
-"text": "Palo Alto, CrowdStrike ve Okta gibi siber güvenlik şirketlerinin hisseleri, yapay zeka bağlantılı ihlallerin artmasıyla birlikte güçlü yükselişler kaydetti. Sektör, siber tehditlerin beklenenden hızlı büyümesiyle 2027 yılında da yükselişini sürdürmeye hazırlanıyor.",
-"facts": [
-"Palo Alto ve CrowdStrike hisseleri: 2026'da triple-digit yüzde kazançları gördü",
-"Okta hisseleri: Neredeyse üçe katlandı"
-],
-"impact": "Siber güvenlik hisselerine olan talebin artması bekleniyor.",
-"importance": 3,
-"area": "sektör",
-"companies": [
-[
-"Palo Alto Networks",
-"PANW"
-],
-[
-"CrowdStrike",
-"CRWD"
-],
-[
-"Okta",
-"OKTA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’"
-},
-"https://www.hurriyet.com.tr/gundem/tutun-urunlerinde-ozel-tuketim-vergisi-oranlari-resmi-gazetede-43432610": {
-"title_tr": "Tütün Ürünlerinde Özel Tüketim Vergisi Oranları Resmi Gazete'de",
-"text": "Cumhurbaşkanı Kararı ile tütün ürünlerinin Özel Tüketim Vergisi oranları ve maktu vergi tutarları yeniden düzenlendi. Buna göre sigara ve diğer tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı ise 28,05 TL olarak belirlendi.",
-"facts": [
-"Tütün ürünleri ÖTV oranı: %40",
-"Maktu vergi tutarı: 28,05 TL",
-"Geçerlilik dönemi: 1 Ocak - Haziran 2027"
-],
-"impact": "Tütün mamulleri fiyatlarında artış beklenmektedir.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de"
-},
-"https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Kaliforniya'nın Rose Parade'i Şiddetli Fırtına Nedeniyle Tarihinde İlk Kez Ertelendi",
-"text": "Amerika'da milyonlarca kişi tarafından izlenen geleneksel Rose Parade, eyaleti vuran şiddetli fırtına ve olumsuz hava koşulları nedeniyle 137 yıllık tarihinde ilk kez ertelendi. Şiddetli yağmur, kuvvetli rüzgarlar ve taşkın riskleri nedeniyle eyalet genelinde acil durum önlemleri alındı ve binlerce kişi elektriksiz kaldı.",
-"facts": [
-"Tarih: 1 Ocak",
-"Rüzgar hızı: 60mph (97km/h) üzeri, Lake Tahoe bölgesinde 184mph",
-"Elektrik kesintisi yaşayan müşteri sayısı: 70.000'den fazla"
-],
-"impact": "Hava koşullarının ulaşım, uçuşlar ve bölge ekonomisi üzerinde olumsuz etkileri görülmektedir.",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "California's Rose Parade postponed for first time ever over relentless storm"
-},
 "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main": {
 "title_tr": "Hong Kong'un Halka Arz Piyasası Başarılı Bir Yılı Geride Bıraktı, 2027'de Tekrarı Daha Zor Görünüyor",
 "text": "Hong Kong finans merkezi, zorlaşan düzenleyici ortam ve artan piyasa volatilitesi nedeniyle engellerle karşılaşıyor. Bu durum 2027 yılında benzer bir halka arz başarısının tekrarlanmasını zorlaştırıyor.",
@@ -10744,26 +10340,6 @@
 "head": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
 "tries": 3
 },
-"https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Los Angeles yakınlarında güçlü fırtına ikinci bir hortumu tehdit ediyor",
-"text": "Güney Kaliforniya'yı etkisi altına alan şiddetli fırtına ve sağanak yağışlar sele, toprak kaymalarına ve ev tahliyelerine yol açtı. National Weather Service Los Angeles County için hortum uyarısı yayınlarken, bölgede hayatı tehdit eden hava koşullarının sürmesi bekleniyor.",
-"facts": [
-"Hortum hızı: En az 75mph (120km/h)",
-"Sierra Nevada kar yağışı: 7ft (2m) üzerinde",
-"Beklenen yağış (kıyı ve vadiler): 8in (20cm) kadar",
-"Beklenen yağış (etekler ve dağlar): 16in kadar",
-"Hollywood ve Santa Monica yağış tahmini: 10in (25cm) kadar",
-"En yüksek üç günlük yağış toplamı: 10.44in ile 12.56in arası"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Powerful storm threatens second tornado near Los Angeles"
-},
 "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "İsrail saldırıları Gazze'de 18 Filistinliyi öldürdü, sağlık görevlileri ve tanıklar belirtiyor",
 "text": "Yeni yılın ilk gününde Gazze'ye düzenlenen İsrail hava ve topçu saldırılarında aralarında çocuk ve kadınların da bulunduğu 18 Filistinli yaşamını yitirdi. Sağlık kaynakları ve tanıklar, Gazze Şehri'nin yanı sıra Jabalia, Zawayda ve Deir al-Balah bölgelerinin hedef alındığını aktardı.",
@@ -11082,8 +10658,8 @@
 "scale": 2,
 "from": null,
 "head": "Yılın veda esprisi: O pahalı İtalyan restoranı niye tıklım tıklım doluydu?",
-"tries": 1,
-"tried": 1798834917
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/ortaga-olan-borclarini-sermayeye-ekleyip-faiz-indiriminden-yararlanan-sirketlere-kotu-haber/940797": {
 "title_tr": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
@@ -11099,8 +10675,8 @@
 "scale": 2,
 "from": null,
 "head": "Ortağa olan borçlarını sermayeye ekleyip faiz indiriminden yararlanan şirketlere kötü haber!",
-"tries": 1,
-"tried": 1798834917
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/2026-iklim-bilancosu/940796": {
 "title_tr": "2026 iklim bilançosu",
@@ -11117,8 +10693,8 @@
 "scale": 2,
 "from": null,
 "head": "2026 iklim bilançosu",
-"tries": 1,
-"tried": 1798834917
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/borc-iqyu-13e-dusuruyor-yapilandirma-dogru-yol-gorunuyor-otomasyon-isci-verimini-3e-katliyor/940795": {
 "title_tr": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
@@ -11134,8 +10710,8 @@
 "scale": 2,
 "from": null,
 "head": "Borç, IQ’yu 13’e düşürüyor, yapılandırma ‘doğru yol’ görünüyor, otomasyon işçi verimini 3’e katlıyor",
-"tries": 1,
-"tried": 1798834917
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.hurriyet.com.tr/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi-43434798": {
 "title_tr": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
@@ -11213,8 +10789,8 @@
 "scale": 2,
 "from": null,
 "head": "Quo Vadis S-400?",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/issizlik-bir-ayda-ne-oldu-da-yuzde-84ten-93e-cikti/940784": {
 "title_tr": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
@@ -11232,8 +10808,8 @@
 "scale": 2,
 "from": null,
 "head": "İşsizlik bir ayda ne oldu da yüzde 8,4'ten 9,3'e çıktı?",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/ilkesiz-gizlilik-ve-veri-ozensizligi-malumat-isportaciligini-besliyor/940791": {
 "title_tr": "'İlkesiz gizlilik' ve 'veri özensizliği' 'malumat işportacılığını' besliyor",
@@ -11247,8 +10823,8 @@
 "scale": 2,
 "from": null,
 "head": "‘İlkesiz gizlilik’ ve ‘veri özensizliği’ ‘malumat işportacılığını’ besliyor",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/fabrikami-satip-parayi-faize-koysaydim-krallar-gibi-yasardim/940775": {
 "title_tr": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
@@ -11267,8 +10843,8 @@
 "scale": 2,
 "from": null,
 "head": "Fabrikamı satıp parayı faize koysaydım krallar gibi yaşardım!",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/turk-lirasi-2027de-nasil-bir-yol-izlemeli/940786": {
 "title_tr": "Türk lirası 2027’de nasıl bir yol izlemeli?",
@@ -11285,8 +10861,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk lirası 2027’de nasıl bir yol izlemeli?",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisi-2/940788": {
 "title_tr": "2027’de Türkiye ekonomisi (2)",
@@ -11302,8 +10878,8 @@
 "scale": 2,
 "from": null,
 "head": "2027’de Türkiye ekonomisi (2)",
-"tries": 1,
-"tried": 1798836877
+"tries": 2,
+"tried": 1798840191
 },
 "https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986": {
 "title_tr": "Özel: 2027 seçim yılı olmalıdır",
@@ -11337,7 +10913,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Asgari ücret ve dezenflasyon programı"
+"head": "Asgari ücret ve dezenflasyon programı",
+"tries": 1,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/2026-yilinda-plastik-sanayisi-uretim-gucu-rekabet-ve-gelecek-beklentileri/940792": {
 "title_tr": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
@@ -11350,7 +10928,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri"
+"head": "2026 yılında plastik sanayisi: Üretim gücü, rekabet ve gelecek beklentileri",
+"tries": 1,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/yabancilara-yurt-disindan-elde-edilen-bazi-kazanc-ve-iratlarda-istisna-saglanmasi/940794": {
 "title_tr": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
@@ -11363,7 +10943,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması"
+"head": "Yabancılara yurt dışından elde edilen bazı kazanç ve iratlarda istisna sağlanması",
+"tries": 1,
+"tried": 1798840191
 },
 "https://www.ekonomim.com/kose-yazisi/sanayi-ve-gidada-tahsilat-200-gunu-asti-guclu-nakit-rezervleri-koruma-sagliyor/940785": {
 "title_tr": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
@@ -11397,7 +10979,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor"
+"head": "Sanayi ve gıdada tahsilat 200 günü aştı güçlü nakit rezervleri koruma sağlıyor",
+"tries": 1,
+"tried": 1798840191
 },
 "https://www.dunya.com/kose-yazisi/2026-yili-vergi-ajandasi-ve-2027-yansimalari/852683": {
 "title_tr": "2026 yılı vergi ajandası ve 2027 yansımaları",
@@ -11410,7 +10994,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "2026 yılı vergi ajandası ve 2027 yansımaları"
+"head": "2026 yılı vergi ajandası ve 2027 yansımaları",
+"tries": 1,
+"tried": 1798840191
 },
 "https://www.dunya.com/kose-yazisi/evden-cikan-genc-kafeye-degil-fabrikaya-kosunca/852689": {
 "title_tr": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
@@ -11426,6 +11012,345 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…"
+"head": "Evden çıkan genç, kafeye değil fabrikaya koşunca…",
+"tries": 1,
+"tried": 1798840191
+},
+"https://www.ekonomim.com/kose-yazisi/eataly-kurgulanirken-eat-turkish-hayali-kurdu/941128": {
+"title_tr": "Eataly kurgulanırken, Eat Turkish hayali kurdu",
+"text": "Yazara göre, 2012 sonlarında Zorlu Center'ın açılış planları yapılırken Ahmet Nazif Zorlu, Şule Zorlu ve Avi Alkaş projeyi şekillendiriyordu. Metin bu döneme ve projede yer alan Apple mağazası gibi detaylara değiniyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [
+[
+"Zorlu Holding",
+""
+],
+[
+"Apple",
+"AAPL"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "‘Eataly’ kurgulanırken, ‘Eat Turkish’ hayali kurdu"
+},
+"https://www.ekonomim.com/kose-yazisi/soru-cevabi-sekillendirendir/941130": {
+"title_tr": "Soru, cevabı şekillendirendir",
+"text": "Yazara göre soru, düşüncenin en aktif eylemi olup cevabı şekillendiren temel unsurdur. Cevabın ne kadar nitelikli olursa olsun daima pasif kaldığını belirten yazar, merakın ve doğru soru sormanın önemini vurguluyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Soru, cevabı şekillendirendir"
+},
+"https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137": {
+"title_tr": "Yatırım cephesinde durum iyiye gitmiyor",
+"text": "Yazara göre, imalat sanayii, toptan ve perakende ticaret ile ulaştırma gibi ana sütunlardaki yatırımların yıllardır gerilemesi veya duraklaması ekonominin gelecek performansını frenliyor. TÜİK verilerine dayanan bu durum yatırım cephesinde işlerin iyi gitmediğini gösteriyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yatırım cephesinde durum iyiye gitmiyor"
+},
+"https://www.ekonomim.com/kose-yazisi/2027-aklimizin-yetismedigi-bir-yila-girerken/941136": {
+"title_tr": "2027: Aklımızın yetişmediği bir yıla girerken",
+"text": "Yazar, 2027 yılına girerken yapay zekânın kansere çare bulacak kadar hızlı gelişmesi konusunda iyimser olduğunu belirtiyor. Ancak insanlığın bu teknolojiyle ne yapacağına karar verebilecek kadar akıllı olup olmayacağı konusunda endişelerini dile getiriyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2027: Aklımızın yetişmediği bir yıla girerken"
+},
+"https://www.dunya.com/kose-yazisi/iyimserligin-ekonomisi/852868": {
+"title_tr": "İyimserliğin ekonomisi",
+"text": "Yazara göre büyüme, teknoloji ve sermaye geleceği inşa etmeye tek başına yetmemektedir. İnsanların yarına duyduğu güven, yatırım yapma, üretme ve risk alma cesareti açısından kritik önem taşımaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İyimserliğin ekonomisi"
+},
+"https://www.dunya.com/kose-yazisi/dunya-gidayi-bloklara-ayiriyor/852872": {
+"title_tr": "Dünya gıdayı bloklara ayırıyor",
+"text": "Yazara göre küresel rekabet artık sadece üretim ve ihracatla sınırlı kalmamaktadır. Ticaret ortaklıkları, kritik hammaddeler, enerji, lojistik koridorları ve dijital güvenlik ülkelerin ekonomik geleceğini belirlemektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Dünya gıdayı bloklara ayırıyor"
+},
+"https://www.dunya.com/kose-yazisi/kalbin-mumkunleri-insan-neden-yasamadigi-bir-hikayenin-yasini-tutar/852875": {
+"title_tr": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
+"text": "Yazar, Ayşegül Aldinç'in şarkısı için Nihat Odabaşı yönetmenliğinde bir klipte rol alma deneyimini paylaşmaktadır. İnsan hafızasının ilginç yapısı üzerine değerlendirmelerde bulunmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?"
+},
+"https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Los Angeles'ı vuran tornado ve şiddetli yağış nedeniyle Rose Bowl ilk kez ertelendi",
+"text": "Los Angeles bölgesini etkisi altına alan güçlü fırtına, şiddetli yağış ve tornado nedeniyle 100 yılı aşkın süredir ilk kez Rose Bowl maçı ve Rose Parade ertelenmiştir. National Weather Service (NWS) bölge için flash flood ve tornado uyarılarını sürdürürken, yetkililer halkı evde kalmaya çağırmıştır.",
+"facts": [
+"Tornado hızı: en az 75mph (120km/h)",
+"Tornado derecesi: F0",
+"Sierra Nevada dağları kar yağışı: son bir haftada 7ft (2m)'den fazla",
+"Beklenen yağış (sahil ve vadiler): 8in (20cm)'e kadar",
+"Beklenen yağış (etekler ve dağlar): 16in'e kadar",
+"Saatlik yoğun yağış (LA County): saatte 2 inch'e kadar"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
+},
+"https://www.ekonomim.com/sektorler/emlak/konut-sektorunde-kredide-indirim-fiyatta-artis-bekleniyor-haberi-941135": {
+"title_tr": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
+"text": "Konut sektöründe kredi faizlerinde düşüş ve konut fiyatlarında artış beklenmektedir. KONUTDER üyelerinin büyük çoğunluğu fiyatların artacağını veya sabit kalacağını öngörmektedir. Kredi faizinde düşüş bekleyenlerin oranı yüzde 65'e yükselmiştir.",
+"facts": [
+"Fiyat artışı veya değişimmeme beklentisi: %96",
+"Kredi faizinde düşüş bekleyenlerin oranı: %65",
+"2027 görünümü: Temkinli ancak iyimser"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor"
+},
+"https://www.dunya.com/kose-yazisi/turk-dunyasinin-ekonomik-birligi-hukuka-donusur-mu-bir-romantik-turan-hukuk-hikayesi/852882": {
+"title_tr": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
+"text": "Yazara göre Türk dünyası Adriyatik'ten Çin'e uzanan ticaret ve yatırım hattında büyük potansiyel taşımaktadır. Ancak bu potansiyelin kalıcı bir güce dönüşmesi için ortak hukuk zeminine ihtiyaç vardır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi"
+},
+"https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132": {
+"title_tr": "Büyük bilanço, ucuz etiket, zorlu sınav",
+"text": "Borsa İstanbul 2026 yılını beklendiği gibi tamamlayamamıştır. 2027 yılı için uzmanlar defansif bir tutum izlemek ya da mevcut ucuzluk fırsatlarını kâra dönüştürmek arasında stratejik bir karar aşamasındadır.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Büyük bilanço, ucuz etiket, zorlu sınav"
+},
+"https://www.dunya.com/kose-yazisi/mali-tablolarda-gerilim-hatti-2026-yil-sonunda-stratejik-denge/852864": {
+"title_tr": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
+"text": "Yazara göre şirketler 2026 yıl sonunda vergi yükünü azaltırken bankaların bilanço ve nakit akışı beklentilerini gözetmelidir. Enflasyon düzeltmesinin ertelendiği bu dönemde vergi uygulamaları önem taşımaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge"
+},
+"https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885": {
+"title_tr": "Türkiye yollarında 150 binden fazla Togg var",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini açıkladı. Türkiye yollarındaki Togg sayısı 150 bin 52'ye ulaştı. İmalat sanayisine sağlanan finansman desteği ise 250 milyar lirayı buldu.",
+"facts": [
+"İmalat sanayisine sağlanan finansman desteği: 250 milyar lira"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Togg",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türkiye yollarında 150 binden fazla Togg var"
+},
+"https://www.dunya.com/kose-yazisi/2027nin-yapilmayacaklar-listesi/852866": {
+"title_tr": "2027'nin yapılmayacaklar listesi",
+"text": "Yazara göre yeni bir yıla ekonomik ve teknolojik dönüşümün yanı sıra alışılmış iş yapma biçimlerinin sorgulandığı bir ortamda giriliyor. Küresel ticaretin kurallarının değiştiği ve yapay zekanın öne çıktığı belirtiliyor.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "2027'nin yapılmayacaklar listesi"
+},
+"https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428": {
+"title_tr": "Trump ve Eisenkot İran'ı görüştü",
+"text": "ABD'li yetkililere göre Donald Trump, İsrail Başbakanı Gadi Eisenkot ile yaptığı görüşmede İran'a karşı olası askeri seçenekleri değerlendirdi ancak henüz kesin bir karar vermedi. Öte yandan İngiltere, güvenlik durumu nedeniyle İran'daki personelini geçici olarak geri çektiğini ve konsolosluk hizmetlerinin sınırlı olacağını bildirdi.",
+"facts": [
+"İlgili ülkeler: ABD, İsrail, İran, İngiltere",
+"Alınan karar: İngiltere İran'daki personelini geçici olarak geri çekti"
+],
+"impact": "Jeopolitik risklerin artması güvenli liman varlıklarına talebi destekleyebilir.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Trump ve Eisenkot İran'ı görüştü"
+},
+"https://www.hurriyet.com.tr/yazarlar/noyan-dogan/yipranmadan-dolayi-erken-emekli-olunamayacak-mi-43432571": {
+"title_tr": "Yıpranmadan dolayı erken emekli olunamayacak mı?",
+"text": "Yazara göre yıpranma hakkı riskli mesleklerde çalışanlar için devam etmekte olup SGK, bu haktan yararlanamayacak mesleklerin listesini yayımlamıştır. Ayrıca emeklilik dilekçesinin 2026 sonunda verilmesi durumunda o yılın zamlarından yararlanılacağı, 2027'ye ertelenmesi durumunda ise emekli maaşı açısından fark oluşabileceği ancak sene başındaki seyyanen zam veya refah payı iyileştirmelerinin yansıyacağı belirtilmektedir.",
+"facts": [
+"Fiili hizmet süresi zammı ile sağlanan ilave hizmet süresi en fazla 5 yıl",
+"Emeklilik yaşından indirilen azami süre: 3 yıl",
+"SGK'nın yıpranma hakkı kapsamı dışına çıkardığı meslek sayısı: 4 binden fazla",
+"2026 yılı toplam zam oranı: %29,95"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Yıpranmadan dolayı erken emekli olunamayacak mı?"
+},
+"https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138": {
+"title_tr": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
+"text": "Türkiye Cumhuriyet Merkez Bankası, ticari mal ve hizmet tedarikinde geç ödemelere uygulanacak yeni temerrüt faiz oranını ve asgari giderim tutarını kararlaştırdı. İlgili karar Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+"facts": [
+"Karar: Resmi Gazete'de yayımlandı"
+],
+"impact": "Ticari işlemlerde nakit akışı ve geç ödeme maliyetleri etkilenecek.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"TCMB"
+],
+"scale": 2,
+"from": null,
+"head": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi"
+},
+"https://www.dunya.com/kose-yazisi/gumruk-birligi-var-made-in-eu-hakki-yok/852684": {
+"title_tr": "Gümrük Birliği var, Made in EU hakkı yok!",
+"text": "Yazara göre, AB'nin sanayisini korumak amacıyla oluşturduğu Made in EU şartı Türkiye için tarife dışı engel riski doğuruyor. 233 milyar dolarlık Türkiye-AB ticaret hacmi çerçevesinde bu risk aşılmaya çalışılıyor.",
+"facts": [
+"Türkiye-AB ticaret hacmi: 233 milyar dolar"
+],
+"impact": "İkili ticaret ilişkilerinde tarife dışı engellerin aşılmasına yönelik gelişmeler takip ediliyor.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Gümrük Birliği var, “Made in EU” hakkı yok!"
+},
+"https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
+"title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
+"text": "Yazara göre, 2026 yılından umduklarını bulamayan kripto para yatırımcılarını 2027 yılında da zorlu bir süreç bekliyor. Fed'in faiz politikası ve kurumsal yatırımcıların tercihleri fiyatların yönünü belirleyen ana unsurlar arasında yer alıyor.",
+"facts": [
+"Kritik unsurlar: Fed'in faiz politikası, kurumsal yatırımcı tercihleri"
+],
+"impact": "Kripto para fiyatlarının yönü üzerinde belirsizlikler sürecek.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Kripto para yatırımcılarına 2027 yılında da rahat yok"
+},
+"https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141": {
+"title_tr": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
+"text": "A101 market zincirinin 2-8 Ocak tarihleri arasında geçerli olacak Haftanın Yıldızları kataloğu açıklandı. Temel gıda, deterjan ve kişisel bakım ürünlerinde indirimler ile 10 TL ve üzeri alışverişlerde kasa arkası fırsatları sunuluyor.",
+"facts": [
+"Kampanya dönemi: 2-8 Ocak",
+"Kasa arkası fırsat koşulu: 10 TL ve üzeri alışveriş"
+],
+"impact": "",
+"importance": 2,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)"
+},
+"https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134": {
+"title_tr": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
+"text": "Yeni yılın harç, ceza ve vergi düzenlemeleri Resmi Gazete'de yayımlanarak yürürlüğe girdi. Hizmet harçları yeniden değerleme oranında artırılırken, Gelir Vergisi dilimleri yüzde 26.31 oranında artırıldı. Akaryakıtta otomatik enflasyon zammı yılın ilk yarısında pompaya yansıtılmayacak.",
+"facts": [
+"Gelir Vergisi dilim artışı: %26.31",
+"Akaryakıt otomatik enflasyon zammı: Yılın ilk 6 ayında pompaya yansıtılmayacak"
+],
+"impact": "",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yeni yılın vergi ve ceza ödeme tutarları netleşti"
+},
+"https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884": {
+"title_tr": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+"text": "Yılbaşı tatilinin cumaya denk gelmesiyle üç gecelik tatil paketlerine talep patlaması yaşandı. Tatilciler Antalya, Kıbrıs, Kapadokya ve Kars'a yönelirken, lüks paketlerin fiyatı 100 bin lirasını aştı. Yurt dışında ise Avrupa, Dubai ve Mısır tercih edildi.",
+"facts": [
+"Üç gecelik lüks paket fiyatı: 100 bin lirayı aştı"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı"
 }
 }
