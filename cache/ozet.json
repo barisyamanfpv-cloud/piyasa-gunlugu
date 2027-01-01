@@ -1,37 +1,4 @@
 {
-"https://www.bloomberght.com/tesla-anthropic-ile-uzun-vadeli-anlasma-imzaladi-3799284": {
-"title_tr": "Tesla, Anthropic ile uzun vadeli anlaşma imzaladı",
-"text": "Tesla ve SpaceX CEO'su Elon Musk, Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını duyurdu. Musk, basın organlarında çıkan iddiaları yalanlarken Anthropic ile ilişkilerinin çok olumlu olduğunu belirtti. Kısa süreli veri anlaşmazlığının hızla çözüldüğünü ifade etti.",
-"facts": [
-"Grok eğitim token miktarı: yaklaşık 130 trilyon"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Tesla",
-"TSLA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Tesla, Anthropic ile uzun vadeli anlaşma imzaladı"
-},
-"https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main": {
-"title_tr": "ABD stoklarındaki büyük artışla Oil futures düşüşünü sürdürdü",
-"text": "EIA verilerine göre ticari ham petrol stoklarında beklenmedik ve büyük bir artış kaydedildi. Bu gelişmeyle birlikte Oil futures son kayıplarını derinleştirdi.",
-"facts": [],
-"impact": "ABD ham petrol stoklarındaki beklenmedik artış Oil futures üzerinde aşağı yönlü baskı yarattı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil Futures Fall Further On Large Build in U.S. Inventories"
-},
 "https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283": {
 "title_tr": "ABD: Türkiye'nin S-400 kararı F-35 işbirliğinin önünü açacak",
 "text": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 füze savunma sistemini elinden çıkarma kararını memnuniyetle karşıladı. Bu gelişme, F-35 savaş uçakları konusunda iki ülke arasında yeniden işbirliği yapılmasının önünü açtı. ABD, şartların yerine getirilmesi için Türkiye ile yakın çalışmayı bekliyor.",
@@ -10914,24 +10881,6 @@
 "from": "Cumhuriyet",
 "head": "İmamoğlu’ndan 2027 için seferberlik çağrısı! 87 milyona seslendi: 'Korkma, unutma!'"
 },
-"https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Keşmir çığ felaketi haberi dış dünyaya günlerce ulaşmadı, yerel halk BBC'ye anlattı",
-"text": "Hindistan kontrolündeki Keşmir'in Gurez Vadisi'nde meydana gelen çığ felaketinin ardından köylüler günlerce kendi imkanlarıyla arama kurtarma çalışması yürüttü. Kötü hava koşulları ve kesilen iletişim ağları nedeniyle haberin dış dünyaya günlerce ulaşamadığı belirtildi. Yetkililer bölgeye ulaşarak tahliye ve yardım çalışmalarını sürdürürken, resmi ölü sayısı 40 olarak açıklandı.",
-"facts": [
-"Resmi ölü sayısı: 40",
-"Tahliye edilen kişi sayısı: 100'den fazla"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [
-"NDRF"
-],
-"scale": 2,
-"from": "BBC",
-"head": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
-},
 "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046": {
 "title_tr": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek",
 "text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 yılını zorlu küresel şoklara rağmen makro-finansal istikrarı koruyarak geride bıraktıklarını belirtti. 2027 yılı için büyümenin kademeli artmasını, enflasyonun düşmesini ve mali disiplinin sürmesini beklediklerini ifade etti. Önceliklerinin emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak ve üretimi desteklemek olduğunu vurguladı.",
@@ -11263,8 +11212,8 @@
 "scale": 2,
 "from": null,
 "head": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
-"tries": 1,
-"tried": 1798822816
+"tries": 2,
+"tried": 1798826932
 },
 "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Raúl Castro Küba'nın engelleri aşacağını söylüyor, Trump ise Castro'ların ülkeden ayrabileceğini belirtiyor",
@@ -11386,7 +11335,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız"
+"head": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
+"tries": 1,
+"tried": 1798826932
 },
 "https://www.ekonomim.com/foto-galeri/ekonomi/en-dusuk-emekli-maasi-30-bin-tl-mi-4-ocak-oncesi-taban-maas-ve-60-yas-detayi-galeri-941117": {
 "title_tr": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
@@ -11403,6 +11354,56 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı"
+"head": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
+"tries": 1,
+"tried": 1798826932
+},
+"https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories": {
+"title_tr": "Vergi zararı satışı nedeniyle cazip görünen 6 hisse",
+"text": "Yatırımcılar için ocak ayı, kaliteli hisselerde uygun indirimler yakalamak adına iyi bir zaman olabilir. Vergi zararı satışı nedeniyle değer kaybeden altı hisse cazip fırsatlar sunmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "6 stocks that look attractive because they are beaten down by tax-loss selling"
+},
+"https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories": {
+"title_tr": "Kocamın 650.000 dolarlık 401(k) hesabından çocukları pay almalı mı?",
+"text": "Yazar, evlendikten sonra eşiyle birlikte emeklilik için tasarruf yapmaya başladıklarını belirtmektedir. Kocasının iki çocuğunun bu birikimden pay alıp almaması gerektiği sorgulanmaktadır.",
+"facts": [
+"Hesap Tutarı: 650.000 dolar 401(k)"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+},
+"https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Keşmirli köylüler BBC'ye çığ kurbanları için günlerce kazı yaptıklarını anlattı",
+"text": "Hindistan kontrolündeki Keşmir'in Gurez Vadisi'nde meydana gelen çığ felaketinde onlarca kişi hayatını kaybetti. İletişim ağlarının çökmesi ve yolların kapanması nedeniyle dış dünyaya ulaşılamazken, köylüler kendi imkanlarıyla günlerce enkaz altında arama kurtarma çalışması yürüttü.",
+"facts": [
+"Ölü Sayısı: 72 kişi (çeşitli çığlarda), 40 (resmi teyitli veya GG Sheikh köyü)",
+"Kayıp Sayısı: 10 kişi",
+"Tahliye Edilen: 100'den fazla kişi",
+"Olay Tarihi: 27 Aralık"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [
+"NDRF"
+],
+"scale": 2,
+"from": "BBC",
+"head": "Kashmir villagers tell BBC they dug for avalanche survivors for days"
 }
 }
