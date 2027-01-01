@@ -1,200 +1,4 @@
 {
-"https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": {
-"title_tr": "Yemen hükümeti: Husilerin Taiz'de düzenlediği balistik füze saldırısında 1 kişi öldü, 52 kişi yaralandı",
-"text": "Yemen hükümetine göre Husilerin Taiz kentindeki bir mahalleye düzenlediği balistik füze saldırısında 1 kişi hayatını kaybetti, 52 sivil yaralandı. Saldırı, bölgedeki insani koşulları ağırlaştırırken hükümet uluslararası topluma acil adım çağrısında bulundu.",
-"facts": [
-"Ölü sayısı: 1",
-"Yaralı sayısı: 52",
-"Yerinden edilen aile sayısı: 34 bin",
-"Gıda ve ilaç tedarikinde düşüş: %90",
-"Biriken çöp miktarı: 37 bin ton"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Yemen hükümeti: Husilerin Taiz'de düzenlediği balistik füze saldırısında 1 kişi öldü, 52 kişi yaralandı"
-},
-"https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Ukraynalılar yeni yıl ateşkesi öncesi soluklanma umudu taşıyor",
-"text": "Rusya ve Ukrayna arasındaki ölümcül saldırıların ardından Kiev'de bir grup insan yeni yıl geleneğini kutladı. Bu gelişme, yeni yılı kutlamak üzere iki günlük bir ateşkesin yürürlüğe girmesinin beklendiği döneme denk geldi.",
-"facts": [
-"Kiev'deki saldırıda ölü sayısı: 1",
-"Lgov'daki saldırıda ölü sayısı: 15",
-"Lgov'daki saldırıda yaralı sayısı: 40"
-],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Ukrainians hope for respite ahead of new year ceasefire"
-},
-"https://www.hurriyet.com.tr/gundem/bakan-memisoglu-2026da-34-hastaneyi-hizmete-sunduk-43432508": {
-"title_tr": "Bakan Memişoğlu: 2026'da 34 hastaneyi hizmete sunduk",
-"text": "Sağlık Bakanı Memişoğlu, 2026 yılında sağlık altyapısının büyütüldüğünü ve birinci basamak sağlık tesislerinde 460 milyondan fazla başvurunun karşılandığını açıkladı. Yıl boyunca 34 hastanenin tamamlanarak hizmete sunulduğu ve bebek ölüm hızının binde 7,7'ye gerilediği belirtildi.",
-"facts": [
-"Sağlıklı Hayat Merkezi sayısı: 366",
-"Birinci basamak başvuru sayısı: 460 milyon",
-"Kanser taraması sayısı: 8,2 milyon",
-"Bebek ölüm hızı: binde 7,7",
-"Acil sağlık vakası sayısı: 7,3 milyon",
-"Tamamlanan hastane sayısı: 34"
-],
-"impact": "",
-"importance": 3,
-"area": "ekonomi",
-"companies": [],
-"codes": [
-"ESKOM"
-],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Bakan Memişoğlu: 2026’da 34 hastaneyi hizmete sunduk"
-},
-"https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
-"title_tr": "Bombshell mahkeme kararı kriptonun en sıcak işlemlerinden birini bitirdi",
-"text": "New York bölgesel mahkeme hakimi, Kalshi, Coinbase ve Kraken destekli Binomial borsalarında tek hisseli perpetuals ticaretinin durdurulmasına karar verdi. Karar piyasalarda hareketliliğe yol açarken, Hyperliquid yerel tokeni HYPE %7'den fazla değer kaybetti.",
-"facts": [
-"Kararın uyum süresi: 7 gün",
-"HYPE token günlük düşüşü: >%7",
-"HYPE token yıllık getirisi: %160",
-"Hyperliquid Strategies hisse getirisi: %120",
-"Hyperliquid Strategies hisse günlük sell-off: %8,5",
-"PURR opsiyon sözleşme hacmi: 40.000",
-"PURR call opsiyon sözleşme adedi: 33.000",
-"8-strike call opsiyon vade tarihi: 19 Şubat"
-],
-"impact": "Mahkeme kararının ardından HYPE token ve Hyperliquid Strategies hisseleri düşüş yaşarken, CME Group ve Cboe Global Markets gibi geleneksel borsalar bu karardan olumlu etkilendi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Coinbase",
-"COIN"
-],
-[
-"CME Group",
-"CME"
-],
-[
-"Cboe Global Markets",
-"CBOE"
-],
-[
-"Intercontinental Exchange",
-"ICE"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Bombshell court ruling takes down one of crypto’s hottest trades"
-},
-"https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html": {
-"title_tr": "Trump, Küba'da rejim değişikliği için Venezuela petrolünü nasıl kullanıyor?",
-"text": "ABD Başkanı Donald Trump, Venezuela petrolünün kesilmesi ve son dönemdeki askeri baskılarla Küba rejiminin çökmesini hedefliyor. Küba ekonomisi enerji sıkıntısı ve yaptırımlar nedeniyle ciddi bir daralma yaşarken, Washington yönetimi adadaki drone programını ve güvenlik tehditlerini gerekçe göstererek operasyonlarını sürdürüyor.",
-"facts": [
-"Küba'nın ithalatının yüzde 34'ü Venezuela'dan geliyordu (2024)",
-"Küba'nın 2026 Ocak ayında ham petrolünün yüzde 88'ini Venezuela'dan aldı",
-"Küba ekonomisinin bu yıl yüzde 10'dan fazla daralması bekleniyor",
-"Küba ekonomisi 2018-2025 arasında yüzde 15 küçüldü",
-"Küba elektrik üretiminin yüzde 80'ini petrolden karşılıyor"
-],
-"impact": "ABD'nin petrol ablukası ve askeri hamleleri Küba'da enerji krizini, gıda üretim aksamalarını ve enflasyon artışını tetikliyor.",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "How Trump is wielding Venezuela's oil to push for regime change in Cuba"
-},
-"https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html": {
-"title_tr": "Tahmin piyasası trader'ları 2027 faiz görünümü konusunda bölünmüş durumda",
-"text": "Fed'in 2027 yılındaki faiz hamlelerine ilişkin tahmin piyasasındaki trader'lar farklı senaryolar üzerinde uzlaşamıyor.",
-"facts": [
-"25 basis point artış bir rate hike olarak tanımlanıyor",
-"Kalshi'de 25 basis point artış olasılığı: Yüzde 26",
-"Kalshi'de 3 rate hike (toplam 75 basis point) olasılığı: Yüzde 21",
-"Polymarket platformunda 2026'da 2 hike olasılığı: Yüzde 45",
-"Fed funds target range: Yüzde 4 - 4.25",
-"Kasım ayı core PCE yıllık büyümesi: Yüzde 3,8"
-],
-"impact": "Fed'in gelecekteki faiz adımlarına dair belirsizlikler ve enflasyonun hedefin üzerinde kalması piyasalarda fiyatlamaları etkiliyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Prediction market traders are split on rate outlook for 2027"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html": {
-"title_tr": "Türkiye-İtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi",
-"text": "Marco Pintus, İtalya ile Türkiye arasındaki ticaret hacminin 2026 sonunda 29,03 milyar dolara, 2027'de ise 30,7 milyar dolara ulaşmasını beklediklerini açıkladı. İki ülke arasındaki sanayi iş birliğinin teknoloji transferi ve ortak yatırımlarla derinleştirilmesi hedefleniyor.",
-"facts": [
-"2026 sonu ikili ticaret hacmi öngörüsü: Yaklaşık 29,03 milyar dolar",
-"2027 ticaret hacmi beklentisi: Yaklaşık 30,7 milyar dolar",
-"Orta vadeli ortak ticaret hacmi hedefi: 40 milyar dolar",
-"Türkiye'nin 2035 yenilenebilir enerji yol haritası yatırım öngörüsü: 108 milyar dolar",
-"Türkiye'deki İtalyan sermayeli şirket sayısı: Yaklaşık 1000",
-"İtalyan şirketlerinin yıllık toplam cirosu: Yaklaşık 13 milyar avro",
-"İtalya'nın Türkiye'deki doğrudan yatırım stoku: Yaklaşık 7 milyar avro"
-],
-"impact": "İki ülke arasındaki ticaret hacmi büyüme beklentileri ve sanayi iş birliği fırsatları ilgili sektörleri olumlu destekliyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye-İtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi"
-},
-"https://www.ekonomim.com/ekonomi/issizlik-orani-kasim-ayinda-35-yilin-zirvesine-cikti-haberi-940648": {
-"title_tr": "İşsizlik oranı kasım ayında 3,5 yılın zirvesine çıktı",
-"text": "TÜİK verilerine göre Kasım ayında işsizlik oranı yüzde 9,3'e yükseldi ve 2023 Temmuz'dan bu yana en yüksek seviyeyi gördü. İstihdamdaki artış sınırlı kalırken işgücüne katılım oranındaki artış işsiz sayısını artırdı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, tek haneli seyrin sürdüğünü ve istihdam politikalarının kararlılıkla süreceğini belirtti.",
-"facts": [
-"İşsizlik oranı: %9,3",
-"Önceki ay işsizlik oranı: %8,4",
-"İşsiz sayısı: 3 milyon 352 bin kişi",
-"İstihdam edilenlerin sayısı: 32 milyon 689 bin kişi",
-"İstihdam oranı: %48,6",
-"İşgücüne katılma oranı: %53,6",
-"Gençlerde işsizlik oranı (15-24 yaş): %18,1",
-"Atıl işgücü oranı: %31,4"
-],
-"impact": "İşsizlik oranının son 3,5 yılın zirvesine çıkması işgücü piyasasındaki daralma sinyalleri açısından takip edildi.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İşsizlik oranı kasım ayında 3,5 yılın zirvesine çıktı"
-},
-"https://www.trthaber.com/haber/ekonomi/gumruk-musavirliginde-asgari-ucretler-belirlendi-968394.html": {
-"title_tr": "Gümrük müşavirliğinde asgari ücretler belirlendi",
-"text": "Ticaret Bakanlığı tarafından hazırlanan tebliğ Resmi Gazete'de yayımlandı ve 2027 yılı gümrük müşavirliği asgari ücretleri açıklandı. Buna göre gümrük müşavirliği ve yetkilendirilmiş gümrük müşavirliği asgari ücret aralıkları yeniden düzenlendi. Ayrıca ihracat işlemlerindeki indirim oranı yüzde 15'e düşürüldü.",
-"facts": [
-"Gümrük müşavirliği asgari ücretleri: 70 lira ila 20 bin 720 lira",
-"Yetkilendirilmiş gümrük müşavirliği asgari ücretleri: 460 lira ila 432 bin 850 lira",
-"İhracat işlemlerinde uygulanan asgari ücret tarifesindeki indirim oranı: %15"
-],
-"impact": "Gümrük müşavirliği maliyetlerindeki değişim dış ticaret sektörünü etkileyecek.",
-"importance": 3,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Gümrük müşavirliğinde asgari ücretler belirlendi"
-},
 "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-940542": {
 "title_tr": "New York borsası günü düşüşle kapattı",
 "text": "New York borsası, jeopolitik belirsizlikler, yapay zeka sektörüne yönelik endişeler ve tahvil faizlerindeki yükselişin etkisiyle günü düşüşle tamamladı. Risk iştahının baskılanması endekslerde aşağı yönlü harekete yol açtı.",
@@ -10962,8 +10766,8 @@
 "scale": 2,
 "from": null,
 "head": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
-"tries": 2,
-"tried": 1798807792
+"tries": 3,
+"tried": 1798811076
 },
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html": {
 "title_tr": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
@@ -11033,8 +10837,8 @@
 "scale": 2,
 "from": null,
 "head": "Bank of America ve HSBC’nin 2026’da Borsa İstanbul’da en çok işlem yaptığı hisseler",
-"tries": 2,
-"tried": 1798807792
+"tries": 3,
+"tried": 1798811076
 },
 "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Trump, Ticaret Savaşının Tırmanmasıyla Kanada'ya Yönelik ABD Otomobil Tarifelerini Artırdı",
@@ -11083,8 +10887,8 @@
 "scale": 2,
 "from": null,
 "head": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde",
-"tries": 1,
-"tried": 1798807792
+"tries": 2,
+"tried": 1798811076
 },
 "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846": {
 "title_tr": "Dünya Gündeminin Ana Eksenini 2027'de Seçimler ve Uluslararası Zirveler Oluşturacak",
@@ -11274,8 +11078,8 @@
 "scale": 2,
 "from": null,
 "head": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
-"tries": 1,
-"tried": 1798807792
+"tries": 2,
+"tried": 1798811076
 },
 "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288": {
 "title_tr": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
@@ -11352,7 +11156,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!"
+"head": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
+"tries": 1,
+"tried": 1798811076
 },
 "https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-8-5-milyar-tl-lik-kar-iddiasi-yeni-parti-den-spk-ye-cagri-emir-eslesmelerini-aciklayin-2569834": {
 "title_tr": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: Emir eşleşmelerini açıklayın",
@@ -11462,5 +11268,150 @@
 "scale": 2,
 "from": "AA",
 "head": "Filistin'in Ankara Büyükelçisi Ebu Ceyş: Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek"
+},
+"https://www.sozcu.com.tr/erdogan-bahceli-nin-dogum-gununu-79-kirmizi-gulle-kutladi-p395489": {
+"title_tr": "Erdogan, Bahceli'nin dogum gununu 79 kirmizi gulle kutladi",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Lideri Devlet Bahçeli'nin doğum gününü kutlamak amacıyla 79 adet kırmızı gülden oluşan bir çiçek gönderdi. Görüşmede ayrıca yeni yıl tebrikleri iletildi.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı"
+},
+"https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-rizede-valilikteki-toplantiya-baskanlik-etti-1758298": {
+"title_tr": "Cumhurbaskani Erdogan Rize'de: Valilikteki toplantiya baskanlik etti",
+"text": "Yeni yılı Rize'de karşılayan Cumhurbaşkanı Recep Tayyip Erdoğan, Sahil Camisi'nde cuma namazı kıldıktan sonra Rize Valiliği'ni ziyaret etti. Erdoğan, Rize İl Koordinasyon Toplantısı'na başkanlık etti ve Rize Belediyesi'ni ziyaret etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti"
+},
+"https://www.bloomberght.com/byd-den-tarihi-rekor-3799422": {
+"title_tr": "BYD'den tarihi rekor",
+"text": "BYD'nin yurt dışındaki binek otomobil ve kamyonet satışları bir önceki yıla göre yüzde 76,5 arttı. Şirketin toplam satışları 4,61 milyon adede ulaştı ancak 5 milyon ila 5,5 milyon otomobil sevkiyatı hedefinin altında kaldı.",
+"facts": [
+"Yurt dışı binek otomobil ve kamyonet satış artışı: %76,5",
+"Toplam satışlar: 4,61 milyon adet",
+"Otomobil sevkiyatı hedefi: 5 milyon ila 5,5 milyon adet",
+"PCA 2027 iç pazar toparlanma öngörüsü: %3",
+"PCA genel ihracat büyümesi öngörüsü (2027): %10"
+],
+"impact": "Artan ticaret engelleri ve kısıtlamaları şirketin yurt dışı genişleme planlarını ve ihracat büyümesini tehdit ediyor.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"BYD",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "BYD'den tarihi rekor"
+},
+"https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
+"title_tr": "Mehmet Simsek siraladi: Iste ekonomide 2027'nin yol haritasi",
+"text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılması, sosyal konut projelerinin hızlandırılması ve genç istihdamının desteklenmesinin öncelikli olduğunu açıkladı. Yeni yılda büyümenin hızlanması, enflasyonun düşmesi ve mali disiplinin sürdürülmesi hedefleniyor.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
+},
+"https://www.sozcu.com.tr/erdogan-in-rize-ziyaretinde-ikinci-duragi-belediye-oldu-p395501": {
+"title_tr": "Erdoğan’ın Rize ziyaretinde ikinci durağı belediye oldu",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize'deki temasları kapsamında Rize Belediyesi'ni ziyaret etti. Belediye Başkanı Rahmi Metin ve yetkililer tarafından karşılanan Erdoğan, şeref defterini imzaladı. Ziyaret basına kapalı olarak devam etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Erdoğan’ın Rize ziyaretinde ikinci durağı belediye oldu"
+},
+"https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-2027-icin-seferberlik-cagrisi-87-milyona-seslendi-korkma-unutma-2569846": {
+"title_tr": "İmamoğlu’ndan 2027 için seferberlik çağrısı! 87 milyona seslendi: 'Korkma, unutma!'",
+"text": "İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu, yeni yıla ilişkin yayınladığı mesajda ekonomik ve siyasi eleştirilerde bulundu. 2027 yılının milletin iradesinin yılı olacağını belirten İmamoğlu, adil seçim ve temiz sandık için seferberlik çağrısı yaptı. Mesajında iktidarın politikalarını ve butlan davalarını eleştirdi.",
+"facts": [
+"Açlık sınırı altında yaşayan insan sayısı: 50 milyon"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "İmamoğlu’ndan 2027 için seferberlik çağrısı! 87 milyona seslendi: 'Korkma, unutma!'"
+},
+"https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Keşmir çığ felaketi haberi dış dünyaya günlerce ulaşmadı, yerel halk BBC'ye anlattı",
+"text": "Hindistan kontrolündeki Keşmir'in Gurez Vadisi'nde meydana gelen çığ felaketinin ardından köylüler günlerce kendi imkanlarıyla arama kurtarma çalışması yürüttü. Kötü hava koşulları ve kesilen iletişim ağları nedeniyle haberin dış dünyaya günlerce ulaşamadığı belirtildi. Yetkililer bölgeye ulaşarak tahliye ve yardım çalışmalarını sürdürürken, resmi ölü sayısı 40 olarak açıklandı.",
+"facts": [
+"Resmi ölü sayısı: 40",
+"Tahliye edilen kişi sayısı: 100'den fazla"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [
+"NDRF"
+],
+"scale": 2,
+"from": "BBC",
+"head": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
+},
+"https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046": {
+"title_tr": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek",
+"text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 yılını zorlu küresel şoklara rağmen makro-finansal istikrarı koruyarak geride bıraktıklarını belirtti. 2027 yılı için büyümenin kademeli artmasını, enflasyonun düşmesini ve mali disiplinin sürmesini beklediklerini ifade etti. Önceliklerinin emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak ve üretimi desteklemek olduğunu vurguladı.",
+"facts": [
+"İşsizlik: Tek hanede kaldı",
+"Enflasyon ana eğilimi: Hedeflere yakınsıyor",
+"2027 Hedefleri: Büyüme kademeli artacak, enflasyon düşecek, cari açık sürdürülebilir seviyede kalacak",
+"2027 Öncelikleri: Emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerin istihdamını artırmak"
+],
+"impact": "Ekonomi yönetimi tarafından 2027 yılı için belirlenen ekonomik hedefler ve öncelikler piyasalara yön veriyor.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek"
+},
+"https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html": {
+"title_tr": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
+"text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026'daki küresel şoklara ve enerji arz şoklarına rağmen makro-finansal istikrarın korunduğunu açıkladı. 2027 yılında büyümenin kademeli olarak artacağını ve enflasyonun düşeceğini belirtti. Emeklilerin alım gücünün iyileştirilmesi ve genç istihdamının artırılmasının öncelikli hedefler arasında olduğunu vurguladı.",
+"facts": [
+"İşsizlik: Tek hanede kaldı",
+"Enflasyon ana eğilimi: Hedeflere yakınsıyor",
+"2027 Görünümü: Büyüme kademeli artacak, enflasyon düşecek",
+"2027 Öncelikleri: Emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerin istihdamını artırmak"
+],
+"impact": "Emeklilerin alım gücünün iyileştirilmesi ve ekonomik hedeflerin paylaşılması piyasa beklentilerini şekillendiriyor.",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak"
 }
 }
