@@ -1,43 +1,4 @@
 {
-"https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": {
-"title_tr": "Yatırımcılar Fed tutanaklarını değerlendirirken kısa vadeli Treasury yield'leri geriledi",
-"text": "Fed'in aralık ayı toplantı tutanakları, yetkililerin enflasyon risklerinin yüksek olduğu konusunda hemfikir olduğunu ve yeni faiz artışlarının masada olduğunu gösterdi. Bu gelişmelerin ardından yatırımcılar Fed'in sonraki toplantısında faiz artırımı ihtimalini fiyatlarken, kısa vadeli Treasury yield'leri hafif geriledi. Açıklanan tutanaklar piyasalarda para politikasının sıkı kalmaya devam edeceğine işaret etti.",
-"facts": [
-"2-year Treasury note yield: %4,841, 2 basis point düşük",
-"10-year U.S. Treasury note yield: %5,058, 1 basis point'ten az düşük",
-"30-year Treasury note yield: %5,474, 1 basis point yüksek",
-"Politika faizi aralığı: %4,00-%4,25",
-"FedWatch tool çeyrek puan artış olasılığı: %85",
-"30-year fixed mortgage rate: %7,30"
-],
-"impact": "Fed tutanaklarının ardından yatırımcıların para politikasında sıkılaşmanın süreceğine dair inancı güçlenirken kısa vadeli Treasury yield'leri geriledi.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Short-term Treasury yields inch lower as investors assess Fed minutes"
-},
-"https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281": {
-"title_tr": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi",
-"text": "Fed'in 8-9 Aralık tarihli FOMC toplantı tutanakları yayımlandı. Tutanaklar, yetkililerin enflasyonu yüzde 2 hedefine düşürme sürecinde ilerlemenin duraksadığını değerlendirdiğini ve ilave faiz artışlarının muhtemelen uygun olacağını ortaya koydu. Bazı yetkililer enflasyonun hedefe ulaşamaması durumunda 25 baz puandan büyük artışların gerekebileceğini belirtti.",
-"facts": [
-"Politika faizi aralığı: %4-%4,25",
-"Faiz artışı: 25 baz puan",
-"Enflasyon hedefi: %2"
-],
-"impact": "Fed tutanaklarının ilave faiz artışı sinyali vermesi piyasalarda para politikası beklentilerini şekillendirdi.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"FOMC"
-],
-"scale": 2,
-"from": "AA",
-"head": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi"
-},
 "https://www.bloomberght.com/tesla-anthropic-ile-uzun-vadeli-anlasma-imzaladi-3799284": {
 "title_tr": "Tesla, Anthropic ile uzun vadeli anlaşma imzaladı",
 "text": "Tesla ve SpaceX CEO'su Elon Musk, Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını duyurdu. Musk, basın organlarında çıkan iddiaları yalanlarken Anthropic ile ilişkilerinin çok olumlu olduğunu belirtti. Kısa süreli veri anlaşmazlığının hızla çözüldüğünü ifade etti.",
@@ -11113,8 +11074,8 @@
 "scale": 2,
 "from": null,
 "head": "Garanti BBVA, veri sızıntısı iddialarını yalanladı",
-"tries": 2,
-"tried": 1798820342
+"tries": 3,
+"tried": 1798825016
 },
 "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859": {
 "title_tr": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
@@ -11193,8 +11154,8 @@
 "scale": 2,
 "from": null,
 "head": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
-"tries": 1,
-"tried": 1798820342
+"tries": 2,
+"tried": 1798825016
 },
 "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Savaş sürerken Rusların 2027 için umutları ve korkuları neler?",
@@ -11409,5 +11370,39 @@
 "scale": 2,
 "from": "BBC",
 "head": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+},
+"https://www.ekonomim.com/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altindayiz-haberi-941119": {
+"title_tr": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
+"text": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin 28 Aralık tarihindeki saldırısının ardından ülkesinin en ağır tehdit ve riskler altında olduğunu ifade etti. Diaz-Canel, bu açıklamayı Devrim'in 68'inci yıl dönümü kutlamaları sırasında yaptı.",
+"facts": [
+"Tarih: 28 Aralık",
+"Olay: ABD'nin saldırısı",
+"Yıl dönümü: Devrim'in 68'inci yıl dönümü"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız"
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/en-dusuk-emekli-maasi-30-bin-tl-mi-4-ocak-oncesi-taban-maas-ve-60-yas-detayi-galeri-941117": {
+"title_tr": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
+"text": "Milyonlarca memur ve emeklinin maaş zammı için 4 Ocak'ta açıklanacak enflasyon verileri bekleniyor. Ekonomi yönetiminin sunduğu 800 milyar liralık paket kapsamında en düşük emekli maaşının 30 bin liraya çıkarılması ve ek destek yaş sınırının 60'a çekilmesi masadaki en güçlü seçenekler arasında yer alıyor.",
+"facts": [
+"Veri tarihi: 4 Ocak",
+"Paket tutarı: 800 milyar lira",
+"Ek destek yaş sınırı: 60"
+],
+"impact": "Emekli maaşı ve taban aylık düzenlemesi beklentisi iç piyasa ve ilgili sektörler üzerinde etkili olabilir.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı"
 }
 }
