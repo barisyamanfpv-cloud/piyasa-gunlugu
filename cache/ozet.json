@@ -1,147 +1,4 @@
 {
-"https://www.trthaber.com/haber/gundem/turkiye-kuresel-diplomasi-trafiginin-onemli-merkezlerinden-oldu-968604.html": {
-"title_tr": "Türkiye, küresel diplomasi trafiğinin önemli merkezlerinden oldu",
-"text": "Türkiye, 2026 yılında Balkan Barış Platformu, Antalya Diplomasi Forumu, NATO Zirvesi, Uluslararası Uzay Kongresi ve COP31 gibi pek çok uluslararası üst düzey toplantı ve zirveye ev sahipliği yaptı. Bu organizasyonlar ülkenin küresel diplomasi trafiğindeki merkez konumunu güçlendirdi.",
-"facts": [
-"NATO tedarik anlaşması: 50 milyar doları aşan",
-"IAC 2026 katılımcı sayısı: 111 ülkeden 18 bini aşkın"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"TBMM"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye, küresel diplomasi trafiğinin önemli merkezlerinden oldu"
-},
-"https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-otv-artisi-durduruldu-haberi-940835": {
-"title_tr": "Akaryakıtta otomatik ÖTV artışı durduruldu",
-"text": "Cumhurbaşkanlığı Kararı ile akaryakıt ürünlerinde 2027'nin ilk yarısı için öngörülen maktu ÖTV artışı durduruldu. Bu düzenlemeyle akaryakıt zammının önüne geçilirken, aylık yaklaşık 6,9 milyar lira ÖTV gelirinden feragat edildi. Ekonomi yönetimi bu adımla enflasyona 0,07 puanlık olumlu katkı sağlamayı hedefliyor.",
-"facts": [
-"95 oktan benzin fiyat artış engeli: 2 lira",
-"Motorin fiyat artış engeli: 1,96 lira",
-"LPG-otogaz fiyat artış engeli: 0,78 lira",
-"Aylık feragat edilen ÖTV geliri: yaklaşık 6,9 milyar lira",
-"Enflasyona hedeflenen olumlu katkı: 0,07 puan",
-"Maktu ÖTV 95 oktan benzin: 16,2777 lira",
-"Maktu ÖTV 98 oktan benzin: 16,9937 lira",
-"Maktu ÖTV motorin: 16,0166 lira"
-],
-"impact": "Akaryakıtta otomatik ÖTV artışının durdurulması, ulaştırma, sanayi ve tarım maliyetleri ile enflasyon üzerinde olumlu bir baskı yaratması bekleniyor.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Akaryakıtta otomatik ÖTV artışı durduruldu"
-},
-"https://www.hurriyet.com.tr/gundem/bedelli-askerlik-basvurusu-yapacaklar-dikkat-milli-savunma-bakanligi-duyurdu-bugun-son-gun-43433042": {
-"title_tr": "Bedelli askerlik başvurusu yapacaklar dikkat! Milli Savunma Bakanlığı duyurdu: Bugün son gün",
-"text": "Milli Savunma Bakanlığı, 2026 yılı bedelli askerlik müracaatlarının bugün saat 18.00'de sona ereceğini açıkladı. Mevcut tutar üzerinden yararlanmak isteyenlerin ödemelerini mesai bitimine kadar tamamlaması gerekiyor. İşlemi yeni yıla bırakanlar, 2027'de açıklanacak güncel ücreti ödeyecekler.",
-"facts": [
-"2026 yılının ikinci yarısı bedelli askerlik ücreti: 472 bin 653 lira",
-"Son başvuru tarihi ve saati: bugün saat 18.00",
-"Enflasyon rakamları açıklama tarihi: 4 Ocak 2027"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Bedelli askerlik başvurusu yapacaklar dikkat! Milli Savunma Bakanlığı duyurdu: Bugün son gün"
-},
-"https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasi-tedbirleri-degerlendirme-toplantisina-katildi-43433006": {
-"title_tr": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
-"text": "İçişleri Bakanı Mustafa Çiftçi, Erzurum'daki kazada hayatını kaybedenler için taziye dileklerini iletti. Yılbaşı tedbirleri kapsamında 30 Aralık-1 Ocak tarihleri arasında binlerce personelin sahada görev alacağını açıkladı.",
-"facts": [
-"Görev alacak toplam personel sayısı (30 Aralık-1 Ocak): 310 bin 548",
-"Görev alacak uygulama noktası sayısı: 18 bin 204",
-"Yılbaşı gecesi görev yapacak personel sayısı: 223 bin 111",
-"Yılbaşı gecesi görev yapacak nokta sayısı: 13 bin 789"
-],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı"
-},
-"https://www.bloomberght.com/enerji-bakani-bayraktar-yeni-yil-hedeflerini-acikladi-3799333": {
-"title_tr": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
-"text": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2026 yılı değerlendirmesini paylaşarak 2027 enerji ve madencilik hedeflerini açıkladı. Karadeniz doğalgazı ve Şırnak petrol üretiminde yeni rekorlar hedeflenirken, nükleer enerji ve yenilenebilir enerji projelerine vurgu yapıldı. Bu adımlarla Türkiye'nin enerjide tam bağımsızlığının artırılması amaçlanıyor.",
-"facts": [
-"Karadeniz doğalgaz üretimi 2027 hedefi: günlük 20 milyon metreküp",
-"Şırnak petrol üretimi 2027 hedefi: 100 bin varilin üzerine çıkacak",
-"Toplam elektrik kurulu gücü (kasım sonu): 129 bin megavatın üzerinde",
-"Yenilenebilir enerjinin kurulu güce oranı: yüzde 63,6",
-"Yerli ve yenilenebilir kaynakların toplam payı: yüzde 72,5",
-"Bor ihracatı: 1,5 milyar dolar",
-"Yer altı doğalgaz depolama kapasitesi: 6,8 milyar metreküp"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [
-[
-"TPAO",
-""
-],
-[
-"MTAIC",
-""
-],
-[
-"Eti Maden",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı"
-},
-"https://www.borsagundem.com.tr/viopta-aralik-vadeli-sozlesmeler-icin-son-islem-gunu": {
-"title_tr": "VİOP’ta aralık vadeli sözleşmeler için son işlem günü",
-"text": "Borsa İstanbul VİOP'ta aralık vadeli sözleşmelerin süresi 31 Aralık 2026 Perşembe günü normal seans sonunda dolacak. Açık kalan pozisyonlar nakdi uzlaşma veya fiziki teslimat yoluyla kapatılacak. Yeni vadeli sözleşmeler ise 4 Ocak 2027 Pazartesi günü işleme açılacak.",
-"facts": [
-"Son işlem günü: 31 Aralık 2026 Perşembe",
-"Yeni vadelerin açılış tarihi: 4 Ocak 2027 Pazartesi",
-"BIST 30 sözleşmeleri: nakdi uzlaşma",
-"Paya dayalı sözleşmeler: fiziki teslimat"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "VİOP’ta aralık vadeli sözleşmeler için son işlem günü"
-},
-"https://www.bloomberght.com/msb-den-yeni-s400-aciklamasi-3799332": {
-"title_tr": "MSB'den yeni S400 açıklaması",
-"text": "Milli Savunma Bakanlığı, S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını ve sistemlerin ülkeden gönderildiğini açıkladı. Açıklamada, yaptırımların kaldırılması ve F-35 programına geri dönülmesine yönelik hukuki engellerin aşılması için ABD'den somut adımlar atılması beklendiği vurgulandı.",
-"facts": [
-"S-400'lerin sevk tarihi: 24 Aralık",
-"Hedeflenen programlar: F-35 ve F-16 modernizasyon/tedarik"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "MSB'den yeni S400 açıklaması"
-},
 "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": {
 "title_tr": "Beyrut'ta Hükümet Sarayı çevresindeki olaylar nedeniyle mahalleli gazdan, esnaf müşteri kaybından şikayetçi",
 "text": "Lübnan'ın başkenti Beyrut'ta Hükümet Sarayı yakınlarında Hizbullah destekçileri ile güvenlik güçleri arasında yaşanan çatışmalar günlük yaşamı olumsuz etkiliyor. Zıkak el-Bılat semtindeki sakinler göz yaşartıcı gazdan şikayetçi olurken, esnaf ise müşteri kaybı ve maddi zararlar nedeniyle işlerinin yarı yarıya azaldığını belirtiyor.",
@@ -9724,8 +9581,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk tekstil devi fabrikasını kapatıyor: 400'den fazla çalışan işsiz kaldı",
-"tries": 1,
-"tried": 1798883890
+"tries": 2,
+"tried": 1798887866
 },
 "https://www.ekonomim.com/ekonomi/maas-zamlari-icin-geri-sayim-4-ocakta-milyonlarin-gozu-bu-rakamda-haberi-941168": {
 "title_tr": "Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda",
@@ -9793,8 +9650,8 @@
 "scale": 2,
 "from": null,
 "head": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi",
-"tries": 2,
-"tried": 1798883890
+"tries": 3,
+"tried": 1798887866
 },
 "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034": {
 "title_tr": "BDDK, Kapital Faktoring’in faaliyet iznini iptal etti",
@@ -9896,8 +9753,8 @@
 "scale": 2,
 "from": null,
 "head": "HSBC'nin geçtiğimiz ay en çok alım-satım yaptığı hisseler",
-"tries": 2,
-"tried": 1798883890
+"tries": 3,
+"tried": 1798887866
 },
 "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431": {
 "title_tr": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
@@ -9939,8 +9796,8 @@
 "scale": 2,
 "from": null,
 "head": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı",
-"tries": 2,
-"tried": 1798883890
+"tries": 3,
+"tried": 1798887866
 },
 "https://www.sozcu.com.tr/havana-daki-buyukelcilik-iddiasina-disisleri-nden-aciklama-p395615": {
 "title_tr": "Havana'daki büyükelçilik iddiasına Dışişleri'nden açıklama",
@@ -10037,8 +9894,8 @@
 "scale": 2,
 "from": null,
 "head": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
-"tries": 2,
-"tried": 1798883890
+"tries": 3,
+"tried": 1798887866
 },
 "https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html": {
 "title_tr": "İthalatta 2027 yılı denetim kapsamı genişletildi",
@@ -10080,8 +9937,8 @@
 "scale": 2,
 "from": null,
 "head": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
-"tries": 2,
-"tried": 1798883890
+"tries": 3,
+"tried": 1798887866
 },
 "https://www.dunya.com/ekonomi/kola-savaslarinda-dengeler-degisiyor-pepsi-coca-cola-karsisinda-neden-kaybediyor-haberi-852906": {
 "title_tr": "Kola savaşlarında dengeler değişiyor: Pepsi, Coca-Cola karşısında neden kaybediyor?",
@@ -10529,8 +10386,8 @@
 "scale": 2,
 "from": null,
 "head": "Piyasaların yeni hafta gündemi: ABD'de istihdam, yurt içinde enflasyon",
-"tries": 1,
-"tried": 1798883890
+"tries": 2,
+"tried": 1798887866
 },
 "https://www.cumhuriyet.com.tr/siyaset/19-secim-anketinde-dikkat-ceken-tablo-yeni-parti-de-yukselis-akp-ve-butlan-chp-sinde-sert-dusus-2570009": {
 "title_tr": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve CHP'sinde sert düşüş!",
@@ -10607,8 +10464,8 @@
 "scale": 2,
 "from": null,
 "head": "Teknoloji devlerinin karnesi: İşte kazandıran ve kaybettiren hisseler",
-"tries": 1,
-"tried": 1798883890
+"tries": 2,
+"tried": 1798887866
 },
 "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": {
 "title_tr": "David Miliband, 2027 yılının 'tehlikeli' olacağı konusunda uyardı",
@@ -10647,8 +10504,8 @@
 "scale": 2,
 "from": null,
 "head": "İsviçre'de bankacılık sektöründe işsizlik rekor kırdı: Binlerce bankacı iş arıyor",
-"tries": 1,
-"tried": 1798883890
+"tries": 2,
+"tried": 1798887866
 },
 "https://www.hurriyet.com.tr/gundem/bahceliye-79-gulle-kutlama-43434833": {
 "title_tr": "Bahçeli’ye 79 gülle kutlama",
@@ -10742,8 +10599,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul gıda toptancıları mart sonuna kadar zam kapısını kapattı",
-"tries": 1,
-"tried": 1798883890
+"tries": 2,
+"tried": 1798887866
 },
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-seyahat-acenteleri-ve-rezervasyon-hizmetleri-arzinin-tamami-ic-turizm-tuketimi-kapsaminda-gerceklesti/4179373": {
 "title_tr": "Türkiye'de seyahat acenteleri ve rezervasyon hizmetleri arzının tamamı iç turizm tüketimi kapsamında gerçekleşti",
@@ -11043,7 +10900,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti"
+"head": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
+"tries": 1,
+"tried": 1798887866
 },
 "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
 "title_tr": "ABD ve İsrail İran'a saldırı başlattı, Orta Doğu'da savaş yeniden alevlendi",
@@ -11078,7 +10937,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim"
+"head": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
+"tries": 1,
+"tried": 1798887866
 },
 "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444": {
 "title_tr": "Kripto türev platformlarında petrol kontratları sert yükseldi",
@@ -11190,6 +11051,129 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?"
+"head": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
+"tries": 1,
+"tried": 1798887866
+},
+"https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "ABD ve İsrail Neden İran'a Yeni Saldırılar Düzenledi?",
+"text": "ABD ve İsrail, İran'a karşı füze ve drone saldırıları başlatırken İran da bölgedeki ülkelere misilleme saldırılarıyla karşılık verdi. Körfez genelinde patlamalar duyulurken, bu çatışmaların ne kadar büyüyeceği belirsizliğini koruyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Why have the US and Israel launched fresh strikes on Iran?"
+},
+"https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Orta Doğu Çatışması Dünyayı Resesyona Yaklaştırabilir, Ekonomist Uyardı",
+"text": "ABD, İsrail ve İran arasındaki çatışmanın tırmanması, artan enerji maliyetleriyle birlikte küresel ekonomiyi resesyona yaklaştırma riski taşıyor. Ekonomist Mohamed El-Erian, saldırıların devam etmesi halinde daha yüksek enflasyon, mortgage oranları ve yaşam maliyeti baskılarının neredeyse kaçınılmaz olduğunu belirtiyor.",
+"facts": [
+"Mohamed El-Erian tahmini: Enflasyon, mortgage oranları ve enerji maliyetlerinde artış baskısı kaçınılmaz"
+],
+"impact": "Yüksek enflasyon baskısı yaratabilir ve küresel ekonomiyi resesyona yaklaştırabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Middle East conflict could tip world closer to recession, economist warns"
+},
+"https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html": {
+"title_tr": "Analistlere Göre ABD'nin İran Saldırıları Ortasında Petrol Fiyatları Tekrar 100 Doları Aşabilir",
+"text": "ABD ve İsrail'in İran'a yönelik yeni saldırılarının ardından analistler, enerji altyapısının zarar görmesi durumunda ham petrol fiyatlarının hızla 100 doların üzerine çıkabileceğini belirtiyor. Yaşanan gelişmeler üzerine Brent crude oil futures %7 artışla 90.33 dolardan, WTI futures ise %5.9 artışla 80.87 dolardan kapandı.",
+"facts": [
+"Andy Lipow tahmini: Crude oil 5 dolar daha yüksek işlem görecek, enerji altyapısı zarar görürse Brent crude oil hızla 100 dolar olacak",
+"Brent crude oil futures: %7 artışla 90.33 dolar",
+"WTI futures: %5.9 artışla 80.87 dolar",
+"Saul Kavonic tahmini: Oil 130 dolara, LNG 50/mmbtu seviyesine dönebilir",
+"WTI 2026 yılı kazancı: Yaklaşık %41",
+"Brent 2026 yılı kazancı: %48"
+],
+"impact": "Petrol ve LNG fiyatlarında sert yükselişler görülebilir, enerji altyapısı ve taşımacılığı risk altında.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran"
+},
+"https://www.cumhuriyet.com.tr/siyaset/kpss-den-80-ile-95-puan-alan-adaylar-elendi-iddiasi-icisleri-bakani-ciftci-den-inceleme-talimati-2570061": {
+"title_tr": "KPSS'den 80 ile 95 Puan Alan Adaylar Elendi İddiası Üzerine İçişleri Bakanı Çiftçi'den İnceleme Talimatı",
+"text": "Belediyelerin memur alımlarında KPSS'den yüksek puan alan adayların elendiği iddiaları üzerine İçişleri Bakanı Mustafa Çiftçi inceleme talimatı verdi. Kırşehir Mucur Belediyesi'nin ilanında yüksek puanlı adayların elendiği iddialarının tüm yönleriyle araştırılacağı ve sonuçların kamuoyuyla paylaşılacağı belirtildi.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"KPSS"
+],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "'KPSS'den 80 ile 95 puan alan adaylar elendi' iddiası: İçişleri Bakanı Çiftçi'den 'inceleme' talimatı geldi"
+},
+"https://www.ekonomim.com/is-dunyasi/iki-turk-sirketi-rusyadaki-giyim-yatirimi-icin-800-bin-dolara-anlasti-haberi-941225": {
+"title_tr": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı",
+"text": "Soho Giyim, Rusya'daki bağlı ortaklığını 800 bin dolar karşılığında Test Giyim'e devretme kararı aldı. Satış kararında artan jeopolitik riskler ve gerileyen satış performansı etkili oldu.",
+"facts": [
+"İşlem tutarı: 800 bin dolar",
+"Devredilen ortaklık: Emiliano Zapata markasının sahibi Soho Giyim'in Rusya'daki yüzde 100 bağlı ortaklığı",
+"Alıcı şirket: Test Giyim (Ketroy markasının sahibi)",
+"Satış gerekçesi: Artan jeopolitik riskler ve gerileyen satış performansı"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Soho Giyim",
+""
+],
+[
+"Test Giyim",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı"
+},
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744": {
+"title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Yunanistan Başbakanı Miçotakis'e tepki",
+"text": "AK Parti Genel Başkan Yardımcısı Zorlu, Yunanistan Başbakanı Miçotakis'in İstanbul için kullandığı 'Konstantinopolis' ifadesine ve 'kadim yurt' söylemine tepki gösterdi. Zorlu, İstanbul'un 574 yıldır Türk şehri olduğunu vurgulayarak iyi komşuluğun karşılıklı saygıyla mümkün olduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Yunanistan Başbakanı Miçotakis'e tepki"
+},
+"https://www.aa.com.tr/tr/dunya/irak-cumhurbaskani-amidi-ulkesine-yonelik-saldirilarin-ulusal-egemenligin-acik-ihlali-oldugunu-belirtti/4179725": {
+"title_tr": "Irak Cumhurbaşkanı Amidi, ülkesine yönelik saldırıların ulusal egemenliğin açık ihlali olduğunu belirtti",
+"text": "Irak Cumhurbaşkanı Amidi, ülkesinin çeşitli bölgelerini hedef alan saldırıların ulusal egemenliğin açık ihlali olduğunu belirterek kınadı. Gerilimin sürmesinin bölgesel ve uluslararası barış açısından ciddi sonuçlar doğurabileceği uyarısında bulunan Amidi, uluslararası topluma sorumluluk çağrısı yaptı. Tedbir amacıyla ülke hava sahası 24 saat süreyle uçuşlara kapatıldı.",
+"facts": [
+"Hava sahası durumu: Irak hava sahası 24 saat süreyle uçuşlara kapatıldı",
+"Askeri kayıplar: Rutba ilçesindeki ordu karargahına düzenlenen hava saldırısında 3 asker hayatını kaybetti, 14 asker yaralandı",
+"Haşdi Şabi kayıpları: 7 vilayette düzenlenen saldırılarda 10 mensubu öldü, 10 mensubu yaralandı",
+"Saldırılar: Bağdat Büyükelçiliğine 5 İHA, Erbil Havalimanı'na 4 saldırı düzenlendi"
+],
+"impact": "Irak hava sahasının 24 saat süreyle uçuşlara kapatılması bölgedeki havacılık operasyonlarını etkiledi.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Irak Cumhurbaşkanı Amidi, ülkesine yönelik saldırıların ulusal egemenliğin açık ihlali olduğunu belirtti"
 }
 }
