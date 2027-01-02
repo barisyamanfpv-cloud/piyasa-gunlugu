@@ -1,150 +1,4 @@
 {
-"https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1": {
-"title_tr": "Komünist Küba, Latin müttefikleri sağa kayarken izole oldu",
-"text": "Bölgedeki geleneksel müttefiklerin sağa kaymasıyla Küba yalnızlaştı. Bölgedeki geleneksel destekçiler adaya sadece ılımlı sözler ve retorikten öte bir şey vermedi.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Communist Cuba isolated as Latin allies turn rightwing"
-},
-"https://www.foreks.com/haber/detay/6b35e73840c5af52fdc496da/PICNEWS/tr/goldman-sachs-birlesme-ve-satin-almalarda-rekor-kirdi-wall-street-in-uc-devi-rakiplerine-fark-atti-31-12-26/": {
-"title_tr": "Goldman Sachs birleşme ve satın almalarda rekor kırdı: Wall Street'in üç devi rakiplerine fark attı",
-"text": "Wall Street'in önde gelen yatırım bankaları 2026 yılında küresel birleşme ve satın alma piyasasında ağırlığını artırdı. Goldman Sachs yaklaşık 1,8 trilyon dolarlık işlemde danışmanlık yaparak pazar payını yüzde 36'ya yükseltti.",
-"facts": [
-"Goldman Sachs M&A danışmanlık hacmi: yaklaşık 1,8 trilyon dolar",
-"Goldman Sachs pazar payı: yüzde 36",
-"Pazar payı artışı: 8 puan",
-"Üç bankanın danışmanlık geliri: 13,1 milyar dolar",
-"Toplam ücret gelirleri payı: yüzde 28",
-"Küresel M&A hacmi: 5 trilyon doları aştı",
-"Dominion Energy - NextEra Energy satışı: 120 milyar dolar",
-"Marvell - Lumentum satışı: 115 milyar dolar"
-],
-"impact": "Goldman Sachs, Morgan Stanley ve JPMorgan M&A piyasasındaki liderliklerini güçlendirdi.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Goldman Sachs",
-"GS"
-],
-[
-"Morgan Stanley",
-"MS"
-],
-[
-"JPMorgan",
-"JPM"
-],
-[
-"Bank of America",
-"BAC"
-],
-[
-"Citigroup",
-"C"
-]
-],
-"codes": [
-"LSEG"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Goldman Sachs birleşme ve satın almalarda rekor kırdı: Wall Street'in üç devi rakiplerine fark attı"
-},
-"https://www.bloomberght.com/kuresel-piyasalarda-yilin-son-islem-gununde-risk-istahi-dusuk-3799298": {
-"title_tr": "Küresel piyasalarda yılın son işlem gününde risk iştahı düşük",
-"text": "Faiz artırım beklentileri ve teknoloji sektörü endişeleriyle Asya borsaları ve ABD vadeli kontratları yılın son işlem gününde geriledi. Fed'in şahin tutanakları piyasaları baskılarken, Bitcoin 50 bin doların üzerine çıktı.",
-"facts": [
-"MSCI Asya Pasifik Endeksi: yüzde 0,3 gerileme, yıl başından beri kazanç yüzde 6,7",
-"S&P 500 futures: yüzde 0,1 gerileme",
-"Nasdaq 100 futures: yüzde 0,1 gerileme",
-"Bitcoin: 50 bin dolar seviyesinin üzerine çıktı"
-],
-"impact": "Asya borsaları ve ABD vadeli kontratları yılın son işlem gününde geriledi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Küresel piyasalarda yılın son işlem gününde risk iştahı düşük"
-},
-"https://www.bloomberght.com/nyt-trump-irana-yonelik-yeni-saldirilari-degerlendiriyor-3799295": {
-"title_tr": "NYT: Trump, İran'a yönelik yeni saldırıları değerlendiriyor",
-"text": "ABD yönetiminin, İran'ın Hürmüz Boğazı'ndaki saldırıları ve müzakere çağrılarına yanıt vermemesi nedeniyle askeri seçenekleri yeniden gündemine aldığı belirtiliyor. Trump henüz nihai kararını vermezken, Hazine Bakanı Scott Bessent olası bir misillemenin enerji fiyatlarını ve enflasyonu artırmasından endişe duyuyor. Gelişmeler jeopolitik riskleri ve piyasa endişelerini artırıyor.",
-"facts": [
-"Hazine Bakanı Scott Bessent: İran'ın olası misillemesinin enerji fiyatlarını ve enflasyonu yükseltmesinden ve finansal piyasalardaki endişeleri artırmasından kaygı duyuyor",
-"Hedefler: İran'ın daha önce vurulmamış bir yeraltı nükleer tesisi potansiyel hedefler arasında yer alıyor"
-],
-"impact": "İran ile artan askeri gerilim ve olası misilleme endişeleri enerji fiyatları, enflasyon ve finansal piyasalar üzerinde yukarı yönlü risk yaratıyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "NYT: Trump, İran'a yönelik yeni saldırıları değerlendiriyor"
-},
-"https://www.bloomberght.com/cinden-abdnin-cip-kisitlamalarina-sinirli-misilleme-beklentisi-3799294": {
-"title_tr": "Çin'den ABD'nin çip kısıtlamalarına sınırlı misilleme beklentisi",
-"text": "ABD'nin gelişmiş yapay zekâ çiplerine yönelik kısıtlayıcı düzenlemelerinin 2 Ocak'ta yasalaşması beklenirken, Çin'in kademeli geçiş süreci sayesinde tepkisinin dozunu ayarlayacağı öngörülüyor. Öte yandan Trump yönetiminin 1 Ocak 2027'den itibaren rafine bakır ithalatına yüzde 15 gümrük vergisi getireceği, bu oranın 2028'de yüzde 30'a çıkacağı açıklandı.",
-"facts": [
-"Çip kısıtlaması yasalaşma tarihi: 2 Ocak",
-"Rafine bakır ithalatı gümrük vergisi (1 Ocak 2027): %15",
-"Rafine bakır ithalatı gümrük vergisi (1 Ocak 2028): %30"
-],
-"impact": "Çip kısıtlamaları ve yaklaşan gümrük vergileri teknoloji ve emtia piyasalarında ticaret politikası belirsizliklerini artırıyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Çin'den ABD'nin çip kısıtlamalarına sınırlı misilleme beklentisi"
-},
-"https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1": {
-"title_tr": "Demokratların sınıf savaşçıları Washington'a geliyor",
-"text": "Demokrat Parti'nin Washington'a doğru popülist bir ton benimseyerek sınıf savaşı ekseninde bir politika izlemeye hazırlandığı ifade ediliyor.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "The Democrats’ class warriors coming for Washington"
-},
-"https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1": {
-"title_tr": "Açık deniz rüzgârı geliştiricileri Avrupa projelerini iptal etme veya erteleme tehdidinde bulunuyor",
-"text": "Maliyetlerdeki sert artışlar sonrasında BP ve TotalEnergies gibi şirketlerin, daha önce kazandıkları açık deniz rüzgârı geliştirme haklarına ilişkin Avrupa projelerini gözden geçirdikleri belirtiliyor.",
-"facts": [
-"Maliyet artışları: Avrupa projelerini olumsuz etkiliyor"
-],
-"impact": "Maliyet baskıları nedeniyle enerji sektöründeki büyük ölçekli yenilenebilir enerji projelerinde gecikme veya iptal riskleri artıyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [
-[
-"BP",
-"BP"
-],
-[
-"TotalEnergies",
-"TTE"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Offshore wind developers threaten to cancel or delay European projects"
-},
 "https://www.ekonomim.com/ekonomi/bedelli-askerlik-ucretine-zam-icin-geri-sayim-yarim-milyon-tlyi-asacak-mi-haberi-940827": {
 "title_tr": "Bedelli askerlik ücretine zam için geri sayım! Yarım milyon TL'yi aşacak mı?",
 "text": "Bedelli askerlik yapacakların gözü 4 Ocak'ta açıklanacak aralık ayı enflasyon verilerine çevrildi. Bu veriyle birlikte 2027 yılının ilk yarısında uygulanacak yeni ücret belli olacak. Yeni bedelli askerlik tutarının 515 bin TL'ye yaklaşması bekleniyor.",
@@ -11184,8 +11038,8 @@
 "scale": 2,
 "from": null,
 "head": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
-"tries": 1,
-"tried": 1798862434
+"tries": 2,
+"tried": 1798865143
 },
 "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430": {
 "title_tr": "ABD ve İsrail, İran'a saldırdı",
@@ -11290,7 +11144,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek"
+"head": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
+"tries": 1,
+"tried": 1798865143
 },
 "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e": {
 "title_tr": "Kongre ve Trump",
@@ -11320,5 +11176,114 @@
 "scale": 2,
 "from": "AA",
 "head": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı"
+},
+"https://www.hurriyet.com.tr/yazarlar/yasemin-salih/calisan-kadin-2027de-ne-istiyor-43434849": {
+"title_tr": "Çalışan kadın 2027’de ne istiyor",
+"text": "Yazara göre, günümüzün güçlü kadınları ev ve aile sorumluluklarının yanı sıra yoğun bir stres altında yaşarken, maddi ve sosyal açıdan daha fazla destek talep ediyor. Araştırmalar kadınların büyük çoğunluğunun yorgun hissettiğini ve dengeli bir hayatı kariyerden önde tuttuğunu gösteriyor. Öte yandan şirketler Anadolu'daki çocukların yeni yıl dileklerini gerçekleştirmek için sosyal sorumluluk projeleri yürütüyor.",
+"facts": [
+"Araştırmaya katılan kadınların yüzde 86'sı son üç ayda kendini sık sık yorgun hissediyor",
+"Kadınların yüzde 51'i maddi desteğe ihtiyaç duyuyor",
+"Kadınların yüzde 86'sı 2027'de daha sade ve az stresli bir hayat istiyor",
+"Kadınların yüzde 55'i koşullar ne olursa olsun hayatında iyi şeyler yaratacağına inanıyor"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Çalışan kadın 2027’de ne istiyor"
+},
+"https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1": {
+"title_tr": "Trump mirasını İran savaşına bağladı",
+"text": "Başkan Donald Trump, Demokratlar Kongre'de görevi devralmadan günler önce, kamuoyunun muhalefetine rağmen İran'a karşı kapsamlı yeni bir askeri saldırı başlattı. Bu hamle, Trump'ın siyasi mirasını bu çatışmanın yeniden canlandırılması üzerine kurduğunu gösteriyor.",
+"facts": [],
+"impact": "Jeopolitik gerilimin tırmanması küresel piyasalarda risk iştahını azaltarak güvenli liman varlıklarına yönelimi artırabilir.",
+"importance": 9,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump pins legacy on revival of Iran war"
+},
+"https://www.hurriyet.com.tr/gundem/yeni-cagin-sultanlari-abdde-sergilenecek-43434859": {
+"title_tr": "Yeni Çağın Sultanları ABD’de sergilenecek",
+"text": "Hisart Canlı Tarih Müzesi, Osmanlı padişahlarına ait 130 eseri gelecek yıl eylül ayında New York Türk Evi'nde sergilemeye hazırlanıyor. İlk defa toplu halde yurt dışına çıkarılacak bu eserlerle Türkiye'nin tarihi ve kültürel zenginliğinin uluslararası alanda tanıtılması amaçlanıyor.",
+"facts": [
+"Sergilenecek eser sayısı: 130",
+"Serginin yeri: New York Türk Evi",
+"Hedef tarih: Gelecek yıl eylül ayı"
+],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Yeni Çağın Sultanları ABD’de sergilenecek"
+},
+"https://www.ekonomim.com/ekonomi/milyonlari-ilgilendiriyor-2027-gelir-vergisi-dilimleri-belli-oldu-haberi-941019": {
+"title_tr": "Milyonları ilgilendiriyor: 2027 gelir vergisi dilimleri belli oldu",
+"text": "Hazine ve Maliye Bakanlığı tarafından 2026 yılı yeniden değerleme oranının yüzde 27,83 olarak gerçekleşmesinin ardından, 2027'de uygulanacak gelir vergisi tarifesi, maktu tutarlar, harçlar ve istisna sınırları yeniden belirlendi. Yapılan düzenlemelerle gelir vergisi dilimleri yukarı yönlü artırılırken, yemek ve yol parası istisnaları ile MTV, pasaport ve ehliyet harçları güncellendi.",
+"facts": [
+"Yeniden değerleme oranı: yüzde 27,83",
+"Gelir vergisi ilk dilimi: 240 bin lira",
+"Gelir vergisi ikinci dilimi: 500 bin lira",
+"Gelir vergisi üçüncü dilimi: 1 milyon 270 bin lira",
+"Gelir vergisi dördüncü dilimi: 6 milyon 700 bin lira",
+"Yemek parası günlük istisnası: 380 lira",
+"Yol parası günlük istisnası: 200 lira",
+"Kira gelirleri istisnası: 74 bin lira"
+],
+"impact": "Vergi ve harçlardaki artışlar genel yaşam maliyetlerini ve enflasyon beklentilerini etkileyebilir.",
+"importance": 7,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Milyonları ilgilendiriyor: 2027 gelir vergisi dilimleri belli oldu"
+},
+"https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html": {
+"title_tr": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+"text": "Emine Erdoğan, Rize'de Kültür ve Sanat Merkezi'ni ziyaret ederek yürütülen faaliyetler hakkında bilgi aldı. Ziyaret kapsamında atölyeleri gezen ve geleneksel sanatları inceleyen Erdoğan, yetkililere ve emeği geçenlere teşekkür etti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti"
+},
+"https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-2-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941151": {
+"title_tr": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
+"text": "Yatırımcılar 2 Ocak 2027 tarihinde güncel çeyrek, gram, yarım ve ons altın satış fiyatlarını takip ediyor. Haberde detaylı fiyat verisi paylaşılmamıştır.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)"
+},
+"https://www.dunya.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-haberi-852803": {
+"title_tr": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
+"text": "Sermaye Piyasası Kurulu (SPK), 2027 yılı için yeniden değerlemeye tabi tutarlarda düzenlemeye gitti.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti"
 }
 }
