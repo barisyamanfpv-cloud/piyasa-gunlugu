@@ -1,72 +1,4 @@
 {
-"https://www.foreks.com/haber/detay/6b3657d040c5af52fdc4996b/PICNEWS/tr/avrupa-borsalarinin-2026-karnesi-italya-ve-ispanya-zirvede-fransa-geride-kaldi-31-12-26/": {
-"title_tr": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı",
-"text": "Avrupa borsaları jeopolitik gerilimler, yükselen faizler ve ekonomik belirsizliklerin gölgesinde 2026 yılını kazançla tamamladı. İtalya ve İspanya borsaları getiri sıralamasında ilk iki sırayı alırken, Fransa siyasi belirsizlikler nedeniyle bölge ortalamasının gerisinde kaldı. Stoxx Europe 600 endeksi yüzde 11,18 yükselerek art arda dördüncü yıllık kazancını kaydetti.",
-"facts": [
-"Stoxx Europe 600: 662,79, yıllık getiri +%11,18",
-"FTSE MIB: 51.683,41, yıllık getiri +%14,99",
-"IBEX 35: 19.516,10, yıllık getiri +%12,76",
-"FTSE 100: 10.954,15, yıllık getiri +%10,30",
-"Euro Stoxx 50: 6.319,05, yıllık getiri +%9,11",
-"DAX 40: 26.585,06, yıllık getiri +%8,55",
-"CAC 40: 8.377,92, yıllık getiri +%2,80",
-"SOFIX: yıllık getiri +%90"
-],
-"impact": "Güçlü banka bilançoları ve iç dinamikler İtalya ile İspanya borsalarını öne çıkarırken, Fransa'da siyasi belirsizlikler ve bütçe tartışmaları endeks performansını sınırladı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı"
-},
-"https://www.bloomberght.com/kurumlarin-istirak-hissesi-satislarina-vergi-avantaji-3799305": {
-"title_tr": "Kurumların iştirak hissesi satışlarına vergi avantajı",
-"text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile kurumların iştirak hissesi ve bazı varlıkların satışından elde ettikleri kazançlara uygulanan yüzde 50 oranındaki kurumlar vergisi istisnası sıfıra düşürüldü. Yapılan bu düzenlemeyle söz konusu satış kazançlarının tamamı genel hükümler çerçevesinde vergilendirilecek. Daha önce bu oran yüzde 75'ten yüzde 50'ye indirilmişti.",
-"facts": [
-"Önceki istisna oranı: %50",
-"Daha önceki kanuni istisna oranı: %75",
-"Resmi Gazete Kararı: Yürürlüğe girdi"
-],
-"impact": "Şirketlerin iştirak hissesi satış karları üzerinden ödeyeceği vergi yükü arttı.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Kurumların iştirak hissesi satışlarına vergi avantajı"
-},
-"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi/4177195": {
-"title_tr": "ABD Başkanı Trump yeni yıla girmeden bir dizi yasayı onayladı",
-"text": "Beyaz Saray açıklamasına göre ABD Başkanı Trump, Kongreden geçen 168 yasayı imzalayarak onayladı. Onaylanan yasalar arasında Doğu Akdeniz Geçit Yasası ve Tayvan'a savunma malzemesi transferini hızlandıran yasa da yer alıyor. Trump ayrıca sunulan 3 tasarıyı da reddetti.",
-"facts": [
-"Onaylanan yasa sayısı: 168",
-"Reddedilen tasarı sayısı: 3"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD Başkanı Trump yeni yıla girmeden bir dizi yasayı onayladı"
-},
-"https://www.aa.com.tr/tr/dunya/suriyenin-guneyinde-teror-orgutu-deasin-sozde-ust-duzey-sorumlularindan-biri-yakalandi/4177182": {
-"title_tr": "Suriye'nin güneyinde terör örgütü DEAŞ'ın sözde üst düzey sorumlularından biri yakalandı",
-"text": "Suriye resmi ajansı SANA'nın haberine göre, ülkenin güneyinde terör örgütü DEAŞ'ın sözde üst düzey sorumlularından biri güvenlik güçlerince yakalandı. Operasyonun zamanı, yeri ve yakalanan kişinin kimliğine ilişkin ayrıntı paylaşılmadı.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Suriye'nin güneyinde terör örgütü DEAŞ'ın sözde üst düzey sorumlularından biri yakalandı"
-},
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-su-an-itibariyla-7-vatandasimiz-entube-edilmis-durumda-968641.html": {
 "title_tr": "Bakan Çiftçi: Şu an itibarıyla 7 vatandaşımız entübe edilmiş durumda",
 "text": "İçişleri Bakanı Mustafa Çiftçi, Erzurum'daki otobüs kazasında 23 kişinin hayatını kaybettiğini açıkladı. Kazayla ilgili ihmal iddialarının araştırıldığını belirten Bakan Çiftçi, 7 vatandaşın entübe edildiğini bildirdi.",
@@ -10522,8 +10454,8 @@
 "scale": 2,
 "from": null,
 "head": "İran, 6 petrol ve 2 LNG tankerini vurdu, görüntüleri paylaştı",
-"tries": 2,
-"tried": 1798917875
+"tries": 3,
+"tried": 1798923012
 },
 "https://www.ntv.com.tr/turkiye/fidan-cumhurbaskani-erdogan-trumpla-gorustu-1758446": {
 "title_tr": "Fidan: Cumhurbaşkanı Erdoğan, Trump'la görüştü",
@@ -10580,8 +10512,8 @@
 "scale": 2,
 "from": null,
 "head": "ASELSAN'da rekor yılı: Piyasa değeri 35 milyar doları aştı",
-"tries": 2,
-"tried": 1798917875
+"tries": 3,
+"tried": 1798923012
 },
 "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories": {
 "title_tr": "VIX Ekim'den bu yana en düşük seviyesinde ve bu durum yeni yılda hisseler için sorun yaratabilir",
@@ -10641,8 +10573,8 @@
 "scale": 2,
 "from": null,
 "head": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
-"tries": 2,
-"tried": 1798920146
+"tries": 3,
+"tried": 1798923012
 },
 "https://www.bloomberght.com/trump-mucteba-hamaney-oldu-3799453": {
 "title_tr": "Trump: Hamaney generalleriyle birlikte öldü",
@@ -10790,8 +10722,8 @@
 "scale": 2,
 "from": null,
 "head": "THY ve Pegasus'tan Orta Doğu yolcularına kolaylık: Ücretsiz iade ve değişiklik hakkı",
-"tries": 1,
-"tried": 1798920146
+"tries": 2,
+"tried": 1798923012
 },
 "https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1": {
 "title_tr": "Trump İran konusunda hatalı bir adım atıyor",
@@ -10821,8 +10753,8 @@
 "scale": 2,
 "from": null,
 "head": "İran'dan küresel piyasaları sarsacak tehdit: Petrol fiyatlarını 160 doların üzerine çıkarmayı hedefleyeceğiz",
-"tries": 1,
-"tried": 1798920146
+"tries": 2,
+"tried": 1798923012
 },
 "https://www.cumhuriyet.com.tr/siyaset/son-dakika-disisleri-nden-abd-ve-israil-in-iran-saldirilarina-iliskin-ilk-aciklama-trump-yok-derin-endise-var-2570094": {
 "title_tr": "Son dakika... Dışişleri'nden ABD ve İsrail'in İran saldırılarına ilişkin ilk açıklama: 'Trump' yok, 'derin endişe' var!",
@@ -10883,7 +10815,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "What I misjudged about the stock market heading into 2027"
+"head": "What I misjudged about the stock market heading into 2027",
+"tries": 1,
+"tried": 1798923012
 },
 "https://www.ft.com/content/4168d9cf-e757-4660-bce7-4c4181943406?syn-25a6b1a6=1": {
 "title_tr": "İran askeri brifingi: Şimdiye kadar neler hedef alındı?",
@@ -10930,6 +10864,68 @@
 ],
 "scale": 2,
 "from": null,
-"head": "Irak’ın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu"
+"head": "Irak’ın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu",
+"tries": 1,
+"tried": 1798923012
+},
+"https://www.ft.com/content/3c236ee0-b762-45da-8b75-9473a3b3006e?syn-25a6b1a6=1": {
+"title_tr": "Trump, Orta Doğu savaşını yeniden alevlendirirken Tahran'a ve Demokratlara sert çıktı",
+"text": "ABD başkanı, İran tehditlerine karşı sert söylemlerini artırırken Kongre'deki muhaliflerin kendisini sınırlama çabalarına meydan okuyor. Bu gelişme Orta Doğu'daki gerilimi tırmandırıyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump lashes out at Tehran — and Democrats — as he reignites Middle East war"
+},
+"https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakciden-uaea-baskani-grossiye-mektup/4180957": {
+"title_tr": "İran Dışişleri Bakanı Erakçi'den UAEA Başkanı Grossi'ye mektup",
+"text": "İran Dışişleri Bakanı Abbas Erakçi, UAEA Başkanı Grossi'ye gönderdiği mektupta ABD ve İsrail'in nükleer tesislere yönelik saldırılarını kınamadığı için ajansı eleştirdi. Erakçi, bu saldırıların uluslararası hukuku ihlal ettiğini ve nükleer denetimleri imkansız hale getirdiğini vurguladı.",
+"facts": [
+"Saldırı dönemi: Haziran 2025'ten bu yana",
+"Kabul edilen karar sayısı: 4 (Yönetim Kurulu)"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"UAEA"
+],
+"scale": 2,
+"from": "AA",
+"head": "İran Dışişleri Bakanı Erakçi'den UAEA Başkanı Grossi'ye mektup"
+},
+"https://www.bbc.co.uk/news/articles/c9j33j4ejjv5o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Hollanda'da yasağa rağmen havai fişek olaylarında bir kişi öldü ve yaralananlar oldu",
+"text": "Hollanda'da tüketici havai fişeklerine getirilen ülke çapındaki yeni yasağa rağmen yılbaşı kutlamalarında bir kişi hayatını kaybetti ve en az beş kişi yaralandı. Yasağa rağmen bazı vatandaşların komşu ülkelerden havai fişek temin ettiği ve güvenlik güçlerinin artan tutuklamalarla karşılaştığı bildirildi.",
+"facts": [
+"Geçen yıl harcanan tutar: €129m (£112m)",
+"Ele geçirilen miktar: Yaklaşık 100.000kg (220.000lb)"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "One dead and others injured in firework-related incidents despite Dutch ban"
+},
+"https://www.dunya.com/ekonomi/faizsiz-taksitte-hesap-degisti-fatura-kime-kesiliyor-haberi-852942": {
+"title_tr": "Faizsiz taksitte hesap değişti! Fatura kime kesiliyor?",
+"text": "\"Şimdi al, sonra öde\" sistemi tüketicilere faizsiz taksit imkanı sunarken işletmelerin karşılaştığı yüksek komisyonlar tartışma yaratıyor. ABD'deki araştırmalar, bu maliyetin sistemi hiç kullanmayan tüketicilere de etiket fiyatları üzerinden yansıyabileceğini gösteriyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Faizsiz taksitte hesap değişti! Fatura kime kesiliyor?"
 }
 }
