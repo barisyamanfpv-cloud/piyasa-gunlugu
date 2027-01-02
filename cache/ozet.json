@@ -1,212 +1,4 @@
 {
-"https://www.borsagundem.com.tr/spk-gundg-ktlev-ve-kontr-dahil-5-sirkete-finansal-rapor-icin-ek-sure-verdi": {
-"title_tr": "SPK, GUNDG, KTLEV ve KONTR dahil 5 şirkete finansal rapor için ek süre verdi",
-"text": "Sermaye Piyasası Kurulu, beş şirketin 30 Eylül 2026 tarihli finansal raporlarının KAP'a bildirim süresi için yaptığı ek süre talebini kabul etti. Gündoğdu Gıda raporunu en geç 28 Ocak 2027'de bildirebilecek. Diğer dört şirket için son bildirim tarihi 5 Şubat 2027 olarak belirlendi.",
-"facts": [
-"Gündoğdu Gıda (GUNDG) son bildirim tarihi: 28 Ocak 2027 Perşembe",
-"Katılımevim (KTLEV) son bildirim tarihi: 5 Şubat 2027 Cuma",
-"Kontrolmatik (KONTR) son bildirim tarihi: 5 Şubat 2027 Cuma",
-"Emek Elektrik (EMKEL) son bildirim tarihi: 5 Şubat 2027 Cuma",
-"Atlas Portföy (ALA) son bildirim tarihi: 5 Şubat 2027 Cuma",
-"Rapor dönemi: 30 Eylül 2026"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş.",
-"GUNDG"
-],
-[
-"Katılımevim Tasarruf Finansman A.Ş.",
-"KTLEV"
-],
-[
-"Kontrolmatik Teknoloji Enerji ve Mühendislik A.Ş.",
-"KONTR"
-],
-[
-"Emek Elektrik Endüstrisi A.Ş.",
-"EMKEL"
-],
-[
-"Atlas Portföy Yönetimi A.Ş.",
-"ALA"
-]
-],
-"codes": [
-"GUNDG",
-"KTLEV",
-"KONTR",
-"EMKEL"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "SPK, GUNDG, KTLEV ve KONTR dahil 5 şirkete finansal rapor için ek süre verdi"
-},
-"https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html": {
-"title_tr": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
-"text": "Enerji ve Tabii Kaynaklar Bakanlığı, 2027 yılında enerji üretimini artırma ve yeni projeleri hayata geçirme hedeflediğini açıkladı. Karadeniz'de doğal gaz üretiminin günlük 20 milyon metreküpe, Şırnak'ta petrol üretiminin ise 100 bin varilin üzerine çıkarılması planlanıyor. Ayrıca nükleer enerji ilk üniteye kavuşurken deniz üstü rüzgar için YEKA yarışmaları düzenlenecek.",
-"facts": [
-"Karadeniz doğal gaz üretimi hedefi: Günlük 20 milyon metreküp (2027)",
-"Şırnak petrol üretimi hedefi: Günlük 100 bin varilin üzerinde (2027)",
-"Şırnak Gabar günlük petrol üretimi: 85 bin varil",
-"Şırnak'ta keşfedilen yeni rezerv: 135 milyon varil",
-"Sakarya Gaz Sahası günlük üretimi (2026): 9,5 milyon metreküp",
-"Toplam elektrik kurulu gücü: 129 bin megavatın üzerinde",
-"Yenilenebilir enerji kaynaklarının payı: %63,6",
-"Yerli ve yenilenebilir kaynakların toplam payı: %72,5"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor"
-},
-"https://www.aa.com.tr/tr/dunya/israil-hindistan-orta-dogu-avrupa-ekonomik-koridoru-icin-bakanlar-komitesi-kurmayi-planliyor-/4176749": {
-"title_tr": "İsrail, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru için bakanlar komitesi kurmayı planlıyor",
-"text": "İsrail hükümeti, Hindistan'ı Orta Doğu üzerinden Avrupa'ya bağlamayı amaçlayan IMEC projesini ilerletmek amacıyla bir bakanlar komitesi kurmaya hazırlanıyor. Proje, İsrail'in bölgedeki ticaret ve lojistik merkez konumunu güçlendirmeyi hedeflerken, güzergah üzerindeki jeopolitik tartışmalar devam ediyor.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "İsrail, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru için bakanlar komitesi kurmayı planlıyor"
-},
-"https://www.ekonomim.com/is-dunyasi/turk-sirketi-avrupada-buyuk-satin-almaya-imza-atti-haberi-940904": {
-"title_tr": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
-"text": "Fransa merkezli frigorifik kasa üreticisi Lamberet, Türk Prive Holding tarafından satın alındı. Lyon Ekonomik Faaliyetler Mahkemesi, Türk grubunun 650 çalışanın istihdamını ve üç fabrikanın faaliyetlerini koruyan teklifini onayladı.",
-"facts": [
-"Satın alınan şirket: Lamberet",
-"Alıcı şirket: Prive Holding",
-"Korunan istihdam: 694 çalışandan 650'si",
-"Faaliyetleri korunan fabrika sayısı: 3"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": {
-"title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, 2026 yılında uluslararası ve yurt içi temaslarında Filistin'deki insani duruma, çocukların dijital güvenliğine ve Sıfır Atık projelerine dikkati çekti. Çeşitli zirvelere ev sahipliği yapan Erdoğan, çok sayıda devlet ve hükümet başkanı eşiyle bir araya geldi.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu"
-},
-"https://www.trthaber.com/haber/gundem/bakan-ciftci-tortumdaki-trafik-kazasiyla-ilgili-5-mufettis-gorevlendirildi-968594.html": {
-"title_tr": "Bakan Çiftçi: Tortumdaki trafik kazasıyla ilgili 5 müfettiş görevlendirildi",
-"text": "İçişleri Bakanı Mustafa Çiftçi, Erzurum'un Tortum ilçesinde meydana gelen trafik kazasını soruşturmak üzere 1 Mülkiye Müfettişi, 2 Polis Başmüfettişi ve 2 Jandarma Başmüfettişi görevlendirildiğini açıkladı. Sürecin titizlikle takip edildiği belirtildi.",
-"facts": [
-"Görevlendirilen Mülkiye Müfettişi sayısı: 1",
-"Görevlendirilen Polis Başmüfettişi sayısı: 2",
-"Görevlendirilen Jandarma Başmüfettişi sayısı: 2"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Çiftçi: Tortumdaki trafik kazasıyla ilgili 5 müfettiş görevlendirildi"
-},
-"https://www.dunya.com/ekonomi/bursada-2027nin-yatirim-gundemi-75-elektrikli-otobus-32-milyar-tllik-sosyal-butce-haberi-852753": {
-"title_tr": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
-"text": "Bursa Büyükşehir Belediyesi, 2027 yılında ulaşımda elektrikli otobüs dönüşümünü hızlandırma kararı aldı. Sosyal hizmetler, gençlik, spor ve sağlık bütçesini 3 milyar 242 milyon TL'ye çıkardı. BURULAŞ filosuna katılacak 75 elektrikli otobüs mart ayına kadar teslim edilecek.",
-"facts": [
-"Sosyal bütçe: 3 milyar 242 milyon TL",
-"Elektrikli otobüs sayısı: 75",
-"Teslim tarihi: Mart ayı"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.dunya.com/ekonomi/bursa-ticaret-ve-sanayi-odasinin-2027-butcesi-12-milyar-tl-haberi-852751": {
-"title_tr": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
-"text": "Bursa Ticaret ve Sanayi Odası'nın (BTSO) 2027 yılı bütçesi yüzde 13,8 artışla 1 milyar 205 milyon TL olarak kabul edildi. Üyelerin aidat yükünü hafifletecek düzenlemeler yapılırken, 70 meslek komitesine 25 milyon TL kaynak ayrıldı.",
-"facts": [
-"BTSO 2027 bütçesi: 1 milyar 205 milyon TL",
-"Bütçe artış oranı: %13,8",
-"Meslek komitelerine ayrılan kaynak: 25 milyon TL"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [
-"BTSO"
-],
-"scale": 2,
-"from": null,
-"head": "Bursa Ticaret ve Sanayi Odası'nın 2027 bütçesi 1,2 milyar TL",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752": {
-"title_tr": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-"text": "Bursa Ticaret Borsası'nın 2027 yılı bütçesi 150 milyon TL olarak oy birliğiyle kabul edildi. Yönetim Kurulu Başkanı İbrahim Özhan, 11 aylık tescil işlem hacminin 76 milyar TL'yi aştığını ve yıl sonunda 80 milyar TL'yi geçmesini beklediklerini belirtti.",
-"facts": [
-"Bursa Ticaret Borsası 2027 bütçesi: 150 milyon TL",
-"11 aylık tescil işlem hacmi: 76 milyar TL",
-"Yıl sonu tescil işlem hacmi beklentisi: 80 milyar TL"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.ekonomim.com/sirketler/bacaci-yatirim-holdingde-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-haberi-940931": {
-"title_tr": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
-"text": "Murat Akbudak, Bacacı Yatırım Holding’de Finans İcra Kurulu Üyeliği görevini üstlendi. Akbudak, holdingin finansal yönetim ve yatırım süreçlerine liderlik edecek.",
-"facts": [
-"Yeni görev: Finans İcra Kurulu Üyeliği",
-"Atanan isim: Murat Akbudak"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bacacı Yatırım Holding’de finans yönetimini sektörün deneyimli ismi Murat Akbudak üstlendi",
-"tries": 1,
-"tried": 1798716037
-},
 "https://www.ekonomim.com/emtia/japon-bankacilik-devinden-petrol-fiyatlari-icin-2027-uyarisi-yeni-sicramalar-kapida-haberi-940929": {
 "title_tr": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
 "text": "Japonya merkezli MUFG, petrol fiyatlarının 2026 yılını yüzde 43 yükselişle tamamlamaya hazırlandığını bildirdi. Banka, düşük küresel stoklar ve jeopolitik gerilimler nedeniyle 2027 yılında petrol fiyatlarında yeni sert yükselişler bekliyor. Bu durum küresel enerji piyasaları açısından risk unsuru oluşturuyor.",
@@ -11007,19 +10799,6 @@
 "tries": 1,
 "tried": 1798896718
 },
-"https://www.sozcu.com.tr/disisleri-bakanligi-ndan-iran-a-yonelik-abd-israil-saldirisina-iliskin-ilk-aciklama-p395699": {
-"title_tr": "Dışişleri Bakanlığı'ndan İran'a yönelik ABD-İsrail saldırısına ilişkin ilk açıklama",
-"text": "Dışişleri Bakanlığı, bölgedeki her türlü savaşa karşı olduğunu belirterek taraflara acil ateşkes çağrısı yaptı. Açıklamada barış müzakerelerine geri dönülmesi ve diplomasiye fırsat tanınması istendi.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Dışişleri Bakanlığı'ndan İran'a yönelik ABD-İsrail saldırısına ilişkin ilk açıklama"
-},
 "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation": {
 "title_tr": "Bank of England, G7 merkez bankaları arasında en büyük güvenilirlik testiyle karşı karşıya",
 "text": "Eski yetkililer, İngiltere'de enflasyonun önümüzdeki yıl %5'e ulaşabileceği tahminleri ve Orta Doğu'daki çatışmaların küresel ekonomiyi sarsması nedeniyle Bank of England'ın G7 merkez bankaları arasında en sert güvenilirlik testleriyle karşı karşıya olduğunu belirtti. Banka aralık ayında faiz oranlarını değiştirmeyerek piyasaları şaşırtırken, enflasyon %3.6 seviyesinde sabit kalmıştı. Eski yetkililer bankanın zor bir konumda olduğunu vurgularken, bazıları faiz artırımı için acele edilmemesi gerektiğine dikkat çekti.",
@@ -11129,6 +10908,199 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede"
+"head": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede",
+"tries": 1,
+"tried": 1798899027
+},
+"https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1": {
+"title_tr": "Tüm Bombaların Anası Nedir?",
+"text": "ABD ve İsrail, İran'a yönelik hava saldırıları kapsamında Farsi adasına GBU-43 Massive Ordnance Air Blast (MOAB) bombası attı. ABD Başkanı Donald Trump MOAB'ın gücünü küçük bir nükleer silaha benzetirken, CENTCOM saldırının İran Devrim Muhafızları'nı hedef aldığını doğruladı. Bu gelişmeler Orta Doğu çatışmasının dünyayı resesyona yaklaştırabileceği endişelerini artırdı.",
+"facts": [
+"Kullanılan mühimmat: GBU-43 Massive Ordnance Air Blast (MOAB)",
+"Mühimmat özellikleri: 30ft uzunluk, 21,600lb (9,800kg) ağırlık, GPS güdümlü",
+"Patlayıcı içeriği: 18,000lb (8,165kg) TNT",
+"Kullanım geçmişi: 2017 yılında Afganistan Nangarhar'da DEAŞ tünel kompleksine karşı kullanıldı"
+],
+"impact": "Orta Doğu çatışmasının tırmanması küresel piyasalarda resesyon endişelerini tetiklemektedir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"IRGC"
+],
+"scale": 2,
+"from": "BBC",
+"head": "What is the ‘Mother of all bombs’?"
+},
+"https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html": {
+"title_tr": "Berkshire 2026'da S&P 500'ü Son Dört Yılın En Büyük Farkıyla Geride Bıraktı",
+"text": "Greg Abel'ın CEO'luğundaki ilk yılında Berkshire Hathaway hisseleri S&P 500 endeksini 9.1 yüzde puan farkla geride bıraktı. B sınıfı hisseler dördüncü çeyrekte yapay zeka hisseleri endişeleriyle %17.9 ralli yaparken, şirket kasasındaki nakit miktarı 30 Eylül itibarıyla 377.4 milyar dolara ulaştı. Öte yandan Altimeter Capital CEO'su Brad Gerstner Trump Accounts projesinin Warren Buffett'ın fikirlerinden esinlendiğini belirtti.",
+"facts": [
+"Berkshire Class A hisselerinin S&P 500'e karşı performans farkı: 9.1 yüzde puan",
+"BRK.B dördüncü çeyrek getiri artışı: %17.9",
+"S&P 500 dördüncü çeyrek düşüşü: %5.0",
+"BRK.B yıl sonu S&P farkı: 10.6 yüzde puan",
+"BRK.B tüm zamanların kapanış zirvesi: $592.94",
+"Berkshire nakit rezervi (30 Eylül): $377.4 milyar (%3.3 artış)",
+"Demiryolu nakdi hariç ve T-Bills düşülmüş nakit: $352.3 milyar (%1.9 düşüş)"
+],
+"impact": "Yatırımcıların yapay zeka hisselerinden çıkıp güvenli liman arayışıyla Berkshire hisselerinde dördüncü çeyrekte rally yaşandı.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Berkshire Hathaway",
+"BRK.B"
+],
+[
+"Microsoft",
+"MSFT"
+],
+[
+"Intel",
+"INTC"
+],
+[
+"Coca-Cola",
+"KO"
+],
+[
+"Disney",
+"DIS"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Berkshire beats S&P 500 in 2026 by biggest margin in four years"
+},
+"https://www.sozcu.com.tr/disisleri-bakanligi-ndan-iran-a-yonelik-abd-israil-saldirisina-iliskin-ilk-aciklama-p395699": {
+"title_tr": "Dışişleri'nden ABD, İsrail ve İran'a çağrı: Ateşkes ilan edin, müzakere masasına dönün",
+"text": "Dışişleri Bakanlığı ve AK Parti Sözcüsü Ömer Çelik, ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın misillemelerinin daha geniş çaplı bir savaşa yol açabileceği uyarısında bulundu. Türkiye taraflara acilen ateşkes ilan etmeleri ve diplomasi masasına dönmeleri çağrısı yaptı. Ankara, kalıcı barış için arabuluculuk çabalarına destek vermeye hazır olduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Dışişleri'nden ABD, İsrail ve İran'a çağrı: Ateşkes ilan edin, müzakere masasına dönün"
+},
+"https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-abd-ve-israilin-irana-yonelik-saldirilarina-iliskin-aciklama-43435366": {
+"title_tr": "AK Parti Sözcüsü Çelik'ten ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama",
+"text": "AK Parti Sözcüsü Ömer Çelik, yeni yılın ilk günlerinde ABD ve İsrail'in İran'a dönük saldırılarının yeni bir aşamaya girdiğini belirtti. Bu saldırıların bölge barışını ve uluslararası hukuku yaraladığını ifade eden Çelik, diplomasi masası dışında çözüm olmadığını vurguladı.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "AK Parti Sözcüsü Çelik'ten ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama"
+},
+"https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Jeremy Bowen: Başarılı savaşların net stratejik hedefleri olur, bunun yok",
+"text": "ABD ve İsrail, İran'a karşı yılın başında yeniden askeri saldırılar başlattı. Uzmanlar, operasyonların stratejik bir hedeften yoksun olduğunu ve bölgeyi sürekli bir savaşa sürükleyerek küresel ekonomiyi tehdit ettiğini belirtiyor.",
+"facts": [],
+"impact": "Orta Doğu'daki çatışmaların yeniden tırmanması küresel ekonomide aksamalara ve risk artışına yol açabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't"
+},
+"https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddetti/4180176": {
+"title_tr": "İran Dışişleri Bakanı Erakçi, İran liderinin öldüğü iddialarını reddetti",
+"text": "İran Dışişleri Bakanı Erakçi, CNN'e yaptığı açıklamada ülkenin liderinin ABD ve İsrail saldırılarında öldüğü iddialarını reddetti. Liderle şahsen temas kurmadığını ancak iyi olduğundan emin olduğunu ifade etti.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran Dışişleri Bakanı Erakçi, İran liderinin öldüğü iddialarını reddetti"
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/borsada-kesintisiz-bes-yillik-yukselis-iste-o-hisseler-galeri-941253": {
+"title_tr": "Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler",
+"text": "Borsa İstanbul'da işlem gören 35 şirketin hissesi 2022-2026 döneminde her yıl pozitif getiri sağladı. Listenin başında ASELSAN yer alırken, bu hisselerden dördü 2026 yılında yüzde 100'ün üzerinde değer kazandı.",
+"facts": [
+"2022-2026 dönemi boyunca yıllık bazda pozitif getiri sağlayan şirket sayısı: 35",
+"Listenin ilk sırasındaki şirket: ASELSAN"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"ASELSAN",
+"ASELS"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler"
+},
+"https://www.trthaber.com/haber/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-istanbul-574-yildir-turk-sehridir-969023.html": {
+"title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir",
+"text": "AK Parti Genel Başkan Yardımcısı Zorlu, Yunanistan Başbakanı Miçotakis'in İstanbul'daki sözlerine tepki gösterdi. Açıklamada, İstanbul'un Türk şehri olduğu vurgulanarak iyi komşuluk ilişkilerinin karşılıklı saygı gerektirdiği belirtildi.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir"
+},
+"https://www.aa.com.tr/tr/dunya/israilli-sozcu-eisenkot-ile-trumpin-irana-saldiri-konusunda-abdde-anlastiklarini-soyledi/4180199": {
+"title_tr": "İsrailli sözcü, Eisenkot ile Trump'ın İran'a saldırı konusunda ABD'de anlaştıklarını söyledi",
+"text": "İsrail ve ABD, Tahran yönetiminin nükleer silah yarışını hızlandırması nedeniyle İran'a yönelik ortak saldırılar başlattı. İsrail'de sağlık sisteminde acil durum düzenine geçilirken okullar tatil edildi ve zarar gören vatandaşlar için acil yardım fonu onaylandı. Öte yandan İsrail Başbakanı Eisenkot daha önceki ABD ziyaretinde Trump ile İran'ın kimyasal silah geliştirmesine izin verilmemesi konusunda anlaştıklarını belirtmişti.",
+"facts": [
+"Acil yardım fonu: 50 milyon şekele (yaklaşık 14,8 milyon dolar) kadar"
+],
+"impact": "ABD ve İsrail'in İran'a yönelik saldırıları piyasalarda jeopolitik riskleri artırdı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İsrailli sözcü, Eisenkot ile Trump'ın İran'a saldırı konusunda ABD'de anlaştıklarını söyledi"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-parti-isim-isim-paylasti-fon-vurgununda-tahliyeler-23-e-yukseldi-ikili-hukuk-tepkisi-2570102": {
+"title_tr": "YENİ Parti isim isim paylaştı... Fon vurgununda tahliyeler 23'e yükseldi: 'İkili hukuk' tepkisi!",
+"text": "YENİ Parti Grup Başkanvekili Gökhan Günaydın, fon vurgunu soruşturmasında 2026'nın son haftasında tahliye edilenlerin sayısının 23'e yükseldiğini açıkladı. Bu tahliyelerin maddi gerçeğe ulaşılmasını güçleştireceğini savunan Günaydın, muhaliflerin uzun tutukluluk süreleriyle fon sanıklarına gösterilen toleransı eleştirdi.",
+"facts": [
+"Tahliye edilen kişi sayısı: 23"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "YENİ Parti isim isim paylaştı... Fon vurgununda tahliyeler 23'e yükseldi: 'İkili hukuk' tepkisi!"
+},
+"https://www.ekonomim.com/ekonomi/savaslarin-dunya-ekonomisine-etkisi-cephelerden-piyasalara-yayilan-kriz-haberi-941255": {
+"title_tr": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz",
+"text": "Doğu Avrupa ve Orta Doğu'da ABD ile İsrail'in İran'a yönelik saldırılarıyla yeniden alevlenen savaşlar küresel ekonomiyi sarsmaktadır. Bu krizler enerji fiyatlarından gıda güvenliğine, deniz taşımacılığından kamu bütçelerine kadar maliyet artışlarına ve ticaret rotalarının değişmesine yol açmaktadır.",
+"facts": [],
+"impact": "Devam eden savaşlar ve Orta Doğu'daki krizler küresel çapta maliyet artışlarına ve üretim kesintilerine neden olmaktadır.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz"
 }
 }
