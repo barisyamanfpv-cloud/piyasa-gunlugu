@@ -7,16 +7,20 @@
 "hata": "metin bulunamadı",
 "ok": 0
 },
-"www.dunya.com": {
+"www.cumhuriyet.com.tr": {
+"hata": null,
+"ok": 1
+},
+"www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.hurriyet.com.tr": {
+"www.ntv.com.tr": {
 "hata": null,
-"ok": 2
+"ok": 1
 },
 "www.trthaber.com": {
 "hata": "metin bulunamadı",
-"ok": 1
+"ok": 0
 }
 }
