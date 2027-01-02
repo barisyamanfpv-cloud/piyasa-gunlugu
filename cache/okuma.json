@@ -5,15 +5,11 @@
 },
 "www.bloomberght.com": {
 "hata": null,
-"ok": 4
+"ok": 1
 },
 "www.borsagundem.com.tr": {
 "hata": "metin bulunamadı",
 "ok": 0
-},
-"www.cumhuriyet.com.tr": {
-"hata": null,
-"ok": 1
 },
 "www.dunya.com": {
 "hata": "robots.txt HTTP 403",
@@ -23,13 +19,17 @@
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
+"www.foreks.com": {
+"hata": null,
+"ok": 1
+},
 "www.hurriyet.com.tr": {
 "hata": null,
 "ok": 1
 },
-"www.sozcu.com.tr": {
+"www.ntv.com.tr": {
 "hata": null,
-"ok": 1
+"ok": 2
 },
 "www.trthaber.com": {
 "hata": null,

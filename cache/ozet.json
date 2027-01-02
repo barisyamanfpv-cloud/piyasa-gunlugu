@@ -1,348 +1,4 @@
 {
-"https://www.hurriyet.com.tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43432568": {
-"title_tr": "Kabine Üyelerinden 1 Ocak'ta Düzenlenecek Filistin'e Destek Yürüyüşüne İlişkin Paylaşım",
-"text": "Kabine üyeleri, 1 Ocak'ta Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşüne katılım çağrısında bulundu. Bakanlar mazlumların yanında olduklarını vurguladı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım"
-},
-"https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d?syn-25a6b1a6=1": {
-"title_tr": "Sixth Street ve Bayview Aldermore Alımı İçin Favori Konumda",
-"text": "ABD'li özel sermaye ortaklığı Sixth Street ve Bayview, FirstRand bünyesindeki ipotek ve taşıt finansmanı kredisi veren Aldermore'u satın almak için özel görüşmelerde önde yer alıyor.",
-"facts": [],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"FirstRand",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Sixth Street and Bayview frontrunners for Aldermore acquisition"
-},
-"https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1": {
-"title_tr": "Birleşik Krallık borsalarının 2026 yılındaki en iyi ve en kötü performans gösterenleri",
-"text": "2026 yılında Birleşik Krallık hisse senedi piyasalarında yapay zeka sırketlerine tedarikçilik yapanlar ile petrol ve gaz devleri öne çıktı. Bu gelişme, borsadaki sektörel ayrışmaları ve yatırımcı ilgisinin yönünü göstermesi açısından önem taşıyor.",
-"facts": [],
-"impact": "Yapay zeka tedarikçileri ile petrol ve gaz sektörü hisselerine olan talebin artması bekleniyor.",
-"importance": 3,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "UK stocks’ biggest winners and losers of 2026"
-},
-"https://www.ekonomim.com/emtia/goldman-sachs-fonlar-altin-ve-gumuste-7-milyar-dolarlik-alim-yapabilir-haberi-940883": {
-"title_tr": "Goldman Sachs: Fonlar altın ve gümüşte 7 milyar dolarlık alım yapabilir",
-"text": "Goldman Sachs tahminlerine göre, emtia endekslerini izleyen fonlar ocak ayında 4 milyar dolarlık altın ve 3 milyar dolarlık gümüş alımı gerçekleştirebilir. 8-15 Ocak döneminde yoğunlaşması beklenen bu işlemlerde gümüşün fiyat hareketlerine daha duyarlı olması bekleniyor. Bu alımlar değersiz metallerde talep artışı yaratabilir.",
-"facts": [
-"Altın alım beklentisi: 4 milyar dolar",
-"Gümüş alım beklentisi: 3 milyar dolar",
-"Toplam alım beklentisi: 7 milyar dolar",
-"Alım dönemi: 8-15 Ocak"
-],
-"impact": "Ocak ayında emtia fonlarının alımları altın ve gümüş fiyatlarında yukarı yönlü hareketleri destekleyebilir.",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Goldman Sachs: Fonlar altın ve gümüşte 7 milyar dolarlık alım yapabilir",
-"tries": 2,
-"tried": 1798710605
-},
-"https://www.borsagundem.com.tr/bist-100de-yilin-son-islem-gunu-oncesi-dip-ve-zirve": {
-"title_tr": "BIST 100’de yılın son işlem günü öncesi dip ve zirve seviyeleri",
-"text": "BIST 100 endeksi, 2026 yılının son işlem günü öncesinde günü yüzde 0,36 kazançla 11.516,85 puandan tamamladı. Endeks yıl içindeki en düşük seviyesinin yüzde 8,91 üzerinde, en yüksek seviyesinin ise yüzde 24,26 altında bulunuyor. Bu tablo, piyasada yıl genelindeki performansın ve kritik destek-direnç noktalarının izlenmesi bakımından önem taşıyor.",
-"facts": [
-"Kapanış: 11.516,85 puan",
-"Günlük değişim: %0,36",
-"Yılın en düşük seviyesi: 10.574,67 puan",
-"Yılın en yüksek seviyesi: 15.204,92 puan",
-"Haftalık getiri: %4,00",
-"Aylık getiri: %5,23",
-"52 haftalık getiri: %2,64",
-"Destek seviyeleri: 11.467, 11.417 ve 11.372 puan"
-],
-"impact": "BIST 100 endeksinin yıl sonundaki yatay ve sınırlı pozitif seyri, yeni yıl açılışı öncesi teknik seviyelerin takip edilmesini gerektiriyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Borusan Yatırım",
-"BRYAT"
-],
-[
-"Ford Otosan",
-"FROTO"
-],
-[
-"Arçelik",
-"ARCLK"
-],
-[
-"Akçansa",
-"AKCNS"
-],
-[
-"Limak Doğu Anadolu Çimento",
-"LMKDC"
-]
-],
-"codes": [
-"BRYAT",
-"FROTO",
-"ARCLK",
-"AKCNS",
-"LMKDC",
-"BTCIM",
-"BINHO",
-"EUREN",
-"HEKTS"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "BIST 100’de yılın son işlem günü öncesi dip ve zirve"
-},
-"https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499": {
-"title_tr": "Türkiye'nin ihracatı kasımda yüzde 9,1, ithalatı yüzde 14,6 arttı",
-"text": "TüİK ve Ticaret Bakanlığı iş birliğiyle oluşturulan Genel Ticaret Sistemi'ne göre, kasım ayında ihracat geçen yılın aynı ayına göre yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara ulaştı. Dış ticaret açığı aynı dönemde yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu. Bu gelişme, dış ticaret dengesindeki açılmayı ve dış talep dinamiklerini göstermesi açısından önem taşıyor.",
-"facts": [
-"Kasım ihracat: 24 milyar 565 milyon dolar, artış %9,1",
-"Kasım ithalat: 34 milyar 986 milyon dolar, artış %14,6",
-"Kasım dış ticaret açığı: 10 milyar 421 milyon dolar, artış %30,1",
-"Kasım ihracatın ithalatı karşılama oranı: %70,2",
-"Ocak-kasım ihracat: 261 milyar 355 milyon dolar, artış %5,8",
-"Ocak-kasım ithalat: 349 milyar 492 milyon dolar, artış %6",
-"Ocak-kasım dış ticaret açığı: 88 milyar 136 milyon dolar, artış %6,5",
-"Ocak-kasım ihracatın ithalatı karşılama oranı: %74,8"
-],
-"impact": "Dış ticaret açığındaki artış, cari denge üzerinde baskı oluşturabilecek bir unsur olarak öne çıkıyor.",
-"importance": 8,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Türkiye'nin ihracatı kasımda yüzde 9,1, ithalatı yüzde 14,6 arttı"
-},
-"https://www.ekonomim.com/sehirler/egeli-maden-ihracatcilarinin-2027-hedefi-2-milyar-dolar-haberi-940874": {
-"title_tr": "Egeli maden ihracatçılarının 2027 hedefi 2 milyar dolar",
-"text": "Egeli maden ihracatçıları 2027 yılı için 2 milyar dolar ihracat hedefi belirledi. İhracat odaklı çalışmalarını hızlandırarak mevcut rakama 300 milyon dolar eklemeyi amaçlıyorlar.",
-"facts": [
-"2027 ihracat hedefi: 2 milyar dolar",
-"Hedef artış tutarı: 300 milyon dolar"
-],
-"impact": "",
-"importance": 3,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Egeli maden ihracatçılarının 2027 hedefi 2 milyar dolar",
-"tries": 1,
-"tried": 1798707190
-},
-"https://www.dunya.com/sektorler/bilim-ve-teknoloji/googlein-ardindan-claudeun-gelistiricisi-anthropice-de-siber-saldiri-haberi-852732": {
-"title_tr": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
-"text": "Google'ın ardından Claude'un geliştiricisi Anthropic'in de aynı dönemde siber saldırı girişimlerine maruz kaldığı ortaya çıktı. Başarıyla engellenen saldırıların ardından şirket CEO'su yapay zeka sektöründe güvenlik yatırımlarının artırılması çağrısında bulundu.",
-"facts": [
-"Etkilenen şirket: Anthropic",
-"Etkilenen sektör: Yapay zeka"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Google",
-"GOOGL"
-],
-[
-"Anthropic",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
-"tries": 1,
-"tried": 1798707190
-},
-"https://www.dunya.com/ekonomi/abd-tahvil-faizinde-25-yil-sonra-bir-ilk-yasanabilir-iste-16-kurumun-2027-tahmini-haberi-852727": {
-"title_tr": "ABD tahvil faizinde 25 yıl sonra bir ilk yaşanabilir: İşte 16 kurumun 2027 tahmini",
-"text": "ABD'nin 10 yıllık tahvil faizi 2001'den bu yana ilk kez yılı yüzde 5'in üzerinde kapatmaya hazırlanırken yabancı kurumların 2027 tahminleri açıklandı. Rekor tahvil arzı ve Fed'in faiz politikası nedeniyle düşüşün yılın ikinci yarısında başlaması bekleniyor.",
-"facts": [
-"10 yıllık Treasury yield: Yüzde 5'in üzerinde",
-"ING risk senaryosu Treasury yield: Yüzde 6",
-"UBS Treasury yield tahmini: Yüzde 3'e kadar gerileme"
-],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [
-[
-"ING",
-"INGA"
-],
-[
-"UBS",
-"UBSG"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "ABD tahvil faizinde 25 yıl sonra bir ilk yaşanabilir: İşte 16 kurumun 2027 tahmini",
-"tries": 1,
-"tried": 1798707190
-},
-"https://www.borsagundem.com.tr/cinde-imalat-daralirken-sanghay-borsasi-yukseliyor": {
-"title_tr": "Çin’de imalat daralırken Şanghay Borsası yükseliyor",
-"text": "Çin'de imalat sektöründe daralma aralık ayında yavaşlasa da endeks 50 puanlık büyüme eşiğinin altında kalmaya devam etti. Asya borsalarında yılın son işlem gününde alımlar öne çıkarken Şanghay Bileşik Endeksi yükseliş kaydetti.",
-"facts": [
-"Çin imalat PMI: 49,5",
-"Çin hizmetler faaliyet endeksi: 50,2",
-"Çin inşaat sektörü endeksi: 48,8",
-"Çin imalat dışı faaliyet endeksi: 50",
-"Şanghay Bileşik Endeksi: Yüzde 0,83 artışla 3.613 puan",
-"Hang Seng Endeksi: Yüzde 0,22 artışla 22.708 puan",
-"Sensex Endeksi: 81.568 puan"
-],
-"impact": "Küresel piyasalarda başlıca merkez bankalarının faiz artırımlarını nisan ayına kadar sürdürebileceği tahmini ve jeopolitik belirsizlikler kaygı yaratıyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Çin’de imalat daralırken Şanghay Borsası yükseliyor"
-},
-"https://www.ekonomim.com/sehirler/ihracatcinin-2027-ajandasinda-rekabetcilik-ve-uretimi-koruma-var-haberi-940855": {
-"title_tr": "İhracatçının 2027 ajandasında rekabetçilik ve üretimi koruma var",
-"text": "İhracatçı birlikleri başkanları, 2027 yılı için maliyet baskısı ve rekabet gücü kaybına dikkat çekti. Finansmana erişimin kolaylaştırılması ve katma değerli üretime yönelim ortak beklenti olarak öne çıktı.",
-"facts": [
-"2027 hedefi: Sürdürülebilir ihracat artışı",
-"Öncelikli engeller: Maliyet baskısı ve rekabet gücündeki kayıp",
-"Ortak beklentiler: Finansmana erişimin kolaylaştırılması, üretim altyapısının korunması, katma değerli ürünlere yönelim"
-],
-"impact": "",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "İhracatçının 2027 ajandasında rekabetçilik ve üretimi koruma var",
-"tries": 1,
-"tried": 1798707190
-},
-"https://www.foreks.com/haber/detay/6b3601d68e9c85447698398f/PICNEWS/tr/cin-borsalari-yili-yukselisle-kapatti-islem-hacmi-1-31-trilyon-yuana-ulasti-31-12-26/": {
-"title_tr": "Çin borsaları yılı yükselişle kapattı, işlem hacmi 1,31 trilyon yuana ulaştı",
-"text": "Çin hisse senedi piyasaları 2026 yılının son işlem gününü teknoloji hisselerinin öncülüğünde yükselişle tamamladı. Toplam işlem hacmi 1,31 trilyon yuana ulaştı.",
-"facts": [
-"Toplam işlem hacmi: 1,31 trilyon yuan",
-"Şanghay Bileşik Endeksi: 3.610,97, +%0,76",
-"Shenzhen Endeksi: 10.497,77, +%1,68",
-"CSI 300: 3.985,80, +%0,89",
-"ChiNext: 2.227,20, +%1,45",
-"STAR 50: 1.238,45, +%1,69",
-"Şanghay Borsası işlem hacmi: 604,12 milyar yuan",
-"Shenzhen Borsası işlem hacmi: 705,26 milyar yuan"
-],
-"impact": "Çin borsaları yılın son gününü teknoloji hisseleri öncülüğünde yükselişle kapattı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Zijin Mining",
-""
-],
-[
-"Zhongji Innolight",
-""
-],
-[
-"CATL",
-""
-],
-[
-"Eoptolink",
-""
-],
-[
-"Venustech",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Çin borsaları yılı yükselişle kapattı, işlem hacmi 1,31 trilyon yuana ulaştı"
-},
-"https://www.ekonomim.com/ekonomi/sirketlerin-varlik-satisindaki-vergi-istisnasi-sifirlandi-tahvil-stopajinda-sure-uzatildi-haberi-940849": {
-"title_tr": "Şirketlerin varlık satışındaki vergi istisnası sıfırlandı: Tahvil stopajında süre uzatıldı",
-"text": "Cumhurbaşkanı Kararı ile şirketlerin varlık satış kazançlarına uygulanan kurumlar vergisi istisnası sıfırlandı. Devlet tahvili, Hazine bonosu ve kira sertifikalarına yönelik stopaj uygulamasının süresi ise uzatıldı.",
-"facts": [
-"Kurumlar vergisi istisnası: Şirketlerin en az iki yıl süreyle sahip oldukları iştirak hisseleri ve belirli yatırım fonu paylarının satış kazançlarında sıfırlandı",
-"Tahvil stopajı: Devlet tahvili, Hazine bonosu ve belirli kira sertifikalarına yönelik stopaj uygulaması",
-"Yürürlük tarihi uzatımı: 31 Aralık 2027"
-],
-"impact": "",
-"importance": 7,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Şirketlerin varlık satışındaki vergi istisnası sıfırlandı: Tahvil stopajında süre uzatıldı"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/asya-borsalari-yilin-son-gununde-pozitif-seyrediyor-haberi-940867": {
-"title_tr": "Asya borsaları yılın son gününde pozitif seyrediyor",
-"text": "Asya borsalarında yılın son işlem gününde pozitif bir seyir izleniyor. Japonya ve Güney Kore borsalarında yılbaşı tatili nedeniyle işlem yapılmıyor.",
-"facts": [],
-"impact": "Açık olan Asya borsalarında yılın son gününde pozitif seyir öne çıkıyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Asya borsaları yılın son gününde pozitif seyrediyor"
-},
-"https://www.ekonomim.com/kose-yazisi/sekerin-tadi-kacsa-da-yatirima-devam-etti-14-magazayi-17-milyon-liraya-susledi/940437": {
-"title_tr": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!",
-"text": "Yazara göre Şekerci Cafer Erol, 2026 yılında 165 milyon liralık yatırım yaparak Bakü ve İstanbul'da yeni mağazalar açtı. Ancak vatandaşın tatlı bütçesini kısması nedeniyle firmanın cirosu yüzde 15 oranında geriledi. Yazar, zorluklara rağmen markanın yatırıma devam ettiğini vurguluyor.",
-"facts": [
-"Yatırım tutarı: 165 milyon lira",
-"Mağaza sayısı: 14 mağazaya 17 milyon lira",
-"Ciro değişim: Yüzde 15 gerileme"
-],
-"impact": "Şirketin cirosundaki gerileme, perakende ve şekerleme sektöründeki maliyet ve talep baskılarına işaret ediyor.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Şekerin tadı kaçsa da yatırıma devam etti! 14 mağazayı 17 milyon liraya süsledi!",
-"tries": 3,
-"tried": 1798713341
-},
 "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535": {
 "title_tr": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
 "text": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de yayımlandı ve genel bütçe kapsamındaki idarelere ödenekler tahsis edildi. Buna göre genel bütçe gelirleri öngörülürken, özel bütçeli ve düzenleyici kurumların gelir ve ödenek detayları da netleşti. Ayrıca 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu da mükerrer sayıda yer aldı.",
@@ -10796,7 +10452,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi"
+"head": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi",
+"tries": 1,
+"tried": 1798879483
 },
 "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034": {
 "title_tr": "BDDK, Kapital Faktoring’in faaliyet iznini iptal etti",
@@ -10910,7 +10568,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "HSBC'nin geçtiğimiz ay en çok alım-satım yaptığı hisseler"
+"head": "HSBC'nin geçtiğimiz ay en çok alım-satım yaptığı hisseler",
+"tries": 1,
+"tried": 1798879483
 },
 "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431": {
 "title_tr": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
@@ -10951,7 +10611,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı"
+"head": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı",
+"tries": 1,
+"tried": 1798879483
 },
 "https://www.sozcu.com.tr/havana-daki-buyukelcilik-iddiasina-disisleri-nden-aciklama-p395615": {
 "title_tr": "Havana'daki büyükelçilik iddiasına Dışişleri'nden açıklama",
@@ -11047,7 +10709,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda"
+"head": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
+"tries": 1,
+"tried": 1798879483
 },
 "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
 "title_tr": "ABD ve İsrail, Orta Doğu savaşının yeniden kızışmasıyla İran'a saldırı başlattı",
@@ -11103,7 +10767,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi"
+"head": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
+"tries": 1,
+"tried": 1798879483
 },
 "https://www.dunya.com/ekonomi/kola-savaslarinda-dengeler-degisiyor-pepsi-coca-cola-karsisinda-neden-kaybediyor-haberi-852906": {
 "title_tr": "Kola savaşlarında dengeler değişiyor: Pepsi, Coca-Cola karşısında neden kaybediyor?",
@@ -11167,5 +10833,313 @@
 "scale": 2,
 "from": "Bloomberg HT",
 "head": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı"
+},
+"https://www.ntv.com.tr/turkiye/turkiyenin-havana-buyukelciligi-tahliye-edildi-iddiasi-1758379": {
+"title_tr": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
+"text": "Sosyal medyada yer alan Türkiye'nin Havana Büyükelçiliği'nin tahliye edildiğine dair iddialar büyükelçilik ve Dışişleri Bakanlığı kaynaklarınca yalanlandı. Büyükelçiliğin faaliyetlerini olağan şekilde sürdürdüğü bildirildi. Bu iddia, ABD'nin Küba'ya düzenlediği hava saldırılarının ardından yükselen gerilim ortamında ortaya çıktı.",
+"facts": [
+"ABD'nin Küba'ya hava saldırısı tarihi: 28 Aralık 2026",
+"Havana yönetimi diplomatik bağları koparma ve ABD'li diplomatların ülkeyi terk etmesini talep etme kararı aldı"
+],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası"
+},
+"https://www.trthaber.com/haber/ekonomi/deniz-ustu-ruzgar-enerjisinde-ilk-adim-1000-megavatlik-yeka-ihalesi-2027de-968920.html": {
+"title_tr": "Deniz üstü rüzgar enerjisinde ilk adım: 1000 megavatlık YEKA ihalesi 2027'de",
+"text": "Enerji ve Tabii Kaynaklar Bakanlığı'nın hazırladığı şartname taslağına göre deniz üstü rüzgar enerjisinde 1000 megavatlık bağlantı kapasitesi öngörülüyor. Proje, Türkiye'nin 2035 ve 2040 enerji hedefleri doğrultusunda arz güvenliğine ve yerli sanayiye katkı sağlamayı amaçlıyor. Taslakta taban ve tavan fiyatlar ile yerlilik şartı yer alıyor.",
+"facts": [
+"Bağlantı kapasitesi: 1000 megavat",
+"Taban fiyat: kilovatsaat başına 7 dolar/sent",
+"Tavan fiyat: kilovatsaat başına 11 dolar/sent",
+"Yerlilik şartı: en az yüzde 25",
+"Türkiye hedefleri: 2035'te 5 bin megavat, 2040'ta 6 gigavat kapasite",
+"Küresel deniz üstü rüzgar kapasitesi (2025 sonu): 91,4 gigavat"
+],
+"impact": "Yatırımların enerji arz güvenliğini güçlendirmesi ve ithal yakıta bağımlılığı azaltması bekleniyor.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [
+"IRENA"
+],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Deniz üstü rüzgar enerjisinde ilk adım: 1000 megavatlık YEKA ihalesi 2027de"
+},
+"https://www.dunya.com/ekonomi/vapurlarda-satiliyordu-39-yillik-ureticisi-iflas-etti-haberi-852907": {
+"title_tr": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti",
+"text": "Türkiye'nin köklü kâğıt helva markası Balkos'un sahibi Şükreden Gıda, mali sıkıntıları aşamayarak iflas etti. 1987 yılında kurulan İstanbul merkezli şirket, mahkemenin konkordato talebini reddetmesi sonucunda tasfiye sürecine girdi.",
+"facts": [
+"Şirket adı: Şükreden Gıda",
+"Marka: Balkos",
+"Kuruluş yılı: 1987",
+"Faaliyet süresi: 39 yıl"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti"
+},
+"https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438": {
+"title_tr": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı",
+"text": "ABD ordusu, İran'a yönelik yeni hava saldırılarının ardından Hürmüz Boğazı'ndan geçmek isteyen gemilere yönelik güvenlik desteğini askıya aldığını duyurdu. Washington yönetimi, gemilerin ve mürettebatın güvenliğinin garanti edilemediğini belirterek boğazdan geçiş yapılmaması tavsiyesinde bulundu.",
+"facts": [
+"Karar: Hürmüz Boğazı geçişleri için güvenlik desteğinin askıya alınması",
+"Gerekçe: İran'a yönelik yeni hava saldırıları"
+],
+"impact": "Hürmüz Boğazı üzerinden gerçekleştirilen petrol ve doğal gaz sevkiyatlarında riskleri artırması bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı"
+},
+"https://www.aa.com.tr/tr/ekonomi/abdnin-onde-gelen-teknoloji-sirketlerinin-hisseleri-2026yi-karisik-gecirdi/4179372": {
+"title_tr": "ABD'nin önde gelen teknoloji şirketlerinin hisseleri 2026'yı karışık geçirdi",
+"text": "ABD'nin en büyük teknoloji şirketleri, 2026 yılında jeopolitik gerilimler, yüksek yapay zeka harcamaları ve Fed'in şahin politikaları nedeniyle karışık bir performans sergiledi. Apple güçlü iPhone satışlarıyla rekor kırarak yükselirken, Nvidia CEO'sunun istifa ve dönüş süreçleriyle çalkantılı bir dönem geçirdi. SpaceX ve Anthropic gibi şirketlerin tarihi halka arzları ise piyasalara hareketlilik getirdi.",
+"facts": [
+"Apple piyasa değeri: 5 trilyon dolara yakın",
+"Apple hisse değişimi: %24,1 artış",
+"Alphabet piyasa değeri: 3,4 trilyon doların üzerinde",
+"Alphabet hisse değişimi: %10,4 gerileme",
+"Microsoft piyasa değeri: yaklaşık 3,4 trilyon dolar",
+"Microsoft hisse değişimi: %5,4 değer kaybı",
+"Nvidia piyasa değeri: 3,2 trilyon dolar",
+"Nvidia hisse değişimi: %27,7 değer kaybı"
+],
+"impact": "Yüksek altyapı maliyetleri ve düzenleyici riskler teknoloji hisselerinde ayrışmaya yol açarken, yatırımcılar karlılık konusunda temkinli duruş sergiledi.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Apple",
+"AAPL"
+],
+[
+"Alphabet",
+"GOOGL"
+],
+[
+"Microsoft",
+"MSFT"
+],
+[
+"Nvidia",
+"NVDA"
+],
+[
+"Amazon",
+"AMZN"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'nin önde gelen teknoloji şirketlerinin hisseleri 2026'yı karışık geçirdi"
+},
+"https://www.trthaber.com/haber/gundem/ankarada-yeni-yilin-yargi-gundemi-kritik-davalar-ve-sorusturmalar-pes-pese-gorulecek-968917.html": {
+"title_tr": "Ankara'da yeni yılın yargı gündemi: Kritik davalar ve soruşturmalar peş peşe görülecek",
+"text": "Başkent adliyelerinde yeni yılda FETÖ yapılanmaları, YHT kazası, Hablemitoğlu cinayeti ve belediye yolsuzlukları dahil birçok kritik dava ve soruşturma ele alınacak. TMSF kayyumluk süreçlerinden büyük dolandırıcılık ve bahis dosyalarına kadar geniş bir yelpazede yargılamalar takip edilecek. Bu süreçte Ekrem İmamoğlu hakkındaki diploma sahteciliği soruşturması da davaya dönüşecek.",
+"facts": [
+"Maydonoz Döner duruşma tarihi: 5 Ocak",
+"YHT kazası davası tarihi: 14 Ocak",
+"Hablemitoğlu cinayeti davası tarihi: Ankara 28. Ağır Ceza Mahkemesi",
+"Halil Falyalı davası sanık sayısı: 250",
+"ABB konser harcamaları davası tarihi: 13 Nisan",
+"Ayhan Bora Kaplan davası tarihi: 17 Nisan"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"TMSF"
+],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Ankara'da yeni yılın yargı gündemi: Kritik davalar ve soruşturmalar peş peşe görülecek"
+},
+"https://www.ntv.com.tr/turkiye/galeri-abd-ve-israil-irani-vurdu-turkiye-iran-sinirinda-son-durum-ne-1758378": {
+"title_tr": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
+"text": "ABD ve İsrail İran'da 27 kenti hedef alan ortak saldırılar düzenlerken, İran da misilleme saldırılarıyla karşılık verdi. Bölgedeki bu gelişmelere rağmen Türkiye-İran sınırındaki gümrük kapılarında olağanüstü bir hareketlilik yaşanmadığı bildirildi. Sınırda günlük geçişlerin normal seyrinde devam ettiği aktarıldı.",
+"facts": [
+"Hedef alınan kent sayısı: 27",
+"Kapıköy Gümrük Kapısı günlük geçiş ortalaması: bin 500 ila bin 700 kişi"
+],
+"impact": "ABD ve İsrail'in İran'a yönelik saldırıları sonrasında Türkiye sınırında olumsuzluk yaşanmazken, saldırıların yapıldığı noktalar sınıra 6-7 saat uzaklıkta bulunuyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?"
+},
+"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-abdde-aciklanacak-tarim-disi-istihdam-verisine-cevrildi/4179369": {
+"title_tr": "Küresel piyasalarda gözler ABD'de açıklanacak tarım dışı istihdam verisine çevrildi",
+"text": "Küresel piyasalarda yatırımcılar ABD'de açıklanacak tarım dışı istihdam verisine odaklanırken, Fed'in faiz artırımlarını sürdüreceği beklentileri tahvil faizlerini ve dolar endeksini destekledi. Orta Doğu'daki jeopolitik gerilimler ve ABD-İsrail'in İran'a saldırıları risk iştahını baskılarken petrol fiyatlarında yükseliş görüldü. Yurt içinde ise Borsa İstanbul haftayı artışla tamamlarken, aralık ayı yıllık enflasyon beklentisi yüzde 29,89 olarak öngörüldü.",
+"facts": [
+"10 yıllık Treasury yield: %5,21",
+"Dolar endeksi: 107,4",
+"Brent petrol futures: 90,3 dolar",
+"Bakır futures: 5,96 dolar",
+"S&P 500 haftalık değişim: %2,22 azalış",
+"Nasdaq haftalık değişim: %2,76 azalış",
+"Dow Jones haftalık değişim: %2,02 azalış",
+"BIST 100 endeksi: 11.762,39 puan"
+],
+"impact": "ABD'de açıklanacak tarım dışı istihdam verisinin Fed'in faiz politikası ve piyasaların yönü üzerinde belirleyici olması beklenirken, jeopolitik riskler satış baskısını artırabilir.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"FOMC",
+"TCMB"
+],
+"scale": 2,
+"from": "AA",
+"head": "Küresel piyasalarda gözler ABD'de açıklanacak tarım dışı istihdam verisine çevrildi"
+},
+"https://www.ekonomim.com/ekonomi/dolar-hakimiyeti-ve-sahin-fed-2027de-kuresel-doviz-ve-altin-dengeleri-nasil-sekillenecek-haberi-941189": {
+"title_tr": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?",
+"text": "Küresel döviz ve emtia piyasası yeni yıla ABD dolarının belirgin hakimiyeti ve artan jeopolitik risklerle girdi. ABD ekonomisinin dirençli görünümü ve Fed'in sıkı para politikasını 2027'ye taşıyacağı beklentisi sermaye akımlarını tek merkezde topluyor. Yıl sonu likiditesinin daralması piyasalardaki volatilitenin boyutunu büyütüyor.",
+"facts": [
+"Fed para politikası: Sıkı para politikası 2027 yılına taşıyacak beklentisi"
+],
+"impact": "ABD dolarının hakimiyeti ve Fed'in sıkı para politikası beklentisi piyasalarda volatiliteyi artırıyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?"
+},
+"https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-otbde-hedef-buyuttu/4179367": {
+"title_tr": "Tarım ve Orman Bakanlığı OTB'de hedef büyüttü",
+"text": "Tarım ve Orman Bakanlığı organize tarım bölgeleri (OTB) için 2023-2026 dönemindeki çalışmaları değerlendirerek 2027 hedeflerini açıkladı. Proje portföyü 42 ilde 61 OTB'ye ulaşırken, 2027 yılı için 10 milyar lira ödenek ayrıldığı belirtildi. Bu yatırımlarla üretim kapasitesinin artırılması ve kırsal kalkınmanın desteklenmesi amaçlanıyor.",
+"facts": [
+"Proje portföyü: 42 ilde 61 OTB",
+"Tüzel kişiliğe sahip OTB sayısı: 37'den 46'ya yükseldi",
+"Altyapısı tamamlanan bölge sayısı: 8'den 21'e çıktı",
+"Üretimdeki bölge sayısı: 6'dan 17'ye çıktı",
+"Yaş sebze ve meyve üretimi: 1.000 tondan 75.000 tona çıktı",
+"Hayvancılık kapasitesi: 40.000 baştan 200.000 başa çıktı",
+"2025 OTB harcaması: 2 milyar liranın üzerinde"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Tarım ve Orman Bakanlığı OTB'de hedef büyüttü"
+},
+"https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-gazzede-masum-sivillere-yapilan-saldirilari-lanetliyoruz-43434926": {
+"title_tr": "AK Parti Sözcüsü Çelik: Gazze'de masum sivillere yapılan saldırıları lanetliyoruz",
+"text": "AK Parti Sözcüsü Ömer Çelik, Gazze'deki kadın, çocuk ve masum sivillere yapılan saldırıları lanetledi. Bölgenin istikrarsızlığa sürüklenmemesi ve Gazze Barış Planı'nın hayata geçirilmesi için saldırıların durdurulması gerektiğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "AK Parti Sözcüsü Çelik: Gazze'de masum sivillere yapılan saldırıları lanetliyoruz"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/dolar-karsisinda-40-yilin-en-dusuk-yil-sonu-seviyesi-yen-neden-eriyor-haberi-941194": {
+"title_tr": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?",
+"text": "Japon yeni, 2026 yılını dolar karşısında 1986'dan bu yana görülen en düşük yıl sonu seviyesinde tamamladı. Dolar karşısında 162,4 seviyesine gerileyen yen üzerinde faiz politikası, enerji ithalatı ve yurt dışına sermaye çıkışı baskı yarattı.",
+"facts": [
+"Japon yeninin yıl sonu seviyesi: 1986'dan bu yana en düşük seviye",
+"Dolar/Yen kuru: 160 seviyesini aşarak yaklaşık 162,4'e geriledi"
+],
+"impact": "Faiz politikası, enerji ithalatı ve sermaye çıkışı yen üzerindeki baskıyı artırıyor.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?"
+},
+"https://www.dunya.com/sektorler/turizm/turizmin-ekonomik-buyuklugu-51-trilyon-tlyi-asti-haberi-852909": {
+"title_tr": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
+"text": "Türkiye'de 2025 yılında turizm amaçlı toplam tüketim 5 trilyon 165 milyar TL'yi geçti. Yolcu taşımacılığı en büyük hizmet kalemi olurken, yeme-içme, konaklama ve seyahat acenteleri diğer önemli harcama kalemlerini oluşturdu. Bu rakamlar turizm sektörünün ekonomideki payını ve büyüklüğünü ortaya koyuyor.",
+"facts": [
+"Turizm amaçlı toplam tüketim: 5 trilyon 165 milyar TL",
+"Yolcu taşımacılığı tüketimi: Yaklaşık 2 trilyon TL",
+"Yeme-içme hizmetleri tüketimi: 959,3 milyar TL",
+"Konaklama tüketimi: 777,1 milyar TL",
+"Seyahat acenteleri ve rezervasyon hizmetleri tüketimi: 222,4 milyar TL"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı"
+},
+"https://www.foreks.com/haber/detay/6b37459740c5af52fdc49ee7/PICNEWS/tr/spk-2027-gayrimenkul-degerleme-asgari-ucretlerini-belirledi-01-01-27/": {
+"title_tr": "SPK, 2027 gayrimenkul değerleme asgari ücretlerini belirledi",
+"text": "Sermaye Piyasası Kurulu, 2027 yılında uygulanacak gayrimenkul değerleme asgari ücret tarifesini Resmi Gazete'de yayımladı. Tarife 1 Ocak 2027'den itibaren yürürlüğe girecek olup konut, arsa, fabrika ve AVM gibi çeşitli gayrimenkuller için farklı asgari ücretler belirlendi. Belirlenen tarifelerin altına inilemeyeceği ve ek ödemeler yapılacağı kararlaştırıldı.",
+"facts": [
+"Konut, ofis ve büro (1-149 m²): 21.450 TL",
+"Konut, ofis ve büro (150-250 m²): 22.909 TL",
+"Konut, ofis ve büro (251-500 m²): 26.282 TL",
+"Konut, ofis ve büro (501-1.000 m²): 31.130 TL",
+"Konut, ofis ve büro (1.001-5.000 m²): 45.743 TL",
+"Konut, ofis ve büro (5.001 m² ve üzeri): 72.240 TL",
+"Rapor başı ek ödemeler: 350 TL gayrimenkul bilgi merkezi payı ve 163 TL Birlik payı",
+"Yürürlük tarihi: 1 Ocak 2027"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"TKGM"
+],
+"scale": 2,
+"from": "Foreks",
+"head": "SPK, 2027 gayrimenkul değerleme asgari ücretlerini belirledi"
+},
+"https://www.trthaber.com/haber/ekonomi/altyapisi-tamamlanan-otb-sayisi-32ye-cikacak-968919.html": {
+"title_tr": "Altyapısı tamamlanan OTB sayısı 32'ye çıkacak",
+"text": "Tarım ve Orman Bakanı İbrahim Yumaklı, Organize Tarım Bölgelerine (OTB) yönelik 2023-2026 dönemindeki çalışmaları değerlendirdi ve 2027 hedeflerini açıkladı. Altyapısı tamamlanan OTB sayısının 32'ye çıkarılması planlanırken, 2027 yılı için 10 milyar lira ödenek ayrıldı. Projelerin tamamlanmasıyla önemli bir istihdam ve üretim kapasitesine ulaşılması hedefleniyor.",
+"facts": [
+"Proje portföyü: 42 ilde 61 OTB",
+"Tüzel kişiliğe sahip OTB sayısı: 46",
+"Altyapısı tamamlanan bölge sayısı: 21",
+"Üretimdeki bölge sayısı: 17",
+"2025 OTB harcaması: 2 milyar liranın üzerinde",
+"2026 başlangıç ödeneği: Yaklaşık 4 milyar 938 milyon lira",
+"2026 toplam ödeneği: 5 milyar 275 milyon lira",
+"2027 OTB ödeneği: 10 milyar lira"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Altyapısı tamamlanan OTB sayısı 32'ye çıkacak"
 }
 }
