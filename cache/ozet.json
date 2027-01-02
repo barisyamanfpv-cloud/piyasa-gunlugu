@@ -1,20 +1,4 @@
 {
-"https://www.ekonomim.com/ekonomi/bedelli-askerlik-ucretine-zam-icin-geri-sayim-yarim-milyon-tlyi-asacak-mi-haberi-940827": {
-"title_tr": "Bedelli askerlik ücretine zam için geri sayım! Yarım milyon TL'yi aşacak mı?",
-"text": "Bedelli askerlik yapacakların gözü 4 Ocak'ta açıklanacak aralık ayı enflasyon verilerine çevrildi. Bu veriyle birlikte 2027 yılının ilk yarısında uygulanacak yeni ücret belli olacak. Yeni bedelli askerlik tutarının 515 bin TL'ye yaklaşması bekleniyor.",
-"facts": [
-"Tarih: 4 Ocak",
-"Beklenen bedelli askerlik tutarı: 515 bin TL'ye yaklaşması bekleniyor"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bedelli askerlik ücretine zam için geri sayım! Yarım milyon TL'yi aşacak mı?"
-},
 "https://www.ekonomim.com/dunya/luks-devinde-skandal-musterilerini-inek-gibi-sagdigini-soyledi-sirketin-hisseleri-dustu-haberi-940826": {
 "title_tr": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
 "text": "Gucci'nin bağlı olduğu Kering grubunun CEO'su Luca de Meo'nun çalışan toplantısında müşteriler hakkında sarf ettiği sözler halkla ilişkiler krizine yol açtı. CEO sosyal medyadan özür dilerken, skandalın ardından Kering hisseleri sert düşüş yaşadı.",
@@ -9800,8 +9784,8 @@
 "scale": 2,
 "from": null,
 "head": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
-"tries": 1,
-"tried": 1798826932
+"tries": 2,
+"tried": 1798867648
 },
 "https://www.ekonomim.com/foto-galeri/ekonomi/en-dusuk-emekli-maasi-30-bin-tl-mi-4-ocak-oncesi-taban-maas-ve-60-yas-detayi-galeri-941117": {
 "title_tr": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
@@ -11271,7 +11255,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)"
+"head": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
+"tries": 1,
+"tried": 1798867648
 },
 "https://www.dunya.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-haberi-852803": {
 "title_tr": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
@@ -11284,6 +11270,26 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti"
+"head": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
+"tries": 1,
+"tried": 1798867648
+},
+"https://www.bloomberght.com/spk-dan-2027-icin-parasal-sinir-guncellemesi-3799405": {
+"title_tr": "SPK'dan 2027 için parasal sınır güncellemesi",
+"text": "Sermaye Piyasası Kurulu, 2027 yılında uygulanacak idari para cezaları, yatırımcı tazminatları, asgari sermaye ve yatırım sınırlarını yeniden belirledi. Yeniden değerleme oranında yüzde 27,83'lük artış esas alınarak aracı kurumlar ve kripto varlık platformlarının sermaye şartları yükseltildi. Bu düzenleme, sermaye piyasası katılımcılarının uyum maliyetlerini ve yükümlülüklerini güncelledi.",
+"facts": [
+"Yeniden değerleme oranı: %27,83",
+"Dar yetkili aracı kurum asgari öz sermaye: 68 milyon TL",
+"Kısmi yetkili aracı kurum asgari öz sermaye: 285 milyon TL",
+"Geniş yetkili aracı kurum asgari öz sermaye: 570 milyon TL"
+],
+"impact": "Aracı kurumların ve kripto varlık platformlarının sermaye gereksinimlerinin artması sektördeki maliyetleri yükseltecek.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "SPK'dan 2027 için parasal sınır güncellemesi"
 }
 }

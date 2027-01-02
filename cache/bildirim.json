@@ -1,8 +1,16 @@
 {
 "day": "2027-01-02",
-"morning": false,
+"morning": true,
 "count": 0,
-"list": [],
+"list": [
+{
+"id": "2027-01-02T05:27:25+00:00",
+"time": "2027-01-02T05:27:25+00:00",
+"title": "Günün öne çıkanları",
+"body": "• Trump mirasını İran savaşına bağladı\n• ABD ve İsrail, İran'a saldırdı\n• İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+"link": ""
+}
+],
 "sent": [
 {
 "time": "2026-12-31T05:51:59+00:00",
@@ -183,6 +191,46 @@
 "taşın",
 "yolcu",
 "yolla"
+]
+},
+{
+"time": "2027-01-02T05:27:25+00:00",
+"link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+"words": [
+"iran",
+"legac",
+"pins",
+"reviv",
+"trump",
+"war"
+]
+},
+{
+"time": "2027-01-02T05:27:25+00:00",
+"link": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
+"words": [
+"abd",
+"ran",
+"saldı",
+"srail"
+]
+},
+{
+"time": "2027-01-02T05:27:25+00:00",
+"link": "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949",
+"words": [
+"abd",
+"atom",
+"enerj",
+"fordo",
+"kurum",
+"nükle",
+"ran",
+"saldı",
+"srail",
+"taraf",
+"tesis",
+"uğrad"
 ]
 }
 ],
