@@ -1,54 +1,4 @@
 {
-"https://www.dunya.com/enerji/petrolde-yilin-son-gununde-sert-yukselis-orta-doguda-gerilim-tirmaniyor-haberi-852710": {
-"title_tr": "Petrolde yılın son gününde sert yükseliş! Orta Doğu'da gerilim tırmanıyor",
-"text": "Husilerin Suudi Arabistan'a yönelik saldırılarını artırması ve enerji tesislerinin hedef alınması sonrasında petrol fiyatları yılın son işlem gününde yüzde 2'nin üzerinde yükseldi. Bu durum küresel petrol arzına ilişkin endişeleri tırmandırdı. Gelişme, enerji piyasalarında dalgalanmalara yol açabilecek riskler barındırmaktadır.",
-"facts": [
-"Petrol fiyat artışı: %2'nin üzerinde",
-"Gerekçe: Husilerin Suudi Arabistan'a yönelik saldırıları ve enerji tesislerinin hedef alınması"
-],
-"impact": "Küresel enerji arzı endişeleriyle petrol fiyatlarında yukarı yönlü baskı yarattı.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
-"tries": 3,
-"tried": 1798721458
-},
-"https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893": {
-"title_tr": "Petrol, yeni İran saldırısı korkularıyla yükseliyor",
-"text": "Trump'ın büyük askeri saldırılara dönüşü ciddi olarak değerlendirdiği yönündeki haberler sonrasında petrol fiyatları yükseliş gösterdi. Bu durum yeni bir İran saldırısı korkularını artırdı. Piyasalar jeopolitik riskleri yakından takip etmektedir.",
-"facts": [
-"Jeopolitik risk: Trump'ın büyük askeri saldırılara dönüşü değerlendirdiği rapor edildi"
-],
-"impact": "Jeopolitik gerilimler nedeniyle petrol fiyatlarında yukarı yönlü hareketleri tetikledi.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil rises on fears of fresh Iran attack"
-},
-"https://www.sozcu.com.tr/sosyal-medyaya-giriste-e-devlet-ten-kod-alma-donemi-basliyor-bakan-akin-gurlek-tek-tek-anlatti-p395075": {
-"title_tr": "Sosyal medyaya girişte e-Devlet'ten kod alma dönemi başlıyor: Bakan Akın Gürlek tek tek anlattı",
-"text": "Adalet Bakanı Akın Gürlek, 13. Yargı Paketi kapsamında sosyal medya hesaplarına yönelik e-Devlet üzerinden özel kodla giriş yapılmasını öngören anahtar modelini açıkladı. Yeni sistemde kullanıcıların kimlik bilgileri yabancı şirketlerle paylaşılmayacak ve takma isimle kullanım devam edebilecek.",
-"facts": [
-"Kimlik doğrulama sistemi: Anahtar modeli",
-"Uygulama kapsamı: 15 yaş üzerindeki kullanıcılar",
-"Yasal dayanak: 13. Yargı Paketi"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Sosyal medyaya girişte e-Devlet'ten kod alma dönemi başlıyor: Bakan Akın Gürlek tek tek anlattı"
-},
 "https://www.ekonomim.com/foto-galeri/ekonomi/200-bin-tlnin-32-gunluk-getirisi-ne-kadar-iste-banka-banka-faiz-kazanci-galeri-940817": {
 "title_tr": "200 bin TL'nin 32 günlük getirisi ne kadar? İşte banka banka faiz kazancı",
 "text": "Yıl sonunda bankaların mevduat faiz oranlarındaki rekabet hızlandı. 200 bin TL'sini 32 gün vadeli mevduatta değerlendirmek isteyenler için bankaların sunduğu faiz oranları ve vade sonu kazançları netleşti.",
@@ -10871,8 +10821,8 @@
 "scale": 2,
 "from": null,
 "head": "‘Eataly’ kurgulanırken, ‘Eat Turkish’ hayali kurdu",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/kose-yazisi/soru-cevabi-sekillendirendir/941130": {
 "title_tr": "Soru, cevabı şekillendirendir",
@@ -10886,8 +10836,8 @@
 "scale": 2,
 "from": null,
 "head": "Soru, cevabı şekillendirendir",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137": {
 "title_tr": "Yatırım cephesinde durum iyiye gitmiyor",
@@ -10901,8 +10851,8 @@
 "scale": 2,
 "from": null,
 "head": "Yatırım cephesinde durum iyiye gitmiyor",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/kose-yazisi/2027-aklimizin-yetismedigi-bir-yila-girerken/941136": {
 "title_tr": "2027: Aklımızın yetişmediği bir yıla girerken",
@@ -10916,8 +10866,8 @@
 "scale": 2,
 "from": null,
 "head": "2027: Aklımızın yetişmediği bir yıla girerken",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/iyimserligin-ekonomisi/852868": {
 "title_tr": "İyimserliğin ekonomisi",
@@ -10931,8 +10881,8 @@
 "scale": 2,
 "from": null,
 "head": "İyimserliğin ekonomisi",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/dunya-gidayi-bloklara-ayiriyor/852872": {
 "title_tr": "Dünya gıdayı bloklara ayırıyor",
@@ -10946,8 +10896,8 @@
 "scale": 2,
 "from": null,
 "head": "Dünya gıdayı bloklara ayırıyor",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/kalbin-mumkunleri-insan-neden-yasamadigi-bir-hikayenin-yasini-tutar/852875": {
 "title_tr": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
@@ -10961,8 +10911,8 @@
 "scale": 2,
 "from": null,
 "head": "Kalbin Mümkünleri: İnsan neden yaşamadığı bir hikâyenin yasını tutar?",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Los Angeles'ı vuran tornado ve şiddetli yağış nedeniyle Rose Bowl ilk kez ertelendi",
@@ -11000,8 +10950,8 @@
 "scale": 2,
 "from": null,
 "head": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/turk-dunyasinin-ekonomik-birligi-hukuka-donusur-mu-bir-romantik-turan-hukuk-hikayesi/852882": {
 "title_tr": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
@@ -11015,8 +10965,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk dünyasının ekonomik birliği hukuka dönüşür mü? Bir romantik Turan Hukuk hikayesi",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132": {
 "title_tr": "Büyük bilanço, ucuz etiket, zorlu sınav",
@@ -11030,8 +10980,8 @@
 "scale": 2,
 "from": null,
 "head": "Büyük bilanço, ucuz etiket, zorlu sınav",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/mali-tablolarda-gerilim-hatti-2026-yil-sonunda-stratejik-denge/852864": {
 "title_tr": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
@@ -11045,8 +10995,8 @@
 "scale": 2,
 "from": null,
 "head": "Mali tablolarda gerilim hattı: 2026 yıl sonunda stratejik denge",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885": {
 "title_tr": "Türkiye yollarında 150 binden fazla Togg var",
@@ -11067,8 +11017,8 @@
 "scale": 2,
 "from": null,
 "head": "Türkiye yollarında 150 binden fazla Togg var",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/2027nin-yapilmayacaklar-listesi/852866": {
 "title_tr": "2027'nin yapılmayacaklar listesi",
@@ -11082,8 +11032,8 @@
 "scale": 2,
 "from": null,
 "head": "2027'nin yapılmayacaklar listesi",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428": {
 "title_tr": "Trump ve Eisenkot İran'ı görüştü",
@@ -11133,8 +11083,8 @@
 "scale": 2,
 "from": null,
 "head": "Gümrük Birliği var, “Made in EU” hakkı yok!",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/kose-yazisi/kripto-para-yatirimcilarina-2027-yilinda-da-rahat-yok/852694": {
 "title_tr": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
@@ -11150,8 +11100,8 @@
 "scale": 2,
 "from": null,
 "head": "Kripto para yatırımcılarına 2027 yılında da rahat yok",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141": {
 "title_tr": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
@@ -11168,8 +11118,8 @@
 "scale": 2,
 "from": null,
 "head": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134": {
 "title_tr": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
@@ -11186,8 +11136,8 @@
 "scale": 2,
 "from": null,
 "head": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884": {
 "title_tr": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
@@ -11203,8 +11153,8 @@
 "scale": 2,
 "from": null,
 "head": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
-"tries": 2,
-"tried": 1798847305
+"tries": 3,
+"tried": 1798852726
 },
 "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861": {
 "title_tr": "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki",
@@ -11265,8 +11215,8 @@
 "scale": 2,
 "from": null,
 "head": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
-"tries": 1,
-"tried": 1798847305
+"tries": 2,
+"tried": 1798852726
 },
 "https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329": {
 "title_tr": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
@@ -11295,21 +11245,6 @@
 "scale": 2,
 "from": "BBC",
 "head": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
-},
-"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
-"title_tr": "ABD İran'a yeni saldırılar başlattı",
-"text": "Donald Trump, Washington'ın İran'a karşı füze, hava ve drone saldırıları başlattığını duyurdu.",
-"facts": [
-"Saldırı türü: Füze, hava ve drone saldırıları"
-],
-"impact": "Bölgesel gerilimin tırmanması piyasalarda jeopolitik risk fiyatlamalarına yol açabilir.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "US launches new strikes on Iran"
 },
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178403": {
 "title_tr": "İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi",
@@ -11350,6 +11285,73 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak"
+"head": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
+"tries": 1,
+"tried": 1798852726
+},
+"https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
+"title_tr": "ABD ve İsrail'in İran'a yönelik yeni saldırılarıyla petrol fiyatları yükseldi, bitcoin düştü",
+"text": "ABD ve İsrail'in İran'a düzenlediği yeni saldırılar piyasalarda hareketliliğe yol açtı. Tatil nedeniyle ABD piyasalarının kapalı olmasına rağmen ham petrol fiyatları Hyperliquid gibi offshore platformlarda sıçrama kaydetti. Gelişme sonrasında bitcoin fiyatlarında ise düşüş görüldü.",
+"facts": [],
+"impact": "Ham petrol fiyatları offshore platformlarda yükselirken bitcoin fiyatları geriledi.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+},
+"https://www.cumhuriyet.com.tr/yazarlar/jale-ozgenturk/yoksullugun-ekonomisi-2569945": {
+"title_tr": "Yoksulluğun ekonomisi",
+"text": "Yazara göre, bit pazarları ve ikinci el platformlarındaki büyüme, Türkiye'deki derinleşen geçim sıkıntısının ve yoksulluğun somut bir göstergesidir. Resmi büyüme ve milli gelir verilerinin aksine, artan tüketim harcamaları ve gelir dağılımı adaletsizliği hanehalkını zorunlu bir ikinci el ekonomisine yöneltmektedir. Yazar, ekonomi yönetiminin plaza verileri yerine sahadaki bu geçinme mekanizmalarını dikkate alması gerektiğini savunmaktadır.",
+"facts": [
+"Ticaret Bakanlığı 2025 e-ticaret raporu ikinci el ve yenilenmiş ürün çevrimiçi işlem hacmi: 21.8 milyar lira (Önceki yıl 9.8 milyar lira)",
+"İşlem sayısı artış oranı: %34.9, ulaşılan işlem sayısı 23.6 milyon",
+"Sahibinden.com ve KONDA 2025 araştırması toplumun ikinci el alışveriş oranı: %45",
+"Dolap platformu kadın satıcıların temel gelir kaynağı oranı: %41",
+"TÜİK verilerine göre yoksulluk veya sosyal dışlanma riski altında olanların oranı: dört kişiden birinden fazla, çocuklarda %36.8",
+"En yüksek gelirli yüzde 20'nin toplam gelirden aldığı pay: %47.6, en düşük gelirli yüzde 20'nin payı: %6.3",
+"Toplam tüketim harcamalarında konut, ulaştırma ve gıdanın payı: %67.1, en düşük gelirli yüzde 20'de konut ve gıda payı: %67.9"
+],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [
+"KONDA"
+],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Yoksulluğun ekonomisi"
+},
+"https://www.aa.com.tr/tr/dunya/demokrat-senator-schumerdan-abdnin-irana-yonelik-yeni-saldirilarina-tepki/4178689": {
+"title_tr": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki",
+"text": "ABD Senatosu'ndaki yeni Demokrat çoğunluğun lideri Schumer, ABD ve İsrail'in İran'a düzenlediği yeni saldırıları sert bir şekilde eleştirdi. Başkan Donald Trump'ı stratejisiz bir savaşı tırmandırmakla suçlayan Schumer, bu durumu durdurmak için anayasal tüm araçları kullanacaklarını belirtti. Temsilciler Meclisi Azınlık Lideri Hakeem Jeffries ise savaşın maliyetlerini durdurmak için gelecek hafta başında bağlayıcı bir tasarı getireceklerini açıkladı.",
+"facts": [
+"Kongre ara seçim tarihi: 3 Kasım 2026",
+"Yeni Kongre dönemi başlangıç tarihi: 3 Ocak 2027"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
+"title_tr": "Orta Doğu'da savaşın yeniden alevlenmesiyle ABD ve İsrail İran'a yeni saldırılar başlattı",
+"text": "ABD ve İsrail'in İran'a yönelik yeni saldırıları Orta Doğu'da çatışmaları yeniden tetikledi. Tahran yönetimi Amerikan ve İsrail hedeflerine misillemede bulunduğunu açıkladı. Bölgedeki bu gelişmeler geniş çaplı bir kaosa neden oldu.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US and Israel launch new strikes on Iran as Middle East war reignites"
 }
 }

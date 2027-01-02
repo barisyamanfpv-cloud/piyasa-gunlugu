@@ -1,9 +1,9 @@
 {
 "www.aa.com.tr": {
 "hata": null,
-"ok": 2
+"ok": 1
 },
-"www.bbc.co.uk": {
+"www.cumhuriyet.com.tr": {
 "hata": null,
 "ok": 1
 },
@@ -14,9 +14,5 @@
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
-},
-"www.ntv.com.tr": {
-"hata": null,
-"ok": 1
 }
 }
