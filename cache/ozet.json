@@ -1,156 +1,4 @@
 {
-"https://www.bloomberght.com/abd-nin-ankara-buyukelciligi-nden-s-400-lere-iliskin-paylasim-3799341": {
-"title_tr": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım",
-"text": "ABD'nin Ankara Büyükelçisi Tom Barrack, S-400 sistemlerinin Türkiye'den ayrılmasını memnuniyetle karşıladıklarını belirtti. Sürecin ardından doğrulama aşamasına geçileceğini ve CAATSA yaptırımlarından muafiyet ile F-35 programına katılımın Kongre dahilinde ayrı süreçler olarak ele alınacağını kaydetti.",
-"facts": [],
-"impact": "Siyasi ilişkiler ve savunma sanayi işbirliği açısından olumlu bir adım olarak değerlendiriliyor.",
-"importance": 6,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım"
-},
-"https://www.bloomberght.com/nissan-borc-yukune-karsi-sermaye-arayisinda-3799340": {
-"title_tr": "Nissan borç yüküne karşı sermaye arayışında",
-"text": "Mali zorluklar yaşayan Nissan Motor Co., borç yükü ve yaklaşan tahvil ödemeleri nedeniyle hisse satış yoluyla özsermaye finansmanını değerlendiriyor. Şirket banka kredisi sağlamakta zorlanırken, zayıf satışlar ve nakit çıkışı nedeniyle maliyet düşürücü önlemler alıyor. Nissan hisseleri 2008'den bu yana en kötü yıllık performansını sergiledi.",
-"facts": [
-"Mart ayında vadesi dolacak tahvil: 200 milyon doların üzerinde",
-"Eylül ayında vadesi dolacak tahvil: 3,2 milyar dolar",
-"Otomotiv birimi nakit kullanımı: 493 milyar yen",
-"Renault SA hisse düşüşü: yüzde 3",
-"Nissan hisse kaybı: yüzde 30"
-],
-"impact": "Hisse satışı potansiyeli mevcut hissedarların paylarını azaltarak otomotiv hisseleri üzerinde baskı yaratabilir.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Nissan Motor Co.",
-""
-],
-[
-"Renault SA",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Nissan borç yüküne karşı sermaye arayışında"
-},
-"https://www.ekonomim.com/kuresel-ekonomi/saxo-marketstan-kuresel-piyasalar-icin-dolar-uyarisi-gelisen-ulke-paralari-baski-altinda-haberi-940937": {
-"title_tr": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
-"text": "Saxo Markets, piyasalarda Fed'in ocak ayında faiz artıracağına yönelik beklentilerin arttığına dikkat çekti. Bu durumun etkisiyle hedge fonlar Euro ve Japon yenine yönelik düşüş pozisyonlarını artırırken, gelişşen ülke paraları baskı altında kalıyor.",
-"facts": [
-"Fed ocak ayı faiz artışı beklentisi: %85"
-],
-"impact": "Gelişen ülke paraları baskı altında kalırken hedge fonlar Euro ve Japon yeninde short pozisyonlarını artırıyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Saxo Markets'tan küresel piyasalar için dolar uyarısı: Gelişen ülke paraları baskı altında",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932": {
-"title_tr": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-"text": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi kullandırılmasına karar verildi. Yayımlanan Cumhurbaşkanlığı Kararı ile tarım sektörüne önemli finansman desteği sağlanması hedefleniyor.",
-"facts": [
-"Faiz oranı: %0",
-"Kredi limiti: 130 milyon liraya kadar"
-],
-"impact": "Tarım sektöründeki yatırımların finansman maliyetini düşürerek sektörel faaliyeti desteklemesi bekleniyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.borsagundem.com.tr/cagdas-cam-manisadaki-yeni-fabrika-insaatini-tamamladi": {
-"title_tr": "Çağdaş Cam, Manisa'daki yeni fabrika inşaatını tamamladı",
-"text": "Çağdaş Cam Sanayi ve Ticaret A.Ş., Manisa Organize Sanayi Bölgesi'ndeki yeni fabrika binasının inşaatını tamamladı ve yapı kullanma izin belgesi için başvurularını yaptı. Şirket onay sürecinin sonuçlanmasını beklerken, üretime başlama tarihi henüz açıklanmadı.",
-"facts": [
-"Arazi büyüklüğü: 29 bin 800 metrekare",
-"Fabrika yeri: Manisa Organize Sanayi Bölgesi 6. kısım"
-],
-"impact": "Şirket yatırımı açısından olumlu bir aşama kaydedilmiş olup üretime geçiş süreci takip edilmektedir.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Çağdaş Cam Sanayi ve Ticaret A.Ş.",
-"CGCAM"
-]
-],
-"codes": [
-"CGCAM"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Çağdaş Cam, Manisa’daki yeni fabrika inşaatını tamamladı"
-},
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-genel-komutanindan-abd-ve-israilin-olasi-saldirilarina-sert-karsilik-veririz-mesaji/4176973": {
-"title_tr": "İran Ordusu Genel Komutanından \"ABD ve İsrail'in olası saldırılarına sert karşılık veririz\" mesajı",
-"text": "İran Silahlı Kuvvetleri yetkilisi, ülkeye yönelik olası askeri ve ekonomik baskılara karşı sert karşılık vereceklerini belirtti. ABD ve İsrail'in İran'ın kapasitesi konusunda yanlış hesap yaptığını vurguladı.",
-"facts": [
-"Strateji değişikliği: \"Güçlü İran\" stratejisi \"Daha güçlü İran\" şeklinde değişti"
-],
-"impact": "Jeopolitik risk algısını etkileyebilecek bir gelişme.",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "İran Ordusu Genel Komutanından \"ABD ve İsrail'in olası saldırılarına sert karşılık veririz\" mesajı"
-},
-"https://www.aa.com.tr/tr/dunya/trumpin-damadi-ve-ozel-temsilcisi-kushnerin-gazzeyi-gorusmek-icin-israili-ziyaret-etmesi-bekleniyor/4176961": {
-"title_tr": "Trump'ın damadı ve Özel Temsilcisi Kushner'in Gazze'yi görüşmek için İsrail'i ziyaret etmesi bekleniyor",
-"text": "ABD Başkanı Trump'ın damadı ve Özel Temsilcisi Kushner'in ocak ayında İsrail'i ziyaret etmesi bekleniyor. Ziyaretin ardından Gazze Barış Kurulu'nun Mısır'da Hamas ile görüşerek silahsızlanma adımları talep etmesi öngörülüyor. Ayrıca Gazze'deki yaşam koşullarını iyileştirmeye yönelik çeşitli insani taleplerin sunulması planlanıyor.",
-"facts": [
-"Hamas'tan silahsızlanma yönünde adımlar atması isteniyor",
-"Filistinli polis memurlarının eğitim için Mısır'a gitmesi ve Gazze'ye dönmesi planlanıyor"
-],
-"impact": "",
-"importance": 1,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Trump'ın damadı ve Özel Temsilcisi Kushner'in Gazze'yi görüşmek için İsrail'i ziyaret etmesi bekleniyor"
-},
-"https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3799351": {
-"title_tr": "TCMB rezervlerinde toparlanma",
-"text": "Türkiye Cumhuriyet Merkez Bankası rezervlerinde 25 Aralık haftasında artış kaydedildi. Brüt ve net rezervlerin yanı sıra swap hariç net rezervlerde de iyileşme görüldü.",
-"facts": [
-"Brüt rezervler artış: 3,2 milyar dolar",
-"Brüt rezervler seviye: 146,4 milyar dolar",
-"Net rezervler artış: 2 milyar dolar",
-"Net rezervler seviye: 36,4 milyar dolar",
-"Swap hariç net rezervler artış: 3,7 milyar dolar",
-"Swap hariç net rezervler seviye: 7,7 milyar dolar"
-],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"TCMB"
-],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "TCMB rezervlerinde toparlanma"
-},
 "https://www.trthaber.com/haber/gundem/emine-erdogan-2027-iyiligin-ve-hakkaniyetin-cogaldigi-bir-yil-olsun-968623.html": {
 "title_tr": "Emine Erdoğan: 2027, iyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun",
 "text": "Emine Erdoğan yayımladığı yeni yıl mesajında 2026 yılını değerlendirdi. 2027 yılının birlik, bereket ve mazlum coğrafyalarda huzur getirmesini diledi.",
@@ -10467,21 +10315,6 @@
 "from": null,
 "head": "Trump’s Iran strikes deepen rift with western allies"
 },
-"https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56": {
-"title_tr": "ABD ve İsrail Orta Doğu çatışmasını yeniden alevlendirmek için İran'a saldırı başlattı",
-"text": "ABD ve İsrail, Orta Doğu çatışmasını yeniden alevlendirmek amacıyla İran'a karşı saldırılar başlattı. İran Lideri Mojtaba Khamenei'nin hedef alınmasının ardından Tahran, İsrail ve Körfez ülkelerine yönelik saldırılarla misillemede bulundu.",
-"facts": [
-"Hedef alınan kişi: Supreme Leader Mojtaba Khamenei"
-],
-"impact": "Orta Doğu'da çatışmaların yeniden alevlenmesi piyasalarda risk algısını artırıyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "US and Israel launch strikes against Iran to reignite Middle East conflict"
-},
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suriyeli-mevkidasi-seybani-ile-gorustu-968998.html": {
 "title_tr": "Bakan Fidan, Suriyeli mevkidaşı Şeybani ile görüştü",
 "text": "Dışişleri Bakanı Hakan Fidan, Suriye Dışişleri Bakanı Esad Hasan Şeybani ile bir telefon görüşmesi gerçekleştirdi.",
@@ -10663,8 +10496,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede",
-"tries": 1,
-"tried": 1798899027
+"tries": 2,
+"tried": 1798903132
 },
 "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1": {
 "title_tr": "Tüm Bombaların Anası Nedir?",
@@ -10926,7 +10759,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "ABD'den BQM-167A için yeni sipariş: Kratos ile sözleşme 458,7 milyon dolara yükseldi"
+"head": "ABD'den BQM-167A için yeni sipariş: Kratos ile sözleşme 458,7 milyon dolara yükseldi",
+"tries": 1,
+"tried": 1798903132
 },
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-r4-ulkelerinin-disisleri-bakanlari-ile-cevrim-ici-acil-toplanti-duzenledi/4180297": {
 "title_tr": "Bakan Fidan, R4 ülkelerinin dışişleri bakanları ile çevrim içi acil toplantı düzenledi",
@@ -11019,6 +10854,188 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Savaşın faturası ağır olabilir: Daha yüksek enflasyon, daha düşük büyüme"
+"head": "Savaşın faturası ağır olabilir: Daha yüksek enflasyon, daha düşük büyüme",
+"tries": 1,
+"tried": 1798903132
+},
+"https://www.ekonomim.com/sektorler/savunma-sanayi/raytheon-patriot-siparisleriyle-9-milyar-dolarlik-hacme-ulasti-s1-haberi-941266": {
+"title_tr": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
+"text": "ABD'li savunma şirketi Raytheon, Avrupa'dan gelen yoğun hava savunma talepleri doğrultusunda üretim kapasitesini artırmaktadır. Hollanda, Ukrayna, Almanya ve NATO tedarik ajansıyla 2026 yılı boyunca imzalanan dört anlaşmanın toplam büyüklüğü 9 milyar dolara ulaşmıştır.",
+"facts": [
+"Toplam anlaşma tutarı: 9 milyar dolar",
+"Hedef yıl: 2026",
+"İlgili taraflar: Hollanda, Ukrayna, Almanya, NATO tedarik ajansı",
+"Şirket: Raytheon"
+],
+"impact": "Şirketin savunma alanındaki üretim hacmini ve gelir beklentilerini desteklemektedir.",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Raytheon",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı"
+},
+"https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories": {
+"title_tr": "Hisseler düşmeden ucuzladı ama henüz çok heyecanlanmayın",
+"text": "Hisse senedi piyasası bu yıl değer kazanmasına rağmen şaşırtıcı bir şekilde aşırı değerlenmiştir. Yazar, bu durum karşısında yatırımcıların temkinli olması gerektiğini belirtmektedir.",
+"facts": [
+"Dönem: 2026",
+"Piyasa durumu: Stock market değer kazandı ancak overvalued hale geldi"
+],
+"impact": "Piyasada temkinli bir duruşa yol açabilir.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+},
+"https://www.cumhuriyet.com.tr/siyaset/abd-ve-israil-den-iran-a-saldiri-bakan-uraloglu-ndan-son-dakika-aciklamasi-bolgede-12-turk-ucagi-bekliyor-2570073": {
+"title_tr": "ABD ve İsrail'den İran'a saldırı... Bakan Uraloğlu'ndan son dakika açıklaması: 'Bölgede 12 Türk uçağı bekliyor'",
+"text": "ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava sahaları kapatılmıştır. Ulaştırma ve Altyapı Bakanı Uraloğlu, uçuş güvenliği için gerekli tedbirlerin alındığını ve bölgede toplam 12 Türk uçağının yerde beklediğini açıklamıştır.",
+"facts": [
+"Toplam yerde bekleyen Türk uçağı: 12",
+"Irak'taki uçak sayısı: 7",
+"Suriye'deki uçak sayısı: 2",
+"Kuveyt'teki uçak sayısı: 2",
+"Birleşik Arap Emirlikleri'ndeki uçak sayısı: 1",
+"Kapalı hava sahaları: İran, Irak, İsrail ve kısmı olarak Suriye"
+],
+"impact": "Bölgesel hava yolu ulaşımını ve sefer planlamalarını olumsuz etkilemektedir.",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "ABD ve İsrail'den İran'a saldırı... Bakan Uraloğlu'ndan son dakika açıklaması: 'Bölgede 12 Türk uçağı bekliyor'"
+},
+"https://www.bloomberght.com/trump-operasyonlar-tam-zafer-saglanana-kadar-surecek-3799450": {
+"title_tr": "Trump: Operasyonlar 'tam zafer' sağlanana kadar sürecek",
+"text": "ABD Başkanı Donald Trump, İran'ın nükleer programına ve askeri endüstrilerine büyük zarar verdiklerini belirtmiştir. Yeni İsrail Başbakanı Eisenkot ile yakın temas halinde olduklarını vurgulayan Trump, operasyonların tam zafer sağlanana dek süreceğini ifade etmiştir.",
+"facts": [
+"Hedef ülke: İran",
+"İlgili liderler: Donald Trump, Eisenkot"
+],
+"impact": "Jeopolitik riskleri ve piyasalardaki belirsizliği artırmaktadır.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Trump: Operasyonlar 'tam zafer' sağlanana kadar sürecek"
+},
+"https://www.bloomberght.com/uaea-fordo-nukleer-tesisi-hava-ve-fuze-saldirilarina-ugradi-3799449": {
+"title_tr": "UAEA: Fordo Nükleer Tesisi hava ve füze saldırılarına uğradı",
+"text": "UAEA, İran'daki Fordo, İsfahan ve Natanz nükleer tesislerinin hava ve füze saldırılarına maruz kaldığını bildirdi. İran Nükleer Düzenleme Kurumu, tesislerin dışında herhangi bir radyasyon artışı olmadığını açıkladı. Gelişmeler jeopolitik risklerin tırmandığını göstermektedir.",
+"facts": [
+"Hedef tesisler: Fordo, İsfahan, Natanz",
+"Radyasyon seviyesi: Tesis dışında artış yok"
+],
+"impact": "Jeopolitik risklerin artması piyasalarda güvenli limanlara ve enerji fiyatlarına yönelimi tetikleyebilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"INRA"
+],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "UAEA: Fordo Nükleer Tesisi hava ve füze saldırılarına uğradı"
+},
+"https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html": {
+"title_tr": "Tesla 2026 dördüncü çeyrekte 511.000, tüm yılda ise 1,84 milyon teslimat bildirdi",
+"text": "Tesla, dördüncü çeyrekte 511.000 araç teslim ederek analist beklentilerini geride bıraktı ve yıllık toplam teslimatını 1,84 milyona ulaştırdı. Şirket, artan benzin fiyatlarının etkisiyle büyüme trendine geri döndü. Enerji depolama ürünleri ise çeyrek bazında artış kaydetti.",
+"facts": [
+"4. çeyrek teslimatları: 511.000",
+"4. çeyrek beklentisi: ~480.300 - 481.871",
+"2026 toplam teslimat: 1,84 milyon",
+"2025 toplam teslimat: 1,64 milyon",
+"4. çeyrek enerji depolama: 20,7 GWh",
+"3. çeyrek enerji depolama: 13,7 GWh"
+],
+"impact": "Beklentileri aşan teslimat rakamları Tesla hisselerinde olumlu fiyatlanabilir.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Tesla",
+"TSLA"
+],
+[
+"BYD",
+""
+],
+[
+"SpaceX",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026"
+},
+"https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56": {
+"title_tr": "Trump, ABD ve İsrail'in İran'a yönelik yeni saldırısının savaşı başlatanları gölgede bıraktığını söyledi",
+"text": "Trump, ABD ve İsrail'in İran'a düzenlediği yenilenen saldırının savaşı başlatan saldırıları gölgede bıraktığını belirtti. İran ise liderinin hedef alınmasının ardından İsrail ve Körfez'e misilleme saldırılarıyla karşılık verdi.",
+"facts": [],
+"impact": "Bölgesel çatışmaların tırmanması küresel piyasalarda risk iştahını azaltarak enerji fiyatlarını yukarı çekebilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war"
+},
+"https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1": {
+"title_tr": "Tesla rekor satışa ulaştı ancak EV liderliğini BYD'den geri alamadı",
+"text": "Tesla, 2026 yılında 1,84 milyon tamamen elektrikli araç teslim ederek satış rekoru kırmasına rağmen elektrikli araç pazarındaki liderliği BYD'ye karşı yeniden kazanamadı. Artan yakıt fiyatları şirketin satışlarını olumlu destekledi.",
+"facts": [
+"2026 tam yıl elektrikli araç teslimatları: 1,84 milyon"
+],
+"impact": "Şirketin rekor satışlara rağmen liderliği devralamaması rekabet baskısının devam ettiğini gösteriyor.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Tesla",
+"TSLA"
+],
+[
+"BYD",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Tesla posts record sales but fails to reclaim EV crown from BYD"
+},
+"https://www.ekonomim.com/finans/kripto-para/savasin-etkisi-kripto-piyasasina-sicradi-513-milyon-dolarlik-kayip-haberi-941265": {
+"title_tr": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp",
+"text": "ABD ve İsrail'in İran'a yönelik saldırıları kripto para piyasasında sert bir sell-off dalgasına yol açtı. Bitcoin 46 bin 600 dolara gerilerken, son 24 saatte tasfiye edilen kaldıraçlı pozisyonlar 513 milyon doları aştı.",
+"facts": [
+"Tasfiye edilen kaldıraçlı pozisyonlar: 513,63 milyon dolar",
+"Bitcoin: 46 bin 600 dolar",
+"Etkilenen varlıklar: Bitcoin, Ethereum, XRP, Solana"
+],
+"impact": "Jeopolitik gelişmeler kripto para piyasasında sert satışlara ve yüksek tutarlı pozisyon tasfiyelerine neden oldu.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp"
 }
 }
