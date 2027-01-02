@@ -1,5 +1,5 @@
 {
-"www.cnbc.com": {
+"www.aa.com.tr": {
 "hata": null,
 "ok": 1
 },
@@ -17,6 +17,6 @@
 },
 "www.trthaber.com": {
 "hata": "metin bulunamadı",
-"ok": 0
+"ok": 1
 }
 }

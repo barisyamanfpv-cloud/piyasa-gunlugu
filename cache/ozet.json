@@ -1,70 +1,4 @@
 {
-"https://www.borsagundem.com.tr/fortenin-bagli-ortakligi-499-bin-250-dolarlik-siparis-aldi": {
-"title_tr": "Forte’nin bağlı ortaklığı 499 bin 250 dolarlık sipariş aldı",
-"text": "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş., bağlı ortaklığı MilSOFT Yazılım Teknolojileri A.Ş.'nin bir savunma sanayii firmasından yazılım lisansı siparişi aldığını duyurdu. Toplam bedeli 499 bin 250 dolar olan siparişin faaliyetlere olumlu yansıyacağı öngörülüyor.",
-"facts": [
-"Sipariş bedeli: 499 bin 250 dolar",
-"İlgili ortaklık: MilSOFT Yazılım Teknolojileri A.Ş.",
-"Yeni iş ilişkisinin başlangıç öngörüsü: 31 Aralık 2026"
-],
-"impact": "Şirket faaliyetlerine olumlu katkı sağlaması bekleniyor.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş.",
-"FORTE"
-]
-],
-"codes": [
-"FORTE"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Forte’nin bağlı ortaklığı 499 bin 250 dolarlık sipariş aldı"
-},
-"https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980": {
-"title_tr": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
-"text": "25 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 3 milyar 306 milyon dolar artarak 60 milyar 384 milyon dolara çıktı. Altın rezervleri 124 milyon dolar azalarak 86 milyar 58 milyon dolara gerilerken, toplam rezervler 146 milyar 442 milyon dolara yükseldi.",
-"facts": [
-"Dönem: 25 Aralık itibarıyla",
-"Brüt döviz rezervleri: 60 milyar 384 milyon dolar",
-"Brüt döviz rezervleri değişim: 3 milyar 306 milyon dolar artış",
-"18 Aralık brüt döviz rezervleri: 57 milyar 78 milyon dolar",
-"Altın rezervleri: 86 milyar 58 milyon dolar",
-"Altın rezervleri değişim: 124 milyon dolar düşüş",
-"Toplam rezervler: 146 milyar 442 milyon dolar",
-"Toplam rezervler değişim: 3 milyar 182 milyon dolar artış"
-],
-"impact": "",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Merkez Bankası rezervleri 146,4 milyar dolar oldu"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/yabanci-yatirimci-hissede-alimlarini-3-haftadir-surduruyor-haberi-940950": {
-"title_tr": "Yabancı yatırımcı hissede alımlarını 3 haftadır sürdürüyor",
-"text": "Yabancı yatırımcı, 25 Aralık ile sona eren haftada 246,8 milyon dolarlık hisse senedi ve 45,8 milyon dolarlık tahvil alımı gerçekleştirdi. Bu verilerle birlikte yabancı yatırımcının hisse alımları üçüncü haftasına taşındı.",
-"facts": [
-"Hisse senedi alımı: 246,8 milyon dolar",
-"Tahvil alımı: 45,8 milyon dolar",
-"Dönem: 25 Aralık ile sona eren hafta",
-"Hisse alım serisi: 3 hafta"
-],
-"impact": "",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yabancı yatırımcı hissede alımlarını 3 haftadır sürdürüyor",
-"tries": 1,
-"tried": 1798721458
-},
 "https://www.borsagundem.com.tr/borsa-istanbuldan-bir-hisse-icin-8-endeksten-cikarma-karari": {
 "title_tr": "Borsa İstanbul’dan bir hisse için 8 endeksten çıkarma kararı",
 "text": "Yakın İzleme Pazarı’na geçecek olan Papilon Savunma payları Borsa İstanbul tarafından 8 endeksten çıkarılacak. BIST 500 endeksinde Papilon Savunma’nın yerini Doğusan Boru alacak. Değişiklikler 4 Ocak 2027 Pazartesi günü yürürlüğe girecek.",
@@ -10352,19 +10286,6 @@
 "from": null,
 "head": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027"
 },
-"https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436": {
-"title_tr": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
-"text": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı hava saldırıları ile misillemelerin daha geniş ve yıkıcı bir savaşa yol açmasından derin endişe duyulduğunu bildirdi. Açıklamada taraflara süratle ateşkes ilan etme ve barış müzakerelerine dönme çağrısı yapıldı.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "NTV",
-"head": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz"
-},
 "https://www.sozcu.com.tr/suriye-semalarinda-fuze-hareketliligi-parcalar-uc-bolgeye-dustu-p395698": {
 "title_tr": "Suriye semalarında füze hareketliliği! Parçalar üç bölgeye düştü",
 "text": "Suriye'nin Humus, Dera ve İdlib illeri semalarında tespit edilen İran'a ait füzelerin bir kısmı İsrail hava savunma sistemlerince havada imha edildi. Düşen füze parçaları nedeniyle herhangi bir yaralanma veya can kaybı yaşanmadı.",
@@ -10418,8 +10339,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede",
-"tries": 2,
-"tried": 1798903132
+"tries": 3,
+"tried": 1798906788
 },
 "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1": {
 "title_tr": "Tüm Bombaların Anası Nedir?",
@@ -10682,8 +10603,8 @@
 "scale": 2,
 "from": null,
 "head": "ABD'den BQM-167A için yeni sipariş: Kratos ile sözleşme 458,7 milyon dolara yükseldi",
-"tries": 1,
-"tried": 1798903132
+"tries": 2,
+"tried": 1798906788
 },
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-r4-ulkelerinin-disisleri-bakanlari-ile-cevrim-ici-acil-toplanti-duzenledi/4180297": {
 "title_tr": "Bakan Fidan, R4 ülkelerinin dışişleri bakanları ile çevrim içi acil toplantı düzenledi",
@@ -10777,8 +10698,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşın faturası ağır olabilir: Daha yüksek enflasyon, daha düşük büyüme",
-"tries": 1,
-"tried": 1798903132
+"tries": 2,
+"tried": 1798906788
 },
 "https://www.ekonomim.com/sektorler/savunma-sanayi/raytheon-patriot-siparisleriyle-9-milyar-dolarlik-hacme-ulasti-s1-haberi-941266": {
 "title_tr": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
@@ -10975,7 +10896,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü"
+"head": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü",
+"tries": 1,
+"tried": 1798906788
 },
 "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html": {
 "title_tr": "Şirketler Yapay Zekaya Hangi Kararları Devredeceğine Nasıl Karar Veriyor?",
@@ -11016,7 +10939,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi"
+"head": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi",
+"tries": 1,
+"tried": 1798906788
 },
 "https://www.ntv.com.tr/turkiye/bakan-fidandan-telefon-diplomasisi-mevkidaslari-ile-onemli-gorusmeler-yapti-1758426": {
 "title_tr": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı",
@@ -11032,5 +10957,68 @@
 "scale": 2,
 "from": "NTV",
 "head": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı"
+},
+"https://www.ekonomim.com/sektorler/otomotiv/tesla-arac-teslimatlarinda-tum-zamanlarin-rekorunu-kirdi-haberi-941274": {
+"title_tr": "Tesla araç teslimatlarında tüm zamanların rekorunu kırdı",
+"text": "Tesla, 2026 yılının dördüncü çeyreğinde ve yılın genelinde araç üretim ve teslimatlarında rekor seviyelere ulaştı. Şirketin son çeyrekteki araç teslimatları, yaklaşık 480 bin olan piyasa beklentilerini aştı. Bu veriler elektrikli otomobil üreticisinin operasyonel büyümesini gösterdiği için önemlidir.",
+"facts": [],
+"impact": "Teslimatların piyasa beklentilerini aşması şirket hisseleri üzerinde olumlu etki yaratabilir.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Tesla",
+"TSLA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Tesla araç teslimatlarında tüm zamanların rekorunu kırdı"
+},
+"https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1": {
+"title_tr": "Tahran sakinleri uzun süreli çatışmaya hazırlanıyor",
+"text": "ABD ve İsrail'in İran'ın başkenti Tahran'a düzenlediği yenilenen hava saldırıları, geçen yılki savaşın ilk haftalarından bu yana görülen en yoğun saldırılar oldu. Bölge sakinleri uzun süreli bir çatışmaya karşı hazırlık yapıyor.",
+"facts": [
+"Saldırı hedefi: İran'ın başkenti Tahran",
+"Saldırı türü: ABD ve İsrail kaynaklı yenilenen hava saldırıları"
+],
+"impact": "Jeopolitik risklerin artması küresel piyasalarda güvenli liman talebini ve enerji fiyatlarını destekleyebilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Tehran residents brace for prolonged conflict"
+},
+"https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436": {
+"title_tr": "Dışişleri Bakanlığı: Yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
+"text": "Dışişleri Bakanlığı ve üst düzey Türk yetkililer, ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın misillemelerinden duyulan derin endişeyi dile getirdi. Türkiye, taraflara acil ateşkes ve barış müzakerelerine dönme çağrısında bulundu. Bu gelişmeler bölgesel istikrar ve ekonomik sonuçlar açısından önem taşımaktadır.",
+"facts": [
+"Hedef alınan noktalar: 27 bölgede 159 nokta",
+"ABD seyahat uyarısı kapsamındaki ülkeler: Bahreyn, Ürdün, Kuveyt, Umman, Katar, Suudi Arabistan, Birleşik Arap Emirlikleri"
+],
+"impact": "Bölgesel çatışma riskinin tırmanması Türk varlıkları ve piyasalar üzerinde jeopolitik baskı oluşturabilir.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Dışişleri Bakanlığı: Yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz"
+},
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmazdan-ateskes-ve-diplomasi-aciklamasi-969049.html": {
+"title_tr": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 'ateşkes' ve 'diplomasi' açıklaması",
+"text": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, ABD ve İsrail'in İran'a yönelik hava saldırıları ile İran'ın mukabil saldırılarının ekonomik ve çevresel sonuçlar doğurduğunu belirtti. Yılmaz, gerilimin düşürülerek ateşkes sağlanmasını ve çatışmaların yerini diplomasinin almasını beklediklerini ifade etti.",
+"facts": [],
+"impact": "Bölgesel gerilimin sürmesi küresel ekonomik risk algısını canlı tutmaktadır.",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 'ateşkes' ve 'diplomasi' açıklaması"
 }
 }
