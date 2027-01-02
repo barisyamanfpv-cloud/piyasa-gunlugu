@@ -1,9 +1,5 @@
 {
-"www.borsagundem.com.tr": {
-"hata": "metin bulunamadı",
-"ok": 0
-},
-"www.cumhuriyet.com.tr": {
+"www.aa.com.tr": {
 "hata": null,
 "ok": 1
 },
@@ -17,7 +13,11 @@
 },
 "www.ntv.com.tr": {
 "hata": null,
-"ok": 3
+"ok": 1
+},
+"www.sozcu.com.tr": {
+"hata": null,
+"ok": 2
 },
 "www.theguardian.com": {
 "hata": null,

@@ -1,151 +1,4 @@
 {
-"https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": {
-"title_tr": "Nijeryalı şarkıcı, konserine gelmeyince çıkan ölümcül olayların ardından polise teslim oldu",
-"text": "Nijeryalı şarkıcı Seyi Vibez, Lagos'taki konserine zamanında gelmeyerek hayranlarının tepkisine yol açmasının ardından polise teslim oldu. Konserin gerçekleşmemesi üzerine hayranların çıkardığı olaylarda üç kişi hayatını kaybetti, beş kişi yaralandı. Şarkıcı, olaylardan duyduğu üzüntüyü dile getirerek soruşturmada polisle tam işbirliği yapacağını açıkladı.",
-"facts": [
-"Konser bilet fiyatı: En az 35.000 naira ($25; £20)",
-"Olaylarda hayatını kaybeden kişi sayısı: 3",
-"Yaralı kişi sayısı: 5"
-],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
-},
-"https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main": {
-"title_tr": "Bitcoin her testten başarısız geçti",
-"text": "Kripto para birimi Bitcoin için zorlu geçen bir yıl, varlığın vadettiği pek çok sözü henüz yerine getiremediğini ortaya koydu. Yaşanan gelişmeler piyasada kripto varlıkların güvenilirliğine dair tartışmaları yeniden alevlendirdi.",
-"facts": [],
-"impact": "",
-"importance": 3,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bitcoin Has Flunked Every Test"
-},
-"https://www.bloomberght.com/tarimda-3-yillik-subvansiyonlu-kredi-sartlari-belli-oldu-3799335": {
-"title_tr": "Tarımda 3 yıllık sübvansiyonlu kredi şartları belli oldu",
-"text": "Ziraat Bankası, Tarım Kredi Kooperatifleri ve Ziraat Katılım Bankası aracılığıyla kullandırılacak 2027-2029 dönemi tarımsal sübvansiyonlu kredi şartları Resmi Gazete'de yayımlandı. Yeni düzenlemeye göre mikro üretimden sözleşmeli üretime, hayvancılıktan traktör alımlarına kadar pek çok alanda kredi üst limitleri ve üretim konusuna göre değişen faiz indirim oranları belirlendi. Ayrıca planlı üretim, kadın ve genç çiftçiler ile lisanslı depoculuk için ilave faiz indirimleri ve sıfır faizli kredi imkânları getirildi.",
-"facts": [
-"Kapsanan dönem: 1 Ocak 2027 - 31 Aralık 2029",
-"Mikro bitkisel ve hayvansal üretim kredi üst limiti: 500 bin TL (yüzde 100 faiz indirimi)",
-"Temel bitkisel üretim kredi üst limiti: 13 milyon TL (standart yüzde 50 faiz indirimi)",
-"Temel hayvansal üretim kredi üst limiti: 20 milyon TL (standart yüzde 50 faiz indirimi)",
-"Sütçü ve kombine sığır yetiştiriciliği ile etçi ırk sığır yetiştiriciliği kredi üst limiti: 90 milyon TL",
-"Büyükbaş hayvan besiciliği kredi üst limiti: 50 milyon TL",
-"Küçükbaş hayvancılık kredi üst limiti: 50 milyon TL (yüzde 75 faiz indirimi)",
-"Hastalıktan ari hayvan yetiştiriciliği kredi üst limiti: 100 milyon TL (standart yüzde 70 faiz indirimi)"
-],
-"impact": "Tarımsal üretimde sübvansiyonlu kredilerin ve faiz indirimlerinin yeniden düzenlenmesi, tarım sektöründeki üreticilerin finansmana erişimini kolaylaştırarak yatırım ve üretim faaliyetlerini destekleyecektir.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Tarımda 3 yıllık sübvansiyonlu kredi şartları belli oldu"
-},
-"https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-yeni-yil-mesaji/4176800": {
-"title_tr": "TBMM Başkanı Kurtulmuş'tan yeni yıl mesajı",
-"text": "TBMM Başkanı Numan Kurtulmuş, yayımladığı yeni yıl mesajında Terörsüz Türkiye hedefi ve millî dayanışma vurgusu yaptı. Gazze ve Filistin'deki çatışmaların son bulması temennisini iletti. Ayrıca yeni bir anayasa beklentisini dile getirdi.",
-"facts": [
-"Mecliste kabul edilen kanun düzenlemesi: 467 milletvekilinin oyuyla"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "TBMM Başkanı Kurtulmuş'tan yeni yıl mesajı"
-},
-"https://www.aa.com.tr/tr/gundem/bakan-kurum-2026da-meteorolojik-gozlem-ve-tahmin-altyapisini-guclendirdik/4176793": {
-"title_tr": "Bakan Kurum: 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdik",
-"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılında meteoroloji altyapısının güçlendirildiğini açıkladı. Samsun, İzmir, Muğla ve Antalya'daki radarlar modernize edildi. Süper bilgisayar yatırımı tamamlandı.",
-"facts": [
-"Modernize edilen radar sayısı: 4",
-"Yayımlanan erken uyarı ve değerlendirme sayısı: 689"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Bakan Kurum: 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdik"
-},
-"https://www.ekonomim.com/sirketler/6-yilda-4-iflas-basvurusu-alman-perakende-devinin-iflas-sureci-basliyor-haberi-940927": {
-"title_tr": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
-"text": "Alman perakende zinciri Galeria, altı yıl içinde dördüncü kez iflas başvurusunda bulundu. Şirketin iflas süreci Düsseldorf Sulh Mahkemesi tarafından resmen başlatılacak. Faaliyetini sürdürecek mağazalar ocak ayında netleşecek.",
-"facts": [
-"İflas başvuru sayısı: 6 yılda 4",
-"İflas sürecinin başlangıç tarihi: 1 Ocak 2027",
-"Süreci yürüten mahkeme: Düsseldorf Sulh Mahkemesi"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "6 yılda 4 iflas başvurusu! Alman perakende devinin iflas süreci başlıyor",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": {
-"title_tr": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
-"text": "Milli Eğitim Bakanlığı, 2026 yılındaki eğitim faaliyetlerini içeren e-bülteni yayımladı. Bakan Yusuf Tekin, Türkiye Yüzyılı Maarif Modeli ile eğitim sisteminin geleceğin ihtiyaçlarına göre geliştirildiğini belirtti. Öğretmenlerin ve eğitimin desteklenmesine vurgu yapıldı.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı"
-},
-"https://www.borsagundem.com.tr/2-hisse-bist-halka-arz-endeksinden-cikariliyor": {
-"title_tr": "2 hisse BIST Halka Arz Endeksi’nden çıkarılıyor",
-"text": "Borsa İstanbul, kural seti gereği işlem görmeye başladıkları tarihi izleyen 25. ayın ilk işlem gününde iki şirketin payını endeksden çıkaracak. Çağdaş Cam Sanayi ve Sümer Varlık Yönetim payları 4 Ocak 2027 Pazartesi günü BIST Halka Arz Endeksi'nden çıkarılacak. Bu değişiklik, ilgili payların borsadaki sürelerinin dolması nedeniyle gerçekleştirilmektedir.",
-"facts": [
-"Çıkarılacak paylar: Çağdaş Cam Sanayi ve Ticaret A.Ş. (CGCAM), Sümer Varlık Yönetim A.Ş. (SMRVA)",
-"Endeks: BIST Halka Arz Endeksi (XHARZ)",
-"Tarih: 4 Ocak 2027 Pazartesi",
-"Kural: BIST Piyasa Değeri Ağırlıklı Pay Endeksleri Kural Seti 8.18’inci madde",
-"İşlem başlangıç tarihleri: Çağdaş Cam 17 Aralık 2024, Sümer Varlık Yönetim 18 Aralık 2024"
-],
-"impact": "",
-"importance": 3,
-"area": "piyasa",
-"companies": [
-[
-"Çağdaş Cam Sanayi ve Ticaret A.Ş.",
-"CGCAM"
-],
-[
-"Sümer Varlık Yönetim A.Ş.",
-"SMRVA"
-]
-],
-"codes": [
-"CGCAM",
-"SMRVA",
-"XHARZ"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "2 hisse BIST Halka Arz Endeksi’nden çıkarılıyor"
-},
 "https://www.borsagundem.com.tr/spk-gundg-ktlev-ve-kontr-dahil-5-sirkete-finansal-rapor-icin-ek-sure-verdi": {
 "title_tr": "SPK, GUNDG, KTLEV ve KONTR dahil 5 şirkete finansal rapor için ek süre verdi",
 "text": "Sermaye Piyasası Kurulu, beş şirketin 30 Eylül 2026 tarihli finansal raporlarının KAP'a bildirim süresi için yaptığı ek süre talebini kabul etti. Gündoğdu Gıda raporunu en geç 28 Ocak 2027'de bildirebilecek. Diğer dört şirket için son bildirim tarihi 5 Şubat 2027 olarak belirlendi.",
@@ -10532,8 +10385,8 @@
 "scale": 2,
 "from": null,
 "head": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
-"tries": 2,
-"tried": 1798891251
+"tries": 3,
+"tried": 1798896718
 },
 "https://www.dunya.com/ekonomi/istanbulda-aralik-ayinin-fiyat-bilancosu-sebzeye-zam-ucak-biletine-indirim-haberi-852916": {
 "title_tr": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
@@ -10553,8 +10406,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
-"tries": 2,
-"tried": 1798891251
+"tries": 3,
+"tried": 1798896718
 },
 "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444": {
 "title_tr": "Kripto türev platformlarında petrol kontratları sert yükseldi",
@@ -10667,8 +10520,8 @@
 "scale": 2,
 "from": null,
 "head": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
-"tries": 2,
-"tried": 1798891251
+"tries": 3,
+"tried": 1798896718
 },
 "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Orta Doğu Çatışması Dünyayı Resesyona Yaklaştırabilir, Ekonomist Uyardı",
@@ -10746,8 +10599,8 @@
 "scale": 2,
 "from": null,
 "head": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı",
-"tries": 2,
-"tried": 1798893790
+"tries": 3,
+"tried": 1798896718
 },
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744": {
 "title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Yunanistan Başbakanı Miçotakis'e tepki",
@@ -10921,8 +10774,8 @@
 "scale": 2,
 "from": null,
 "head": "Yunanistan'da büyüme var refah, yok hane halkı geliri 2009 seviyesinin altında kaldı",
-"tries": 1,
-"tried": 1798893790
+"tries": 2,
+"tried": 1798896718
 },
 "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonlarinda-ocak-yarisi-iki-bankada-tutar-30-bin-tlye-ulasti-galeri-852923": {
 "title_tr": "Emekli promosyonlarında ocak yarışı: İki bankada tutar 30 bin TL'ye ulaştı",
@@ -10953,8 +10806,8 @@
 "scale": 2,
 "from": null,
 "head": "Emekli promosyonlarında ocak yarışı: İki bankada tutar 30 bin TL'ye ulaştı",
-"tries": 1,
-"tried": 1798893790
+"tries": 2,
+"tried": 1798896718
 },
 "https://www.ekonomim.com/kuresel-ekonomi/lagardein-2027-sinavi-avrupa-enflasyonda-yuzde-2-hedefinden-uzak-haberi-941231": {
 "title_tr": "Lagarde'ın 2027 sınavı: Avrupa enflasyonda yüzde 2 hedefinden uzak",
@@ -10971,8 +10824,8 @@
 "scale": 2,
 "from": null,
 "head": "Lagarde'ın 2027 sınavı: Avrupa enflasyonda yüzde 2 hedefinden uzak",
-"tries": 1,
-"tried": 1798893790
+"tries": 2,
+"tried": 1798896718
 },
 "https://www.ntv.com.tr/turkiye/bahceliden-abd-ve-israilin-irana-saldirilarina-aciklama-itidal-ve-diplomasi-hakim-kilinmali-1758427": {
 "title_tr": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
@@ -11094,7 +10947,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Bakan Fidan, Suriyeli mevkidaşı Şeybani ile görüştü"
+"head": "Bakan Fidan, Suriyeli mevkidaşı Şeybani ile görüştü",
+"tries": 1,
+"tried": 1798896718
 },
 "https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html": {
 "title_tr": "Bakan Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık",
@@ -11130,7 +10985,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Tablo 2027'de değişti! 1 milyon TL'nin 32 günlük faiz getirisi ne kadar? İşte banka banka faizler"
+"head": "Tablo 2027'de değişti! 1 milyon TL'nin 32 günlük faiz getirisi ne kadar? İşte banka banka faizler",
+"tries": 1,
+"tried": 1798896718
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-ege-yazgandan-turkiye-ekonomisine-iliskin-kritik-degerlendirmeler-haberi-941239": {
 "title_tr": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler",
@@ -11146,6 +11003,132 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler"
+"head": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler",
+"tries": 1,
+"tried": 1798896718
+},
+"https://www.sozcu.com.tr/disisleri-bakanligi-ndan-iran-a-yonelik-abd-israil-saldirisina-iliskin-ilk-aciklama-p395699": {
+"title_tr": "Dışişleri Bakanlığı'ndan İran'a yönelik ABD-İsrail saldırısına ilişkin ilk açıklama",
+"text": "Dışişleri Bakanlığı, bölgedeki her türlü savaşa karşı olduğunu belirterek taraflara acil ateşkes çağrısı yaptı. Açıklamada barış müzakerelerine geri dönülmesi ve diplomasiye fırsat tanınması istendi.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Dışişleri Bakanlığı'ndan İran'a yönelik ABD-İsrail saldırısına ilişkin ilk açıklama"
+},
+"https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation": {
+"title_tr": "Bank of England, G7 merkez bankaları arasında en büyük güvenilirlik testiyle karşı karşıya",
+"text": "Eski yetkililer, İngiltere'de enflasyonun önümüzdeki yıl %5'e ulaşabileceği tahminleri ve Orta Doğu'daki çatışmaların küresel ekonomiyi sarsması nedeniyle Bank of England'ın G7 merkez bankaları arasında en sert güvenilirlik testleriyle karşı karşıya olduğunu belirtti. Banka aralık ayında faiz oranlarını değiştirmeyerek piyasaları şaşırtırken, enflasyon %3.6 seviyesinde sabit kalmıştı. Eski yetkililer bankanın zor bir konumda olduğunu vurgularken, bazıları faiz artırımı için acele edilmemesi gerektiğine dikkat çekti.",
+"facts": [
+"UK inflation forecast: 2027 yılında %5'e ulaşabilir",
+"UK inflation forecasts (revised): %4'e düşürüldü",
+"UK inflation: %3.6 seviyesinde sabit kaldı",
+"Inflation target: %2"
+],
+"impact": "İngiltere'de enflasyon beklentileri ve jeopolitik risklerin etkisiyle Bank of England'ın para politikasındaki kredibilitesi piyasalarca yakından izleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"NatWest",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Guardian",
+"head": "Bank of England faces biggest credibility test among G7 central banks, former officials warn"
+},
+"https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories": {
+"title_tr": "Yapay zeka odaklı işten çıkarmalar 2026'da %160 arttı",
+"text": "Yapay zeka teknolojileri şirketlerin daha az işçi almasına neden olurken, Anthropic giriş seviyesi beyaz yakalı işlerin yarısının 2030'a kadar ortadan kalkabileceğini belirtti. Bu durum 2027'de iş arayanlar için daha büyük endişelere yol açıyor.",
+"facts": [
+"AI-driven layoffs increase (2026): %160",
+"Anthropic projection for entry-level white-collar jobs displaced by 2030: %50"
+],
+"impact": "Yapay zekanın istihdam üzerindeki olumsuz etkileri iş gücü piyasasında endişeleri artırıyor.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [
+[
+"Anthropic",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027"
+},
+"https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436": {
+"title_tr": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
+"text": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı hava saldırıları ile misillemelerin daha geniş ve yıkıcı bir savaşa yol açmasından derin endişe duyulduğunu bildirdi. Açıklamada taraflara süratle ateşkes ilan etme ve barış müzakerelerine dönme çağrısı yapıldı.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz"
+},
+"https://www.sozcu.com.tr/suriye-semalarinda-fuze-hareketliligi-parcalar-uc-bolgeye-dustu-p395698": {
+"title_tr": "Suriye semalarında füze hareketliliği! Parçalar üç bölgeye düştü",
+"text": "Suriye'nin Humus, Dera ve İdlib illeri semalarında tespit edilen İran'a ait füzelerin bir kısmı İsrail hava savunma sistemlerince havada imha edildi. Düşen füze parçaları nedeniyle herhangi bir yaralanma veya can kaybı yaşanmadı.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Suriye semalarında füze hareketliliği! Parçalar üç bölgeye düştü"
+},
+"https://www.trthaber.com/haber/gundem/turkiyeden-saldirilara-iliskin-suratle-ateskes-ve-diplomasi-cagrisi-969013.html": {
+"title_tr": "Türkiye'den saldırılara ilişkin süratle ateşkes ve diplomasi çağrısı",
+"text": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik hava saldırıları ile İran'ın mukabil saldırılarının daha geniş çaplı bir savaşa yol açmasından derin endişe duyulduğunu açıkladı. Taraflara süratle ateşkes ilan etmeleri ve diplomasiye fırsat tanımaları çağrısında bulunuldu.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Türkiye'den saldırılara ilişkin süratle ateşkes ve diplomasi çağrısı"
+},
+"https://www.aa.com.tr/tr/dunya/hizbullah-abd-ve-israilin-irana-saldirilarini-kinayarak-tahranin-yaninda-oldugunu-acikladi/4180034": {
+"title_tr": "Hizbullah, ABD ve İsrail'in İran'a saldırılarını kınayarak Tahran'ın yanında olduğunu açıkladı",
+"text": "Hizbullah yaptığı yazılı açıklamada, ABD ve İsrail'in İran'a yönelik saldırılarını kınayarak uluslararası hukukun ihlal edildiğini belirtti. Açıklamada, İran'ın saldırılara karşılık verme yönündeki meşru hakkına tam destek verildiği vurgulandı.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Hizbullah, ABD ve İsrail'in İran'a saldırılarını kınayarak Tahran'ın yanında olduğunu açıkladı"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/savasin-faturasi-agirlasiyor-yatirim-ve-turizm-tehlikede-haberi-941247": {
+"title_tr": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede",
+"text": "ABD ve İsrail'in İran'a yönelik saldırılarıyla tırmanan bölgesel gerilim, Körfez ülkelerinin 2027 yılı ekonomik büyüme hedeflerini riske attı. Enerji ihracatı, turizm, havacılık ve yabancı yatırımlar savaşın etkisi altında kalırken ekonomik toparlanma beklentileri zayıflıyor.",
+"facts": [
+"Hedef yıl: 2027"
+],
+"impact": "Bölgesel gerilim Körfez ülkelerinin ekonomik büyüme hedeflerini ve yatırım beklentilerini zayıflatıyor.",
+"importance": 7,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede"
 }
 }
