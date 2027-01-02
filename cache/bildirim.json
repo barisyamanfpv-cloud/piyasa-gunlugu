@@ -1,8 +1,15 @@
 {
 "day": "2027-01-02",
 "morning": true,
-"count": 1,
+"count": 2,
 "list": [
+{
+"id": "2027-01-02T10:32:51+00:00",
+"time": "2027-01-02T10:32:51+00:00",
+"title": "Önemli gelişme · 4 kaynakta",
+"body": "MTV'de ilk taksit dönemi başladı: Son ödeme tarihi 1 Şubat\nGelir İdaresi Başkanlığı, MTV ilk taksit ödemelerinin başladığını duyurdu. Ödemeler dijital kanallar, anlaşmalı bankalar, vergi daireleri ve PTT şubelerinden…",
+"link": "https://www.ekonomim.com/ekonomi/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-haberi-941216"
+},
 {
 "id": "2027-01-02T09:21:46+00:00",
 "time": "2027-01-02T09:21:46+00:00",
@@ -162,6 +169,22 @@
 "stanb",
 "temel",
 "topta"
+]
+},
+{
+"time": "2027-01-02T10:32:51+00:00",
+"link": "https://www.ekonomim.com/ekonomi/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-haberi-941216",
+"topic": null,
+"words": [
+"başla",
+"dönem",
+"ilk",
+"mtv",
+"son",
+"taksi",
+"tarih",
+"ödeme",
+"şubat"
 ]
 }
 ],

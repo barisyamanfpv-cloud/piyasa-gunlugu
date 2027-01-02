@@ -1,167 +1,4 @@
 {
-"https://www.foreks.com/haber/detay/6b360fcbd8174607027a109b/PICNEWS/tr/sevin-ekinci-forekscom-icin-yazdi-borsada-yilbasindan-bu-yana-gerceklesen-yuzde-2-3-luk-artisin-anlatmadigi-31-12-26/": {
-"title_tr": "Şevin Ekinci foreks.com için yazdı: Borsada yılbaşından bu yana gerçekleşen yüzde 2,3'lük artışın anlatmadığı",
-"text": "Yazara göre Borsa İstanbul 2026 yılını nominal olarak yüzde 2,3 artıda kapatmaya hazırlanırken, enflasyon ve kur etkisinden arındırıldığında son yılların en zayıf reel getirisini sunuyor. Yazar, eylül ayındaki fon krizinin ve güven kaybının piyasayı baskıladığını, 2027'nin ikinci yarısına doğru ise MSCI değerlendirmeleri ve faiz döngüsünün bitişi gibi gelişmelerin olumlu katalizör olabileceğini öngörüyor.",
-"facts": [
-"BIST 100 2026 nominal getiri: %2,3",
-"2026 enflasyon (11 ay): %28,94",
-"Liranın değer kaybı: %17",
-"Fitch ve Moody's değerlendirme tarihi: 15 Ocak"
-],
-"impact": "Yazara göre güven unsuru ve enflasyonist baskılar borsa üzerindeki reel getirileri sınırlamaya devam edebilir, ancak olası not artışları ve dış katalizörler dengeyi değiştirebilir.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Şevin Ekinci foreks.com için yazdı: Borsada yılbaşından bu yana gerçekleşen yüzde 2,3'lük artışın anlatmadığı"
-},
-"https://www.borsagundem.com.tr/borsa-istanbulda-tavan-ve-tabanda-bekleyen-hisseler-ve-lot-sayilari-41": {
-"title_tr": "Borsa İstanbul'da Tavan ve Tabanda Bekleyen Hisseler ve Lot Sayıları",
-"text": "Borsa İstanbul'da saat 11.00 itibarıyla tavan ve taban fiyatta işlem gören hisseler ve bekleyen lot sayıları belli oldu. Güncel tablo yatırımcılar ile paylaşıldı.",
-"facts": [],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Borsa İstanbul’da Tavan ve Tabanda Bekleyen Hisseler ve Lot Sayıları",
-"tries": 1,
-"tried": 1798710605
-},
-"https://www.ekonomim.com/kose-yazisi/asgari-ucret-cebe-girmeden-eriyor/940497": {
-"title_tr": "Asgari Ücret Cebe Girmeden Eriyor",
-"text": "Yazara göre yeni belirlenen asgari ücret yıl boyunca zam yapılmayacağı için cebe girmeden eriyor. 2027 yılında aylık 36 bin 521 lira ile geçinmesi beklenen asgari ücretli, zamlı maaşını alamadan enflasyonla karşı karşıya kalıyor.",
-"facts": [],
-"impact": "Yazara göre asgari ücretin yetersiz kalması iç talebi ve tüketici harcamalarını baskılayabilir.",
-"importance": 0,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Asgari ücret cebe girmeden eriyor",
-"tries": 3,
-"tried": 1798718360
-},
-"https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html": {
-"title_tr": "İran haberinin ardından petrol rallisiyle 10 yıllık Treasury yield %5,1'i aştı",
-"text": "Beyaz Saray'ın İran'a yönelik yeni askeri saldırılar değerlendirdiğine dair haber akışı petrol fiyatlarında ve tahvil getirilerinde sert yükselişe neden oldu. Jeopolitik risklerin artması piyasalarda volatiliteyi tırmandırırken, 10 yıllık Treasury yield 2000 yılından bu yana yıl sonunda en yüksek seviyeye yöneldi. Küresel ölçekte artan borçlanma maliyetleri ve enflasyon endişeleri piyasalar üzerinde baskı yaratmaya devam ediyor.",
-"facts": [
-"10-year Treasury yield: %5,139 (+8 basis point)",
-"2-year Treasury note yield: %4,814 (+5 basis point)",
-"30-year Treasury note yield: %5,555 (+8 basis point)",
-"U.S. WTI Crude: $79,85 (%+4,49)",
-"Brent crude: $87,85 (%+4,23)"
-],
-"impact": "Artan jeopolitik riskler ve petrol fiyatlarındaki yükseliş tahvil getirilerini yukarı taşıdı.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
-},
-"https://www.sozcu.com.tr/cumhurbaskani-erdogan-dan-yeni-yil-mesaji-p395176": {
-"title_tr": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, yeni yıl dolayısıyla yayımladığı mesajda 2026 yılını değerlendirerek 2027 yılına ilişkin beklentilerini paylaştı. Türk ekonomisinin zorlu sınavlardan başarıyla geçtiğini belirten Erdoğan, küresel fırtınanın durulmasıyla ekonomik kazanımların tüm kesimlere yansıtılacağını vurguladı. Ayrıca Terörsüz Türkiye sürecinin kararlılıkla sürdürüleceğini ifade etti.",
-"facts": [
-"2026 ilk üç çeyrek büyüme oranı: %2,6",
-"Yıllarlandırılmış ekonomi büyüklüğü: 1,8 trilyon dolar",
-"Kasım ayı itibarıyla yıllık ihracat: 288 milyar dolar",
-"Turizm gelirleri: 66,4 milyar dolar"
-],
-"impact": "",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak"
-},
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, yayımladığı yeni yıl mesajında 2026 yılının ekonomik ve diplomatik başarılarına dikkat çekti. Türk ekonomisinin küresel krizlere rağmen güçlü büyüme kaydettiğini belirten Erdoğan, 2027 yılında enerji fiyatlarındaki düşüşle birlikte olumlu ivmenin sürmesini beklediklerini kaydetti. Dış politikada milli menfaatlerin esas alındığını vurgulayan Erdoğan, Terörsüz Türkiye sürecinin kararlılıkla devam edeceğini belirtti.",
-"facts": [
-"2026 ilk üç çeyrek GSYH büyümesi: %2,6",
-"Yıllarlandırılmış ekonomi büyüklüğü: 1,8 trilyon dolar",
-"Yıllık ihracat (Kasım itibarıyla): 288 milyar dolar",
-"Turizm gelirleri: 66,4 milyar dolar"
-],
-"impact": "",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik"
-},
-"https://www.trthaber.com/haber/gundem/bakan-kurumdan-bu-yil-sehirleri-yesille-bulusturan-projelere-iliskin-paylasim-968605.html": {
-"title_tr": "Bakan Kurum'dan bu yıl şehirleri yeşille buluşturan projelere ilişkin paylaşım",
-"text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, yıl boyunca yürüttüğü doğal sit alanı tescili, anıt ağaç koruması ve millet bahçesi projelerinin detaylarını paylaştı. Bakan Murat Kurum, şehirleri yeşille buluşturma hedefi doğrultusunda çok sayıda millet bahçesinin açılışının gerçekleştirildiğini belirtti. Doğal alanların korunmasına yönelik statüler güçlendirilerek hassas alan sayısı artırıldı.",
-"facts": [
-"Kesin Korunacak Hassas Alan sayısı: 631",
-"Toplam Doğal Sit Alanı büyüklüğü: 31 bin 198 kilometrekare",
-"Tescilli anıt ağaç sayısı: 10 bin 964",
-"Tamamlanan millet bahçesi sayısı: 326"
-],
-"impact": "",
-"importance": 2,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Kurum'dan bu yıl şehirleri yeşille buluşturan projelere ilişkin paylaşım"
-},
-"https://www.ekonomim.com/ekonomi/spk-5-sirkete-bilanco-icin-ek-sure-tanidi-haberi-940919": {
-"title_tr": "SPK, 5 şirkete bilanço için ek süre tanıdı",
-"text": "Sermaye Piyasası Kurulu, Kontrolmatik ve Katılımevim dahil 5 şirkete 2026 yılı üçüncü çeyrek finansal raporlarını yayımlamaları için ek süre verdi. Karar, bu şirketlerin finansal raporlama süreçlerini rahatlatmayı amaçlıyor.",
-"facts": [
-"Şirketler: Kontrolmatik, Katılımevim",
-"Rapor dönemi: 2026 üçüncü çeyrek finansal raporları"
-],
-"impact": "İlgili şirketlerin hisselerinde raporlama takvimi belirsizliğini ortadan kaldırarak operasyonel uyum sağladı.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kontrolmatik",
-""
-],
-[
-"Katılımevim",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "SPK, 5 şirkete bilanço için ek süre tanıdı",
-"tries": 3,
-"tried": 1798721458
-},
-"https://www.trthaber.com/haber/gundem/bakan-ciftci-guvenlik-ihmali-ve-rehaveti-kaldirmayan-bir-alandir-968606.html": {
-"title_tr": "Bakan Çiftçi: Güvenlik, ihmali ve rehaveti kaldırmayan bir alandır",
-"text": "İçişleri Bakanı Mustafa Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'nda ülke genelinde alınacak güvenlik ve trafik tedbirlerini paylaştı. Yılbaşı gecesi yüz binlerce kolluk personelinin görev yapacağını belirten Çiftçi, denetimlerin kararlılıkla süreceğini vurguladı.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"GAMER"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Bakan Çiftçi: Güvenlik, ihmali ve rehaveti kaldırmayan bir alandır"
-},
 "https://www.trthaber.com/haber/gundem/turkiye-kuresel-diplomasi-trafiginin-onemli-merkezlerinden-oldu-968604.html": {
 "title_tr": "Türkiye, küresel diplomasi trafiğinin önemli merkezlerinden oldu",
 "text": "Türkiye, 2026 yılında Balkan Barış Platformu, Antalya Diplomasi Forumu, NATO Zirvesi, Uluslararası Uzay Kongresi ve COP31 gibi pek çok uluslararası üst düzey toplantı ve zirveye ev sahipliği yaptı. Bu organizasyonlar ülkenin küresel diplomasi trafiğindeki merkez konumunu güçlendirdi.",
@@ -8903,19 +8740,6 @@
 "from": null,
 "head": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
 },
-"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
-"title_tr": "Trump ve Eisenkot, İran misilleme yaparken uzun süreli çatışma sinyali verdi",
-"text": "ABD ve İsrail'in İran'a yönelik saldırıları sonrasında Tahran misillemede bulunurken, Trump ve Eisenkot uzun süreli bir çatışmaya işaret etti. ABD başkanı Tahran'ı üst düzey yetkililere yönelik suikast kampanyası planlamakla suçladı.",
-"facts": [],
-"impact": "Jeopolitik risklerin uzayacağına dair sinyaller piyasalarda belirsizliği artırdı.",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Trump and Eisenkot signal prolonged conflict as Iran retaliates"
-},
 "https://www.aa.com.tr/tr/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi/4178864": {
 "title_tr": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
 "text": "ABD'li senatör Sayed, Trump yönetiminin İran'da yeni bir savaş başlattığını belirterek bu hamleyi yasa dışı ve ahlak dışı olarak nitelendirdi. Amerikalıların bu savaşı istemediğini vurgulayan Sayed, temel ihtiyaçlara odaklanılması gerektiğinin altını çizdi. Öte yandan ABD Başkanı Donald Trump, İran'a karşı füze, hava ve İHA saldırısı düzenlendiğini bildirerek Tahran'ın karşılık vermesi durumunda ekonominin yok edileceği tehdidinde bulundu.",
@@ -9464,8 +9288,8 @@
 "scale": 2,
 "from": null,
 "head": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
-"tries": 2,
-"tried": 1798881720
+"tries": 3,
+"tried": 1798885977
 },
 "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "İran'ı Vuran Saldırıların Anı: Gökyüzüne Duman Bulutları Yükseldi",
@@ -9565,8 +9389,8 @@
 "scale": 2,
 "from": null,
 "head": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu",
-"tries": 2,
-"tried": 1798881720
+"tries": 3,
+"tried": 1798885977
 },
 "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Dirsekler yukarı: Carney'nin Kanada'sı Trump'a nasıl karşı koyuyor",
@@ -9752,8 +9576,8 @@
 "scale": 2,
 "from": null,
 "head": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler",
-"tries": 2,
-"tried": 1798881720
+"tries": 3,
+"tried": 1798885977
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-enflasyon-buyume-ve-kur-icin-2027-tahminlerini-acikladi-haberi-941167": {
 "title_tr": "Prof. Dr. Derya Hekim Enflasyon, Büyüme ve Kur İçin 2027 Tahminlerini Açıkladı",
@@ -9769,8 +9593,8 @@
 "scale": 2,
 "from": null,
 "head": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı",
-"tries": 2,
-"tried": 1798881720
+"tries": 3,
+"tried": 1798885977
 },
 "https://www.cumhuriyet.com.tr/siyaset/akp-ye-gececegi-gundemdeydi-manisa-buyuksehir-belediye-baskani-besim-dutlulu-dan-transfer-iddialarina-yanit-2569990": {
 "title_tr": "AKP'ye geçeceği gündemdeydi: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'dan 'transfer' iddialarına yanıt",
@@ -9813,8 +9637,8 @@
 "scale": 2,
 "from": null,
 "head": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
-"tries": 2,
-"tried": 1798881720
+"tries": 3,
+"tried": 1798885977
 },
 "https://www.ft.com/content/948a23b7-d6d2-4c5b-9880-b7645b59f4b3": {
 "title_tr": "Ekvador'un 300 dolarlık panama şapkasının ardındaki tedarik zinciri macerası",
@@ -10377,8 +10201,8 @@
 "scale": 2,
 "from": null,
 "head": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti",
-"tries": 1,
-"tried": 1798881720
+"tries": 2,
+"tried": 1798885977
 },
 "https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438": {
 "title_tr": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı",
@@ -10516,8 +10340,8 @@
 "scale": 2,
 "from": null,
 "head": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?",
-"tries": 1,
-"tried": 1798881720
+"tries": 2,
+"tried": 1798885977
 },
 "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-otbde-hedef-buyuttu/4179367": {
 "title_tr": "Tarım ve Orman Bakanlığı OTB'de hedef büyüttü",
@@ -10568,8 +10392,8 @@
 "scale": 2,
 "from": null,
 "head": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?",
-"tries": 1,
-"tried": 1798881720
+"tries": 2,
+"tried": 1798885977
 },
 "https://www.dunya.com/sektorler/turizm/turizmin-ekonomik-buyuklugu-51-trilyon-tlyi-asti-haberi-852909": {
 "title_tr": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
@@ -10589,8 +10413,8 @@
 "scale": 2,
 "from": null,
 "head": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
-"tries": 1,
-"tried": 1798881720
+"tries": 2,
+"tried": 1798885977
 },
 "https://www.foreks.com/haber/detay/6b37459740c5af52fdc49ee7/PICNEWS/tr/spk-2027-gayrimenkul-degerleme-asgari-ucretlerini-belirledi-01-01-27/": {
 "title_tr": "SPK, 2027 gayrimenkul değerleme asgari ücretlerini belirledi",
@@ -10981,7 +10805,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "QNB Yatırım’ın Aralık ayında en çok işlem yaptığı hisseler"
+"head": "QNB Yatırım’ın Aralık ayında en çok işlem yaptığı hisseler",
+"tries": 1,
+"tried": 1798885977
 },
 "https://www.aa.com.tr/tr/dunya/israilin-eski-savunma-bakani-irana-saldiri-karari-nedeniyle-eisenkot-hukumetini-ve-trump-i-tebrik-etti/4179610": {
 "title_tr": "İsrail'in eski Savunma Bakanı, İran'a saldırı kararı nedeniyle Eisenkot hükümetini ve Trump’ı tebrik etti",
@@ -11130,7 +10956,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Tarladan markete fiyat farkı yüzde 600'ü aştı: 2026'nın zam şampiyonu belli oldu"
+"head": "Tarladan markete fiyat farkı yüzde 600'ü aştı: 2026'nın zam şampiyonu belli oldu",
+"tries": 1,
+"tried": 1798885977
 },
 "https://www.ekonomim.com/dunya/yunan-armatorlerin-gemi-filosu-ulke-ekonomisini-geride-birakti-haberi-941212": {
 "title_tr": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
@@ -11145,7 +10973,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı"
+"head": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
+"tries": 1,
+"tried": 1798885977
 },
 "https://www.ekonomim.com/ekonomi/izmirde-otopark-ucretlerine-2027de-zam-yok-haberi-941208": {
 "title_tr": "İzmir'de otopark ücretlerine 2027'de zam yok",
@@ -11158,6 +10988,208 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İzmir'de otopark ücretlerine 2027'de zam yok"
+"head": "İzmir'de otopark ücretlerine 2027'de zam yok",
+"tries": 1,
+"tried": 1798885977
+},
+"https://www.borsagundem.com.tr/2026-yilinda-bedelli-sermaye-artirimi-yapan-hisseler": {
+"title_tr": "2026 yılında bedelli sermaye artırımı yapan hisseler",
+"text": "Borsa İstanbul'da 2026 yılında bedelli sermaye artırımı gerçekleştiren veya süreci 2027'ye sarkan 18 şirket açıklandı. Şirketlerin sermaye artırımı oranları yüzde 19 ile yüzde 400 arasında değişiklik gösterdi. Şeker GYO'nun rüçhan hakkı kullanım başlangıç tarihi ise 5 Ocak 2027 olarak belirlendi.",
+"facts": [
+"Şirket sayısı: 18",
+"Bedelli sermaye artırımı oranları: %19 ile %400 arasında",
+"Rüçhan hakkı kullanım başlangıcı 2027 olan şirket: Şeker GYO (SEGYO)"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Şeker GYO",
+"SEGYO"
+]
+],
+"codes": [
+"SEGYO"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "2026 yılında bedelli sermaye artırımı yapan hisseler"
+},
+"https://www.ekonomim.com/sirketler/cinde-iki-buyuk-gelisme-byd-yoneticisi-gozaltinda-evergrande-iflas-etti-haberi-941219": {
+"title_tr": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
+"text": "Çin'de iş dünyasını sarsan iki önemli gelişme kaydedildi. BYD Electronic yöneticisi Jiang Xiangrong ceza soruşturması kapsamında gözaltına alınırken, gayrimenkul devi Evergrande'nin ana kara birimi Hengda Real Estate mahkeme kararıyla iflas etti.",
+"facts": [
+"Gözaltına alınan yönetici: Jiang Xiangrong (BYD Electronic)",
+"İflas eden şirket birimi: Hengda Real Estate Group (Evergrande)"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"BYD Electronic",
+""
+],
+[
+"Evergrande",
+""
+],
+[
+"Hengda Real Estate Group",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
+"title_tr": "ABD ve İsrail İran'a saldırı başlattı, Orta Doğu'da savaş yeniden alevlendi",
+"text": "ABD ve İsrail, İran'a yönelik saldırılar başlattı ve Orta Doğu'da savaş yeniden alevlendi. İran Lideri Mojtaba Khamenei'nin hedef alınmasının ardından Tahran, İsrail ve Körfez ülkelerine karşı misilleme saldırılarıyla karşılık verdi.",
+"facts": [
+"Hedef alınan lider: Mojtaba Khamenei",
+"Taraflar: ABD, İsrail, İran ve Körfez ülkeleri"
+],
+"impact": "",
+"importance": 10,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US and Israel launch strikes against Iran as Middle East war reignites"
+},
+"https://www.dunya.com/ekonomi/istanbulda-aralik-ayinin-fiyat-bilancosu-sebzeye-zam-ucak-biletine-indirim-haberi-852916": {
+"title_tr": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
+"text": "İstanbul Ticaret Odası verilerine göre aralık ayında 336 ürünün 184'ünde fiyat artışı görülürken, 68 ürünün fiyatı düştü. Salatalık yüzde 56,92 artışla en çok zamlanan ürün olurken, uçak bileti fiyatları yüzde 33,82 geriledi.",
+"facts": [
+"İnceleme kapsamındaki ürün sayısı: 336",
+"Fiyatı artıran ürün sayısı: 184",
+"Fiyatı düşen ürün sayısı: 68",
+"En çok zamlanan ürün: Salatalık (%56,92)",
+"En çok gerileyen ürün: Uçak bileti (%33,82)"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim"
+},
+"https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444": {
+"title_tr": "Kripto türev platformlarında petrol kontratları sert yükseldi",
+"text": "ABD ve İsrail'in İran'a saldırılarının ardından kripto platformu Hyperliquid'de petrol kontratları hızla arttı. WTI ham petrol kontratları yüzde 9,2 artışla varil başına 88,27 dolara, Brent petrol kontratları ise yüzde 7,5 kazançla 97,13 dolara çıktı.",
+"facts": [
+"WTI ham petrol sürekli vadeli işlem kontratları: yüzde 9,2 artışla 88,27 dolar",
+"Brent petrol kontratları: yüzde 7,5 artışla 97,13 dolar",
+"Hyperliquid işlem hacmi: 24 saatte 480 milyon dolardan fazla"
+],
+"impact": "Geleneksel piyasalar kapalıyken kripto türevlerinde petrolde yaşanan sert yükseliş, enerji piyasalarında arz kesintisi endişelerini ve yukarı yönlü fiyat baskısını yansıttı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Kripto türev platformlarında petrol kontratları sert yükseldi"
+},
+"https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1": {
+"title_tr": "Saldırıları Körfez hava seyahatlerini ciddi şekilde aksattı",
+"text": "Tatil sezonunun en yoğun döneminde gerçekleşen saldırılar nedeniyle Emirates ve diğer havayolu şirketleri onlarca uçuşunu iptal etti. Yaşanan gelişmeler bölgedeki seyahat ve ulaşım operasyonlarında büyük aksamalara yol açtı.",
+"facts": [],
+"impact": "Hava yolu seyahatlerindeki aksamalar bölgesel ulaşım ve turizm faaliyetlerini olumsuz etkiledi.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Attacks severely disrupt Gulf air travel"
+},
+"https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-egemenligini-ve-toprak-butunlugunu-savunmaya-kararli/4179706": {
+"title_tr": "İran Dışişleri Bakanı Erakçi: İran, egemenliğini ve toprak bütünlüğünü savunmaya kararlı",
+"text": "İran Dışişleri Bakanı Erakçi, Pakistan Dışişleri Bakanı İshak Dar ile yaptığı telefon görüşmesinde ABD ve İsrail saldırılarını kınadı. İran Silahlı Kuvvetleri'nin ülkenin egemenliğini savunmada kararlı olduğunu ve saldırılara karşılık verileceğini belirtti.",
+"facts": [],
+"impact": "Jeopolitik gerilimin tırmanması bölgedeki çatışma riskini artırdı.",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran Dışişleri Bakanı Erakçi: İran, egemenliğini ve toprak bütünlüğünü savunmaya kararlı"
+},
+"https://www.bloomberght.com/katar-in-lng-sirketi-liman-operasyonlarini-askiya-aldi-3799443": {
+"title_tr": "Katar'ın LNG şirketi liman operasyonlarını askıya aldı",
+"text": "Dünyanın en büyük LNG üreticilerinden QatarEnergy, altyapıya yönelik doğrudan tehditler nedeniyle Basra Körfezi'ndeki limanlarında operasyonları askıya aldığını duyurdu. Şirket, tüm gemilere Ras Laffan ve Mesaieed Sanayi Şehri limanlarını derhal terk etmeleri talimatını verdi.",
+"facts": [
+"QatarEnergy liman operasyonları: askıya alındı",
+"Hedef limanlar: Ras Laffan ve Mesaieed Sanayi Şehri"
+],
+"impact": "Küresel doğalgaz ve petrol arzında kesinti riskini artırarak enerji piyasalarında yukarı yönlü baskı yarattı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"QatarEnergy",
+""
+]
+],
+"codes": [
+"IRGC"
+],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Katar'ın LNG şirketi liman operasyonlarını askıya aldı"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-parti-2027-butcesinin-faiz-yukunu-acikladi-emekli-ve-ogrenci-icin-dikkat-ceken-hesap-2570051": {
+"title_tr": "YENİ Parti, 2027 bütçesinin 'faiz' yükünü açıkladı: Emekli ve öğrenci için dikkat çeken hesap",
+"text": "YENİ Parti milletvekili Gökan Zeybek, 2027 bütçesinde faiz ve döviz garantili projelere ayrılan payları eleştirdi. Açıklanan rakamlarla bu kaynakların sosyal konut, metro, emekli desteği ve öğrenci bursu için kullanılabileceğini belirtti. İktidarın bütçe politikalarının siyasi tercihlerden kaynaklandığını savundu.",
+"facts": [
+"2027 bütçesi faiz ödemeleri: 3 trilyon 975 milyar lira",
+"Döviz garantili köprü ve otoyollar: 134 milyar lira",
+"Sosyal konut yapımı potansiyeli: 500 bin konut",
+"Metro hattı potansiyeli: 130 kilometre",
+"Emeklilere ilave ekonomik destek potansiyeli: 250 milyar lira ve 100 milyar lira",
+"Üniversite öğrencilerine burs potansiyeli: 75 milyar lira ve 34 milyar lira",
+"Faiz ödemelerinin çiftçi desteğine oranı: 17 katı"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "YENİ Parti, 2027 bütçesinin 'faiz' yükünü açıkladı: Emekli ve öğrenci için dikkat çeken hesap"
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/bofanin-borsada-2026-tercihleri-hangi-hisseleri-aldi-hangilerini-satti-galeri-941220": {
+"title_tr": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
+"text": "Bank of America'nın 2026 yılında Borsa İstanbul'da gerçekleştirdiği işlemlerde Türk Hava Yolları alım tarafında öne çıktı. ASELSAN ise satış tarafında ilk sırada yer aldı.",
+"facts": [
+"Alım tarafında ilk sırada yer alan hisse: Türk Hava Yolları",
+"Satış tarafında ilk sırada yer alan hisse: ASELSAN"
+],
+"impact": "",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Türk Hava Yolları",
+"THYAO"
+],
+[
+"ASELSAN",
+"ASELS"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?"
 }
 }
