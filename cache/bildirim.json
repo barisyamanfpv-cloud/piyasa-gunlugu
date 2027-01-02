@@ -1,8 +1,15 @@
 {
 "day": "2027-01-02",
 "morning": true,
-"count": 2,
+"count": 3,
 "list": [
+{
+"id": "2027-01-02T16:55:04+00:00",
+"time": "2027-01-02T16:55:04+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "Tesla'dan satış rekoru: 2026 teslimatları beklentileri aştı\nTesla, 2026 yılının dördüncü çeyreğinde ve yılın genelinde araç üretim ve teslimatlarında rekor seviyelere ulaştı. Şirketin son çeyrekteki araç teslimatları…",
+"link": "https://www.foreks.com/haber/detay/6b3928d68e9c8544769844ce/PICNEWS/tr/tesla-dan-satis-rekoru-2026-teslimatlari-beklentileri-asti-02-01-27/"
+},
 {
 "id": "2027-01-02T10:32:51+00:00",
 "time": "2027-01-02T10:32:51+00:00",
@@ -16,13 +23,6 @@
 "title": "Önemli gelişme · 3 kaynakta",
 "body": "İstanbul'daki gıda toptancıları ramazanda temel gıda fiyatlarını sabitledi\nİstanbul'daki gıda toptancıları, yaklaşan ramazan ayı dolayısıyla temel gıda maddelerinde fiyatları sabitlediklerini açıkladı. İGTOT ve Mega Center gibi büyük…",
 "link": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-gida-toptancilari-ramazanda-temel-gida-fiyatlarini-sabitledi-968921.html"
-},
-{
-"id": "2027-01-02T05:27:25+00:00",
-"time": "2027-01-02T05:27:25+00:00",
-"title": "Günün öne çıkanları",
-"body": "• Trump mirasını İran savaşına bağladı\n• ABD ve İsrail, İran'a saldırdı\n• İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
-"link": ""
 }
 ],
 "sent": [
@@ -185,6 +185,21 @@
 "tarih",
 "ödeme",
 "şubat"
+]
+},
+{
+"time": "2027-01-02T16:55:04+00:00",
+"link": "https://www.foreks.com/haber/detay/6b3928d68e9c8544769844ce/PICNEWS/tr/tesla-dan-satis-rekoru-2026-teslimatlari-beklentileri-asti-02-01-27/",
+"topic": null,
+"words": [
+"2026",
+"aştı",
+"bekle",
+"dan",
+"rekor",
+"satış",
+"tesla",
+"tesli"
 ]
 }
 ],

@@ -1,114 +1,4 @@
 {
-"https://www.borsagundem.com.tr/borsa-istanbuldan-bir-hisse-icin-8-endeksten-cikarma-karari": {
-"title_tr": "Borsa İstanbul’dan bir hisse için 8 endeksten çıkarma kararı",
-"text": "Yakın İzleme Pazarı’na geçecek olan Papilon Savunma payları Borsa İstanbul tarafından 8 endeksten çıkarılacak. BIST 500 endeksinde Papilon Savunma’nın yerini Doğusan Boru alacak. Değişiklikler 4 Ocak 2027 Pazartesi günü yürürlüğe girecek.",
-"facts": [
-"Tarih: 4 Ocak 2027 Pazartesi",
-"Çıkarılan şirket: Papilon Savunma Teknoloji ve Ticaret A.Ş. (PAPIL)",
-"Eklenen şirket (yedek): Doğusan Boru Sanayi ve Ticaret A.Ş. (DOGUB)",
-"Etkilenen endeksler: BIST 500, BIST Tüm, BIST Tüm-100, BIST Ana, BIST Teknoloji, BIST Teknoloji Ağırlık Sınırlamalı, BIST Bilişim, BIST Ankara"
-],
-"impact": "",
-"importance": 3,
-"area": "sektör",
-"companies": [
-[
-"Papilon Savunma Teknoloji ve Ticaret A.Ş.",
-"PAPIL"
-],
-[
-"Doğusan Boru Sanayi ve Ticaret A.Ş.",
-"DOGUB"
-]
-],
-"codes": [
-"PAPIL",
-"DOGUB",
-"XUTUM",
-"XTUMY",
-"XBANA",
-"XUTEK",
-"XTKJS",
-"XBLSM",
-"XSANK"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Borsa İstanbul’dan bir hisse için 8 endeksten çıkarma kararı"
-},
-"https://www.ekonomim.com/sektorler/otomotiv/nissan-borc-batagindan-cikis-icin-hisse-satisina-hazirlaniyor-haberi-940939": {
-"title_tr": "Nissan borç batağından çıkış için hisse satışına hazırlanıyor",
-"text": "Artan borç yükü ve finansman zorlukları yaşayan Nissan, kaynak yaratmak amacıyla hisse satışını değerlendiriyor. Şirketin otomotiv birimi mali yılın ilk yarısında yaklaşık 3 milyar dolar nakit tüketirken, eylül ayında 3,2 milyar dolarlık tahvil borcunun vadesi dolacak.",
-"facts": [
-"Nakit tüketimi: Yaklaşık 3 milyar dolar (mali yılın ilk yarısı)",
-"Tahvil borcu vade tarihi: Eylül ayı",
-"Tahvil borcu tutarı: 3,2 milyar dolar",
-"Hisse performansı: 2008'den bu yana en kötü yıllık performans"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Nissan",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Nissan borç batağından çıkış için hisse satışına hazırlanıyor"
-},
-"https://www.ekonomim.com/sirketler/yaptirim-yillarinin-ardindan-huawei-tarihinin-en-yuksek-cirosuna-kosuyor-haberi-940940": {
-"title_tr": "Yaptırım yıllarının ardından Huawei tarihinin en yüksek cirosuna koşuyor",
-"text": "Huawei, 2026 yılı satış gelirlerinin tarihinde ilk kez 1 trilyon yuanı aşmasını beklediğini açıkladı. Şirket yönetimi rakamın henüz kesinleşmediğini vurgularken, HarmonyOS ekosistemindeki büyüme ve ağ yatırımları süreci destekliyor.",
-"facts": [
-"Beklenen satış geliri: 1 trilyon yuanın aşılması",
-"Dönem: 2026 yılı"
-],
-"impact": "",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Huawei",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Yaptırım yıllarının ardından Huawei tarihinin en yüksek cirosuna koşuyor"
-},
-"https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-yeni-yil-mesajinda-terorsuz-turkiye-vurgusu/4177028": {
-"title_tr": "MHP Genel Başkanı Bahçeli'den yeni yıl mesajında \"Terörsüz Türkiye\" vurgusu",
-"text": "MHP Genel Başkanı Bahçeli, yeni yıl mesajında Terörsüz Türkiye vurgusu yaptı. Metinde haberin detaylarına yer verilmedi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "MHP Genel Başkanı Bahçeli'den yeni yıl mesajında \"Terörsüz Türkiye\" vurgusu"
-},
-"https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-yeni-yil-mesajinda-erken-secim-cagrisi-artik-2027-secim-yili-olmalidir-2569505": {
-"title_tr": "Özgür Özel'den yeni yıl mesajında erken seçim çağrısı: 'Artık 2027 seçim yılı olmalıdır'",
-"text": "YENİ Parti Genel Başkanı Özgür Özel, 2027 yılının seçim yılı olması gerektiği çağrısında bulundu. Özel, 2026 yılının ekonomik kriz ve adaletsizliklerle geçtiğini belirterek yeni yılda erken seçim yapılmasını talep etti.",
-"facts": [
-"Faiz bütçesi: 4 trilyon lira",
-"Vergi affı: 1 trilyon lira"
-],
-"impact": "",
-"importance": 6,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Cumhuriyet",
-"head": "Özgür Özel'den yeni yıl mesajında erken seçim çağrısı: 'Artık 2027 seçim yılı olmalıdır'"
-},
 "https://www.sozcu.com.tr/23-kisinin-oldugu-otobus-faciasi-oncesi-goruntuler-ortaya-cikti-otobusler-pes-pese-yola-cikmis-p395124": {
 "title_tr": "Kazada ihmaller zinciri mi var? Bakan açıkladı",
 "text": "Erzurum'da tur otobüsünün şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. İçişleri Bakanı Mustafa Çiftçi olayda ihmaller zinciri olduğunu belirterek inceleme başlatıldığını açıkladı.",
@@ -7316,21 +7206,6 @@
 "from": "AA",
 "head": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki"
 },
-"https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
-"title_tr": "ABD ve İsrail'in İran'a yeni saldırılarıyla offshore işlemlerinde oil yükseldi, bitcoin geriledi",
-"text": "ABD ve İsrail'in İran'a yönelik yeni saldırıları sonrasında offshore platformlarında crude fiyatları spiked yaptı. New Year’s Day tatili nedeniyle ABD piyasaları kapalı olmasına rağmen Hyperliquid gibi platformlarda hareketlilik yaşandı.",
-"facts": [
-"Piyasa hareketi: Crude prices spiked, bitcoin slides"
-],
-"impact": "Jeopolitik gerilim nedeniyle offshore piyasalarda oil fiyatları yükselirken kripto paralarda satış görüldü.",
-"importance": 8,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
-},
 "https://www.aa.com.tr/tr/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi/4178864": {
 "title_tr": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
 "text": "ABD'li senatör Sayed, Trump yönetiminin İran'da yeni bir savaş başlattığını belirterek bu hamleyi yasa dışı ve ahlak dışı olarak nitelendirdi. Amerikalıların bu savaşı istemediğini vurgulayan Sayed, temel ihtiyaçlara odaklanılması gerektiğinin altını çizdi. Öte yandan ABD Başkanı Donald Trump, İran'a karşı füze, hava ve İHA saldırısı düzenlendiğini bildirerek Tahran'ın karşılık vermesi durumunda ekonominin yok edileceği tehdidinde bulundu.",
@@ -10476,8 +10351,8 @@
 "scale": 2,
 "from": null,
 "head": "Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler",
-"tries": 2,
-"tried": 1798905064
+"tries": 3,
+"tried": 1798908907
 },
 "https://www.trthaber.com/haber/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-istanbul-574-yildir-turk-sehridir-969023.html": {
 "title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir",
@@ -10534,8 +10409,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz",
-"tries": 2,
-"tried": 1798905064
+"tries": 3,
+"tried": 1798908907
 },
 "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-abd-ve-israilin-irana-yonelik-saldirilarina-iliskin-aciklama-derin-endiseyle-takip-ediyoruz-43435402": {
 "title_tr": "İletişim Başkanı Duran'dan ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama: Derin endişeyle takip ediyoruz",
@@ -10723,8 +10598,8 @@
 "scale": 2,
 "from": null,
 "head": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
-"tries": 1,
-"tried": 1798905064
+"tries": 2,
+"tried": 1798908907
 },
 "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories": {
 "title_tr": "Hisseler düşmeden ucuzladı ama henüz çok heyecanlanmayın",
@@ -10882,8 +10757,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp",
-"tries": 1,
-"tried": 1798905064
+"tries": 2,
+"tried": 1798908907
 },
 "https://www.trthaber.com/haber/gundem/bakan-fidan-irak-disisleri-bakani-huseyin-ile-gorustu-969045.html": {
 "title_tr": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü",
@@ -11020,5 +10895,90 @@
 "scale": 2,
 "from": "TRT Haber",
 "head": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 'ateşkes' ve 'diplomasi' açıklaması"
+},
+"https://www.trthaber.com/haber/gundem/bakan-fidan-r4-ulkelerinin-disisleri-bakanlari-ile-acil-toplanti-duzenledi-969031.html": {
+"title_tr": "Bakan Fidan, R4 ülkelerinin dışişleri bakanları ile acil toplantı düzenledi",
+"text": "Dışişleri Bakanı Hakan Fidan, Pakistan, Suudi Arabistan ve Mısır'dan oluşan R4 ülkelerinin dışişleri bakanlarıyla çevrim içi bir araya geldi. Toplantıda bölgedeki gelişmeler ele alındı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bakan Fidan, R4 ülkelerinin dışişleri bakanları ile acil toplantı düzenledi"
+},
+"https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-iran-ile-muzakere-safhasi-kapandi/4180555": {
+"title_tr": "ABD Savunma Bakanı Hegseth: \"İran ile müzakere safhası kapandı\"",
+"text": "ABD Savunma Bakanı Pete Hegseth, İran ile müzakere döneminin kapandığını ve bombalarla müzakere ettiklerini belirtti. ABD Genelkurmay Başkanı Dan Caine saldırı planının 1000'den fazla hedefi ve yaklaşık 1000 mühimmatı öngördüğünü açıkladı. CIA Direktörü John Ratcliffe ise İran'ın nükleer silah programını yeniden inşa etme konusunda kararlı göründüğünü ifade etti.",
+"facts": [
+"Hedef sayısı: 1000'den fazla",
+"Mühimmat sayısı: Yaklaşık 1000"
+],
+"impact": "İran ile artan askeri gerilim ve saldırılar piyasalarda jeopolitik risk fiyatlamalarını artırmaktadır.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD Savunma Bakanı Hegseth: \"İran ile müzakere safhası kapandı\""
+},
+"https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
+"title_tr": "İran'ın Körfez petrol terminallerini tehdit etmesiyle petrol hafta sonu işlemlerinde kısa süreliğine 100 dolara ulaştı",
+"text": "İran'ın Körfez'deki petrol terminallerini tehdit etmesi ve ABD piyasalarının tatil nedeniyle kapalı olduğu bir dönemde ham petrol fiyatları Hyperliquid gibi platformlarda yükseliş gösterdi. Fiyatlar kısa süreliğine 100 dolar seviyesine dokundu.",
+"facts": [
+"Petrol fiyatı: Kısa süreliğine 100 dolar"
+],
+"impact": "Petrol fiyatlarının 100 dolara ulaşması küresel enerji maliyetleri ve enflasyon endişelerini artırmaktadır.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals"
+},
+"https://www.hurriyet.com.tr/gundem/turkiyenin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslarina-guvenlik-uyarisi-43435469": {
+"title_tr": "Türkiye’nin Körfez ülkelerindeki büyükelçiliklerinden Türk vatandaşlarına güvenlik uyarısı",
+"text": "Türkiye'nin Doha, Riyad, Muskat, Kuveyt, Manama ve Abu Dabi büyükelçilikleri, bölgedeki gelişmeler nedeniyle vatandaşlara güvenlik uyarılarında bulundu. Vatandaşlardan resmi açıklamaları takip etmeleri, zorunlu olmadıkça dışarı çıkmamaları ve uçuşlarını teyit etmeleri istendi.",
+"facts": [],
+"impact": "",
+"importance": 2,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"KATAR"
+],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Türkiye’nin Körfez ülkelerindeki büyükelçiliklerinden Türk vatandaşlarına güvenlik uyarısı"
+},
+"https://www.bloomberght.com/cevdet-yilmaz-saldirilar-ekonomik-ve-cevresel-sonuclar-dogurmaya-devam-ediyor-3799451": {
+"title_tr": "Cevdet Yılmaz: Saldırılar ekonomik ve çevresel sonuçlar doğurmaya devam ediyor",
+"text": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, ABD ve İsrail'in İran'a yönelik saldırılarının bölgesel ve küresel düzeyde ekonomik ve çevresel sonuçlar doğurmaya devam ettiğini belirtti. Yılmaz, çatışmaların yerini diplomasinin alması ve ateşkes sağlanması çağrısında bulundu. Bu açıklama, jeopolitik risklerin piyasalar üzerindeki olası etkileri açısından önem taşıyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Cevdet Yılmaz: Saldırılar ekonomik ve çevresel sonuçlar doğurmaya devam ediyor"
+},
+"https://www.bloomberght.com/trump-ilerlemeye-devam-edecegiz-ve-tam-bir-zafer-elde-edecegiz-3799450": {
+"title_tr": "Trump: İlerlemeye devam edeceğiz ve tam bir zafer elde edeceğiz",
+"text": "ABD Başkanı Donald Trump, İran'a karşı benzeri görülmeyen bir saldırı gerçekleştirdiklerini ve operasyonlara tam zafer kazanana kadar devam edeceklerini açıkladı. İran'ın nükleer programına ve askeri endüstrilerine büyük hasar verdiklerini savunan Trump, tüm askeri hedefler gerçekleştirilene kadar ilerleyeceklerini belirtti. Bu açıklamalar jeopolitik risklerin tırmandığını ve küresel piyasalar üzerinde baskı yaratabileceğini gösteriyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Trump: İlerlemeye devam edeceğiz ve tam bir zafer elde edeceğiz"
 }
 }

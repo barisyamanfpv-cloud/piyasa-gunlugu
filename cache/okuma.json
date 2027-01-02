@@ -3,20 +3,20 @@
 "hata": null,
 "ok": 1
 },
-"www.dunya.com": {
-"hata": "robots.txt HTTP 403",
-"ok": 0
+"www.bloomberght.com": {
+"hata": null,
+"ok": 2
 },
 "www.ekonomim.com": {
 "hata": "robots.txt HTTP 403",
 "ok": 0
 },
-"www.ntv.com.tr": {
+"www.hurriyet.com.tr": {
 "hata": null,
 "ok": 1
 },
 "www.trthaber.com": {
 "hata": "metin bulunamadı",
-"ok": 1
+"ok": 0
 }
 }
