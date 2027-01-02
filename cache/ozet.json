@@ -1,123 +1,4 @@
 {
-"https://www.aa.com.tr/tr/dunya/cin-siyasetinde-2026da-ust-duzey-yolsuzluk-sorusturmalari-yine-odaktaydi/4176611": {
-"title_tr": "Çin siyasetinde 2026'da üst düzey yolsuzluk soruşturmaları yine odaktaydı",
-"text": "Çin'de yürütülen kapsamlı yolsuzluk soruşturmaları, parti yönetiminden ordunun komuta kademesine kadar üst düzey isimleri hedef aldı. Siyasi Büro ve Merkezi Askeri Komisyon üyeleri dahil çok sayıda üst düzey yetkili görevden alındı veya ihraç edildi. Bu süreç, parti içindeki tasfiyelerin tarihteki en yüksek seviyelere ulaşmasına neden oldu.",
-"facts": [
-"Soruşturulan Siyasi Büro üyesi sayısı: 3",
-"Merkezi Askeri Komisyon Başkan Yardımcısı: Orgeneral Cang Youşia soruşturuldu",
-"Genelkurmay Başkanı: Orgeneral Liu Cınli soruşturuldu",
-"Merkez Komitesi asil üye sayısı: 205'ten 162'ye geriledi",
-"İhraç edilen Merkez Komite asil üye sayısı: 33"
-],
-"impact": "",
-"importance": 6,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Çin siyasetinde 2026'da üst düzey yolsuzluk soruşturmaları yine odaktaydı"
-},
-"https://www.bloomberght.com/odmd-den-made-in-eu-degerlendirmesi-3799324": {
-"title_tr": "ODMD'den Made in EU değerlendirmesi",
-"text": "Otomotiv sektörü 2026 yılında iç pazarda ve üretimde baz etkisiyle bir önceki yıla göre daralma yaşadı. Toplam otomobil ve hafif ticari araç pazarı Ocak-Kasım döneminde gerilerken, elektrikli ve hibrit araçların pazar payı artış kaydetti. İhracat adet bazında düşse de değer bazında artış gösterdi.",
-"facts": [
-"2025 toplam pazar: 1 milyon 368 bin 400 adet",
-"2026 Ocak-Kasım pazar: 977 bin 818 adet",
-"Ocak-Kasım toplam pazar değişim: Yüzde 16,91 daralma",
-"Ocak-Kasım otomobil satışları değişim: Yüzde 18,26 düşüş (766 bin 821 adet)",
-"Ocak-Kasım hafif ticari araç satışları değişim: Yüzde 11,57 düşüş (210 bin 997 adet)",
-"Ocak-Kasım toplam otomotiv üretimi: 1 milyon 211 bin 251 adet (Yüzde 7 gerileme)",
-"Ocak-Kasım ihracat adet değişim: Yüzde 11 düşüş (856 bin 068 adet)",
-"Ocak-Kasım otomotiv ihracatı dolar bazında: 37,9 milyar dolar (Yüzde 2 artış)"
-],
-"impact": "Otomotiv pazarındaki daralma ve elektrikli araçlardaki dönüşüm sektörel dinamikleri etkiliyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "ODMD'den \"Made in EU\" değerlendirmesi"
-},
-"https://www.aa.com.tr/tr/gundem/2026da-diplomasi-rotasi-yuksek-duzeyli-toplantilarla-turkiyeden-gecti/4176597": {
-"title_tr": "2026'da diplomasi rotası yüksek düzeyli toplantılarla Türkiye'den geçti",
-"text": "Türkiye, 2026 yılı boyunca çok sayıda uluslararası zirve, forum ve toplantıya ev sahipliği yaptı. Balkan Barış Platformu, Antalya Diplomasi Forumu, NATO Devlet ve Hükümet Başkanları Zirvesi ile COP31 gibi önemli etkinlikler gerçekleştirildi. Bu toplantılarda bölgesel ve küresel meseleler ele alınarak çeşitli mutabakatlar ve deklarasyonlar yayımlandı.",
-"facts": [
-"NATO Zirvesi yeni tedarik anlaşması: 50 milyar doları aştı",
-"Uluslararası Uzay Kongresi katılımcı sayısı: 111 ülkeden 18 bini aşkın katılımcı",
-"Antalya Diplomasi Forumu katılımcı sayısı: 6 bin 400 konuk, 52 oturum",
-"PAB 152. Genel Kurulu katılımcı: Yaklaşık 80 meclis başkanı ve 800 milletvekili"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"TBMM"
-],
-"scale": 2,
-"from": "AA",
-"head": "2026'da diplomasi rotası yüksek düzeyli toplantılarla Türkiye'den geçti"
-},
-"https://www.bloomberght.com/avrupa-yili-4-yilin-en-pahali-elektrik-fiyatlariyla-kapatiyor-3799323": {
-"title_tr": "Avrupa 2026'yı 4 yılın en pahalı elektrik fiyatlarıyla kapatıyor",
-"text": "Avrupa, yenilenebilir enerji üretiminin doğal gaz bağımlılığını tam olarak kıramaması ve arz sorunları nedeniyle yılı 2022 krizinden bu yana en yüksek elektrik fiyatlarıyla kapatıyor. Bölgedeki dördüncü çeyrek ortalama toptan elektrik fiyatları bir önceki yılın iki katını aşarken, bazı ülkelerde dört yıl önceki çeyreklik ortalamalar geride bırakıldı. Bu durum, enerji maliyetleri üzerinde baskı oluşturmaya devam ediyor.",
-"facts": [
-"Dördüncü çeyrek ortalama toptan elektrik fiyatları: bir önceki yılın aynı döneminin iki katından fazla",
-"Almanya, İspanya ve İsviçre: fiyatlar dört yıl önceki çeyreklik ortalamaları geride bıraktı"
-],
-"impact": "Yüksek elektrik fiyatları Avrupa'da enerji maliyetlerini artırarak enflasyonist baskıları destekliyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Avrupa 2026'yı 4 yılın en pahalı elektrik fiyatlarıyla kapatıyor"
-},
-"https://www.ekonomim.com/sirketler/dardanel-2027ye-gunes-enerjisiyle-giriyor-haberi-940918": {
-"title_tr": "Dardanel, 2027’ye güneş enerjisiyle giriyor!",
-"text": "Dardanel, Çorum'un İskilip ilçesinde 5 milyon dolarlık yatırımla kurduğu Güneş Enerjisi Santrali'nde elektrik üretimine başladı. 109.753 metrekarelik alanda 16.556 panel ile hayata geçirilen santral sayesinde, şirketin Çanakkale'deki üretim tesisinin yıllık elektrik ihtiyacının tamamının yenilenebilir enerjiyle karşılanması hedefleniyor. Bu adım şirketin sürdürülebilir üretim ve kaynak verimliliği stratejisini destekliyor.",
-"facts": [
-"Yatırım tutarı: 5 milyon dolar",
-"Konum: Çorum İskilip",
-"Kurulum alanı: 109.753 metrekare",
-"Panel sayısı: 16.556 adet"
-],
-"impact": "Yatırım şirketin enerji maliyetlerini düşürerek uzun vadeli operasyonel verimliliğini olumlu etkileyecek.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Dardanel Önentaş Gıda Sanayi A.Ş.",
-"DARDL"
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Dardanel, 2027’ye güneş enerjisiyle giriyor!",
-"tries": 1,
-"tried": 1798713341
-},
-"https://www.aa.com.tr/tr/ekonomi/turkiyede-lisanssiz-elektrik-uretiminde-14-bin-megavati-asan-yatirim-yolda/4176604": {
-"title_tr": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda",
-"text": "Türkiye genelinde artan enerji maliyetleri ve rekabet gücü ihtiyacıyla birlikte lisanssız elektrik üretim yatırımları hız kesmeden devam ediyor. EPDK ve TEİAŞ verilerine göre, devam eden 15 bin 392 tesisin tamamlanmasıyla lisanssız kurulu gücün 41 bin 677 megavata ulaşması öngörülüyor. Yeni yatırımların yaklaşık yüzde 97'sini güneş enerjisi santralleri oluştururken, yapılan düzenlemelerle mahsuplaşma ve depolama imkanları esnetildi.",
-"facts": [
-"Rüzgar ve güneşin toplam elektrik kurulu gücündeki payı: %35,4"
-],
-"impact": "Yenilenebilir enerji yatırımları enerji ithalatını ve cari açığı azaltma potansiyeli taşırken enerji sektörünü destekliyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [],
-"codes": [
-"EPDK"
-],
-"scale": 2,
-"from": "AA",
-"head": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda"
-},
 "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-2026-yili-boyunca-buyumeye-devam-etti-1758132": {
 "title_tr": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türk ekonomisi 2026 yılı boyunca büyümeye devam etti",
 "text": "Cumhurbaşkanı Erdoğan yayımladığı yeni yıl mesajında 2026 yılında Türk ekonomisinin büyümeyi sürdürdüğünü ve dış krizlerden korunduğunu belirtti. Erdoğan, 2027 yılında küresel enerji fiyatlarında düşüş beklenmesiyle ekonomik ivmenin sürmesini umduklarını ifade etti. Açıklama, hükümetin ekonomi ve dış politika hedeflerinin kamuoyuna duyurulması açısından önem taşıyor.",
@@ -9538,8 +9419,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk tekstil devi fabrikasını kapatıyor: 400'den fazla çalışan işsiz kaldı",
-"tries": 2,
-"tried": 1798887866
+"tries": 3,
+"tried": 1798891251
 },
 "https://www.ekonomim.com/ekonomi/maas-zamlari-icin-geri-sayim-4-ocakta-milyonlarin-gozu-bu-rakamda-haberi-941168": {
 "title_tr": "Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda",
@@ -10343,8 +10224,8 @@
 "scale": 2,
 "from": null,
 "head": "Piyasaların yeni hafta gündemi: ABD'de istihdam, yurt içinde enflasyon",
-"tries": 2,
-"tried": 1798887866
+"tries": 3,
+"tried": 1798891251
 },
 "https://www.cumhuriyet.com.tr/siyaset/19-secim-anketinde-dikkat-ceken-tablo-yeni-parti-de-yukselis-akp-ve-butlan-chp-sinde-sert-dusus-2570009": {
 "title_tr": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve CHP'sinde sert düşüş!",
@@ -10421,8 +10302,8 @@
 "scale": 2,
 "from": null,
 "head": "Teknoloji devlerinin karnesi: İşte kazandıran ve kaybettiren hisseler",
-"tries": 2,
-"tried": 1798887866
+"tries": 3,
+"tried": 1798891251
 },
 "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": {
 "title_tr": "David Miliband, 2027 yılının 'tehlikeli' olacağı konusunda uyardı",
@@ -10461,8 +10342,8 @@
 "scale": 2,
 "from": null,
 "head": "İsviçre'de bankacılık sektöründe işsizlik rekor kırdı: Binlerce bankacı iş arıyor",
-"tries": 2,
-"tried": 1798887866
+"tries": 3,
+"tried": 1798891251
 },
 "https://www.hurriyet.com.tr/gundem/bahceliye-79-gulle-kutlama-43434833": {
 "title_tr": "Bahçeli’ye 79 gülle kutlama",
@@ -10556,8 +10437,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul gıda toptancıları mart sonuna kadar zam kapısını kapattı",
-"tries": 2,
-"tried": 1798887866
+"tries": 3,
+"tried": 1798891251
 },
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-seyahat-acenteleri-ve-rezervasyon-hizmetleri-arzinin-tamami-ic-turizm-tuketimi-kapsaminda-gerceklesti/4179373": {
 "title_tr": "Türkiye'de seyahat acenteleri ve rezervasyon hizmetleri arzının tamamı iç turizm tüketimi kapsamında gerçekleşti",
@@ -10858,24 +10739,8 @@
 "scale": 2,
 "from": null,
 "head": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
-"tries": 1,
-"tried": 1798887866
-},
-"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
-"title_tr": "ABD ve İsrail İran'a saldırı başlattı, Orta Doğu'da savaş yeniden alevlendi",
-"text": "ABD ve İsrail, İran'a yönelik saldırılar başlattı ve Orta Doğu'da savaş yeniden alevlendi. İran Lideri Mojtaba Khamenei'nin hedef alınmasının ardından Tahran, İsrail ve Körfez ülkelerine karşı misilleme saldırılarıyla karşılık verdi.",
-"facts": [
-"Hedef alınan lider: Mojtaba Khamenei",
-"Taraflar: ABD, İsrail, İran ve Körfez ülkeleri"
-],
-"impact": "",
-"importance": 10,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "US and Israel launch strikes against Iran as Middle East war reignites"
+"tries": 2,
+"tried": 1798891251
 },
 "https://www.dunya.com/ekonomi/istanbulda-aralik-ayinin-fiyat-bilancosu-sebzeye-zam-ucak-biletine-indirim-haberi-852916": {
 "title_tr": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
@@ -10895,8 +10760,8 @@
 "scale": 2,
 "from": null,
 "head": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
-"tries": 1,
-"tried": 1798887866
+"tries": 2,
+"tried": 1798891251
 },
 "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444": {
 "title_tr": "Kripto türev platformlarında petrol kontratları sert yükseldi",
@@ -11009,21 +10874,8 @@
 "scale": 2,
 "from": null,
 "head": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
-"tries": 1,
-"tried": 1798887866
-},
-"https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": {
-"title_tr": "ABD ve İsrail Neden İran'a Yeni Saldırılar Düzenledi?",
-"text": "ABD ve İsrail, İran'a karşı füze ve drone saldırıları başlatırken İran da bölgedeki ülkelere misilleme saldırılarıyla karşılık verdi. Körfez genelinde patlamalar duyulurken, bu çatışmaların ne kadar büyüyeceği belirsizliğini koruyor.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "BBC",
-"head": "Why have the US and Israel launched fresh strikes on Iran?"
+"tries": 2,
+"tried": 1798891251
 },
 "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Orta Doğu Çatışması Dünyayı Resesyona Yaklaştırabilir, Ekonomist Uyardı",
@@ -11185,5 +11037,142 @@
 "scale": 2,
 "from": "AA",
 "head": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü"
+},
+"https://www.sozcu.com.tr/hakan-fidan-iranli-mevkidasi-erakci-ile-gorustu-p395673": {
+"title_tr": "Hakan Fidan, İranlı mevkidaşı Erakçi ile görüştü",
+"text": "Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Erakçi ile bir telefon görüşmesi gerçekleştirdi. Bakan Fidan, diplomatik sürecin yeniden başlatılması için Türkiye'nin desteğe hazır olduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Hakan Fidan, İranlı mevkidaşı Erakçi ile görüştü"
+},
+"https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "ABD ve İsrail'in İran'a yönelik yeni saldırıları nasıl gelişti",
+"text": "ABD ve İsrail, İran'a füze ve insansız hava aracı saldırıları düzenledi; İran ise bölgedeki ülkelere saldırarak karşılık verdi. Körfez bölgesinde patlamalar duyulurken, hedef alınan yerler arasında kritik askeri ve nükleer tesisler bulunuyor.",
+"facts": [
+"Hedefler: İran'ın askeri ve nükleer tesisleri",
+"Etkilenen bölgeler: Dubai, Katar, Bahreyn, Suudi Arabistan, İsrail, Ürdün, Kuveyt"
+],
+"impact": "Jeopolitik risklerin artmasıyla birlikte bölgesel güvenlik endişeleri tırmandı.",
+"importance": 9,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "How fresh attacks on Iran by US and Israel have unfolded"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
+"title_tr": "ABD ve İsrail, Orta Doğu çatışmasını yeniden alevlendirmek için İran'a saldırı başlattı",
+"text": "ABD ve İsrail, Orta Doğu çatışmasını yeniden alevlendirmek amacıyla İran'a saldırılar başlattı. Yüksek Lider Mojtaba Khamenei'nin hedef alınmasının ardından Tahran, İsrail ve Körfez ülkelerine saldırılarla karşılık verdi.",
+"facts": [
+"Hedef alınan kişi: Supreme Leader Mojtaba Khamenei"
+],
+"impact": "Bölgesel çatışmaların tırmanması küresel piyasalarda risk algısını artırdı.",
+"importance": 9,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US and Israel launch strikes against Iran to reignite Middle East conflict"
+},
+"https://www.sozcu.com.tr/tahran-buyukelciligi-nden-turk-vatandaslarina-uyari-sinir-kapilari-acik-p395674": {
+"title_tr": "Tahran Büyükelçiliği'nden Türk vatandaşlarına uyarı: Sınır kapıları açık",
+"text": "Türkiye'nin Tahran Büyükelçiliği, İran'daki Türk vatandaşlarına güvenli bölgelerde kalmaları ve askeri alanlardan uzak durmaları yönünde uyarıda bulundu. İran hava sahasının kapandığı bildirilirken, kara sınır kapılarının açık olduğu ve vatandaşların kara yoluyla yurda dönebileceği kaydedildi.",
+"facts": [
+"Açık olan sınır kapıları: Esendere, Kapıköy, Gürbulak",
+"Durum: İran hava sahası kapandı"
+],
+"impact": "",
+"importance": 2,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Tahran Büyükelçiliği’nden Türk vatandaşlarına uyarı: Sınır kapıları açık"
+},
+"https://www.aa.com.tr/tr/dunya/turkiyenin-tahran-buyukelciliginden-irandaki-turk-vatandaslarina-yonelik-guvenlik-duyurusu/4179927": {
+"title_tr": "Türkiye'nin Tahran Büyükelçiliğinden İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu",
+"text": "Türkiye'nin Tahran Büyükelçiliği, İran'daki Türk vatandaşlarına güvenli bölgelerde kalmaları ve askeri alanlardan uzak durmaları yönünde uyarıda bulundu. İran hava sahasının kapandığı belirtilirken, kara sınır kapılarının açık olduğu ve kara yoluyla ülkeye dönülebileceği kaydedildi.",
+"facts": [
+"İran hava sahası kapandı",
+"Türkiye-İran kara sınır kapıları açık: Esendere, Kapıköy, Gürbulak"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Türkiye'nin Tahran Büyükelçiliğinden İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu"
+},
+"https://www.ekonomim.com/dunya/yunanistanda-buyume-var-refah-yok-hane-halki-geliri-2009-seviyesinin-altinda-kaldi-haberi-941232": {
+"title_tr": "Yunanistan'da büyüme var refah yok, hane halkı geliri 2009 seviyesinin altında kaldı",
+"text": "Yunanistan ekonomisi toparlansa da 2009 borç krizinin etkileri devam ediyor. Ülkede kişi başına düşen hane halkı geliri kriz öncesi seviyenin yüzde 13,5 altında bulunuyor ve büyüme vatandaşların gelirine aynı ölçüde yansımıyor.",
+"facts": [
+"Kişi başına düşen hane halkı geliri: 2009 seviyesinin yüzde 13,5 altında"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Yunanistan'da büyüme var refah, yok hane halkı geliri 2009 seviyesinin altında kaldı"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonlarinda-ocak-yarisi-iki-bankada-tutar-30-bin-tlye-ulasti-galeri-852923": {
+"title_tr": "Emekli promosyonlarında ocak yarışı: İki bankada tutar 30 bin TL'ye ulaştı",
+"text": "Ocak 2027 döneminde SSK, Bağ-Kur ve Emekli Sandığı emeklilerine yönelik banka promosyon kampanyalarında toplam ödül tutarı arttı. DenizBank ve Yapı Kredi'de tutar 30 bin TL'ye ulaşırken, Garanti BBVA'da 25 bin TL oldu.",
+"facts": [
+"DenizBank promosyon tutarı: 30 bin TL",
+"Yapı Kredi promosyon tutarı: 30 bin TL",
+"Garanti BBVA promosyon tutarı: 25 bin TL"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [
+[
+"DenizBank",
+""
+],
+[
+"Yapı Kredi",
+"YKBNK"
+],
+[
+"Garanti BBVA",
+"GARAN"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Emekli promosyonlarında ocak yarışı: İki bankada tutar 30 bin TL'ye ulaştı"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/lagardein-2027-sinavi-avrupa-enflasyonda-yuzde-2-hedefinden-uzak-haberi-941231": {
+"title_tr": "Lagarde'ın 2027 sınavı: Avrupa enflasyonda yüzde 2 hedefinden uzak",
+"text": "ECB Başkanı Christine Lagarde'ın görev süresi sona ermeden Euro bölgesinde enflasyonu yüzde 2 hedefine indirmekte zorlanabileceği belirtiliyor. Ekonomist tahminleri, fiyat artışlarının 2027'ye hedefin belirgin üzerinde başladığını gösteriyor.",
+"facts": [
+"ECB enflasyon hedefi: yüzde 2",
+"Dönem: 2027"
+],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Lagarde'ın 2027 sınavı: Avrupa enflasyonda yüzde 2 hedefinden uzak"
 }
 }
