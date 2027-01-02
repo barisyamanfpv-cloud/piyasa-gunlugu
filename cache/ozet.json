@@ -1,82 +1,4 @@
 {
-"https://www.trthaber.com/haber/gundem/emine-erdogan-2027-iyiligin-ve-hakkaniyetin-cogaldigi-bir-yil-olsun-968623.html": {
-"title_tr": "Emine Erdoğan: 2027, iyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun",
-"text": "Emine Erdoğan yayımladığı yeni yıl mesajında 2026 yılını değerlendirdi. 2027 yılının birlik, bereket ve mazlum coğrafyalarda huzur getirmesini diledi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Emine Erdoğan: 2027, iyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun"
-},
-"https://www.ekonomim.com/ekonomi/merkez-bankasi-rezervleri-yeniden-yukselise-gecti-haberi-940946": {
-"title_tr": "Merkez Bankası rezervleri yeniden yükselişe geçti",
-"text": "Merkez Bankası brüt rezervleri 25 Aralık ile sona eren haftada artış gösterdi. Rezervler bir önceki haftaya göre yükseliş kaydetti.",
-"facts": [
-"Merkez Bankası brüt rezervler artış: 3,1 milyar dolar",
-"Merkez Bankası brüt rezervler güncel seviye: 146,4 milyar dolar",
-"Önceki hafta brüt rezerv seviyesi: 143,3 milyar dolar"
-],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Merkez Bankası rezervleri yeniden yükselişe geçti",
-"tries": 3,
-"tried": 1798727776
-},
-"https://www.bloomberght.com/doviz-mevduatlarinda-artis-devam-etti-3799343": {
-"title_tr": "Döviz mevduatlarında artış devam etti",
-"text": "TCMB verilerine göre 25 Aralık haftasında döviz mevduatları parite etkisinden arındırılmış olarak 405 milyon dolar arttı. Gerçek kişilerin mevduatları 382 milyon dolar, tüzel kişilerin mevduatı ise 22 milyon dolar artış kaydetti.",
-"facts": [
-"Dönem: 25 Aralık haftası",
-"Parite etkisinden arındırılmış döviz mevduatı artışı: 405 milyon dolar",
-"Bir önceki hafta döviz mevduatı artışı: 1 milyar 675 milyon dolar",
-"Gerçek kişilerin döviz mevduatları değişim: 382 milyon dolar artış",
-"Tüzel kişilerin döviz mevduatları değişim: 22 milyon dolar artış"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [
-"TCMB"
-],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Döviz mevduatlarında artış devam etti"
-},
-"https://www.ekonomim.com/sirketler/teamsec-finance-ilk-bono-ihracinda-375-milyon-lira-topladi-haberi-940944": {
-"title_tr": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
-"text": "Bank dışı finansman kuruluşu TeamSec Finance, Global Menkul Değerler aracılığıyla gerçekleştirdiği ilk finansman bonosu ihracında nitelikli yatırımcılardan 375 milyon lira kaynak sağladı. Şirket elde edilen fonu KOBİ'ler başta olmak üzere reel sektörün finansmanında kullanacak.",
-"facts": [
-"İhracı gerçekleştiren kurum: TeamSec Finance",
-"Aracı kurum: Global Menkul Değerler",
-"Sağlanan kaynak: 375 milyon lira",
-"İhraç türü: Finansman bonosu"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"TeamSec Finance",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
-"tries": 3,
-"tried": 1798727776
-},
 "https://www.borsagundem.com.tr/fortenin-bagli-ortakligi-499-bin-250-dolarlik-siparis-aldi": {
 "title_tr": "Forte’nin bağlı ortaklığı 499 bin 250 dolarlık sipariş aldı",
 "text": "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş., bağlı ortaklığı MilSOFT Yazılım Teknolojileri A.Ş.'nin bir savunma sanayii firmasından yazılım lisansı siparişi aldığını duyurdu. Toplam bedeli 499 bin 250 dolar olan siparişin faaliyetlere olumlu yansıyacağı öngörülüyor.",
@@ -10365,8 +10287,8 @@
 "scale": 2,
 "from": null,
 "head": "Tablo 2027'de değişti! 1 milyon TL'nin 32 günlük faiz getirisi ne kadar? İşte banka banka faizler",
-"tries": 2,
-"tried": 1798901452
+"tries": 3,
+"tried": 1798905064
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-ege-yazgandan-turkiye-ekonomisine-iliskin-kritik-degerlendirmeler-haberi-941239": {
 "title_tr": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler",
@@ -10383,8 +10305,8 @@
 "scale": 2,
 "from": null,
 "head": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler",
-"tries": 2,
-"tried": 1798901452
+"tries": 3,
+"tried": 1798905064
 },
 "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation": {
 "title_tr": "Bank of England, G7 merkez bankaları arasında en büyük güvenilirlik testiyle karşı karşıya",
@@ -10633,8 +10555,8 @@
 "scale": 2,
 "from": null,
 "head": "Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler",
-"tries": 1,
-"tried": 1798901452
+"tries": 2,
+"tried": 1798905064
 },
 "https://www.trthaber.com/haber/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-istanbul-574-yildir-turk-sehridir-969023.html": {
 "title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir",
@@ -10691,8 +10613,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz",
-"tries": 1,
-"tried": 1798901452
+"tries": 2,
+"tried": 1798905064
 },
 "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-abd-ve-israilin-irana-yonelik-saldirilarina-iliskin-aciklama-derin-endiseyle-takip-ediyoruz-43435402": {
 "title_tr": "İletişim Başkanı Duran'dan ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama: Derin endişeyle takip ediyoruz",
@@ -10879,7 +10801,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı"
+"head": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
+"tries": 1,
+"tried": 1798905064
 },
 "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories": {
 "title_tr": "Hisseler düşmeden ucuzladı ama henüz çok heyecanlanmayın",
@@ -11036,6 +10960,77 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp"
+"head": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp",
+"tries": 1,
+"tried": 1798905064
+},
+"https://www.trthaber.com/haber/gundem/bakan-fidan-irak-disisleri-bakani-huseyin-ile-gorustu-969045.html": {
+"title_tr": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü",
+"text": "Dışişleri Bakanı Hakan Fidan, Irak Dışişleri Bakanı Fuad Hüseyin ile telefon görüşmesi gerçekleştirdi. Görüşmede bölgedeki çatışmalar ve Irak'a yönelik saldırılar ele alındı.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü"
+},
+"https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html": {
+"title_tr": "Şirketler Yapay Zekaya Hangi Kararları Devredeceğine Nasıl Karar Veriyor?",
+"text": "Şirketler yüksek riskli ve finansal sonuç doğuran kararlarda yapay zekaya güvenmekten kaçınıyor ve insan denetimini şart koşuyor. Yapay zeka daha çok rutin ve tekrarlanabilir görevlerde kullanılırken, kritik kararlar insan muhakemesine bırakılıyor.",
+"facts": [
+"FICO raporuna göre yapay zeka müşteri odaklı kararların yüzde 28.5'ini alıyor",
+"Enkrypt AI araştırmasına göre yapay zeka asistanları yasaklanmış finansal tavsiye önerilerini yüzde 30 oranında verdi, basit takip sorularında bu oran yüzde 50'ye yaklaşıyor",
+"EU AI Act madde 14 yüksek riskli yapay zeka sistemlerinin gerçek kişiler tarafından denetlenmesini zorunlu kılıyor"
+],
+"impact": "",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Visa",
+"V"
+],
+[
+"Boeing",
+"BA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "How companies decide which decisions to hand to AI"
+},
+"https://www.dunya.com/foto-galeri/ekonomi/iran-savasi-sonrasi-altinda-ters-kose-pazartesi-oncesi-ilk-sinyal-geldi-galeri-852933": {
+"title_tr": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi",
+"text": "ABD ve İsrail'in İran'a yönelik saldırıları sonrasında piyasalarda pazartesi açılışı bekleniyor. Hafta sonu işlemlerinde petrol fiyatları yükselirken güvenli liman olan altında düşüş görüldü.",
+"facts": [
+"Geçen yıl savaşın başlamasının ardından ons altın yüzde 17 değer kaybetti"
+],
+"impact": "Hafta sonu işlemlerinde petrol fiyatları sert yükselirken güvenli liman olarak görülen altında düşüş yaşandı.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi"
+},
+"https://www.ntv.com.tr/turkiye/bakan-fidandan-telefon-diplomasisi-mevkidaslari-ile-onemli-gorusmeler-yapti-1758426": {
+"title_tr": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı",
+"text": "Dışişleri Bakanı Hakan Fidan, İran ve Suriye dışişleri bakanları ile telefon görüşmeleri gerçekleştirerek çatışmaların yayılmasından duyulan endişeyi iletti. Ayrıca R4 ülkeleri dışişleri bakanlarıyla acil toplantı yaparak bölgedeki gelişmeleri değerlendirdi.",
+"facts": [
+"ABD ve İsrail'in İran'a yönelik operasyonunda 27 bölgede 159 nokta vuruldu"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "NTV",
+"head": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı"
 }
 }
