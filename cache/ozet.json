@@ -1,156 +1,4 @@
 {
-"https://www.ekonomim.com/finans/haberler/altin-ve-gumuste-13-yilin-en-sert-dususu-2027-icin-uyari-haberi-940814": {
-"title_tr": "Altın ve gümüşte 13 yılın en sert düşüşü: 2027 için uyarı",
-"text": "Altın ve gümüş fiyatları yılın son işlem günündeki toparlanmaya rağmen 2013'ten bu yana en sert yıllık düşüşüne hazırlanıyor. Ocak ayındaki tarihi zirvesinden gerileyen ons altın için analistler 2027'de 3 bin 400 dolar seviyesine dikkat çekiyor.",
-"facts": [
-"Yıllık düşüş: 2013'ten bu yana en sert düşüş",
-"Ons altın değişimi: Yaklaşık yüzde 36 gerileme",
-"2027 tahmini: 3 bin 400 dolar seviyesi"
-],
-"impact": "Değerli metallerde yıllık bazda tarihi düşüşler kaydedildi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Altın ve gümüşte 13 yılın en sert düşüşü: 2027 için uyarı",
-"tries": 1,
-"tried": 1798696327
-},
-"https://www.youtube.com/watch?v=Etof5QAZDqI": {
-"title_tr": "Ekonominin gündemi Ekonomi Masası'nda",
-"text": "Ekonomi Masası programı hafta içi her gün saat 07.30 - 09.00 arasında Ekonomi Gazetesi YouTube kanalında canlı olarak yayınlanmaktadır.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Ekonominin gündemi Ekonomi Masası'nda",
-"tries": 1,
-"tried": 1798696327
-},
-"https://www.dunya.com/foto-galeri/ekonomi/altin-yilin-son-gununde-yukseldi-13-yilin-en-buyuk-kaybina-hazirlaniyor-galeri-852709": {
-"title_tr": "Altın yılın son gününde yükseldi! 13 yılın en büyük kaybına hazırlanıyor",
-"text": "Altın fiyatları bir ayı aşkın sürenin en düşük seviyesinden toparlanarak yüzde 1,3 yükseldi. Fed'in 2027'de faiz artırımlarını sürdüreceği beklentisi baskı yaratırken, altın 2013'ten bu yana en büyük yıllık kaybını kaydetmeye hazırlanıyor.",
-"facts": [
-"Günlük artış: Yüzde 1,3",
-"Yıllık kayıp: 2013'ten bu yana en büyük yıllık kayıp",
-"Fed beklentisi: 2027'de faiz artırımlarını sürdüreceği beklentisi"
-],
-"impact": "Fed beklentileri değerli metal üzerinde baskı olustursa da son günde toparlanma görüldü.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Altın yılın son gününde yükseldi! 13 yılın en büyük kaybına hazırlanıyor",
-"tries": 1,
-"tried": 1798696327
-},
-"https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories": {
-"title_tr": "Borsa Yılbaşı Arifesinde ve Yılbaşında Açık mı?",
-"text": "New Year’s Day'in cumaya denk gelmesiyle Wall Street bu yıl üç günlük bir tatil hafta sonu yaşayacak.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Is the stock market open on New Year’s Eve and New Year’s Day?"
-},
-"https://www.foreks.com/haber/detay/6b35eb7e8e9c854476983903/PICNEWS/tr/thy-den-airbus-siparislerinde-degisiklik-10-yeni-kargo-ucagi-filoya-katilacak-31-12-26/": {
-"title_tr": "THY'den Airbus Siparişlerinde Değişiklik: 10 Yeni Kargo Uçağı Filoya Katılacak",
-"text": "Türk Hava Yolları, Airbus siparişlerinde değişikliğe giderek 25 adet A350-900 modelini daha büyük kapasiteli A350-1000'e dönüştürdü ve 10 adet A350F kargo uçağı için kesin sipariş kararı aldı. Alınan bu kararların kamuoyuna açıklanması SPK Özel Durumlar Tebliği kapsamında ertelendi.",
-"facts": [
-"25 adet A350-900 siparişi A350-1000 modeline dönüştürüldü",
-"5 adet A350F kargo uçağı satın alma hakkı kesin siparişe çevrildi",
-"5 adet A350-900 satın alma hakkı kesin siparişe çevrilerek A350F kargo uçağına dönüştürüldü",
-"Toplam 10 adet yeni kargo uçağı için kesin sipariş kararı alındı",
-"Karar tarihi: 17 Aralık 2026"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Türk Hava Yolları",
-"THYAO"
-],
-[
-"Airbus",
-""
-]
-],
-"codes": [
-"THYAO"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "THY'den Airbus siparişlerinde değişiklik: 10 yeni kargo uçağı filoya katılacak"
-},
-"https://www.dunya.com/ekonomi/esnaf-kredilerinde-yeni-donem-yuzde-2-siniri-yuzde-33-sarti-haberi-852717": {
-"title_tr": "Esnaf Kredilerinde Yeni Dönem: Yüzde 2 Sınırı, Yüzde 33 Şartı",
-"text": "Resmi Gazete'de yayımlanan karara göre, Halkbank tarafından esnafa kullandırılan Hazine faiz destekli kredilerden tahsil edilecek kesinti, ücret ve komisyonların toplamı yüzde 2'yi aşamayacak. Ayrıca 2027 yılında kullanılacak işletme kredilerinde kredi tutarının en az yüzde 33'ünün faturalandırılması veya nakit çekime izin vermeyen ticari karta aktarılması zorunlu hale getirildi.",
-"facts": [
-"Kesinti, ücret ve komisyon toplamı: Kredi tutarının maksimum yüzde 2'si",
-"İşletme kredisi harcama şartı: Kredi tutarının en az yüzde 33'ünün faturalandırılması veya ticari karta aktarılması",
-"Yürürlük tarihi: 1 Ocak 2027",
-"İlgili Banka: Halkbank"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [
-[
-"Halkbank",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Esnaf kredilerinde yeni dönem: Yüzde 2 sınırı, yüzde 33 şartı"
-},
-"https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html": {
-"title_tr": "Çin, Tayvan Çatışmasında ABD Güçlerini Uzak Tutma Tatbikatı Yaptı, Pentagon Diyor",
-"text": "Pentagon'un yayımladığı yıllık rapora göre Çin ordusu, olası bir Tayvan çatışmasında ABD güçlerinin müdahalesini engelleme operasyonları tatbik etti. Raporda Çin'in 2025 yılı boyunca ada çevresinde amfibik çıkarma, hava ve deniz devriyeleri ile canlı mühimmat tatbikatlarını artırdığı belirtildi.",
-"facts": [
-"ABD silah satış paketi: 11,1 milyar dolar (Aralık 2025)",
-"Çin askeri uçak tespiti (Tayvan ADIZ): 2025 yılında yaklaşık 3.800 (2024'te 3.075)",
-"Çin hükümet gemisi tespiti: 940'a yükseldi (önceki 286)",
-"Önerilen ABD silah paketi: 14 milyar dolar"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
-},
-"https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1": {
-"title_tr": "Yapay zeka ticareti çözülürken aktivist short seller'lar canlanmanın tadını çıkarıyor",
-"text": "Yapay zeka temalı işlemlerin zayıflamasıyla aktivist short seller'lar yeniden faaliyet kazandı. Kampanyaların hedefindeki şirketlerin hisseleri 2022'den bu yana en büyük düşüşü yaşadı.",
-"facts": [
-"Hedeflenen şirketlerin hisselerinde 2022'den bu yana en büyük düşüş gerçekleşti"
-],
-"impact": "Yapay zeka odaklı şirket hisselerinde satış baskısı arttı.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Activist short sellers enjoy revival as AI trade unravels"
-},
 "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1": {
 "title_tr": "Komünist Küba, Latin müttefikleri sağa kayarken izole oldu",
 "text": "Bölgedeki geleneksel müttefiklerin sağa kaymasıyla Küba yalnızlaştı. Bölgedeki geleneksel destekçiler adaya sadece ılımlı sözler ve retorikten öte bir şey vermedi.",
@@ -7707,8 +7555,8 @@
 "scale": 2,
 "from": null,
 "head": "Anthropic'ten veri ihlali itirafı! Kullanıcı bilgilerini 'istemeden' paylaşmışlar",
-"tries": 2,
-"tried": 1798791310
+"tries": 3,
+"tried": 1798862434
 },
 "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html": {
 "title_tr": "Onlarca yılın en güçlü El Nino'su 2027'de nakliye ve gıda fiyatlarını yukarı itmeye hazırlanıyor",
@@ -10319,8 +10167,8 @@
 "scale": 2,
 "from": null,
 "head": "Gebze müteahhitlerinden ortak üretim modeli",
-"tries": 2,
-"tried": 1798836877
+"tries": 3,
+"tried": 1798862434
 },
 "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "New York'ta kamyon patlaması sekiz kişiyi yaraladı",
@@ -11212,8 +11060,8 @@
 "scale": 2,
 "from": null,
 "head": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
-"tries": 2,
-"tried": 1798858778
+"tries": 3,
+"tried": 1798862434
 },
 "https://www.cumhuriyet.com.tr/yazarlar/jale-ozgenturk/yoksullugun-ekonomisi-2569945": {
 "title_tr": "Yoksulluğun ekonomisi",
@@ -11335,6 +11183,142 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir"
+"head": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
+"tries": 1,
+"tried": 1798862434
+},
+"https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430": {
+"title_tr": "ABD ve İsrail, İran'a saldırdı",
+"text": "ABD ve İsrail, İran'a yönelik ortak füze, hava ve insansız hava aracı saldırıları başlattı. ABD Başkanı Trump, İran'ın misilleme yapması durumunda ekonominin yok edileceği tehdidinde bulunurken, İran ise bölgedeki ABD ve İsrail hedeflerine karşı misilleme saldırılarının başladığını duyurdu. Çatışmaların tırmanması nedeniyle BAE'ye yönelik seyahat uyarısı en yüksek seviyeye çıkarıldı.",
+"facts": [
+"Fordo Nükleer Tesisi saldırıya uğradı",
+"BAE hava savunma sistemleri 5. kez füze tehdidi tespit etti",
+"ABD'nin BAE için seyahat uyarısı seviyesi: 4"
+],
+"impact": "Orta Doğu'daki çatışmaların ve nükleer tesislerin hedef alınmasının enerji ve altyapı güvenliği üzerinde risk oluşturması beklenmektedir.",
+"importance": 10,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "ABD ve İsrail, İran'a saldırdı"
+},
+"https://www.aa.com.tr/tr/dunya/abdden-katardaki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagrisi/4178956": {
+"title_tr": "ABD'den Katar'daki vatandaşlarına bulundukları yerlerde kalmaları çağrısı",
+"text": "ABD, güvenlik riskleri ve silahlı çatışma riski gerekçesiyle Katar'daki vatandaşlarına bulundukları yerlerde kalma çağrısı yaptı ve rutin konsolosluk hizmetlerini ikinci bir duyuruya kadar iptal etti. ABD Dışişleri Bakanlığı Katar'a ilişkin seyahat uyarısını 4. seviyeye yükseltti. Bölgedeki artan çatışmalar ve İran destekli unsurların saldırı tehditleri nedeniyle seyahatlerde aksamalara karşı hazırlıklı olunması istendi.",
+"facts": [
+"Katar için seyahat uyarısı seviyesi: 4"
+],
+"impact": "Bölgesel çatışmaların yayılma riskinin artması güvenli varlıklara yönelimi tetikleyebilir.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'den Katar'daki vatandaşlarına bulundukları yerlerde kalmaları çağrısı"
+},
+"https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949": {
+"title_tr": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+"text": "İran Atom Enerjisi Kurumu, Kum kentindeki Fordo Nükleer Tesisi'ne ABD ve İsrail tarafından saldırı düzenlendiğini açıkladı. Tesiste hasar meydana gelip gelmediği konusunda henüz bilgi verilmedi. Fordo, Natanz'ın ardından ülkenin ikinci ana nükleer tesisi olarak biliniyor.",
+"facts": [
+"Hedeflenen tesis: Fordo Nükleer Tesisi"
+],
+"impact": "Nükleer tesislerin hedef alınması jeopolitik riskleri ve enerji fiyatları üzerindeki yukarı yönlü baskıyı artırmaktadır.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı"
+},
+"https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi/4178917": {
+"title_tr": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk tüm bombaların anası atıldı",
+"text": "ABD ordusu, İran'a yönelik başlattığı Destansı Öfke operasyonunun ilk saatinde Hürmüz Boğazı'ndaki bir adaya 10 tonluk GBU-43/B (MOAB) bombasının atıldığını duyurdu. Bu hamleyle ABD, söz konusu nükleer olmayan en büyük bombasını tarihte ilk kez İran'a karşı kullanmış oldu.",
+"facts": [
+"Kullanılan bomba: GBU-43/B (MOAB)",
+"Bomba ağırlığı: Yaklaşık 9 bin 800 kilogram"
+],
+"impact": "Askeri operasyonların şiddetinin artması bölgedeki risk primini yükseltmektedir.",
+"importance": 8,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"MOAB"
+],
+"scale": 2,
+"from": "AA",
+"head": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı"
+},
+"https://www.aa.com.tr/tr/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti/4178854": {
+"title_tr": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Celili, ABD-İsrail saldırılarında hayatını kaybetti",
+"text": "Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili, eşi ve oğluyla birlikte ABD ve İsrail saldırılarında yaşamını yitirdi. Celili, İran siyasetinde önemli bir muhafazakar figür ve nükleer başmüzakereci olarak görev yapmıştı.",
+"facts": [
+"Ölen kişi: Said Celili (Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri)",
+"Hayatını kaybeden diğer kişiler: Eşi Fatma Celili ve oğlu Seccad Celili",
+"Etkilenen ülke: İran"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Celili, ABD-İsrail saldırılarında hayatını kaybetti"
+},
+"https://www.dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852": {
+"title_tr": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
+"text": "Türk Telekom, 2026 sonu itibarıyla fiber ağ uzunluğunu 613 bin kilometreye ve fiber hane kapsamasını yaklaşık 35,2 milyona çıkardı. Şirket, 2027 yılında 5G, yeni nesil teknolojiler ve yenilenebilir enerji yatırımlarına devam edecek.",
+"facts": [
+"Fiber ağ uzunluğu: 613 bin kilometre",
+"Fiber hane kapsaması: yaklaşık 35,2 milyon",
+"Fiberle bağlı baz istasyonu oranı: %68",
+"Hedef dönem: 2027"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Türk Telekom",
+"TTKOM"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek"
+},
+"https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e": {
+"title_tr": "Kongre ve Trump",
+"text": "Demokratlar ile başkan arasındaki olası anlaşmazlıklar İran'dan azil sürecine kadar geniş bir yelpazede ele alınıyor. İki taraf arasında yaklaşan ihtilaflar Washington gündemini meşgul ediyor.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Congress vs Trump"
+},
+"https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481": {
+"title_tr": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+"text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Togg'un 2026 yılı üretim ve yoldaki araç sayılarını açıkladı. 2026 yılında 61 bin 222 Togg üretildiği ve yollara çıkan toplam Togg sayısının 150 bin 52'ye ulaştığı belirtildi.",
+"facts": [
+"2026 üretimi: 61 bin 222 Togg",
+"Yollara çıkan toplam Togg sayısı: 150 bin 52"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı"
 }
 }
