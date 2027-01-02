@@ -1,102 +1,4 @@
 {
-"https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761": {
-"title_tr": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
-"text": "2026 yılında TL mevduatın brüt getiri endeksi yüzde 44'ü aşarken, dolar yüzde 20 ve euro yüzde 8'in üzerinde yükseliş kaydetti. Altın, gümüş ve kripto paralarda kayıplar öne çıktı. TÜİK verilerine göre yılın ilk 11 ayında enflasyon yüzde 28,94 olarak gerçekleşti.",
-"facts": [
-"TL mevduat brüt getiri endeksi: Yüzde 44'ü aştı",
-"Dolar artışı: Yüzde 20'nin üzerinde",
-"Euro artışı: Yüzde 8'in üzerinde",
-"11 aylık enflasyon (TÜİK): Yüzde 28,94"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
-"tries": 3,
-"tried": 1798730614
-},
-"https://www.foreks.com/haber/detay/6b364b02d8174607027a11bc/PICNEWS/tr/wall-street-yili-satisla-kapatmaya-hazirlaniyor-petrol-ve-faiz-baskisi-artti-31-12-26/": {
-"title_tr": "Wall Street yılı satışla kapatmaya hazırlanıyor: Petrol ve faiz baskısı arttı",
-"text": "ABD borsaları petrol fiyatlarındaki sert yükseliş ve tahvil getirilerinin artmasıyla geriledi. Brent petrol 89 doların üzerine çıkarken, ABD 10 yıllık tahvil getirisi yüzde 5,14'e yükseldi. Bu gelişmeler yatırımcıların enflasyon endişelerini artırarak piyasalarda satış baskısı yarattı.",
-"facts": [
-"Nasdaq 100 futures: yüzde 0,55 geriledi",
-"S&P 500 futures: yüzde 0,5 geriledi",
-"Dow Jones futures: yüzde 0,5 geriledi",
-"S&P 500 yılbaşından bu yana getiri: yüzde 7,1",
-"Nasdaq Composite yılbaşından bu yana getiri: yüzde 6,4",
-"Dow Jones yılbaşından bu yana getiri: yüzde 4,0",
-"SpaceX hisseleri: yüzde 2 değer kaybetti",
-"Nvidia hisseleri: yüzde 2'nin üzerinde değer kaybetti"
-],
-"impact": "Petrol fiyatlarındaki artış ve tahvil getirilerindeki yükseliş ABD borsalarında satış baskısına ve doların değer kazanmasına neden oldu.",
-"importance": 7,
-"area": "piyasa",
-"companies": [
-[
-"SpaceX",
-""
-],
-[
-"Nvidia",
-"NVDA"
-],
-[
-"Meta",
-"META"
-],
-[
-"Antofagasta",
-""
-],
-[
-"Glencore",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Wall Street yılı satışla kapatmaya hazırlanıyor: Petrol ve faiz baskısı arttı"
-},
-"https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342": {
-"title_tr": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
-"text": "Türkiye Cumhuriyet Merkez Bankası haftalık menkul kıymet istatistiklerini yayımladı. Yurt dışı yerleşikler 25 Aralık haftasında 246,8 milyon dolarlık hisse senedi alımı gerçekleştirdi. Aynı dönemde yabancı yatırımcıların tahvil alımı 39 milyon dolar seviyesinde gerçekleşti.",
-"facts": [
-"Hisse alımı (25 Aralık haftası): 246,8 milyon dolar",
-"Tahvil alımı (25 Aralık haftası): 39 milyon dolar",
-"Tahvil alımı (18 Aralık haftası): 30 milyon dolar"
-],
-"impact": "Yabancı yatırımcının menkul kıymet alımlarına devam etmesi piyasa güvenini destekledi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı"
-},
-"https://www.bloomberght.com/ithalat-rejimi-ve-ilave-gumruk-vergilerine-guncelleme-3799354": {
-"title_tr": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
-"text": "Resmi Gazete'de yayımlanan kararlarla Türkiye'nin 2027 yılı ithalat rejimi ve ilave gümrük vergileri revize edildi. Yapılan düzenlemeler tarım, otomotiv, tekstil, kimya ve elektronik gibi geniş bir ürün yelpazesini kapsıyor. Belirli ürünlerde gümrük vergileri yüzde 225'e kadar yükselirken, bazı ithalatlar için geçiş dönemi ve vergi muafiyetleri getirildi.",
-"facts": [
-"Tarım ürünleri ithalat vergisi: %225'e kadar",
-"Tahıl ithalat vergisi: %130'a kadar",
-"Geçiş dönemi tescil tarihi: 31 Ocak",
-"Kaplamalı kumaş ithalat muafiyeti: 8 milyon metrekare (2027 sonuna kadar)"
-],
-"impact": "",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İthalat rejimi ve ilave gümrük vergilerine güncelleme"
-},
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-rizede-968634.html": {
 "title_tr": "Cumhurbaşkanı Erdoğan Rize'de",
 "text": "Cumhurbaşkanı Recep Tayyip Erdoğan, ailesiyle vakit geçirmek üzere Rize'nin Güneysu ilçesine geldi. Güneysu Merkez Camisi önünde vatandaşlarlalaşan Erdoğan, çocuklara harçlık verdiktan sonra konutuna geçti.",
@@ -10532,8 +10434,8 @@
 "scale": 2,
 "from": null,
 "head": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü",
-"tries": 2,
-"tried": 1798911008
+"tries": 3,
+"tried": 1798915174
 },
 "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html": {
 "title_tr": "Şirketler Yapay Zekaya Hangi Kararları Devredeceğine Nasıl Karar Veriyor?",
@@ -10575,8 +10477,8 @@
 "scale": 2,
 "from": null,
 "head": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi",
-"tries": 2,
-"tried": 1798911008
+"tries": 3,
+"tried": 1798915174
 },
 "https://www.ntv.com.tr/turkiye/bakan-fidandan-telefon-diplomasisi-mevkidaslari-ile-onemli-gorusmeler-yapti-1758426": {
 "title_tr": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı",
@@ -10668,8 +10570,8 @@
 "scale": 2,
 "from": null,
 "head": "Bakan Fidan, R4 ülkelerinin dışişleri bakanları ile acil toplantı düzenledi",
-"tries": 1,
-"tried": 1798911008
+"tries": 2,
+"tried": 1798915174
 },
 "https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-iran-ile-muzakere-safhasi-kapandi/4180555": {
 "title_tr": "ABD Savunma Bakanı Hegseth: \"İran ile müzakere safhası kapandı\"",
@@ -10772,21 +10674,6 @@
 "scale": 2,
 "from": null,
 "head": "Over 1,000 flights across the Middle East cancelled"
-},
-"https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidandan-cnn-turkte-aciklamalar-43435499": {
-"title_tr": "Dışişleri Bakanı Hakan Fidan'dan CNN Türk'te açıklamalar",
-"text": "Dışişleri Bakanı Hakan Fidan, Orta Doğu'daki savaşın ekonomik ve siyasi maliyetlerine dikkat çekti. Savaşın durdurulması için diplomatik girişimlerin sürdüğünü ve Cumhurbaşkanı Erdoğan'ın Trump ile görüştüğünü belirtti.",
-"facts": [
-"Savaşın yeniden başlama tarihi: 28 Şubat 2026"
-],
-"impact": "",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "Dışişleri Bakanı Hakan Fidan'dan CNN Türk'te açıklamalar"
 },
 "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1": {
 "title_tr": "İran'ın bulunması zor dini lideri hedef haline geldi",
@@ -10952,7 +10839,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul"
+"head": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+"tries": 1,
+"tried": 1798915174
 },
 "https://www.bloomberght.com/trump-mucteba-hamaney-oldu-3799453": {
 "title_tr": "Trump: Hamaney generalleriyle birlikte öldü",
@@ -10979,5 +10868,76 @@
 "scale": 2,
 "from": null,
 "head": "Iran’s Mojtaba Khamenei killed in US-Israeli strikes, Trump says"
+},
+"https://www.ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b": {
+"title_tr": "Eisenkot İsrail'i Neden İran'la Savaşa Geri Götürdü?",
+"text": "İran'ın acil bir tehdit oluşturmadığını daha önce söyleyen yeni başbakan, Donald Trump ile görüştükten sonra tutumunu sertleştirdi. Bu gelişme, İsrail'in İran ile yeniden çatışma sürecine girmesine yol açtı.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Why Eisenkot took Israel back to war with Iran"
+},
+"https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidandan-cnn-turkte-aciklamalar-43435499": {
+"title_tr": "Dışişleri Bakanı Hakan Fidan: İran'a Saldırıyı Tasvip Etmemiz Mümkün Değil",
+"text": "Dışişleri Bakanı Hakan Fidan, ABD ve İsrail'in İran'a yönelik saldırılarını tasvip etmediklerini ve Türkiye'nin savaşı durdurmak için diplomatik çabalar yürüttüğünü belirtti. Savaşın ekonomik ve siyasi maliyetlerine dikkat çeken Fidan, bir numaralı görevin ateşin ülkeye sıçramasını önlemek olduğunu vurguladı. Cumhurbaşkanı Erdoğan'ın ABD Başkanı Trump ile görüşerek savaşın durdurulması gerektiği mesajını ilettiğini aktardı.",
+"facts": [],
+"impact": "Bölgesel çatışmaların yayılması devletlerin borçlanma tavanlarını yükseltirken, petrokimya tesislerinin vurulması piyasalarda tedirginlik yaratmaktadır.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Dışişleri Bakanı Hakan Fidan: İran'a saldırıyı tasvip etmemiz mümkün değil"
+},
+"https://www.hurriyet.com.tr/gundem/ozgur-ozel-abd-ve-israilin-irana-baslattiklari-saldirilari-siddetle-kiniyoruz-43435532": {
+"title_tr": "Özgür Özel: ABD ve İsrail’in İran’a Başlattıkları Saldırıları Şiddetle Kınıyoruz",
+"text": "CHP Genel Başkanı Özgür Özel, ABD ve İsrail'in İran'a yönelik saldırılarını şiddetle katarak bu adımların bölgeyi yeni krizlere sürüklediğini belirtti. İktidarı Türkiye'yi savaşın dışında tutmak için diplomatik imkanları seferber etmeye çağıran Özel, Türkiye toprakları ve askeri tesislerinin bu saldırılarda kullanılmaması gerektiğini vurguladı.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Özgür Özel: ABD ve İsrail’in İran’a başlattıkları saldırıları şiddetle kınıyoruz"
+},
+"https://www.trthaber.com/haber/gundem/bakan-fidan-ulusal-guvenligimizin-tehdit-edildigi-en-kucuk-senaryoda-bile-reaksiyon-gosteririz-969064.html": {
+"title_tr": "Bakan Fidan: Ulusal Güvenliğimizin Tehdit Edildiği En Küçük Senaryoda Bile Reaksiyon Gösteririz",
+"text": "Dışişleri Bakanı Hakan Fidan, İran'a yönelik saldırıların kabul edilemez olduğunu ve müzakerelerin tıkandığı bir noktada olduklarını ifade etti. Türkiye'nin ulusal güvenliğini korumak için en küçük tehditte bile reaksiyon göstereceğini belirten Fidan, taraflara onurlu bir çıkış yolu sunmak için diplomatik girişimlerin sürdüğünü kaydetti.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Bakan Fidan: Ulusal güvenliğimizin tehdit edildiği en küçük senaryoda bile reaksiyon gösteririz"
+},
+"https://www.bloomberght.com/dhmi-istanbul-ve-esenboga-havalimanlarinda-74-ucus-iptal-edildi-3799455": {
+"title_tr": "DHMİ: İstanbul ve Esenboğa havalimanlarında 74 uçuş iptal edildi",
+"text": "Irak, İran ve Suriye hava sahalarındaki kısıtlamalar nedeniyle Türkiye'deki bazı uluslararası uçuşlarda aksamalar yaşandı. İstanbul ve Esenboğa havalimanlarında toplam 74 uçuş iptal edilirken, bazı uçaklar yönlendirildi veya geri döndü. DHMİ, operasyonların güvenli yürütülmesi için koordinasyonun sürdüğünü açıkladı.",
+"facts": [
+"İptal edilen uçuş sayısı: 74",
+"Alternatif havalimanlarına yönlendirilen uçuş sayısı: 16 (İstanbul Havalimanı)",
+"Geri dönüş gerçekleştiren uçak sayısı: 6 (Sabiha Gökçen Havalimanı)",
+"Etkilenen hava sahaları: Irak, İran, Suriye",
+"Tarih: 2 Ocak 2027"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "DHMİ: İstanbul ve Esenboğa havalimanlarında 74 uçuş iptal edildi"
 }
 }
