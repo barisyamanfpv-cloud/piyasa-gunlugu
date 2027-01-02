@@ -1,441 +1,4 @@
 {
-"https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4176456": {
-"title_tr": "Borsa güne yükselişle başladı",
-"text": "Borsa İstanbul BIST 100 endeksi güne önceki kapanışa göre 17,42 puan ve yüzde 0,15 artışla 11.534,27 puandan başladı. Analistler TCMB verileri ile ABD işsizlik maaşı başvurularını takip edecek.",
-"facts": [
-"BIST 100 açılış: 11.534,27 puan",
-"Önceki kapanış: 11.516,85 puan",
-"BIST 100 günlük değişim: %0,15 artış",
-"Bankacılık endeksi değişim: %0,10 artış",
-"Holding endeksi değişim: %0,01 artış",
-"BIST 100 direnç seviyeleri: 11.600 ve 11.700 puan",
-"BIST 100 destek seviyeleri: 11.400 ve 11.300 puan"
-],
-"impact": "Borsa İstanbul güne alıcılı bir seyirle başladı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"BDDK",
-"TCMB"
-],
-"scale": 2,
-"from": "AA",
-"head": "Borsa güne yükselişle başladı"
-},
-"https://www.foreks.com/haber/detay/6b360010d8174607027a101c/PICNEWS/tr/otokar-hisseleri-110-6-milyon-euroluk-ihracat-anlasmasiyla-yukseldi-31-12-26/": {
-"title_tr": "Otokar hisseleri 110,6 milyon euroluk ihracat anlaşmasıyla yükseldi",
-"text": "Otokar, 110,6 milyon euro tutarında zırhlı araç ihracat sözleşmesi imzaladığını duyurdu. Açıklamanın ardından şirketin hisseleri gün içinde yüzde 7,43 prim yaptı.",
-"facts": [
-"Kapsam: ARMA 6x6 zırhlı araç tedariği ve entegre lojistik destek",
-"Teslimat dönemi: 2028 - 2030 sonu",
-"Hisse gün içi en yüksek: 310,75 TL",
-"Hisse gün içi prim: %7,43"
-],
-"impact": "Otokar hisseleri ihracat sözleşmesi haberiyle güçlü bir yükseliş yaşadı.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Otokar",
-"OTKAR"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Otokar hisseleri 110,6 milyon euroluk ihracat anlaşmasıyla yükseldi"
-},
-"https://www.ekonomim.com/ekonomi/dis-ticaret-acigi-kasimda-yuzde-30-artti-haberi-940878": {
-"title_tr": "Dış ticaret açığı kasımda yüzde 30 arttı",
-"text": "TÜİK verilerine göre Kasım ayında dış ticaret açığı yıllık bazda yüzde 30,1 artarak 10 milyar 421 milyon dolara yükseldi. İhracat yüzde 9,1, ithalat ise yüzde 14,6 artış kaydetti.",
-"facts": [
-"Dış ticaret açığı yıllık değişim: %30,1 artış",
-"İhracatın ithalatı karşılama oranı: %70,2"
-],
-"impact": "Dış ticaret açığındaki artış ekonomi ve dış denge açısından takip ediliyor.",
-"importance": 9,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Dış ticaret açığı kasımda yüzde 30 arttı"
-},
-"https://www.sozcu.com.tr/cumhurbaskani-erdogan-in-yeni-yil-programi-belli-oldu-p395127": {
-"title_tr": "Cumhurbaşkanı Erdoğan'ın yeni yıl programı belli oldu",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, yeni yılı Rize'deki baba ocağında ailesiyle birlikte karşılayacak. Programı kapsamında Rize Valiliği ve Rize Belediyesi'ni ziyaret ederek projeler hakkında bilgi alacak.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "Cumhurbaşkanı Erdoğan'ın yeni yıl programı belli oldu"
-},
-"https://www.aa.com.tr/tr/dunya/abdli-gazeteci-carlsondan-savunma-bakani-hegsethin-baskan-adayligina-hazirlandigi-iddiasi/4176439": {
-"title_tr": "ABD'li gazeteci Carlson'dan Savunma Bakanı Hegseth'in başkan adaylığına hazırlandığı iddiası",
-"text": "Gazeteci Tucker Carlson, ABD Savunma Bakanı Pete Hegseth'in yakın çevrelerine başkan adaylığı planından bahsettiğini öne sürdü. İddiaya göre Hegseth ve CENTCOM Komutanı Brad Cooper, ABD Başkanı Donald Trump'ı İran'a yönelik geniş çaplı askeri saldırıları yeniden başlatmaya ikna etmeye çalışıyor.",
-"facts": [
-"İran ve Küba'ya yönelik saldırılara destek: %26"
-],
-"impact": "",
-"importance": 3,
-"area": "siyaset",
-"companies": [
-[
-"CBS News",
-""
-],
-[
-"X",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD'li gazeteci Carlson'dan Savunma Bakanı Hegseth'in başkan adaylığına hazırlandığı iddiası"
-},
-"https://www.dunya.com/ekonomi/is-yerlerine-yeni-zorunluluk-100-ve-uzeri-calisani-olan-isletmeleri-kapsiyor-haberi-852733": {
-"title_tr": "İş yerlerine yeni zorunluluk: 100 ve üzeri çalışanı olan işletmeleri kapsıyor",
-"text": "Çalışma ve Sosyal Güvenlik Bakanlığı tarafından yayımlanan yönetmelik değişikliğiyle, iş yerlerinin acil durumlara hazırlık kapasitesinin artırılması amaçlandı. Bu kapsamda 100 ve üzeri çalışanı bulunan iş yerlerinde taşınabilir otomatik şok cihazı bulundurulması zorunlu kılınırken, yangın ve diğer acil durumlar için düzenli tatbikat yapılması şartı getirildi.",
-"facts": [
-"500 ve üzeri çalışan için yürürlük tarihi: 1 Ocak",
-"200-499 çalışan için yürürlük tarihi: 1 Ocak 2028",
-"100-199 çalışan için yürürlük tarihi: 1 Ocak 2029"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İş yerlerine yeni zorunluluk: 100 ve üzeri çalışanı olan işletmeleri kapsıyor"
-},
-"https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469": {
-"title_tr": "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi",
-"text": "ABD istihbarat ve siber güvenlik kurumları, yapay zeka laboratuvarlarının matematiksel keşiflerinin geleneksel şifreleme yöntemlerini riske attığını açıkladı. Kurumlar, hassas bilgilerin korunması için kuantum sonrası kriptografiye geçişin hızlandırılması çağrısında bulundu.",
-"facts": [
-"Öncelik verilmesi istenen kategoriler: 4 kategori",
-"Örnek gösterilen yöntemler: P-256 tabanlı algoritmalar ve P-384 ile P-521 dışındaki asal cisim eliptik eğrilerine dayalı kriptografi yöntemleri"
-],
-"impact": "",
-"importance": 5,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"ODNI",
-"ONCD",
-"CISA",
-"NIST"
-],
-"scale": 2,
-"from": "AA",
-"head": "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi"
-},
-"https://www.foreks.com/haber/detay/6b35fcb140c5af52fdc4974e/PICNEWS/tr/baincompany-bu-yil-birlesme-ve-satin-alma-hacmi-5-6-trilyon-dolari-bulur-31-12-26/": {
-"title_tr": "Bain&Company: Bu yıl birleşme ve satın alma hacmi 5,6 trilyon doları bulur",
-"text": "Bain&Company'nin raporuna göre küresel birleşme ve satın alma işlemlerinin toplam değeri 2026 yılında 5,6 trilyon dolara ulaşarak rekor kırmaya hazırlanıyor. Şirketler ölçek odaklı işlemler yerine gelir büyümesini hızlandıran kapsam genişletici ve yapay zeka bağlantılı yatırımlara odaklanıyor. Bu eğilim, şirketlerin gelecekteki belirsizliklere karşı esneklik kazanma çabasını yansıtıyor.",
-"facts": [
-"Küresel M&A işlem değeri artışı: Yüzde 16",
-"2026 yılı toplam M&A işlem değeri öngörüsü: 5,6 trilyon dolar",
-"Stratejik M&A işlem değeri: 3,4 trilyon dolar",
-"Girişim sermayesi kaynaklı M&A değeri: 753 milyar dolar",
-"Finansal yatırımcıların işlem değeri düşüşü: Yüzde 20",
-"Finansal yatırımcıların işlem değeri: 764 milyar dolar",
-"Faaliyet alanını genişletmeye yönelik stratejik işlemler oranı: Yüzde 67",
-"2025-2035 dönemi beklenen yapay zeka kâr yaratımı veya yeniden dağıtımı: 4,7 trilyon dolar"
-],
-"impact": "Yapay zeka ve teknoloji odaklı büyük ölçekli birleşme ve satın almalar, şirketlerin stratejik esneklik kazanmasını sağlayarak küresel piyasalardaki dönüşüm süreçlerini hızlandırıyor.",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Bain&Company: Bu yıl birleşme ve satın alma hacmi 5,6 trilyon doları bulur"
-},
-"https://www.aa.com.tr/tr/dunya/cnn-ciae-gore-kubanin-ihalari-abd-ana-karasina-ulasabilecek-menzile-sahip-degil/4176440": {
-"title_tr": "CNN: CIA'e göre, Küba'nın İHA'ları, ABD ana karasına ulaşabilecek menzile sahip değil",
-"text": "CNN'in kaynaklara dayandırdığı haberine göre CIA istihbarat bulguları, Küba'nın yerli İHA'larının ABD ana karasına ulaşabilecek menzile sahip olmadığını ortaya koydu. Bu durum, ABD Başkanı Donald Trump'ın 28 Aralık'ta Küba'nın İHA ve füze programına düzenlediği askeri saldırının gerekçesini sorgulatıyor. Saldırı sonrasında Küba Dışişleri Bakanlığı Washington ile diplomatik ilişkilerin kesildiğini duyurdu.",
-"facts": [
-"ABD saldırı tarihi: 28 Aralık",
-"Küba'nın konumu: Florida kıyılarının yaklaşık 145 kilometre güneyi"
-],
-"impact": "ABD'nin Küba'ya düzenlediği askerî saldırı ve sonrasında diplomatik ilişkilerin kesilmesi, bölgedeki jeopolitik riskleri artırdı.",
-"importance": 7,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "CNN: CIA'e göre, Küba'nın İHA'ları, ABD ana karasına ulaşabilecek menzile sahip değil"
-},
-"https://www.borsagundem.com.tr/bursa-cimento-sermaye-artirimindan-151-milyar-tl-sagladi": {
-"title_tr": "Bursa Çimento, sermaye artırımından 1,51 milyar TL sağladı",
-"text": "Bursa Çimento Fabrikası A.Ş., bedelli sermaye artırımından toplam 1.507.617.558,43 TL fon sağlandığını açıkladı. Rüçhan haklarının kullanımının ardından kalan nominal değerli paylar Borsa İstanbul Birincil Piyasası'nda satışa sunuldu. Şirketin çıkarılmış sermayesi bu süreçte 1,5 milyar TL'den 4,5 milyar TL'ye yükseltildi.",
-"facts": [
-"Toplam sağlanan fon: 1.507.617.558,43 TL",
-"Rüçhan haklarından elde edilen tutar: 1.484.454.987,96 TL",
-"Birincil Piyasa satış tutarı: 23.162.570,47 TL",
-"SPK onay tarihi: 2 Aralık 2026",
-"Çıkarılmış sermaye yeni tutarı: 4,5 milyar TL",
-"Çıkarılmış sermaye eski tutarı: 1,5 milyar TL",
-"Nakit artırım tutarı: 1,5 milyar TL",
-"İç kaynaklardan artırım tutarı: 1,5 milyar TL"
-],
-"impact": "Sermaye artırımı sonucunda şirketin mali yapısı güçlenirken, sağlanan fonlar bilanço büyüklüğünü destekledi.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Bursa Çimento",
-"BUCIM"
-]
-],
-"codes": [
-"BUCIM"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Bursa Çimento, sermaye artırımından 1,51 milyar TL sağladı"
-},
-"https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html": {
-"title_tr": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor",
-"text": "Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliği iş birliğiyle geliştirilen Güvenli Ödeme Sistemi, 1 Aralık 2026'da isteğe bağlı olarak hayata geçirildi. Dolandırıcılık risklerine karşı kurulan sistem, 1 Ocak'tan itibaren zorunlu hale gelecek. Satış bedeli tapu devri gerçekleşene kadar havuz hesabında tutulacak.",
-"facts": [
-"Zorunlu uygulama tarihi: 1 Ocak 2026",
-"İsteğe bağlı uygulama başlangıcı: 1 Aralık 2026",
-"Havuz hesabı işleticisi bankalar: Ziraat Bankası, VakıfBank, Halkbank, Vakıf Katılım"
-],
-"impact": "",
-"importance": 2,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor"
-},
-"https://www.dunya.com/foto-galeri/ekonomi/15-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852728": {
-"title_tr": "1.5 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-"text": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları %45'e ulaştı ve 1,5 milyon TL'nin 32 günlük getirisi netleşti.",
-"facts": [
-"Mevduat faiz oranları azami seviye: %45",
-"Anapara tutarı: 1.500.000 TL",
-"Vade: 32 gün"
-],
-"impact": "",
-"importance": 3,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "1.5 milyon TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-"tries": 3,
-"tried": 1798713341
-},
-"https://www.foreks.com/haber/detay/6b3607bb40c5af52fdc497a4/PICNEWS/tr/musk-tan-nvidia-yi-sevindirecek-aciklama-spacex-in-cip-sayisi-1-2-milyonu-asti-31-12-26/": {
-"title_tr": "Musk'tan Nvidia'yı sevindirecek açıklama: SpaceX'in çip sayısı 1,2 milyonu aştı",
-"text": "SpaceX CEO'su Elon Musk, şirketin faal durumdaki Nvidia GPU sayısının 1,2 milyonu aştığını açıkladı. Yapay zeka altyapı yatırımlarındaki bu hızlı artış, çip üreticisi Nvidia'nın satış beklentilerini destekliyor. Ancak dev yatırımların kârlılığı, gelecekteki GPU kiralama fiyatlarının seviyesine bağlı bulunuyor.",
-"facts": [
-"Faal Nvidia Blackwell GPU sayısı: 1,2 milyon",
-"GB300 model çip sayısı: 1 milyon",
-"SpaceX üçüncü çeyrek toplam geliri: 14,6 milyar dolar",
-"Yapay zeka birimi geliri: 7,56 milyar dolar",
-"Starlink gelirleri: 5,25 milyar dolar",
-"SpaceX tahmini toplam gelirleri: 2026'da 49,2 milyar dolar, 2027'de 185 milyar dolar, 2028'de 345 milyar dolar"
-],
-"impact": "SpaceX'in artan altyapı yatırımları Nvidia'nın 2027 yılı satış beklentilerini desteklerken, büyük müşterilere bağımlılığın artması risk oluşturuyor.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"SpaceX",
-""
-],
-[
-"Nvidia",
-"NVDA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Musk'tan Nvidia'yı sevindirecek açıklama: SpaceX'in çip sayısı 1,2 milyonu aştı"
-},
-"https://www.borsagundem.com.tr/merrill-lynchin-migrostaki-payi-yuzde-5in-altina-indi": {
-"title_tr": "Merrill Lynch’in Migros’taki payı yüzde 5’in altına indi",
-"text": "Merkezi Kayıt Kuruluşu 30 Aralık 2026 tarihli pay sahipliği raporuna göre, Merrill Lynch International'ın Migros ve Sanifoam'daki pay oranları geriledi. Pasifik GYO ve Ulusal Faktoring'de ise pay oranları ve nominal değerlerde artış kaydedildi. Şirketlerin kendi sermayelerindeki paylarında da değişimler yaşandı.",
-"facts": [
-"Migros (MGROS) pay oranı: yüzde 5,048'den yüzde 4,890'a geriledi",
-"Sanifoam (SANFM) pay oranı: yüzde 3,435'ten yüzde 2,886'ya indi",
-"Pasifik GYO (PSGYO) Cem Okullu pay oranı: yüzde 2,869'dan yüzde 3,129'a yükseldi",
-"Ulusal Faktoring (ULUFA) kendi sermayesindeki pay oranı: yüzde 9,861'den yüzde 10'a yükseldi"
-],
-"impact": "İlgili şirketlerin hisselerinde pay sahipliği değişimleri nedeniyle hisse bazlı hareketlilik görülebilir.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Migros",
-"MGROS"
-],
-[
-"Sanifoam Endüstri",
-"SANFM"
-],
-[
-"Pasifik Gayrimenkul Yatırım Ortaklığı",
-"PSGYO"
-],
-[
-"Ulusal Faktoring",
-"ULUFA"
-]
-],
-"codes": [
-"MGROS",
-"SANFM",
-"PSGYO",
-"ULUFA"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Merrill Lynch’in Migros’taki payı yüzde 5’in altına indi"
-},
-"https://www.ekonomim.com/ekonomi/hukuk-muhakemeleri-kanunu-hakem-ucret-tarifesi-resmi-gazetede-haberi-940868": {
-"title_tr": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Resmi Gazete'de",
-"text": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Anlaşmazlık konusu değere ve hakem sayısına göre uygulanacak ödeme oranları kademeli olarak belirlendi. Buna göre ilk 500 bin liradan 10 milyon lirayı aşan tutarlara kadar farklı yüzde oranları uygulanacak.",
-"facts": [
-"İlk 500 bin lira için tek hakeme yüzde 5, 3 veya daha fazla hakeme yüzde 8 ödenecek",
-"Sonra gelen 500 bin lira için tek hakeme yüzde 4, 3 veya daha fazla hakeme yüzde 7 ödenecek",
-"Sonra gelen 1 milyon lira için tek hakeme yüzde 3, 3 veya daha fazla hakeme yüzde 6 ödenecek",
-"Sonra gelen 3 milyon lira için tek hakeme yüzde 2, 3 veya daha fazla hakeme yüzde 4 ödenecek",
-"Sonra gelen 5 milyon lira için tek hakeme yüzde 1, 3 veya daha fazla hakeme yüzde 2 ödenecek",
-"10 milyon liradan fazla değer için tek hakeme yüzde 0,1, 3 veya daha fazla hakeme yüzde 0,2 ödenecek"
-],
-"impact": "Hukuki uyuşmazlıklar ve tahkim süreçlerindeki maliyetleri doğrudan düzenleyen idari bir gelişmedir.",
-"importance": 2,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Resmi Gazete'de"
-},
-"https://www.trthaber.com/haber/gundem/bakan-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-968491.html": {
-"title_tr": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-"text": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile telefon görüşmesi gerçekleştirdi. Görüşmede güncel bölgesel ve diplomatik konuların ele alınması bekleniyor.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü"
-},
-"https://www.ekonomim.com/kuresel-ekonomi/cin-ekonomisinde-yil-sonu-freni-fabrikalarda-siparisler-sert-geriledi-haberi-940861": {
-"title_tr": "Çin ekonomisinde yıl sonu freni: Fabrikalarda siparişler sert geriledi",
-"text": "Çin'de aralık ayı imalat PMI 49,5 ile daralma bölgesinde kaldı. Yapay zeka kaynaklı ihracat ivmesinin zayıflamasıyla yeni siparişler, dış talep ve istihdam alt kalemleri şubat ayından bu yana en düşük seviyelerine geriledi.",
-"facts": [
-"İmalat PMI: 49,5",
-"Yeni siparişler, dış talep ve istihdam alt kalemleri şubat ayından bu yana en düşük seviyelerinde"
-],
-"impact": "Çin ekonomisindeki yavaşlama sinyalleri küresel talep ve emtia fiyatları üzerinde baskı yaratabilir.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Çin ekonomisinde yıl sonu freni: Fabrikalarda siparişler sert geriledi",
-"tries": 3,
-"tried": 1798713341
-},
-"https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315": {
-"title_tr": "ABD'den Çinli otomobillere 15 yıllık yasak",
-"text": "ABD Başkanı Donald Trump, Çin menşeli otomobillerin ABD pazarında satılmasını ve üretilmesini 15 yıl boyunca yasaklayan yasayı imzaladı. Düzenleme, yüzde 25'inden fazlası Çinli kuruluşlara ait şirketleri kapsarken iki ülke arasındaki ticaret gerilimini artırma riski taşıyor.",
-"facts": [
-"Yasak süresi: 15 yıl",
-"Sahiplik eşiği: Yüzde 25'inden fazlası Çinli kuruluşlara ait şirketler (2030'dan itibaren yüzde 20)",
-"ABD'li markaların Çin pazarındaki payı: 2022'deki yüzde 9'dan ilk 10 ayda yüzde 5,3'e geriledi"
-],
-"impact": "Otomotiv sektörünü ve ABD-Çin ticaret ilişkilerini doğrudan etkileyen bu düzenleme küresel tedarik zincirlerinde risk yaratabilir.",
-"importance": 7,
-"area": "siyaset",
-"companies": [
-[
-"BYD Co.",
-""
-],
-[
-"Geely Automobile Holdings Ltd",
-""
-],
-[
-"General Motors Co.",
-"GM"
-],
-[
-"Mercedes-Benz Group AG",
-"MBG"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "ABD'den Çinli otomobillere 15 yıllık yasak"
-},
-"https://www.ekonomim.com/sirketler/italyan-teknoloji-devi-gebzeli-sirketin-yuzde-51ini-satin-aldi-haberi-940859": {
-"title_tr": "İtalyan teknoloji devi, Gebzeli şirketin yüzde 51'ini satın aldı",
-"text": "İtalyan teknoloji şirketi Circle, Gebze merkezli VTEK'in yüzde 51 hissesini 950 bin dolar karşılığında devraldı. Anlaşma kapsamında şirketin kalan yüzde 49'luk payının 2030 yılına kadar devredilmesi planlanıyor.",
-"facts": [
-"Satın alınan pay: Yüzde 51",
-"İşlem tutarı: 950 bin dolar",
-"Şirketin toplam değeri: 4,5 milyon dolar",
-"Kalan payın devir hedefi: 2030 yılına kadar"
-],
-"impact": "İlgili teknoloji ve yazılım sektöründe hisse devirleri ve stratejik ortaklıklar açısından önem taşıyor.",
-"importance": 3,
-"area": "şirket",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "İtalyan teknoloji devi, Gebzeli şirketin yüzde 51'ini satın aldı",
-"tries": 3,
-"tried": 1798713341
-},
-"https://www.bloomberght.com/gram-altinda-son-durum-ne-31-aralik-2026-persembe-altin-fiyatlari-pkh1-3799307": {
-"title_tr": "Gram Altında Son Durum Ne? 31 Aralık 2026 Perşembe Altın Fiyatları",
-"text": "Altın fiyatlarında hareketlilik devam ederken ons altın 3.570 dolar seviyesinden işlem görmektedir. Gram altın ise serbest piyasada 5.949 TL seviyesinde yer almaktadır.",
-"facts": [
-"Ons altın: 3.570 dolar",
-"Ons altın günlük değişim: %1.26",
-"Gram altın alış: 5.948,05 TL",
-"Gram altın satış: 5.949,00 TL",
-"Gram altın günlük değişim: %1.60",
-"Çeyrek altın alış: 9.516,88 TL",
-"Çeyrek altın satış: 9.726,62 TL",
-"Cumhuriyet altını: 38.789,45 TL"
-],
-"impact": "Altın fiyatlarındaki günlük artış yatırımcıların odak noktasında kalmaya devam etmektedir.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Gram altında son durum ne? 31 Aralık 2026 Perşembe altın fiyatları…"
-},
 "https://www.hurriyet.com.tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43432568": {
 "title_tr": "Kabine Üyelerinden 1 Ocak'ta Düzenlenecek Filistin'e Destek Yürüyüşüne İlişkin Paylaşım",
 "text": "Kabine üyeleri, 1 Ocak'ta Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşüne katılım çağrısında bulundu. Bakanlar mazlumların yanında olduklarını vurguladı.",
@@ -10137,19 +9700,6 @@
 "from": "AA",
 "head": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki"
 },
-"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
-"title_tr": "Orta Doğu'da savaşın yeniden alevlenmesiyle ABD ve İsrail İran'a yeni saldırılar başlattı",
-"text": "ABD ve İsrail'in İran'a yönelik yeni saldırıları Orta Doğu'da çatışmaları yeniden tetikledi. Tahran yönetimi Amerikan ve İsrail hedeflerine misillemede bulunduğunu açıkladı. Bölgedeki bu gelişmeler geniş çaplı bir kaosa neden oldu.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "US and Israel launch new strikes on Iran as Middle East war reignites"
-},
 "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
 "title_tr": "ABD ve İsrail'in İran'a yeni saldırılarıyla offshore işlemlerinde oil yükseldi, bitcoin geriledi",
 "text": "ABD ve İsrail'in İran'a yönelik yeni saldırıları sonrasında offshore platformlarında crude fiyatları spiked yaptı. New Year’s Day tatili nedeniyle ABD piyasaları kapalı olmasına rağmen Hyperliquid gibi platformlarda hareketlilik yaşandı.",
@@ -10453,8 +10003,8 @@
 "scale": 2,
 "from": null,
 "head": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
-"tries": 2,
-"tried": 1798874131
+"tries": 3,
+"tried": 1798877070
 },
 "https://www.dunya.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-haberi-852803": {
 "title_tr": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
@@ -10501,8 +10051,8 @@
 "scale": 2,
 "from": null,
 "head": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?",
-"tries": 1,
-"tried": 1798874131
+"tries": 2,
+"tried": 1798877070
 },
 "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1": {
 "title_tr": "Penguin Random House'un sahibi yapay zeka kazanç artışını hedefliyor",
@@ -10608,8 +10158,8 @@
 "scale": 2,
 "from": null,
 "head": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
-"tries": 1,
-"tried": 1798874131
+"tries": 2,
+"tried": 1798877070
 },
 "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1": {
 "title_tr": "Trump'ın 12 milyar dolarlık kritik mineraller projesi ithalat anlaşmaları yapmakta zorlanıyor",
@@ -10667,8 +10217,8 @@
 "scale": 2,
 "from": null,
 "head": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak",
-"tries": 1,
-"tried": 1798874131
+"tries": 2,
+"tried": 1798877070
 },
 "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892": {
 "title_tr": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
@@ -10685,8 +10235,8 @@
 "scale": 2,
 "from": null,
 "head": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
-"tries": 1,
-"tried": 1798874131
+"tries": 2,
+"tried": 1798877070
 },
 "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD saldırılarıyla hedef alınan Havana tersanesinin içi",
@@ -10725,7 +10275,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?"
+"head": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
+"tries": 1,
+"tried": 1798877070
 },
 "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "İran'ı Vuran Saldırıların Anı: Gökyüzüne Duman Bulutları Yükseldi",
@@ -10824,7 +10376,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu"
+"head": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu",
+"tries": 1,
+"tried": 1798877070
 },
 "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Dirsekler yukarı: Carney'nin Kanada'sı Trump'a nasıl karşı koyuyor",
@@ -11009,7 +10563,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler"
+"head": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler",
+"tries": 1,
+"tried": 1798877070
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-enflasyon-buyume-ve-kur-icin-2027-tahminlerini-acikladi-haberi-941167": {
 "title_tr": "Prof. Dr. Derya Hekim Enflasyon, Büyüme ve Kur İçin 2027 Tahminlerini Açıkladı",
@@ -11024,7 +10580,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı"
+"head": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı",
+"tries": 1,
+"tried": 1798877070
 },
 "https://www.cumhuriyet.com.tr/siyaset/akp-ye-gececegi-gundemdeydi-manisa-buyuksehir-belediye-baskani-besim-dutlulu-dan-transfer-iddialarina-yanit-2569990": {
 "title_tr": "AKP'ye geçeceği gündemdeydi: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'dan 'transfer' iddialarına yanıt",
@@ -11066,7 +10624,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında"
+"head": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
+"tries": 1,
+"tried": 1798877070
 },
 "https://www.ft.com/content/948a23b7-d6d2-4c5b-9880-b7645b59f4b3": {
 "title_tr": "Ekvador'un 300 dolarlık panama şapkasının ardındaki tedarik zinciri macerası",
@@ -11209,5 +10769,403 @@
 "scale": 2,
 "from": null,
 "head": "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/halka-arzlarin-2026-karnesi-36-sirketten-27si-yatirimcisina-kaybettirdi-haberi-941187": {
+"title_tr": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi",
+"text": "Borsa İstanbul'da 2026 yılında halka arz edilen 36 şirketten sadece dokuzu yılı arz fiyatının üzerinde kapattı. Yirmi yedi şirket ise yatırımcısına kaybettirdi.",
+"facts": [
+"Toplam halka arz edilen şirket: 36",
+"Yatırımcısına kaybettiren şirket sayısı: 27",
+"En yüksek getiri: Netcad Yazılım, yüzde 65,98",
+"En sert değer kaybı: Soho Giyim ve Enerji, yüzde 71,80",
+"Arz fiyatına göre yüzde 60'ın üzerinde değer kaybeden şirket sayısı: 7"
+],
+"impact": "",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Netcad Yazılım",
+""
+],
+[
+"Soho Giyim ve Enerji",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi"
+},
+"https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034": {
+"title_tr": "BDDK, Kapital Faktoring’in faaliyet iznini iptal etti",
+"text": "BDDK, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti. Karar Resmi Gazete'nin ilgili sayısında yayımlandı.",
+"facts": [
+"Kurum: BDDK",
+"Şirket: Kapital Faktoring AŞ",
+"İşlem: Faaliyet izninin iptali",
+"Dayanak kanun: 6361 sayılı Kanun",
+"Talep: Şirketin kendi talebi doğrultusunda"
+],
+"impact": "",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Kapital Faktoring AŞ",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "BDDK, Kapital Faktoring’in faaliyet iznini iptal etti"
+},
+"https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1": {
+"title_tr": "Kongre ve Trump: Mücadele başlıyor",
+"text": "İran'dan azil süreçlerine kadar Demokratlar ile başkan arasında yaklaşan anlaşmazlıklar ele alınıyor. Kongre ile Trump arasındaki mücadelenin başladığı belirtiliyor.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Congress vs Trump: the battle begins"
+},
+"https://www.bloomberght.com/abd-ordusu-iran-a-saldirida-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-3799433": {
+"title_tr": "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+"text": "ABD ordusu, İran'a yönelik Epic Fury saldırılarının ilk saatinde Hürmüz Boğazı'ndaki bir adaya 10 tonluk GBU-43/B (MOAB) bombası attı. Bu nükleer olmayan en büyük bomba tarihinde ilk kez İran'a karşı kullanıldı.",
+"facts": [
+"Operasyon adı: Epic Fury",
+"Kullanılan bomba: GBU-43/B (MOAB) - Tüm bombaların anası",
+"Bomba ağırlığı: Yaklaşık 9 bin 800 kilogram (10 ton)",
+"Hedef: Devrim Muhafızları Ordusu'nun Hürmüz Boğazı'ndaki bir adası"
+],
+"impact": "",
+"importance": 10,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"MOAB"
+],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı"
+},
+"https://www.cumhuriyet.com.tr/siyaset/19-secim-anketinde-dikkat-ceken-tablo-yeni-parti-de-yukselis-akp-ve-chp-de-sert-dusus-2570009": {
+"title_tr": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve CHP'de sert düşüş!",
+"text": "BETİMAR Araştırma, Ağustos 2024 ile Kasım 2026 arasını kapsayan 19 seçim anketinin sonuçlarını yayımladı. Açıklanan verilere göre AKP birinci sıradaki yerini korurken YENİ Parti oy oranını artırarak ikinci sıraya yükseldi, CHP ise oy oranında sert bir düşüş yaşadı. Araştırma, partilerin son dönemdeki oy dağılımındaki değişimleri gözler önüne serdi.",
+"facts": [
+"AKP oy oranı: %31,2",
+"YENİ Parti oy oranı: %20,4",
+"DEM Parti oy oranı: %10,2",
+"MHP oy oranı: %8,7",
+"İYİ Parti oy oranı: %7,6",
+"Anahtar Parti oy oranı: %5,3",
+"CHP oy oranı: %5",
+"Zafer Partisi oy oranı: %3,5"
+],
+"impact": "Anket sonuçlarının siyasi dengeler ve parti politikaları üzerinde tartışmalara yol açması bekleniyor.",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve CHP'de sert düşüş!"
+},
+"https://www.bloomberght.com/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-saldiriya-ugradi-3799432": {
+"title_tr": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
+"text": "İran Atom Enerjisi Kurumu, ABD ve İsrail'in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı. Yapılan incelemelerde halkı tehdit edecek radyoaktif kirlilik riskine rastlanmadığı bildirildi. Tesis, ülkenin başlıca uranyum zenginleştirme merkezleri arasında yer alıyor.",
+"facts": [
+"Hedef tesis: Fordo Nükleer Tesisi",
+"Saldırıyı düzenleyenler: ABD ve İsrail",
+"Radyoaktif kirlilik riski: Tespit edilmedi"
+],
+"impact": "Jeopolitik risk algısını artırarak piyasalarda güvenli liman varlıklarına yönelimi tetiklemesi bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı"
+},
+"https://www.borsagundem.com.tr/hsbcnin-gectigimiz-ay-en-cok-alim-satim-yaptigi-hisseler-2": {
+"title_tr": "HSBC'nin geçtiğimiz ay en çok alım-satım yaptığı hisseler",
+"text": "HSBC'nin Borsa İstanbul'da geçtiğimiz ay en çok alım satım gerçekleştirdiği hisse senetleri ele alındı. Kurumun portföy hareketleri yatırımcıların odağına yerleşti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "piyasa",
+"companies": [
+[
+"HSBC",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "HSBC'nin geçtiğimiz ay en çok alım-satım yaptığı hisseler"
+},
+"https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431": {
+"title_tr": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
+"text": "Sermaye piyasaları 2026 yılına serbest fon manipülasyon tartışmalarıyla başladı. Yılın ilk önemli gelişmesi olarak MSCI, Kiler Holding'in MSCI Türkiye ana endeksine alınacağı yönündeki kararını 25 Şubat'ta geri çekti. Bloomberg Businessweek Türkiye, yenilenen içeriğiyle okuyucularla buluşuyor.",
+"facts": [
+"MSCI karar tarihi: 25 Şubat",
+"MSCI kararı: Kiler Holding'in MSCI Türkiye ana endeksine alınacağı kararının geri çekilmesi"
+],
+"impact": "İlgili hisse senedi üzerinde dönemsel dalgalanma yaratması bekleniyor.",
+"importance": 5,
+"area": "piyasa",
+"companies": [
+[
+"Kiler Holding",
+"KILER"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık"
+},
+"https://www.ekonomim.com/sirketler/airbusin-2026-sinavi-uretim-hizi-hedefin-gerisinde-kaldi-haberi-941177": {
+"title_tr": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı",
+"text": "Avrupalı uçak üreticisi Airbus, 2019 rekorunun ardından en yüksek ikinci yıllık teslimat seviyesine ulaştı. Ticari uçak teslimatlarını yaklaşık %5 artırmasına rağmen yıllık hedefin gerisinde kaldı.",
+"facts": [
+"Teslimat artışı: %5"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Airbus",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı"
+},
+"https://www.sozcu.com.tr/havana-daki-buyukelcilik-iddiasina-disisleri-nden-aciklama-p395615": {
+"title_tr": "Havana'daki büyükelçilik iddiasına Dışişleri'nden açıklama",
+"text": "Dışişleri Bakanlığı kaynakları, Türkiye'nin Havana Büyükelçiliği'nin tahliye edildiğine yönelik sosyal medya iddialarını yalanladı. Büyükelçiliğin faaliyetlerini olağan şekilde sürdürdüğü bildirildi.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Sözcü",
+"head": "Havana'daki büyükelçilik iddiasına Dışişleri'nden açıklama"
+},
+"https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-ulkesinin-bolgedeki-catismalara-suruklenmemesi-cagrisi/4179311": {
+"title_tr": "Lübnan Cumhurbaşkanı Avn'dan ülkesinin bölgedeki çatışmalara sürüklenmemesi çağrısı",
+"text": "Lübnan Cumhurbaşkanı Avn, ülkesinin bölgedeki çatışmalara sürüklenmemesi ve başkalarının savaşlarının bedelini ödememesi çağrısında bulundu. Körfez ülkeleri, Irak ve Ürdün'e yönelik saldırıları kınayarak uyarılarda bulundu.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Lübnan Cumhurbaşkanı Avn'dan ülkesinin bölgedeki çatışmalara sürüklenmemesi çağrısı"
+},
+"https://www.aa.com.tr/tr/dunya/abd-istihbarat-raporunda-iranin-kimyasal-ve-biyolojik-silah-kapasitesini-gelistirmeye-calistigi-one-suruldu/4179304": {
+"title_tr": "ABD istihbarat raporunda İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye çalıştığı öne sürüldü",
+"text": "ABD Ulusal İstihbarat Direktörü Jay Clayton tarafından açıklanan rapora göre İran kimyasal ve biyolojik silah kapasitesini geliştirmeye çalışıyor. Rapor Trump yönetiminin İran'a yönelik saldırılarına gerekçe gösterildi.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD istihbarat raporunda İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye çalıştığı öne sürüldü"
+},
+"https://www.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283": {
+"title_tr": "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı",
+"text": "ABD Dışişleri Bakanlığı, Orta Doğu'daki yedi ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı ve diplomatlarına güvenli yerlerde kalma talimatı verdi. ABD ve İsrail'in İran'a yönelik saldırılarının ardından bölgede uçuş iptalleri ve ulaşım aksaklıkları yaşanıyor. Tahran yönetimi de karşı saldırılar başlattığını duyurdu.",
+"facts": [
+"Hedef alınan ülkeler: Bahreyn, Ürdün, Kuveyt, Umman, Katar, Suudi Arabistan, Birleşik Arap Emirlikleri (BAE)",
+"Bölgedeki diplomatlara güvenli yerlerde kalma talimatı verildi"
+],
+"impact": "Bölgesel çatışmaların tırmanması ve seyahat kısıtlamaları küresel piyasalarda jeopolitik risk algısını artırıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı"
+},
+"https://www.hurriyet.com.tr/gundem/bakan-ersoy-kutuphanecilik-ve-yayincilikta-2026-yilinin-karnesini-acikladi-43434962": {
+"title_tr": "Bakan Ersoy, kütüphanecilik ve yayıncılıkta 2026 yılının karnesini açıkladı",
+"text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılında kütüphanecilik ve yayıncılık alanında yapılan yatırımları açıkladı. Türkiye genelinde kütüphane sayısı ve kullanım alanları artırılırken, deprem bölgesine yönelik yatırımlar hız kazandı. Yayıncılık destekleri ve uluslararası kültürel projeler genişletildi.",
+"facts": [
+"Hizmete açılan yeni ve yenilenmiş kütüphane: 50",
+"Türkiye genelindeki halk kütüphanesi sayısı: 1.302",
+"Toplam kitap sayısı: 27,6 milyon",
+"Toplam üye sayısı: 7,5 milyon",
+"Kütüphanelerin toplam kapalı kullanım alanı: 1 milyon metrekare",
+"Yayıncılık destekleri son beş yılda artış oranı: %600",
+"Yayıncılık destekleri toplam tutarı: 500 milyon lira"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [
+"IFLA",
+"EDES",
+"ERSOY"
+],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Bakan Ersoy, kütüphanecilik ve yayıncılıkta 2026 yılının karnesini açıkladı"
+},
+"https://www.ekonomim.com/sektorler/enerji/abd-israilin-iran-saldirilari-petrolu-100-dolara-tasir-mi-gozler-hurmuz-bogazinda-haberi-941180": {
+"title_tr": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
+"text": "ABD ve İsrail'in İran'a yönelik saldırıları küresel enerji piyasalarında arz endişelerini artırdı. Hürmüz Boğazı'ndaki tanker geçişlerinin aksaması ve enerji tesislerinin zarar görmesi Brent petrol fiyatının 100 dolar seviyesini test etme ihtimalini güçlendiriyor. Piyasalar İran'ın misillemelerini ve sevkiyatın seyrini izliyor.",
+"facts": [
+"Brent petrol için takip edilen kritik seviye: 100 dolar",
+"Risk faktörleri: Hürmüz Boğazı'nda tanker geçişlerinin aksaması, Körfez'deki enerji tesislerinin zarar görmesi"
+],
+"impact": "Arz endişeleri ve Hürmüz Boğazı'ndaki aksamalar Brent petrol fiyatında yukarı yönlü baskı yaratıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b": {
+"title_tr": "ABD ve İsrail, Orta Doğu savaşının yeniden kızışmasıyla İran'a saldırı başlattı",
+"text": "ABD ve İsrail, Orta Doğu'da çatışmaların yeniden başlamasıyla birlikte İran'a yönelik saldırılar başlattı. Düzenlenen saldırılarda İran Lideri Mojtaba Khamenei hedef alındı ve bölge kargaşaya sürüklendi.",
+"facts": [
+"Hedef alınan kişi: İran Lideri Mojtaba Khamenei"
+],
+"impact": "Bölgesel savaşın yeniden kızışması küresel piyasalarda risk iştahını baskılıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "US and Israel launch strikes on Iran as Middle East war reignites"
+},
+"https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html": {
+"title_tr": "İthalatta 2027 yılı denetim kapsamı genişletildi",
+"text": "Ticaret Bakanlığı, pek çok ürün grubunun ithalat aşamasındaki denetimlerini düzenleyen 2027 yılı Ürün Güvenliği ve Denetimi Tebliğleri'ni yayımladı. Düzenlemeyle tıbbi cihazlar, kimyasallar, anne-bebek ve tekstil ürünleri gibi birçok alanda denetim kapsamı genişletildi. Bu karar, Türkiye'ye güvenli ürün erişimini artırmayı ve mevzuata uyumu sağlamayı amaçlamaktadır.",
+"facts": [
+"Yürürlük tarihi: 31 Aralık 2026 tarihli Resmi Gazete",
+"Kapsam genişletilen ürünler: Oyuncak, makine, gıda, ilaç, kimyasallar, tekstil, tıbbi cihaz ve yapı malzemeleri",
+"RoHS denetimi: 15 ayrı GTİP için Elektrikli ve Elektronik Eşyalarda Bazı Zararlı Maddelerin Kullanımının Kısıtlanmasına İlişkin Yönetmelik hükümleri getirildi",
+"İdari para cezaları: 7223 sayılı Kanun'daki alt ve üst hadler güncellendi"
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "İthalatta 2027 yılı denetim kapsamı genişletildi"
+},
+"https://www.dunya.com/ekonomi/universiteyi-birakti-bill-gatesin-teklifini-kabul-etti-150-milyar-dolarlik-servetin-hikayesi-haberi-852903": {
+"title_tr": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
+"text": "Steve Ballmer, 1980 yılında Stanford Üniversitesi'ni bırakarak Microsoft'un 30'uncu çalışanı oldu. Yıllık 50 bin dolar maaşla başlayan Ballmer'ın Microsoft hisselerinin bugünkü değeri yaklaşık 150 milyar dolar olarak hesaplanmaktadır. Ayrıca yıllık temettü gelirinin 1,3 milyar dolar olduğu belirtilmektedir.",
+"facts": [
+"İşe başlama yılı: 1980",
+"Başlangıç maaşı: Yıllık 50 bin dolar",
+"Microsoft hisselerinin bugünkü değeri: Yaklaşık 150 milyar dolar",
+"Yıllık temettü geliri: 1,3 milyar dolar"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Microsoft",
+"MSFT"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi"
+},
+"https://www.dunya.com/ekonomi/kola-savaslarinda-dengeler-degisiyor-pepsi-coca-cola-karsisinda-neden-kaybediyor-haberi-852906": {
+"title_tr": "Kola savaşlarında dengeler değişiyor: Pepsi, Coca-Cola karşısında neden kaybediyor?",
+"text": "ABD'deki gazlı içecek pazarında Pepsi'nin payı yüzde 8'e gerilerken, şirket önemli ticari ortaklıklarını Coca-Cola'ya kaptırmaktadır. KFC'nin ABD'deki 3 bin 700 restoranının Coca-Cola'ya geçmesi PepsiCo'nun yıllık gelirinde 500 milyon dolara varan kayba yol açabilir. Değişen tüketici alışkanlıkları ve hayat pahalılığı da şirket üzerindeki baskıyı artırmaktadır.",
+"facts": [
+"Pepsi pazar payı: Yüzde 15'ten yüzde 8'e geriledi",
+"Etkilenen restoran sayısı: KFC'nin ABD'deki 3 bin 700 restoranı",
+"Gelir kaybı tahmini: Yıllık 500 milyon dolara varan kayıp"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"PepsiCo",
+"PEP"
+],
+[
+"Coca-Cola",
+"KO"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Kola savaşlarında dengeler değişiyor: Pepsi, Coca-Cola karşısında neden kaybediyor?"
+},
+"https://www.trthaber.com/haber/ekonomi/engelli-ve-eski-hukumlulerin-268-projesine-hibe-destegi-968894.html": {
+"title_tr": "Engelli ve eski hükümlülerin 268 projesine hibe desteği",
+"text": "Çalışma ve Sosyal Güvenlik Bakanlığı, 2026/6 dönemi kapsamında 268 proje için toplam 139,3 milyon lira kaynak tahsis ettiğini açıkladı. İŞKUR aracılığıyla yürütülen programlarla engelli ve eski hükümlü vatandaşların üretime ve istihdama katılması desteklenmektedir. Projeler arasında kendi işini kurma, mesleki eğitim ve destek teknolojileri yer almaktadır.",
+"facts": [
+"Desteklenen toplam proje sayısı: 268",
+"Toplam tahsis edilen kaynak: 139 milyon 382 bin lira",
+"Engelli kendi işini kurma projesi: 116 proje, 65 milyon 793 bin lira",
+"Eski hükümlü kendi işini kurma projesi: 148 proje, 69 milyon 211 bin lira",
+"Mesleki eğitim kursu projesi: 3 proje, 1 milyon 378 bin lira",
+"Destek teknolojileri projesi: 1 proje, 3 milyon lira"
+],
+"impact": "",
+"importance": 2,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Engelli ve eski hükümlülerin 268 projesine hibe desteği"
+},
+"https://www.bloomberght.com/iran-korfez-deki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladi-3799435": {
+"title_tr": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı",
+"text": "İran Devrim Muhafızları, ABD ve İsrail'in saldırılarına misilleme olarak petrol terminallerine tanker yanaşmasını yasakladı. Yasağın bugün saat 17.00 itibarıyla yürürlüğe gireceği ve kuralı ihlal eden terminallerin meşru hedef sayılacağı duyuruldu. Bu gelişme, bölgedeki jeopolitik riskleri ve enerji arzı endişelerini artırıyor.",
+"facts": [
+"Yürürlük saati: Bugün yerel saatle 17.00",
+"Etkilenen bölge: Körfez'deki petrol terminalleri",
+"Alınan karar: Tankerlerin yanaşmasının yasaklanması"
+],
+"impact": "Petrol arzına yönelik endişeleri artırarak piyasalarda enerji fiyatları üzerinde yukarı yönlü baskı yaratabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı"
 }
 }
