@@ -1,237 +1,4 @@
 {
-"https://www.ekonomim.com/dunya/luks-devinde-skandal-musterilerini-inek-gibi-sagdigini-soyledi-sirketin-hisseleri-dustu-haberi-940826": {
-"title_tr": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
-"text": "Gucci'nin bağlı olduğu Kering grubunun CEO'su Luca de Meo'nun çalışan toplantısında müşteriler hakkında sarf ettiği sözler halkla ilişkiler krizine yol açtı. CEO sosyal medyadan özür dilerken, skandalın ardından Kering hisseleri sert düşüş yaşadı.",
-"facts": [
-"Etkilenen şirket: Kering (Gucci)"
-],
-"impact": "Skandal açıklamalar Kering hisselerinde sert düşüşe neden oldu.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Kering",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Lüks devinde skandal! Müşterilerini “inek gibi sağdığını” söyledi, şirketin hisseleri düştü",
-"tries": 3,
-"tried": 1798724799
-},
-"https://www.dunya.com/sektorler/tarim/ciftcilere-uc-yillik-kredi-destegi-yeni-limitler-belli-oldu-haberi-852715": {
-"title_tr": "Çiftçilere üç yıllık kredi desteği: Yeni limitler belli oldu",
-"text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile çiftçilere 2027-2029 döneminde kullandırılacak Hazine faiz destekli kredilerin limitleri ve indirim oranları belirlendi. Sözleşmeli üretim, kapalı ortamda bitkisel üretim ve traktör alımı için yeni kredi üst limitleri açıklandı.",
-"facts": [
-"Dönem: 2027-2029",
-"Sözleşmeli üretim kredi üst limiti: 200 milyon TL",
-"Örtü altı üretimin dahil olduğu kapalı ortamda bitkisel üretim kredi üst limiti: 130 milyon TL",
-"Traktör alımı kredi üst limiti: 3 milyon TL"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Çiftçilere üç yıllık kredi desteği: Yeni limitler belli oldu"
-},
-"https://www.dunya.com/foto-galeri/ekonomi/deutsche-banktan-carpici-altin-tahmini-hem-rakam-hem-tarih-verdi-galeri-852716": {
-"title_tr": "Deutsche Bank'tan çarpıcı altın tahmini! Hem rakam hem tarih verdi",
-"text": "Deutsche Bank, 2027 yılına ilişkin değerli metaller, petrol ve dolar tahminlerini açıkladı. Banka ons altında yaklaşık 1.000 dolarlık yükseliş öngörürken, bakırda da artış bekliyor; petrol ve dolar için ise düşüş tahmininde bulunuyor.",
-"facts": [
-"Kurum: Deutsche Bank",
-"Dönem: 2027",
-"Ons altın beklentisi: Yaklaşık 1.000 dolarlık yükseliş öngörüsü",
-"Bakır beklentisi: Yükseliş",
-"Petrol beklentisi: Düşüş",
-"Dolar beklentisi: Düşüş"
-],
-"impact": "",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Deutsche Bank'tan çarpıcı altın tahmini! Hem rakam hem tarih verdi"
-},
-"https://www.ekonomim.com/ekonomi/epdk-yeni-yil-tarifelerini-duyurdu-elektrik-ve-dogal-gazda-ucretler-degisiyor-haberi-940820": {
-"title_tr": "EPDK yeni yıl tarifelerini duyurdu: Elektrik ve doğal gazda ücretler değişiyor",
-"text": "EPDK, 1 Ocak 2027 tarihinden itibaren geçerli olacak elektrik ve doğal gaz abonelik, bağlantı ve güvence bedelleri tarifelerini duyurdu. Düzenleme kapsamında doğal gaz bağlantı ücreti 10 bin TL'yi aşarken, sayaç değişimi ve gaz açma-kapama bedelleri de netleşti.",
-"facts": [
-"Yürürlük tarihi: 1 Ocak 2027",
-"Doğal gaz bağlantı ücreti: 10 bin TL seviyesini aştı"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "EPDK yeni yıl tarifelerini duyurdu: Elektrik ve doğal gazda ücretler değişiyor"
-},
-"https://www.bloomberght.com/trump-in-bakir-vergisi-metal-piyasalarini-sarsti-3799296": {
-"title_tr": "Trump'ın bakır vergisi metal piyasalarını sarstı",
-"text": "ABD yönetimi, rafine bakır ithalatına yüzde 15 oranında gümrük vergisi getirdiğini açıkladı ve bu oran 2028'de yüzde 30'a çıkacak. Kararın ardından küresel piyasalarda bakır fiyatları sert yükselişler kaydetti. Yerli üretimi artırmayı amaçlayan bu hamle, küresel arzı daraltarak metal piyasalarında hareketliliğe yol açtı.",
-"facts": [
-"Rafine bakır ithalat vergisi: %15",
-"Verginin yürürlük tarihi: 1 Ocak 2027",
-"2028'de vergi oranı hedefi: %30",
-"Bakır fiyatı artışı (Comex): %17,25 artışla 642,20 dolar",
-"LME bakır ton fiyatı artışı: %9'a varan artışla 13 bin 88 dolar",
-"Comex fiyat artışı: %18",
-"Gümüş ve platin fiyatları artışı: Yaklaşık %4",
-"ABD yıllık rafine bakır ithalatı: Yaklaşk 1 milyon ton"
-],
-"impact": "ABD'nin açıkladığı tarife kararı sonrası küresel piyasalarda bakır fiyatları hızla yükseldi, gümüş ve platin fiyatları da yaklaşık yüzde 4 değer kazandı.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Trump'ın bakır vergisi metal piyasalarını sarstı"
-},
-"https://www.aa.com.tr/tr/ekonomi/kurumlarin-istirak-hissesi-ve-belirli-varliklarin-satis-kazanclarindaki-vergi-istisnasi-sifira-indirildi/4176430": {
-"title_tr": "Kurumların iştirak hissesi ve belirli varlıkların satış kazançlarındaki vergi istisnası sıfıra indirildi",
-"text": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile kurumların en az iki yıl süreyle aktiflerinde yer alan iştirak hisseleri ve benzeri varlıkların satış kazançlarına uygulanan kurumlar vergisi istisnası yüzde 50'den sıfıra indirildi. Bu düzenlemeyle söz konusu satış kazançlarının tamamının genel hükümler çerçevesinde vergilendirilmesi sağlandı.",
-"facts": [
-"İstisna Oranı: yüzde 50'den sıfıra indirildi",
-"Karar Tarihi ve Sayısı: 27 Kasım 2024 tarihli ve 9160 sayılı Cumhurbaşkanı Kararı önceki oran değişikliği",
-"Kapsamdaki Varlıklar: İki yıl süreyle aktifte yer alan iştirak hisseleri, kurucu senetleri, intifa senetleri, rüçhan hakları ve yatırım fonu katılma payları"
-],
-"impact": "İlgili varlıkları elden çıkaran kurumların vergi yükünü artırarak net kazançlarını olumsuz etkilemesi bekleniyor.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Kurumların iştirak hissesi ve belirli varlıkların satış kazançlarındaki vergi istisnası sıfıra indirildi"
-},
-"https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html": {
-"title_tr": "Büyüyen ilaç hisseleri ucuzlayan GLP-1'ler, kanser denemeleri ve patent uçurumlarıyla dolu test edici bir yılla karşı karşıya",
-"text": "Büyük ilaç üreticileri 2027 yılına yüksek değerlemeler ve yaklaşan patent süre sonlarıyla girerken; obezite pazarında ucuz alternatifler ve onkoloji alanında yeni klinik sonuçlar sektörün büyümesini test edecek. Analistler, artan rekabet, fiyat baskıları ve patent kayıpları nedeniyle yatırımcıların daha seçici olması gerektiğini belirtiyor.",
-"facts": [
-"ABD ilaç üreticileri 2027 beklentili kazanç çarpanı: 16x (tarihsel ortalama 12x)",
-"Avrupa ilaç üreticileri 2027 beklentili kazanç çarpanı: 13x (tarihsel ortalama 11x)",
-"2027 yılında deneme sonuçları beklenen ilaçların potansiyel zirve satışları: yaklaşık 50 milyar dolar (2026'da 75 milyar dolar)",
-"2031 yılında münhasırlık kaybına maruz kalacak tahmini ilaç satışları: yaklaşık 70 milyar dolar",
-"2032 yılında münhasırlık kaybına maruz kalacak tahmini ilaç satışları: yaklaşık 50 milyar dolar",
-"Novo'nun ayarlanmış satışlarında 2027 yılı için Citi tahmini: sabit kurlarla yüzde 1 düşüş",
-"AstraZeneca'nın 2027 gelir potansiyeli taşıyan kendi tahmini veri okumaları: 20 milyar dolardan fazla"
-],
-"impact": "Artan rekabet ve patent kayıpları nedeniyle ilaç sektörü hisselerinde seçiciliğin artması ve kâr marjlarının baskı altında kalması bekleniyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [
-[
-"Novo Nordisk",
-""
-],
-[
-"Eli Lilly",
-"LLY"
-],
-[
-"Revolution Medicines",
-"RVMD"
-],
-[
-"Summit Therapeutics",
-"SMMT"
-],
-[
-"AstraZeneca",
-"AZN"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "CNBC",
-"head": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
-},
-"https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-43432453": {
-"title_tr": "İçişleri Bakanlığından 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' yazısı",
-"text": "İçişleri Bakanlığı tarafından 81 il valiliğine gönderilen genelge ile üç aylar ve Ramazan ayı boyunca yapılacak çalışmaların vali ve kaymakamlar koordinasyonunda yürütüleceği bildirildi. İhtiyaç sahiplerine yönelik ayni ve nakdi yardımların artırılması, iftar sofralarında vatandaşlarla buluşulması ve güvenlik önlemlerinin artırılması istendi.",
-"facts": [],
-"impact": "",
-"importance": 2,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "İçişleri Bakanlığından 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' yazısı"
-},
-"https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1": {
-"title_tr": "Bu yılın en büyük kurumsal hikayeleri hakkındaki bilginizi test edin",
-"text": "Bu metin, halka arzlar, yapay zeka ve yüksek enerji fiyatlarıyla öne çıkan yılın en büyük kurumsal haberleri hakkında okuyucuların bilgilerini sınayan bir test duyurusudur.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Test your knowledge of this year’s biggest corporate stories"
-},
-"https://www.sozcu.com.tr/2027-yilbasi-mesajlari-yeni-yila-ozel-kisa-komik-umut-ve-huzur-dileyen-1-ocak-2027-mesajlari-p395114": {
-"title_tr": "2027 yılbaşı mesajları: Yeni yıla özel kısa, komik, umut ve huzur dileyen 1 Ocak 2027 mesajları",
-"text": "2027 yılına girerken sağlık, huzur, mutluluk ve bereket dileyen çeşitli yeni yıl mesajları derlendi. Metinde farklı tonlarda umut dolu ve mizahi kutlama mesajlarına yer verildi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "2027 yılbaşı mesajları: Yeni yıla özel kısa, komik, umut ve huzur dileyen 1 Ocak 2027 mesajları"
-},
-"https://www.trthaber.com/haber/ekonomi/sigaranin-otvsinde-yeni-duzenleme-968552.html": {
-"title_tr": "Sigaranın ÖTV'sinde yeni düzenleme",
-"text": "Dezenflasyon sürecini desteklemek amacıyla tütün içeren sigaraların ÖTV oranında indirime gidilirken maktu vergi tutarı artırıldı. Yapılan düzenlemeyle üretici maliyet zamlarının perakende satış fiyatlarına etkisinin azaltılması hedefleniyor.",
-"facts": [
-"ÖTV oranı: yüzde 42'den yüzde 40'a indirildi",
-"Asgari maktu vergi tutarı: Sabit tutuldu",
-"Maktu vergi tutarı: Paket başına 23,7404 liradan 28,05 liraya çıkarıldı",
-"Yİ-ÜFE endekslemesi: Ocak-haziran 2027 dönemi için uygulanmayacak",
-"Vergisiz fiyattaki 1 birimlik artışın perakende fiyatlara yansıması: 2,91 birimden 2,75 birime düştü"
-],
-"impact": "Ekonomi çevreleri, maliye politikası adımının sigaradaki fiyat etkisini sınırlandırarak dezenflasyonist sürece doğrudan katkı sağlamasını bekliyor.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Sigaranın ÖTV'sinde yeni düzenleme"
-},
-"https://www.trthaber.com/haber/ekonomi/hazine-faiz-destekli-esnaf-kredilerine-kullanim-kolayligi-968553.html": {
-"title_tr": "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı",
-"text": "Esnaf ve sanatkar kredilerinde fatura şartına alternatif olarak kartla kullanım imkanı getirildi ve kooperatif kefaletli kredilerin komisyon oranları düşürüldü. Düzenleme, finansmana erişimi kolaylaştırmayı ve maliyetleri aşağı çekmeyi amaçlıyor.",
-"facts": [
-"Komisyon oranları: Mevcut uygulamaya kıyasla yüzde 1 indirildi",
-"Kullandırılan kredi (kasım ayı itibarıyla): 211 bin esnaf ve sanatkara 194 milyar lira",
-"Toplam kredi bakiyesi: 754 bin esnaf ve sanatkar için 349 milyar lira",
-"Gelecek yıl bütçesi ödenek artışı: Yüzde 79 artışla 125 milyar lira"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı"
-},
 "https://www.ekonomim.com/finans/kripto-para/bitcoin-yilin-son-gunu-51-bin-dolarin-uzerine-cikti-haberi-940847": {
 "title_tr": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
 "text": "Küresel kripto para piyasasının toplam değeri artış gösterirken, Bitcoin yüzde 5,51 yükselişle 51 bin 256,33 dolardan işlem gördü. Yükselişte şifreleme altyapısının güçlendirilmesi ve kısa pozisyonların kapanması etkili olurken, varlık yıl genelinde değer kaybı yaşadı.",
@@ -11022,8 +10789,8 @@
 "scale": 2,
 "from": null,
 "head": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
-"tries": 2,
-"tried": 1798865143
+"tries": 3,
+"tried": 1798870320
 },
 "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430": {
 "title_tr": "ABD ve İsrail, İran'a saldırdı",
@@ -11129,8 +10896,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
-"tries": 1,
-"tried": 1798865143
+"tries": 2,
+"tried": 1798870320
 },
 "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e": {
 "title_tr": "Kongre ve Trump",
@@ -11291,5 +11058,209 @@
 "scale": 2,
 "from": "Bloomberg HT",
 "head": "SPK'dan 2027 için parasal sınır güncellemesi"
+},
+"https://www.dunya.com/kose-yazisi/roman-ekonomisi-okur-ne-oduyor-yazar-ne-kazaniyor/852863": {
+"title_tr": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?",
+"text": "Yazara göre, bir romanın edebî değeri satış rakamlarıyla ölçülemese de edebiyatın ekonomik değerini anlamak için rakamlara bakmak gerekmektedir. Yazıda 2026 yılı geride kalırken Türkiye'deki roman ekonomisinin dinamikleri ve yazar kazançları ele alınmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?"
+},
+"https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1": {
+"title_tr": "Penguin Random House'un sahibi yapay zeka kazanç artışını hedefliyor",
+"text": "Penguin Random House'un sahibi olan Bertelsmann'ın ayrılacak CEO'su Thomas Rabe, yapay zeka teknolojisinin büyük maliyet tasarrufları sağlamasını beklemektedir. Şirket bu teknoloji sayesinde kazançlarını artırmayı hedeflemektedir.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"Bertelsmann",
+""
+],
+[
+"Penguin Random House",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Penguin Random House owner targets AI earnings boost"
+},
+"https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1": {
+"title_tr": "Batılı markalar Çin'de yeni gerçeklikle yüzleşiyor",
+"text": "Çok uluslu şirketler, Çin'deki artan yerli rekabet, durgun ekonomi ve çok daha seçici müşterilerle mücadele etmektedir. Batılı markalar bu zorluklar karşısında yeni bir pazar gerçekliğiyle karşı karşıya kalmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Western brands confront new reality in China"
+},
+"https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html": {
+"title_tr": "Domain uzmanları: Sektör deneyimi hayalinizdeki yapay zeka işini bulmanıza nasıl yardımcı olabilir?",
+"text": "Yapay zeka sektöründe yazılım mühendislerinin yanı sıra sektörel deneyime sahip domain expert ve stratejistlere olan talep artmaktadır. Şirketler, teknolojiyi iş süreçlerine adapte edebilecek, problem çözme ve muhakeme yeteneği yüksek kişileri istihdam etmeye odaklanmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [
+[
+"Darcy",
+""
+],
+[
+"Wise",
+""
+],
+[
+"Capgemini",
+""
+],
+[
+"OpenAI",
+""
+],
+[
+"Anthropic",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "CNBC",
+"head": "Domain experts: How industry experience can help you land your dream AI job"
+},
+"https://www.sozcu.com.tr/tum-bombalarin-anasi-moab-nedir-iste-abd-nin-iran-a-attgi-gbu-43-b-bombasinin-ozellikleri-ve-gucu-p395592": {
+"title_tr": "Tüm bombaların anası (MOAB) nedir? İşte ABD'nin İran'a attığı GBU-43/B bombasının özellikleri ve gücü",
+"text": "ABD ordusu, İran'a yönelik operasyonda Hürmüz Boğazı'ndaki bir adayı yaklaşık 10 tonluk GBU-43/B (MOAB) bombasıyla vurdu. Nükleer olmayan bu en büyük konvansiyonel mühimmat, İran sahasında ilk kez devreye sokuldu. Bu gelişme, bölgedeki jeopolitik risklerin tırmandığını göstermektedir.",
+"facts": [
+"Toplam Ağırlık: Yaklaşık 9.800 kilogram (9,8 ton)",
+"Patlayıcı Kapasitesi: Yaklaşık 8,5 ton yüksek enerjili patlayıcı, 11 ton TNT eşdeğerinde",
+"Boyutlar: Uzunluk 9 metreyi, çap 1 metreyi aşıyor",
+"Hedef Bölge: Hürmüz Boğazı'ndaki stratejik bir ada"
+],
+"impact": "Hürmüz Boğazı'nda askeri çatışmanın şiddetlenmesi petrol ve emtia piyasalarında arz endişelerini artırabilir.",
+"importance": 9,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"MOAB"
+],
+"scale": 2,
+"from": "Sözcü",
+"head": "Tüm bombaların anası (MOAB) nedir? İşte ABD'nin İran'a attğı GBU-43/B bombasının özellikleri ve gücü"
+},
+"https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895": {
+"title_tr": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
+"text": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelerde uygulanacak yıllık temerrüt faiz oranını yüzde 43'ten yüzde 41'e düşürdü. Alacağın tahsili masrafları için talep edilebilecek asgari giderim tutarı ise 2 bin 190 liraya yükseltildi.",
+"facts": [
+"Yıllık temerrüt faiz oranı: %41 (Önceki: %43)",
+"Geçerlilik yılı: 2027"
+],
+"impact": "Ticari alacaklarda ve geç ödemelerde maliyetleri doğrudan etkileyecektir.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi"
+},
+"https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1": {
+"title_tr": "Trump'ın 12 milyar dolarlık kritik mineraller projesi ithalat anlaşmaları yapmakta zorlanıyor",
+"text": "Project Vault, stratejik tedarik endişelerine rağmen metal piyasalarında sınırlı bir etki yarattı. 12 milyar dolarlık program, ithalat anlaşmaları bağlamında hedeflenen başarıyı yakalamakta güçlük çekiyor.",
+"facts": [
+"Project Vault büyüklüğü: 12 milyar dolar"
+],
+"impact": "Kritik mineraller ve metal piyasalarında arz güvenliği belirsizliklerini sürdürüyor.",
+"importance": 5,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump’s $12bn critical minerals scheme struggles to land import deals"
+},
+"https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1": {
+"title_tr": "Brüksel, yapay zeka çağında AB telif hakları yasalarını değiştirmeye hazırlanıyor",
+"text": "Avrupa Komisyonu, yayıncıların, müzisyenlerin ve diğer hak sahiplerinin adil bir anlaşma elde etmesini sağlamak amacıyla bloğun mevzuatında bir inceleme planlıyor. Bu hamle, yapay zeka çağında telif haklarının yeniden düzenlenmesini hedefliyor.",
+"facts": [],
+"impact": "Teknoloji ve yapay zeka şirketlerinin Avrupa pazarındaki operasyonel maliyetlerini ve hukuki yükümlülüklerini etkilemesi bekleniyor.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Brussels set to shake up EU copyright laws for the age of AI"
+},
+"https://www.cumhuriyet.com.tr/siyaset/mhp-bahceli-nin-dogum-gununu-kutladi-2569779": {
+"title_tr": "MHP, Bahçeli'nin doğum gününü kutladı",
+"text": "Milliyetçi Hareket Partisi, sosyal medya hesabından yaptığı paylaşımla Genel Başkan Devlet Bahçeli'nin doğum gününü kutladı. Paylaşılan mesajda iyi dileklerde bulunuldu.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "MHP, Bahçeli'nin doğum gününü kutladı"
+},
+"https://www.ekonomim.com/ekonomi/ekonomist-emrah-gurelli-2027-yili-2026dan-daha-iyi-bir-yil-olacak-haberi-941164": {
+"title_tr": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak",
+"text": "Ekonomist Emrah Gürelli, jeopolitik gerilimlerin piyasalar tarafından kanıksandığını belirterek 2027 yılının 2026'ya göre daha olumlu olacağını ifade etti. Gürelli, Borsa İstanbul'daki dip arayışını ve Merkez Bankası'nın faiz adımlarını değerlendirdi.",
+"facts": [
+"Yazar/Analist: Ekonomist Emrah Gürelli",
+"Beklenti: 2027 yılı 2026'dan daha iyi bir yıl olacak"
+],
+"impact": "",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak"
+},
+"https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892": {
+"title_tr": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
+"text": "ABD ve İsrail'in İran'a yönelik saldırıları küresel enerji piyasalarında arz endişelerini artırdı. ABD tipi ham petrolün fiyatı hafta sonu işlemlerinde yüzde 8'e yakın yükselirken, Brent petrol 2026 yılını 90,33 dolardan tamamladı.",
+"facts": [
+"WTI petrol fiyatı değişim: yüzde 8'e yakın yükseliş",
+"Brent petrol 2026 kapanış fiyatı: 90,33 dolar"
+],
+"impact": "Küresel enerji piyasalarında arz endişeleri artarken petrolde yeni bir yükseliş dalgası görüldü.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası"
+},
+"https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": {
+"title_tr": "ABD saldırılarıyla hedef alınan Havana tersanesinin içi",
+"text": "BBC muhabiri Will Grant, ABD'nin düzenlediği saldırıdan günler sonra Küba'daki askeri tesisi ve deniz tersanesini inceledi. Tahrip olan tesis görüntülendi.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Inside Havana shipyard targeted by US strikes"
 }
 }
