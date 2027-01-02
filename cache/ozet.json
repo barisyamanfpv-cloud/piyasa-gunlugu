@@ -1,47 +1,4 @@
 {
-"https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": {
-"title_tr": "Beyrut'ta Hükümet Sarayı çevresindeki olaylar nedeniyle mahalleli gazdan, esnaf müşteri kaybından şikayetçi",
-"text": "Lübnan'ın başkenti Beyrut'ta Hükümet Sarayı yakınlarında Hizbullah destekçileri ile güvenlik güçleri arasında yaşanan çatışmalar günlük yaşamı olumsuz etkiliyor. Zıkak el-Bılat semtindeki sakinler göz yaşartıcı gazdan şikayetçi olurken, esnaf ise müşteri kaybı ve maddi zararlar nedeniyle işlerinin yarı yarıya azaldığını belirtiyor.",
-"facts": [
-"Esnafın iş kaybı oranı: yüzde 50",
-"Olayların başlangıç tarihi: 1 Aralık"
-],
-"impact": "",
-"importance": 0,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Beyrut'ta Hükümet Sarayı çevresindeki olaylar nedeniyle mahalleli gazdan, esnaf müşteri kaybından şikayetçi"
-},
-"https://www.bloomberght.com/bitcoin-de-kuantum-uzlasisi-fiyati-yukseltti-3799325": {
-"title_tr": "Bitcoin'de kuantum uzlaşısı fiyatı yükseltti",
-"text": "Bitcoin fiyatı, geliştiricilerin ağ güvenliğini artırmaya yönelik ortak bir mutabakata varmasıyla yükseliş gösterdi. Kriptografi sistemlerinin kuantum tehdidine karşı güçlendirileceği beklentisi piyasada umut yarattı. Yaşanan bu gelişme son 24 saatte yüzde 5'in üzerinde değer kazancına yol açtı.",
-"facts": [
-"BTC fiyatı: 51,000 doların üzerinde",
-"BTC değer değişimi: Yüzde 5 artış (son 24 saat)",
-"BTC anlık işlem fiyatı: 51,032 dolar",
-"Tasfiye miktarı: 500 milyon doları geçti (düşüş yönlü pozisyonlar)",
-"Strategy hisseleri: Yüzde 8,2 yükseliş",
-"Coinbase hisseleri: Yüzde 5'ten fazla yükseliş",
-"BTC yıllık performans: Yüzde 42 düşüş",
-"Tüm zamanların en yüksek seviyesi (2025): 126,000 dolar"
-],
-"impact": "Kriptografik güvenlik güncellemesine yönelik uzlaşma haberi Bitcoin'de değer artışına ve kısa vadeli pozisyon tasfiyelerine yol açtı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [
-[
-"Coinbase",
-"COIN"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Bitcoin'de kuantum uzlaşısı fiyatı yükseltti"
-},
 "https://www.aa.com.tr/tr/dunya/cin-siyasetinde-2026da-ust-duzey-yolsuzluk-sorusturmalari-yine-odaktaydi/4176611": {
 "title_tr": "Çin siyasetinde 2026'da üst düzey yolsuzluk soruşturmaları yine odaktaydı",
 "text": "Çin'de yürütülen kapsamlı yolsuzluk soruşturmaları, parti yönetiminden ordunun komuta kademesine kadar üst düzey isimleri hedef aldı. Siyasi Büro ve Merkezi Askeri Komisyon üyeleri dahil çok sayıda üst düzey yetkili görevden alındı veya ihraç edildi. Bu süreç, parti içindeki tasfiyelerin tarihteki en yüksek seviyelere ulaşmasına neden oldu.",
@@ -10058,8 +10015,8 @@
 "scale": 2,
 "from": null,
 "head": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti",
-"tries": 2,
-"tried": 1798885977
+"tries": 3,
+"tried": 1798889484
 },
 "https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438": {
 "title_tr": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı",
@@ -10197,8 +10154,8 @@
 "scale": 2,
 "from": null,
 "head": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?",
-"tries": 2,
-"tried": 1798885977
+"tries": 3,
+"tried": 1798889484
 },
 "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-otbde-hedef-buyuttu/4179367": {
 "title_tr": "Tarım ve Orman Bakanlığı OTB'de hedef büyüttü",
@@ -10249,8 +10206,8 @@
 "scale": 2,
 "from": null,
 "head": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?",
-"tries": 2,
-"tried": 1798885977
+"tries": 3,
+"tried": 1798889484
 },
 "https://www.dunya.com/sektorler/turizm/turizmin-ekonomik-buyuklugu-51-trilyon-tlyi-asti-haberi-852909": {
 "title_tr": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
@@ -10270,8 +10227,8 @@
 "scale": 2,
 "from": null,
 "head": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
-"tries": 2,
-"tried": 1798885977
+"tries": 3,
+"tried": 1798889484
 },
 "https://www.foreks.com/haber/detay/6b37459740c5af52fdc49ee7/PICNEWS/tr/spk-2027-gayrimenkul-degerleme-asgari-ucretlerini-belirledi-01-01-27/": {
 "title_tr": "SPK, 2027 gayrimenkul değerleme asgari ücretlerini belirledi",
@@ -10663,8 +10620,8 @@
 "scale": 2,
 "from": null,
 "head": "QNB Yatırım’ın Aralık ayında en çok işlem yaptığı hisseler",
-"tries": 1,
-"tried": 1798885977
+"tries": 2,
+"tried": 1798889484
 },
 "https://www.aa.com.tr/tr/dunya/israilin-eski-savunma-bakani-irana-saldiri-karari-nedeniyle-eisenkot-hukumetini-ve-trump-i-tebrik-etti/4179610": {
 "title_tr": "İsrail'in eski Savunma Bakanı, İran'a saldırı kararı nedeniyle Eisenkot hükümetini ve Trump’ı tebrik etti",
@@ -10814,8 +10771,8 @@
 "scale": 2,
 "from": null,
 "head": "Tarladan markete fiyat farkı yüzde 600'ü aştı: 2026'nın zam şampiyonu belli oldu",
-"tries": 1,
-"tried": 1798885977
+"tries": 2,
+"tried": 1798889484
 },
 "https://www.ekonomim.com/dunya/yunan-armatorlerin-gemi-filosu-ulke-ekonomisini-geride-birakti-haberi-941212": {
 "title_tr": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
@@ -10831,8 +10788,8 @@
 "scale": 2,
 "from": null,
 "head": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
-"tries": 1,
-"tried": 1798885977
+"tries": 2,
+"tried": 1798889484
 },
 "https://www.ekonomim.com/ekonomi/izmirde-otopark-ucretlerine-2027de-zam-yok-haberi-941208": {
 "title_tr": "İzmir'de otopark ücretlerine 2027'de zam yok",
@@ -10846,8 +10803,8 @@
 "scale": 2,
 "from": null,
 "head": "İzmir'de otopark ücretlerine 2027'de zam yok",
-"tries": 1,
-"tried": 1798885977
+"tries": 2,
+"tried": 1798889484
 },
 "https://www.borsagundem.com.tr/2026-yilinda-bedelli-sermaye-artirimi-yapan-hisseler": {
 "title_tr": "2026 yılında bedelli sermaye artırımı yapan hisseler",
@@ -11143,7 +11100,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı"
+"head": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı",
+"tries": 1,
+"tried": 1798889484
 },
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744": {
 "title_tr": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Yunanistan Başbakanı Miçotakis'e tepki",
@@ -11175,5 +11134,56 @@
 "scale": 2,
 "from": "AA",
 "head": "Irak Cumhurbaşkanı Amidi, ülkesine yönelik saldırıların ulusal egemenliğin açık ihlali olduğunu belirtti"
+},
+"https://www.borsagundem.com.tr/borsa-istanbulda-gecen-hafta-yeni-is-iliskisi-duyuran-sirketler-4": {
+"title_tr": "Borsa İstanbul'da geçen hafta yeni iş ilişkisi duyuran şirketler",
+"text": "Borsa İstanbul'da işlem gören çeşitli şirketler Aralık 2026 döneminde yeni iş ilişkileri açıkladı. Açıklanan sözleşmeler şirketlerin yıllık satış hacimlerine kıyasla farklı büyüklükler kaydetti. Yeni iş ilişkisi tutarları ve oranları şirket bazında kamuoyuyla paylaşıldı.",
+"facts": [
+"PLTUR: 28 Aralık'ta 5 milyar 192,3 milyon TL yeni iş ilişkisi, yıllık satışlara oranı 0,4564",
+"CWENE: 24 Aralık'ta 2 milyar 37,5 milyon TL, 28 Aralık'ta 962,5 milyon TL ve 520 milyon TL yeni iş ilişkileri",
+"ARDYZ: 29 Aralık'ta 1 milyar 345,8 milyon TL, 25 Aralık'ta 779,06 milyon TL, 28 Aralık'ta 249,7 milyon TL yeni iş ilişkileri",
+"SARAE: 28 Aralık'ta 1 milyar 228,7 milyon TL yeni iş ilişkisi",
+"ASELS: 28 Aralık'ta 549,2 milyon dolar, 30 Aralık'ta 274,3 milyon dolar yeni iş ilişkileri",
+"FORTE: 28 Aralık'ta 156 milyon dolar yeni iş ilişkisi, yıllık satışlara oranı 1,2532",
+"ALFAS: 28 Aralık'ta 64 milyon dolar yeni iş ilişkisi",
+"VBTYZ: 297,6 milyon TL yeni iş ilişkisi"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [
+[
+"CW Enerji",
+"CWENE"
+],
+[
+"ARD Bilişim",
+"ARDYZ"
+]
+],
+"codes": [
+"FORTE",
+"VBTYZ"
+],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Borsa İstanbul'da geçen hafta yeni iş ilişkisi duyuran şirketler"
+},
+"https://www.aa.com.tr/tr/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu/4179826": {
+"title_tr": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+"text": "İran devlet medyası ve ülke basınında yer alan haberlere göre, eski nükleer müzakereciler Said Celili ve Ali Bakıri Keni ABD ve İsrail'in düzenlediği saldırılarda yaşamını yitirdi. Saldırılarda eski Bilim, Araştırma ve Teknoloji Bakanı Kemran Danişcu da ailesiyle birlikte hayatını kaybetti. Gelişme, İran'ın siyasi ve diplomatik kadrolarında yankı uyandırdı.",
+"facts": [
+"Said Celili: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri ve eski nükleer müzakereci",
+"Ali Bakıri Keni: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreter Yardımcısı ve eski Dışişleri Bakan Yardımcısı",
+"Kemran Danişcu: Eski Bilim, Araştırma ve Teknoloji Bakanı"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü"
 }
 }
