@@ -1,574 +1,4 @@
 {
-"https://www.ekonomim.com/finans/kripto-para/bitcoin-yilin-son-gunu-51-bin-dolarin-uzerine-cikti-haberi-940847": {
-"title_tr": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
-"text": "Küresel kripto para piyasasının toplam değeri artış gösterirken, Bitcoin yüzde 5,51 yükselişle 51 bin 256,33 dolardan işlem gördü. Yükselişte şifreleme altyapısının güçlendirilmesi ve kısa pozisyonların kapanması etkili olurken, varlık yıl genelinde değer kaybı yaşadı.",
-"facts": [
-"Küresel kripto para piyasa toplam değeri (24 saatte): Yüzde 4,04 artarak 1,84 trilyon dolara ulaştı",
-"Ethereum fiyatı: Yüzde 4,97 primle 1.649,43 dolar",
-"Bitcoin yıl başından bu yana değişim: Yaklaşık yüzde 41,4 değer kaybetti"
-],
-"impact": "Şifreleme altyapısının güçlendirilmesine yönelik adımlar güvenlik endişelerini azaltırken, düşük hacimli yıl sonu işlemlerinde kısa pozisyonların kapanması alımları hızlandırdı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Bitcoin yılın son günü 51 bin doların üzerine çıktı"
-},
-"https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-sirketlerinin-satin-alma-ve-satis-islemlerine-iliskin-yonetmelikte-degisiklik/4176415": {
-"title_tr": "Elektrik dağıtım şirketlerinin satın alma ve satış işlemlerine ilişkin yönetmelikte değişiklik",
-"text": "EPDK, elektrik dağıtım şirketlerinin satın alma ve satış işlemleri uygulama yönetmeliğinde değişikliğe gitti. Yeni düzenlemeyle sözleşme üst limitleri, alt yüklenici kısıtlamaları ve yerli malı fiyat avantajı kuralları yeniden belirlendi. Bu adımlarla sektördeki ihale süreçlerinin şeffaflaştırılması ve yerli üretimin desteklenmesi amaçlanıyor.",
-"facts": [
-"Yatırım tavanı oranı: %10",
-"Yapım ve mal alımı sözleşme süresi üst sınırı: 2 yıl",
-"Varlık satışı ve hizmet alımı sözleşme süresi üst sınırı: 4 yıl",
-"Doğrudan temin ve fiyat araştırması süresi: 5 yıl",
-"Yerli malı fiyat avantajı (mal alımı): %10",
-"Yerli malı fiyat avantajı (hizmet alımı): %15"
-],
-"impact": "Elektrik dağıtım sektöründeki maliyetleri ve ihale süreçlerini doğrudan etkilemesi bekleniyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [],
-"codes": [
-"EPDK",
-"SCADA",
-"OSOS"
-],
-"scale": 2,
-"from": "AA",
-"head": "Elektrik dağıtım şirketlerinin satın alma ve satış işlemlerine ilişkin yönetmelikte değişiklik"
-},
-"https://www.bloomberght.com/cin-imalat-pmi-yili-zayif-kapatti-3799300": {
-"title_tr": "Çin imalat PMI yılı zayıf kapattı",
-"text": "Çin'in resmi imalat PMI aralık ayında hafif bir artışla 49,5 seviyesine yükselirken ekonomistlerin beklentilerine paralel gerçekleşti. İmalat dışı PMI ise beklenmedik şekilde 50 seviyesine çıktı. Yılın son çeyreğinde sanayi üretiminde yaşanan yavaşlama ve yeni ihracat siparişlerindeki düşüş, ekonomideki ivme kaybına işaret etti.",
-"facts": [
-"İmalat PMI: 49,5",
-"Önceki imalat PMI: 49,4",
-"İmalat dışı PMI: 50",
-"Önceki imalat dışı PMI: 49,7"
-],
-"impact": "Küresel emtia talebi ve Asya piyasaları üzerinde sınırlı bir baskı yaratması bekleniyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Çin imalat PMI yılı zayıf kapattı"
-},
-"https://www.borsagundem.com.tr/eczacibasi-ilacin-32-milyon-avroluk-yatirimi-ne-asamada": {
-"title_tr": "Eczacıbaşı İlaç’ın 32 milyon avroluk yatırımı ne aşamada?",
-"text": "Eczacıbaşı İlaç, yatırımcı sunumunda Gensenta'nın 32 milyon avroluk yeni flakon dolum hattının 2027 yılında devreye girmesinin beklendiğini duyurdu. Şirket, Ayazağa'daki gayrimenkul projesinde yapı ruhsatlarını alırken ilk dokuz aylık dönemde konsolide hasılatının azaldığını ve net zarar kaydettiğini bildirdi.",
-"facts": [
-"Yatırım tutarı: 32 milyon avro",
-"Steril sıvı flakon kapasite artış hedefi: %60",
-"Liyofilize flakon kapasite artış hedefi: %24",
-"Ayazağa projesi bağımsız bölüm sayısı: 1.015",
-"Kanyon ofis ve AVM kira geliri (9 aylık): 717,25 milyon TL",
-"Konsolide hasılat (9 aylık): 7,86 milyar TL (yıllık %12,28 azalış)",
-"Net zarar (9 aylık): 2,5 milyar TL"
-],
-"impact": "Şirket finansalları ve orta vadeli kapasite artışı beklentileri hisse performansını etkileyebilir.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Eczacıbaşı İlaç",
-"ECILC"
-]
-],
-"codes": [
-"ECILC"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Eczacıbaşı İlaç’ın 32 milyon avroluk yatırımı ne aşamada?"
-},
-"https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html": {
-"title_tr": "Taşınmaz satışında güvenli ödeme dönemi başlıyor",
-"text": "Ticaret Bakanlığı, taşınmaz satışlarında dolandırıcılık risklerini azaltmak amacıyla Güvenli Ödeme Sistemi'nin 1 Ocak 2027 tarihinden itibaren zorunlu hale geleceğini açıkladı. Tapu devri sırasında nakit transferleri havuz hesabı üzerinden gerçekleştirilecek. Sistem kapsamında yetkilendirilen banka ve kurumlar aracılığıyla süreç yürütülecek.",
-"facts": [
-"Zorunlu geçiş tarihi: 1 Ocak 2027",
-"İsteğe bağlı başlangıç tarihi: 1 Aralık 2026",
-"Havuz hesabı işleticisi bankalar: Ziraat Bankası, VakıfBank, Halkbank, Vakıf Katılım Bankası"
-],
-"impact": "Gayrimenkul sektöründe tapu işlemlerinin güvenliğini artırması ve kayıt dışılığı azaltması bekleniyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [
-"TKGM",
-"TOBB"
-],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Taşınmaz satışında güvenli ödeme dönemi başlıyor"
-},
-"https://www.ekonomim.com/finans/haberler/borsa/viopta-endeks-kontrati-gune-dususle-basladi-haberi-940846": {
-"title_tr": "VİOP'ta endeks kontratı güne düşüşle başladı",
-"text": "Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası'nda BIST 30 endeksine dayalı aralık vadeli kontrat güne düşüşle başladı. Endeks kontratı açılışta yüzde 0,13 geriledi.",
-"facts": [
-"BIST 30 aralık vadeli kontrat açılış seviyesi: 14.564,00 puan",
-"Günlük değişim: yüzde 0,13 düşüş"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "VİOP'ta endeks kontratı güne düşüşle başladı",
-"tries": 1,
-"tried": 1798703770
-},
-"https://www.ekonomim.com/ekonomi/tarimsal-kredilerde-yeni-donem-faiz-destegi-yuzde-100e-cikiyor-haberi-940852": {
-"title_tr": "Tarımsal kredilerde yeni dönem: Faiz desteği yüzde 100'e çıkıyor",
-"text": "Tarım ve hayvancılık sektöründe üreticilere sunulan Hazine destekli kredi uygulaması 2029 yılının sonuna kadar uzatıldı. Yeni dönemde bazı üretim alanlarında kullanılan krediler için faiz veya kâr payının tamamı Hazine tarafından karşılanacak.",
-"facts": [
-"Hazine destekli kredi uygulamasının süresi: 2029 yılının sonuna kadar",
-"Faiz desteği oranı: Bazı üretim alanlarında yüzde 100"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Tarımsal kredilerde yeni dönem: Faiz desteği yüzde 100'e çıkıyor",
-"tries": 1,
-"tried": 1798703770
-},
-"https://www.ekonomim.com/foto-galeri/ekonomi/emekli-maasinda-yeni-zam-formulu-erdogandan-talimat-65-yas-siniri-dusuyo-galeri-940833": {
-"title_tr": "Emekli maaşında yeni zam formülü! Erdoğan'dan talimat: 65 yaş sınırı düşüyor",
-"text": "Milyonlarca emeklinin beklediği maaş düzenlemesi için hazırlıklar hız kazandı. Cumhurbaşkanı Erdoğan, emeklilere ayrılacak kaynağın artırılması ve 65 yaş sınırının düşürülmesi talimatını verdi. Düzenlemede seyyanen zam ve refah payı formülleri değerlendirilirken gözler 4 Ocak'ta açıklanacak enflasyon verisine çevrildi.",
-"facts": [
-"Yaş sınırı: 65 yaş sınırının düşürülmesi planlanıyor",
-"Kritik veri tarihi: 4 Ocak (enflasyon verisi)"
-],
-"impact": "",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Emekli maaşında yeni zam formülü! Erdoğan'dan talimat: 65 yaş sınırı düşüyo",
-"tries": 1,
-"tried": 1798703770
-},
-"https://www.dunya.com/ekonomi/altin-ve-gumuste-dengeler-degisebilir-unlu-ekonomist-2027-icin-rakam-verdi-haberi-852720": {
-"title_tr": "Altın ve gümüşte dengeler değişebilir! Ünlü ekonomist 2027 için rakam verdi",
-"text": "Ekonomi Profesörü Thorsten Polleit, değerli metallerde toparlanmanın beklenenden erken başlayabileceğini öngördü. Uzman, 2027 yılında ons altında 4.500 dolar ve gümüşte 62 dolar seviyelerini hedefleyerek yüzde 10 ila 20 arasında değer kazancı bekliyor.",
-"facts": [
-"Ons altın hedefi: 4.500 dolar",
-"Gümüş hedefi: 62 dolar",
-"Değer kazancı beklentisi: yüzde 10 ila 20",
-"Öngörü yılı: 2027"
-],
-"impact": "Değerli metallerde toparlanmanın erken başlayabileceği ve uzun vadeli yükseliş potansiyeli olduğu belirtiliyor.",
-"importance": 4,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Altın ve gümüşte dengeler değişebilir! Ünlü ekonomist 2027 için rakam verdi",
-"tries": 1,
-"tried": 1798703770
-},
-"https://www.borsagundem.com.tr/viopta-vade-sonu-seansinda-sinirli-dusus": {
-"title_tr": "VİOP'ta vade sonu seansında sınırlı düşüş",
-"text": "Borsa İstanbul VİOP'ta aralık vadeli BIST 30 endeks kontratı vade sonu seansına sınırlı düşüşle başladı. Yılın son işlem gününde yatırımcıların pozisyon kapatma veya taşıma işlemleri nedeniyle dalgalanmaların artabileceği belirtiliyor. Öte yandan BDDK, kredi ve gayrimenkul değerlemelerinde geçerli parasal sınırları yükseltti.",
-"facts": [
-"Açılış seviyesi: 14.564,00 puan",
-"Günlük değişim: yüzde 0,13 düşüş",
-"Önceki normal seans kapanışı: 14.583,00 puan (yüzde 3,62 artış)",
-"Akşam seansı işlem fiyatı: 14.570,00 puan",
-"Direnç seviyeleri: 14.700 ve 14.800 puan",
-"Destek seviyeleri: 14.500 ve 14.400 puan",
-"Kredi derecelendirme zorunluluk eşiği: 750 milyon liradan 2 milyar liraya yükseldi",
-"Gayrimenkul iki rapor sınır değeri: 10 milyon liradan 30 milyon liraya yükseldi"
-],
-"impact": "Yılın son işlem gününde pozisyon kapama hareketleri ve vade sonu işlemleri nedeniyle VİOP'ta fiyat dalgalanmaları görülebiliyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"BDDK",
-"TCMB"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "VİOP’ta vade sonu seansında sınırlı düşüş"
-},
-"https://www.foreks.com/haber/detay/6b35f3008e9c854476983934/PICNEWS/tr/borsa-istanbul-da-5-sirkette-pay-sahipligi-degisti-merrill-lynch-iki-hissede-payini-azaltti-31-12-26/": {
-"title_tr": "Borsa İstanbul'da 5 şirkette pay sahipliği değişti: Merrill Lynch iki hissede payını azalttı",
-"text": "Merkezi Kayıt Kuruluşu verilerine göre Borsa İstanbul'da işlem gören beş şirkette ortaklık oranları değişti. Merrill Lynch International, Migros ve Sanifoam'daki payını azaltırken, Cem Okullu Pasifik GYO'daki payını artırdı. Ayrıca Ulusal Faktoring ve Euro Menkul Kıymet Yatırım Ortaklığı'nda da pay oranları güncellendi.",
-"facts": [
-"EUYO Euro Menkul Kıymet payı: yüzde 3,167 (+250.000 TL nominal)",
-"MGROS Merrill Lynch payı: yüzde 4,890 (-287.048 TL nominal)",
-"PSGYO Cem Okullu payı: yüzde 3,129 (+17.900.000 TL nominal, 215,9 milyon TL değer)",
-"SANFM Merrill Lynch payı: yüzde 2,886 (-2.057.927 TL nominal)",
-"ULUFA Ulusal Faktoring payı: yüzde 10,000 (+1.500.000 TL nominal)"
-],
-"impact": "İlgili hisselerde ortaklık oranlarındaki değişimler piyasada pay bazlı hareketlilik yaratabilir.",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Euro Menkul Kıymet Yatırım Ortaklığı",
-"EUYO"
-],
-[
-"Migros",
-"MGROS"
-],
-[
-"Pasifik Gayrimenkul Yatırım Ortaklığı",
-"PSGYO"
-],
-[
-"Sanifoam",
-"SANFM"
-],
-[
-"Ulusal Faktoring",
-"ULUFA"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Foreks",
-"head": "Borsa İstanbul'da 5 şirkette pay sahipliği değişti: Merrill Lynch iki hissede payını azalttı"
-},
-"https://www.ekonomim.com/ekonomi/sertac-ekekeden-borsa-istanbul-degerlendirmesi-10600-puan-neden-onemli-haberi-940831": {
-"title_tr": "Sertaç Ekeke'den Borsa İstanbul değerlendirmesi: 10.600 puan neden önemli?",
-"text": "Yazara göre Marbaş Menkul Değerler Genel Müdür Yardımcısı Sertaç Ekeke, 2027 yılına girerken sermaye piyasalarında güven ihtiyacına ve Borsa İstanbul'un kritik destek seviyelerine dikkat çekti. Yazar, ilk çeyrekte defansif bir strateji izlenmesi gerektiğini belirterek BIST 30, S&P 500, sabit getirili varlıklar ve altın oranlarıyla dengelenmiş portföy tavsiyesini aktardı.",
-"facts": [
-"Kritik destek seviyesi: 10.600 puan",
-"Strateji dönemi: 2027 ilk çeyrek",
-"Strateji türü: Defansif",
-"Portföy varlıkları: BIST 30 hisseleri, S&P 500 endeksi, sabit getirili varlıklar, altın"
-],
-"impact": "Yazara göre yatırımcıların yılın ilk çeyreğinde defansif ve dengeli bir varlık dağılımı benimsemesi bekleniyor.",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Sertaç Ekeke'den Borsa İstanbul değerlendirmesi: 10.600 puan neden önemli?"
-},
-"https://www.foreks.com/haber/detay/6b35efab40c5af52fdc49702/PICNEWS/tr/dunya-borsalarinda-yilbasi-molasi-bugun-hangi-piyasalar-kapali-31-12-26/": {
-"title_tr": "Dünya borsalarında yılbaşı molası: Bugün hangi piyasalar kapalı?",
-"text": "Küresel finans piyasaları yılbaşı tatili nedeniyle kapalı olurken, bazı borsalarda erken kapanış uygulanıyor. Wall Street ve bazı vadeli işlem piyasaları sınırlı saatlerde açık kalacak. Latin Amerika ve Avrupa'nın birçok ülkesinde piyasalarda işlem yapılmayacak.",
-"facts": [
-"New York (NYSE) kapanış: 00.00",
-"Nasdaq kapanış: 00.00",
-"ABD tahvil piyasası kapanış: 22.00",
-"Paris, Amsterdam, Brüksel, Lizbon, Dublin kapanış: 16.05",
-"Madrid kapanış: 16.00",
-"Londra kapanış: 15.30",
-"Sidney kapanış: 06.10",
-"Altın, gümüş, Brent petrol ve WTI petrol kontratları kapanış: 23.00"
-],
-"impact": "Yılbaşı tatili nedeniyle küresel piyasalarda likiditenin ve işlem hacimlerinin düşük seyretmesi bekleniyor.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [
-"NYSE",
-"SIFMA"
-],
-"scale": 2,
-"from": "Foreks",
-"head": "Dünya borsalarında yılbaşı molası: Bugün hangi piyasalar kapalı?"
-},
-"https://www.borsagundem.com.tr/borsa-istanbul-sirket-haberleri-31-aralik-1": {
-"title_tr": "Borsa İstanbul Şirket Haberleri (31 Aralık)",
-"text": "Borsa İstanbul'da işlem gören şirketler borçlanma araçları ihracı, ihale sonuçları, kapasite artışı ve yönetim değişiklikleri gibi çeşitli operasyonel gelişmeleri duyurdu. Bazı şirketler projeler için sözleşme imzalarken, bazıları ise idari para cezalarına karşı dava süreçlerini paylaştı.",
-"facts": [
-"AKBNK tahvil satışı: 6 milyar TL nominal değerli, 408 gün vadeli",
-"ALBRK kira sertifikası satışı: 2 milyar TL, 76 gün vadeli",
-"ASELS güdümlü mühimmat tedarik sözleşmesi: 274 milyon 390 bin dolar",
-"KONTR 2026 yılı 9 aylık net zarar: 11,77 milyar TL",
-"KONTR 2026 yılı 9 aylık hasılat: 4,63 milyar TL"
-],
-"impact": "Şirket bazlı haberler ilgili hisselerde hareketliliğe neden olabilir.",
-"importance": 5,
-"area": "şirket",
-"companies": [
-[
-"Akbank",
-"AKBNK"
-],
-[
-"Aksa Enerji",
-"AKSEN"
-],
-[
-"Albaraka Türk",
-"ALBRK"
-],
-[
-"Anel Elektrik",
-"ANELE"
-],
-[
-"Anatolia Tanı",
-"ANGEN"
-]
-],
-"codes": [
-"GEREL"
-],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Borsa İstanbul Şirket Haberleri (31 Aralık)"
-},
-"https://www.ekonomim.com/kuresel-ekonomi/hindistanda-borc-sarmali-sinyali-tuketim-kredileri-ve-sikilasma-riski-one-cikti-haberi-940848": {
-"title_tr": "Hindistan'da borç sarmalı sinyali: Tüketim kredileri ve sıkılaşma riski öne çıktı",
-"text": "Hindistan Merkez Bankası'nın raporuna göre hane halkı borçlarının milli gelire oranı %46'ya yaklaştı. Altın teminatlı tüketim kredileri ve çoklu borçlanmadaki artış ile 75 baz puanlık faiz sıkılaşması, düşük tutarlı kredilerde ödeme riskini artırdı.",
-"facts": [
-"Hane halkı borçlarının milli gelire oranı: %46",
-"Faiz sıkılaşması: 75 baz puan"
-],
-"impact": "Düşük tutarlı kredilerde ödeme riskinin büyümesi finansal istikrar açısından risk oluşturuyor.",
-"importance": 7,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Hindistan'da borç sarmalı sinyali: Tüketim kredileri ve sıkılaşma riski öne çıktı"
-},
-"https://www.ekonomim.com/ekonomi/elektrikte-destekli-tarife-donemi-daraliyor-3-bin-kwh-siniri-kimleri-etkileyecek-haberi-940845": {
-"title_tr": "Elektrikte destekli tarife dönemi daralıyor: 3 bin kWh sınırı kimleri etkileyecek?",
-"text": "Elektrikte destekli tarifeden yararlanma sınırı 2027 yılında 4 bin kWh'den 3 bin kWh'ye düşürülüyor. Yeni düzenleme ile yaklaşık 6,5 milyon abonenin yüksek tüketimli gruba girmesi ve hanelerin daha yüksek faturayla karşılaşması bekleniyor.",
-"facts": [
-"Destekli tarife sınırı: 3 bin kWh (2027)",
-"Önceki destekli tarife sınırı: 4 bin kWh",
-"Yüksek tüketimli gruba girmesi beklenen abone sayısı: Yaklaşık 6,5 milyon"
-],
-"impact": "Hanelerin elektrik faturalarında artış yaşanması bekleniyor.",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Elektrikte destekli tarife dönemi daralıyor: 3 bin kWh sınırı kimleri etkileyecek?"
-},
-"https://www.ekonomim.com/ekonomi/vergi-artisinin-satis-fiyatina-etkisini-sinirlayacak-duzenleme-sigarada-vergide-2-puanlik-indirim-maktu-vergide-45-liralik-artis-haberi-940844": {
-"title_tr": "Vergi artışının satış fiyatına etkisini sınırlayacak düzenleme: Sigarada vergide 2 puanlık indirim, maktu vergide 4.5 liralık artış",
-"text": "Sigarada doğrudan satış fiyatı üzerinden alınan yüzde 42'lik ÖTV oranı yüzde 40'a düşürüldü. Maktu vergi tutarı yüzde 18.1 artırılırken, vergi tutarlarına enflasyon farkının yansıtılması 2027 yılının ilk yarısı için ertelendi. Bu düzenleme vergi artışlarının satış fiyatına etkisini sınırlamayı amaçlıyor.",
-"facts": [
-"ÖTV oranı: yüzde 42'den yüzde 40'a düşürüldü",
-"Maktu vergi artışı: yüzde 18.1",
-"Maktu vergi tutar artışı: 4.5 lira",
-"Enflasyon farkı uygulaması: 2027 yılının ilk yarısı için uygulanmayacak"
-],
-"impact": "Düzenlemenin sigara satış fiyatları üzerindeki vergi baskısını sınırlaması bekleniyor.",
-"importance": 6,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Vergi artışının satış fiyatına etkisini sınırlayacak düzenleme: Sigarada vergide 2 puanlık indirim, maktu vergide 4.5 liralık artış"
-},
-"https://www.ekonomim.com/emtia/bakirda-zirveden-donus-ve-vergi-etkisi-tedarik-krizi-derinlesiyor-haberi-940842": {
-"title_tr": "Bakırda zirveden dönüş ve vergi etkisi: Tedarik krizi derinleşiyor",
-"text": "Bakır fiyatları ABD'nin yüzde 15'lik gümrük vergisi kararıyla Londra Metal Borsası'nda hareketlendi. Çin'de izabe marjları tarihi diplere inerken Şili'deki çıktı kaybı ve çevre krizi tedarik sorunlarını derinleştirdi. Küresel arzın 2017'den bu yana ilk kez daralma riski taşıdığı belirtiliyor.",
-"facts": [
-"ABD gümrük vergisi: yüzde 15",
-"Londra Metal Borsası işlem gören bakır",
-"Küresel arz durumu: 2017'den bu yana ilk kez daralma riski"
-],
-"impact": "Tedarik sorunları ve gümrük vergisi kararı bakır fiyatlarında hareketliliğe neden oluyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bakırda zirveden dönüş ve vergi etkisi: Tedarik krizi derinleşiyor"
-},
-"https://www.dunya.com/ekonomi/piyasalarda-yilin-son-gunu-hareketli-dolar-21-ayin-zirvesinde-bakirda-sert-yukselis-haberi-852725": {
-"title_tr": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-"text": "Küresel piyasalar yılın son işlem gününde Fed'in faiz artırımına devam edeceğine ilişkin endişeler, jeopolitik gerilimler ve siber saldırı riskleriyle yön arıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez 107 seviyesini aşarken, altın ve petrol fiyatları da yükselişe geçti. Trump'ın gümrük vergisi kararı sonrasında bakır fiyatlarında yüzde 18'e yakın sıçrama yaşandı.",
-"facts": [
-"Dolar endeksi: 107 seviyesini aştı (Mart 2025'ten bu yana ilk kez)",
-"Bakır fiyatları artış: yüzde 18'e yakın sıçrama"
-],
-"impact": "Dolar endeksi zirveye ulaşıırken, altın, petrol ve bakır fiyatlarında yükseliş görüldü.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-"tries": 3,
-"tried": 1798718360
-},
-"https://www.ekonomim.com/ekonomi/prof-dr-kamil-yilmazdan-2027-ongorusu-ikinci-yarida-buyume-guclenebilir-haberi-940834": {
-"title_tr": "Prof. Dr. Kamil Yılmaz'dan 2027 öngörüsü: İkinci yarıda büyüme güçlenebilir",
-"text": "Yazara göre 2027 yılının ilk yarısında ekonomik büyümedeki yavaşlama sürecek. İkinci yarıda ise başlaması beklenen faiz indirimleri ve kredi genişlemesiyle birlikte ekonomik canlanmanın ivme kazanması öngörülüyor.",
-"facts": [
-"2027 birinci yarı: Ekonomik büyümede yavaşlamanın sürmesi bekleniyor",
-"2027 ikinci yarı: Faiz indirimleri ve kredi genişlemesi ile büyümenin güçlenmesi bekleniyor"
-],
-"impact": "Faiz indirimleri ve kredi genişlemesi beklentisi yılın ikinci yarısında ekonomik canlanma yaratabilir.",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Prof. Dr. Kamil Yılmaz'dan 2027 öngörüsü: İkinci yarıda büyüme güçlenebilir"
-},
-"https://www.dunya.com/finans/kripto-para/bitcoinde-bugune-kadar-hic-yasanmamisti-yatirimcilari-bekleyen-buyuk-sinav-haberi-852723": {
-"title_tr": "Bitcoin'de bugüne kadar hiç yaşanmamıştı! Yatırımcıları bekleyen büyük sınav",
-"text": "Bitcoin, 2025'teki yüzde 6'lık düşüşün ardından 2026'da yüzde 45 değer kaybederek tarihinde ilk kez üst üste iki yılı kayıpla kapatmaya hazırlanıyor. Kripto para piyasasından bu yıl 1,2 trilyon dolar silindi ve siber saldırılar ile kuantum endişeleri yatırımcı güvenini sarstı.",
-"facts": [
-"Bitcoin 2025 düşüşü: %6",
-"Bitcoin 2026 değer kaybı: %45",
-"Kripto para piyasasından silinen tutar: 1,2 trilyon dolar"
-],
-"impact": "",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bitcoin'de bugüne kadar hiç yaşanmamıştı! Yatırımcıları bekleyen büyük sınav"
-},
-"https://www.ekonomim.com/ekonomi/prof-dr-sinan-alcin-oncelik-istihdam-ve-uretim-olmali-haberi-940832": {
-"title_tr": "Prof. Dr. Sinan Alçın: Öncelik istihdam ve üretim olmalı",
-"text": "Prof. Dr. Sinan Alçın, sadece para politikası adımlarıyla enflasyonla mücadelede sınıra gelindiğini vurguladı. Alçın, 2027 yılında ekonomi yönetiminin temel önceliğinin enflasyondan istihdamı ve üretimi desteklemeye kayması gerektiğine dikkat çekti.",
-"facts": [],
-"impact": "",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Prof. Dr. Sinan Alçın: Öncelik istihdam ve üretim olmalı"
-},
-"https://www.bloomberght.com/iran-gerilimi-petrolu-yukseltti-3799301": {
-"title_tr": "İran gerilimi petrolü yükseltti",
-"text": "ABD'nin İran'a yönelik olası askeri saldırı haberleri ve Hürmüz Boğazı'ndaki aksama endişeleri petrol fiyatlarında artışa neden oldu. Brent petrolün varil fiyatı yüzde 4 artışla 87,28 dolara yükselirken, piyasalar jeopolitik prim taşımaya devam ediyor.",
-"facts": [
-"Brent petrol varil fiyatı artışı: %4",
-"Brent petrol varil fiyatı: 87,28 dolar",
-"Brent petrol vadeli işlemleri artış: 3,11 dolar veya %3,7",
-"Brent petrol vadeli işlemleri varil fiyatı: 87,43 dolar",
-"ABD Batı Teksas Ham Petrol vadeli işlemleri artış: 2,92 dolar veya %3,8",
-"ABD Batı Teksas Ham Petrol vadeli işlemleri fiyatı: 79,28 dolar"
-],
-"impact": "Petrol fiyatları en az 2027'nin ilk altı ayına kadar jeopolitik bir prim taşımaya devam edebilir.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "İran gerilimi petrolü yükseltti"
-},
-"https://www.aa.com.tr/tr/ekonomi/hazine-destekli-ciftci-kredilerinde-uc-yillik-uygulama-esaslari-belirlendi/4176388": {
-"title_tr": "Hazine destekli çiftçi kredilerinde üç yıllık uygulama esasları belirlendi",
-"text": "Hazine ve Maliye Bakanlığı kararıyla çiftçi kredilerinde destekler artırıldı ve indirim kriterleri genişletildi. Aile işletmelerine yönelik mikro üretim kredilerinde üst limit 300 bin liradan 500 bin liraya yükseltilirken, şehit yakını, gazi, sera üreticileri ve yerli makine alımları için ilave indirim oranları getirildi.",
-"facts": [
-"Aile işletmeleri mikro üretim kredisi üst limit artışı: 300 bin liradan 500 bin liraya",
-"Aile işletmeleri mikro üretim kredisi artış oranı: Yaklaşık %67",
-"Üretim konusu sayısı: 28'den 31'e çıktı",
-"En düşük üst limit tutarı: 2 milyon liradan 3 milyon liraya yükseldi",
-"Şehit yakını ve gazi çiftçiler için ilave indirim: %5",
-"Üniversitelerin ilgili bölümlerinden mezun çiftçiler için ilave indirim: %10",
-"Sera üreticileri için ilave indirim: %20",
-"Traktör ve makine alımlarında yerli üretim ilave indirim oranı: %25'ten %40'a yükseldi"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Hazine destekli çiftçi kredilerinde üç yıllık uygulama esasları belirlendi"
-},
-"https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main": {
-"title_tr": "ABD Yeni Tarife Uygulamasının Ardından Bakır Fiyatları Yükseldi",
-"text": "ABD, işlenmiş bakır ithalatına yüzde 15 oranında yeni bir tarife getirdi. Bu gelişmenin ardından bakır fiyatlarında hızlı bir yükseliş görüldü.",
-"facts": [
-"Tarife oranı: yüzde 15",
-"Etkilenen emtia: Refined copper"
-],
-"impact": "ABD'nin getirdiği tarife sonrasında bakır fiyatlarında yükseliş kaydedildi.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Copper Jumps After U.S. Imposes New Tariff"
-},
-"https://www.trthaber.com/haber/gundem/hukuk-muhakemeleri-kanunu-hakem-ucretleri-resmi-gazetede-yayimlandi-968566.html": {
-"title_tr": "Hukuk Muhakemeleri Kanunu Hakem Ücretleri Resmi Gazete'de yayımlandı",
-"text": "Hukuk Muhakemeleri Kanunu kapsamındaki hakem ücretleri Resmi Gazete'de yayımlanarak belirlendi. Ücretler, anlaşmazlık konusu değerin büyüklüğüne ve hakem sayısına göre kademeli oranlar şeklinde düzenlendi.",
-"facts": [
-"İlk 500 bin lira için tek hakem oranı: yüzde 5",
-"İlk 500 bin lira için 3 veya daha fazla hakem oranı: yüzde 8",
-"Sonra gelen 500 bin lira için tek hakem oranı: yüzde 4",
-"Sonra gelen 500 bin lira için 3 veya daha fazla hakem oranı: yüzde 7",
-"10 milyon liradan fazla değer için tek hakem oranı: yüzde 0,1",
-"10 milyon liradan fazla değer için 3 veya daha fazla hakem oranı: yüzde 0,2"
-],
-"impact": "",
-"importance": 2,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "TRT Haber",
-"head": "Hukuk Muhakemeleri Kanunu Hakem Ücretleri Resmi Gazete'de yayımlandı"
-},
-"https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main": {
-"title_tr": "Asya Borsaları 2026'nın Son Seansında Karışık Seyrederken İran Endişeleriyle Petrol Ralli Yaptı",
-"text": "Asya hisse senetleri 2026 yılının son işlem seansını karışık bir görünümle tamamladı. Öte yandan, ABD'nin İran'a yönelik yeni saldırılar değerlendirdiğine dair haberler petrol fiyatlarında artışa neden oldu.",
-"facts": [
-"Dönem: 2026 yılının son seansı",
-"Gelişme: ABD'nin İran'a yönelik olası saldırı haberleri"
-],
-"impact": "İran endişeleri nedeniyle petrol fiyatları yükseliş gösterdi.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns"
-},
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-kizi-vefat-eden-ahmet-turke-bassagligi-dilegi-968501.html": {
-"title_tr": "Cumhurbaşkanı Erdoğan'dan Kızı Vefat Eden Ahmet Türk'e Başsağlığı Dileği",
-"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, kızı vefat eden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonla arayarak taziyelerini iletti.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği"
-},
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4176456": {
 "title_tr": "Borsa güne yükselişle başladı",
 "text": "Borsa İstanbul BIST 100 endeksi güne önceki kapanışa göre 17,42 puan ve yüzde 0,15 artışla 11.534,27 puandan başladı. Analistler TCMB verileri ile ABD işsizlik maaşı başvurularını takip edecek.",
@@ -10896,8 +10326,8 @@
 "scale": 2,
 "from": null,
 "head": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
-"tries": 2,
-"tried": 1798870320
+"tries": 3,
+"tried": 1798874131
 },
 "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e": {
 "title_tr": "Kongre ve Trump",
@@ -11023,8 +10453,8 @@
 "scale": 2,
 "from": null,
 "head": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
-"tries": 1,
-"tried": 1798867648
+"tries": 2,
+"tried": 1798874131
 },
 "https://www.dunya.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-haberi-852803": {
 "title_tr": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
@@ -11070,7 +10500,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?"
+"head": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?",
+"tries": 1,
+"tried": 1798874131
 },
 "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1": {
 "title_tr": "Penguin Random House'un sahibi yapay zeka kazanç artışını hedefliyor",
@@ -11175,7 +10607,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi"
+"head": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
+"tries": 1,
+"tried": 1798874131
 },
 "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1": {
 "title_tr": "Trump'ın 12 milyar dolarlık kritik mineraller projesi ithalat anlaşmaları yapmakta zorlanıyor",
@@ -11232,7 +10666,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak"
+"head": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak",
+"tries": 1,
+"tried": 1798874131
 },
 "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892": {
 "title_tr": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
@@ -11248,7 +10684,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası"
+"head": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
+"tries": 1,
+"tried": 1798874131
 },
 "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD saldırılarıyla hedef alınan Havana tersanesinin içi",
@@ -11262,5 +10700,514 @@
 "scale": 2,
 "from": null,
 "head": "Inside Havana shipyard targeted by US strikes"
+},
+"https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-gazzeye-yonelik-saldirilarina-tepki/4179249": {
+"title_tr": "AK Parti Sözcüsü Çelik'ten İsrail'in Gazze'ye Yönelik Saldırılarına Tepki",
+"text": "AK Parti Sözcüsü Ömer Çelik, İsrail'in Gazze'deki sivil ve çocuklara yönelik saldırılarını lanetledi. Bölgenin istikrarsızlığa sürüklenmemesi ve Gazze Barış Planı'nın hayata geçirilmesi için saldırıların durdurulması gerektiğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "AK Parti Sözcüsü Çelik'ten İsrail'in Gazze'ye yönelik saldırılarına tepki"
+},
+"https://www.ekonomim.com/kose-yazisi/petrolun-kaderi-hurmuz-bogazinda-fiyatlar-100-dolari-asar-mi/941165": {
+"title_tr": "Petrolün Kaderi Hürmüz Boğazı'nda: Fiyatlar 100 Doları Aşar mı?",
+"text": "Yazara göre, ABD ve İsrail'in İran'a yönelik saldırıları ve Tahran'ın misillemeleri küresel enerji piyasalarını tehdit ediyor. Gözlerin çevrildiği Hürmüz Boğazı'ndaki gelişmelerin petrol fiyatlarını 100 doların üzerine taşıyıp taşıyamayacağı değerlendiriliyor.",
+"facts": [],
+"impact": "Orta Doğu'daki çatışmaların küresel enerji piyasalarını ve petrol fiyatlarını yukarı yönlü tetiklemesi bekleniyor.",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?"
+},
+"https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "İran'ı Vuran Saldırıların Anı: Gökyüzüne Duman Bulutları Yükseldi",
+"text": "ABD ve İsrail, Cuma gecesi İran'a karşı füze ve drone saldırıları düzenleyerek çatışmaları yeniden başlattı. ABD saldırılarda fırlatma alanlarını hedef aldığını ve en güçlü konvansiyonel mühimmatı kullandığını açıkladı, İran ise bölge ülkelerine misilleme saldırıları gerçekleştirdi.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+},
+"https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss": {
+"title_tr": "ABD ve İsrail'in İran'a Yönelik Son Saldırıları Hakkında Bildiklerimiz",
+"text": "ABD ve İsrail, İran'daki askeri komutanları, füze fırlatma tesislerini ve nükleer programla bağlantılı hedefleri vurdu. Başkan Donald Trump operasyonu teyit ederken, İran güçleri bölgedeki ABD ve müttefik ülkelere ait askeri üslere misilleme roket ve drone saldırıları başlattı.",
+"facts": [
+"ABD Central Command (Centcom): GBU-43 Massive Ordnance Air Blast (Mother of All Bombs) kullanıldı",
+"Yaralı sayısı: Sığınak ararken yaralanan 40 kişi tedavi edildi, 17 kişi hastaneye kaldırıldı"
+],
+"impact": "Bölgedeki jeopolitik gerilimin tırmanması küresel piyasalarda risk iştahını baskılarken, enerji ve savunma varlıklarında dalgalanmalara yol açıyor.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"IRGC"
+],
+"scale": 2,
+"from": "BBC",
+"head": "What we know about US and Israel's latest strikes on Iran"
+},
+"https://www.trthaber.com/haber/ekonomi/memur-ve-emekli-zamminda-gozler-4-ocakta-968870.html": {
+"title_tr": "Memur ve emekli zammında gözler 4 Ocak'ta",
+"text": "TÜİK, aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü açıklayacak ve bu veri memur ile emekli maaş zamlarını netleştirecek. Temmuzkasım dönemindeki yüzde 9,49'luk artışla toplu sözleşme zammı aşılmış olup enflasyon farkı oluştu. Emekli aylıklarındaki artışı içeren düzenlemenin de ocak ayında TBMM gündemine gelmesi bekleniyor.",
+"facts": [
+"Açıklama tarihi: 4 Ocak Pazartesi saat 10.00",
+"Kasım TÜFE artışı: %1,11",
+"Temmuz-kasım dönemi tüfe artışı: %9,49",
+"2027 ilk 6 ay toplu sözleşme zammı: %5 ve ilave enflasyon farkı",
+"Aralık 2026 TÜFE beklentisi: %0,75",
+"Yıllık enflasyon beklentisi: %29,89"
+],
+"impact": "Veri, memur ve emekli maaş artış oranlarını belirleyeceği için enflasyon ve kamu harcamaları açısından piyasada yakından takip edilecek.",
+"importance": 6,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "Memur ve emekli zammında gözler 4 Ocak'ta"
+},
+"https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Myanmar darbeden bu yana en büyük K-pop etkinliğiyle yeni yılı karşıladı",
+"text": "Güney Koreli sanatçı Rain, Myanmar'ın Yangon şehrinde yeni yıl konseri vererek 2021'deki askeri darbeden bu yana ülkede sahne alan en büyük K-pop yıldızı oldu. Konser, askeri yönetimin ülkenin imajını düzeltme çabasının bir parçası olduğu gerekçesiyle insan hakları savunucuları ve hayranların tepkisini çekti. Sanatçının ajansı ise etkinliğin tamamen sivil ve kültürel amaçlı olduğunu belirtti.",
+"facts": [
+"Etkinlik tarihi: Yeni yıl dönemi",
+"Organizatör şirket: Shwe Nadi Shwe Yi Company",
+"Katılımcı sayısı: On binlerce hayran"
+],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup"
+},
+"https://www.dunya.com/ekonomi/dow-jonesun-en-cok-kazandiran-ve-kaybettiren-5-hissesi-belli-oldu-haberi-852902": {
+"title_tr": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu",
+"text": "ABD hisse senedi endekslerinden Dow Jones, 2026 yılını yüzde 3,03 yükselişle tamamladı. Cisco yüzde 74,4 değer kazancıyla en çok kazandıran hisse olurken, Nike yüzde 49,1 ve Nvidia yüzde 27,7 düşüş yaşadı.",
+"facts": [
+"Dow Jones 2026 yılı kapanış getirisi: %3,03",
+"Cisco yıllık getiri: %74,4",
+"Nike yıllık düşüş: %49,1",
+"Nvidia yıllık düşüş: %27,7"
+],
+"impact": "Dow Jones endeksinin yıllık bazda yüzde 3,03 artış kaydetmesi ABD borsalarındaki genel seyri yansıttı.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Cisco",
+"CSCO"
+],
+[
+"Nike",
+"NKE"
+],
+[
+"Nvidia",
+"NVDA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu"
+},
+"https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Dirsekler yukarı: Carney'nin Kanada'sı Trump'a nasıl karşı koyuyor",
+"text": "Kanada, ABD Başkanı Donald Trump'ın uyguladığı yüksek tarifelere karşı ekonomik bağımsızlığını korumak için 'dollar for dollar' misilleme tarifeleri ve 'Buy Canadian' kampanyalarıyla karşılık veriyor. Başbakan Mark Carney, küresel pazarlarda yeni ortaklıklar ararken Kanada ekonomisi üçüncü çeyrekte yüzde 2,2 büyüme kaydetti. ABD'nin araç tarifelerini yüzde 35'e çıkarması iki ülke arasındaki ticaret gerilimini tırmandırdı.",
+"facts": [
+"ABD'nin Kanada araçlarına uyguladığı tarife oranı: %35",
+"Kanada'nın misilleme tarifesi büyüklüğü: Yaklaşık 20 milyar dolar",
+"Kanada 3. çeyrek GSYH büyümesi: %2,2",
+"Kanada'nın ABD dışı ihracat artış hedefi: 57 milyar CAD"
+],
+"impact": "Otomotiv ve çelik sektörleri başta olmak üzere iki ülke arasındaki ticaret kısıtlamaları ve tarifeler şirket maliyetlerini doğrudan etkiliyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Apple",
+"AAPL"
+],
+[
+"Google",
+"GOOGL"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "'Elbows up': How Carney's Canada is pushing back against Trump"
+},
+"https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-ulkesini-teslim-olmaya-zorlama-girisimlerinin-basarisiz-olacagini-soyledi-/4179183": {
+"title_tr": "İran Cumhurbaşkanı Pezeşkiyan, ülkesini teslim olmaya zorlama girişimlerinin başarısız olacağını söyledi",
+"text": "İran Cumhurbaşkanı Pezeşkiyan, ABD ve İsrail'in İran topraklarına yönelik yeni saldırılarının sonuçsuz kalacağını belirtti. Pezeşkiyan, saldırılara karşı İran'ın vereceği yanıtın ezici olacağını ve ülkenin ulusal birlikle bu süreci aşacağını vurguladı. Bu gelişme, Orta Doğu'daki jeopolitik risklerin ve çatışmaların devam ettiğini göstermektedir.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "İran Cumhurbaşkanı Pezeşkiyan, ülkesini teslim olmaya zorlama girişimlerinin başarısız olacağını söyledi"
+},
+"https://www.borsagundem.com.tr/borsa-istanbulda-geride-kalan-ayda-one-cikan-hisseler": {
+"title_tr": "Borsa İstanbul'da geride kalan ayda öne çıkan hisseler!",
+"text": "Borsa İstanbul'da BIST TÜM ve BIST 100 endekslerinde geride kalan ayda en çok değer kazanan ve kaybeden hisseler açıklandı. RTA Laboratuvar, Anatolia Tanı ve Kron Teknoloji BIST TÜM'de en çok yükselenler olurken, Armada Gıda, Tuğçelik ve Gündoğdu Gıda en çok gerileyenler arasında yer aldı. BIST 100 tarafında ise İş Yatırım, Altınay Savunma ve Doğan Holding artışlarıyla öne çıktı. Bu veri, borsadaki sektörel ve hisse bazlı aylık performans değişimlerini yansıtmaktadır.",
+"facts": [
+"RTA Laboratuvar artış: %212,99, seviye: 5,54 TL",
+"Anatolia Tanı artış: %123,62, seviye: 12,59 TL",
+"Kron Teknoloji artış: %74,10, seviye: 24,20 TL",
+"Armada Gıda düşüş: %48,78, seviye: 37,90 TL",
+"Tuğçelik düşüş: %44,20, seviye: 0,77 TL",
+"Gündoğdu Gıda düşüş: %42,23, seviye: 51,65 TL",
+"İş Yatırım artış: %29,91, seviye: 32,66 TL",
+"Altınay Savunma artış: %29,01, seviye: 13,52 TL"
+],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"RTA Laboratuvar",
+""
+],
+[
+"Anatolia Tanı",
+""
+],
+[
+"Kron Teknoloji",
+""
+],
+[
+"Armada Gıda",
+""
+],
+[
+"Tuğçelik",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Borsa İstanbul'da geride kalan ayda öne çıkan hisseler!"
+},
+"https://www.aa.com.tr/tr/dunya/eski-abdli-yetkili-kentten-abd-baskani-trumpin-gorevden-alinmasi-cagrisi/4179163": {
+"title_tr": "Eski ABD'li yetkili Kent'ten ABD Başkanı Trump'ın görevden alınması çağrısı",
+"text": "Eski ABD'li yetkili Kent, ABD ve İsrail'in İran'a yönelik saldırılarının savaşı tırmandırmayı amaçladığını savundu. Donald Trump'ın Orta Doğu'daki ABD askerlerini yem olarak kullandığını belirten Kent, Trump'ın görevden alınması çağrısında bulundu. Bu açıklama, ABD içerisindeki siyasi tartışmaları ve Orta Doğu politikalarına yönelik eleştirileri yansıtmaktadır.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Eski ABD'li yetkili Kent'ten ABD Başkanı Trump'ın görevden alınması çağrısı"
+},
+"https://www.foreks.com/haber/detay/6b389d2440c5af52fdc4a1b2/PICNEWS/tr/strategy-nin-bitcoin-varligi-2026-da-855-bine-ulasti-hisseleri-yuzde-57-8-dustu-02-01-27/": {
+"title_tr": "Strategy'nin Bitcoin varlığı 2026'da 855 bine ulaştı, hisseleri yüzde 57,8 düştü",
+"text": "Strategy şirketi, 2026 yılında Bitcoin varlıklarını artırarak yıl sonunda 855 bin Bitcoin'e ulaştı. Bitcoin varlıklarındaki artışa rağmen seyreltilmiş hisse başına düşen Bitcoin miktarındaki azalış ve negatif BTC Yield dikkat çekti. Şirketin hisseleri yıl boyunca yüzde 57,8 oranında değer kaybetti.",
+"facts": [
+"Toplam Bitcoin varlığı: 855.000 BTC",
+"Yıllık net Bitcoin artışı: 182.500 BTC",
+"Bitcoin varlıkları yıllık artış: %27,1",
+"BTC Yield: negatif %9,6",
+"mNAV: yaklaşık 1,01",
+"MSTR hisselerinin yıllık kaybı: %57,8",
+"İmtiyazlı hisse senetleri: 11 milyar dolar",
+"Toplam borç: 6,71 milyar dolar"
+],
+"impact": "",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"Strategy",
+"MSTR"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "Foreks",
+"head": "Strategy'nin Bitcoin varlığı 2026'da 855 bine ulaştı, hisseleri yüzde 57,8 düştü"
+},
+"https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1": {
+"title_tr": "Trump, Tecrübeli İran'a Karşı Kumar Oynuyor",
+"text": "Trump, savaş tecrübesi olan İran'a karşı riskli bir hamle yapıyor. Eski liderin ölümünden bu yana rejimin daha dogmatik ve militarist bir hale geldiği belirtiliyor.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump gambles against battle-hardened Iran"
+},
+"https://www.cumhuriyet.com.tr/siyaset/yeni-partili-can-dan-havza-tepkisi-56-dukkanin-yuzde-90-i-calismiyor-2569994": {
+"title_tr": "YENİ Partili Çan'dan 'Havza' Tepkisi: '56 Dükkanın Yüzde 90'ı Çalışmıyor'",
+"text": "YENİ Parti Samsun Milletvekili Murat Çan, Havza'da yaşanan sel felaketinin üzerinden 7 ay geçmesine rağmen yaraların sarılmadığını belirtti. Yeni yapılan iş yerlerinin yüzde 90'ının çalışmadığını ve altyapı sorunlarının sürdüğünü ifade etti.",
+"facts": [
+"Yeni yapılan iş yeri sayısı: 56",
+"Çalışmayan iş yeri oranı: Yüzde 90",
+"Sel felaketi tarihi: 12 Mayıs 2026",
+"Aradan geçen süre: Yaklaşık 7 ay"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "YENİ Partili Çan'dan 'Havza' tepkisi: '56 dükkanın yüzde 90'ı çalışmıyor'"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/borsada-haftanin-yildizlari-yuzde-30a-yaklasan-getiriler-haberi-941173": {
+"title_tr": "Borsada Haftanın Yıldızları: Yüzde 30'a Yaklaşan Getiriler",
+"text": "Borsa İstanbul'da 2026'nın son işlem haftasında BIST 100 endeksinin en çok kazandıran ve kaybettiren hisseleri açıklandı. Gür-Sel Turizm yüzde 29,54 getiriyle birinci olurken, en sert düşüş yüzde 3,28 ile Borusan Boru'da görüldü.",
+"facts": [
+"Gür-Sel Turizm getiri: Yüzde 29,54",
+"İş Yatırım getiri: Yüzde 28,38",
+"En çok kazandıran ilk beş hisse getirisi: Yüzde 20'yi aştı",
+"Borusan Boru düşüş: Yüzde 3,28"
+],
+"impact": "Borsa İstanbul'da yılın son işlem haftasında belirli hisselerde yüksek getiriler ve sınırlı düşüşler kaydedildi.",
+"importance": 6,
+"area": "piyasa",
+"companies": [
+[
+"Gür-Sel Turizm",
+""
+],
+[
+"İş Yatırım",
+""
+],
+[
+"Borusan Boru",
+""
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler"
+},
+"https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-enflasyon-buyume-ve-kur-icin-2027-tahminlerini-acikladi-haberi-941167": {
+"title_tr": "Prof. Dr. Derya Hekim Enflasyon, Büyüme ve Kur İçin 2027 Tahminlerini Açıkladı",
+"text": "Prof. Dr. Derya Hekim, 2026 yılı değerlendirmeleri ile 2027 öngörülerini paylaştı. Yapay zekadaki hızlı gelişimin siber güvenlik risklerini öne çıkaracağını belirten Hekim, Türkiye'de 2027 yılı enflasyonunun yüzde 24 seviyesinde gerçekleşmesini bekliyor.",
+"facts": [
+"Türkiye 2027 enflasyon beklentisi: Yüzde 24"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı"
+},
+"https://www.cumhuriyet.com.tr/siyaset/akp-ye-gececegi-gundemdeydi-manisa-buyuksehir-belediye-baskani-besim-dutlulu-dan-transfer-iddialarina-yanit-2569990": {
+"title_tr": "AKP'ye geçeceği gündemdeydi: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'dan 'transfer' iddialarına yanıt",
+"text": "Manisa Büyükşehir Belediye Başkanı Besim Dutlulu, AKP'ye katılacağına yönelik iddiaları yalanladı. Siyasi geleceği için henüz kesin bir karar vermediğini belirten Dutlulu, ağırlıklı olarak bağımsız kalmayı düşündüğünü ifade etti. Gelişme, yerel siyaset kulislerinde tartışma yarattı.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "AKP'ye geçeceği gündemdeydi: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'dan 'transfer' iddialarına yanıt"
+},
+"https://www.ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d?syn-25a6b1a6=1": {
+"title_tr": "Markalar ve siyasi gruplar tüketici duyarlılığını tahmin etmek için yapay zekaya yöneliyor",
+"text": "Markalar ve siyasi gruplar tüketici eğilimlerini öngörmek amacıyla yapay zekayı kullanmaya başladı. Aaru ve Electric Twin gibi girişimler, yapay zeka tabanlı anket gruplarının geleneksel araştırmalardan daha hızlı ve doğru sonuçlar verdiğini belirtiyor.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Brands and political groups turn to AI to predict consumer sentiment"
+},
+"https://www.dunya.com/ekonomi/ithalatta-yeni-denetim-kurallari-elektronik-esya-tekstil-ve-bebek-urunleri-mercek-altinda-haberi-852900": {
+"title_tr": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
+"text": "Ticaret Bakanlığı, 2027 yılında geçerli olacak ürün güvenliği ve denetimi tebliğlerini yayımladı. Yeni düzenlemeler çerçevesinde elektronik eşyalarda zararlı madde denetimleri genişletilirken, tekstil, anne-bebek ve tüketici ürünlerinin ithalat kontrollerinin kapsamı artırıldı.",
+"facts": [
+"Yürürlük yılı: 2027",
+"Kapsam: Elektronik eşya, tekstil, anne-bebek ürünleri, tüketici ürünleri"
+],
+"impact": "İlgili sektörlerde ithalat süreçleri ve denetim maliyetleri etkilenecektir.",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında"
+},
+"https://www.ft.com/content/948a23b7-d6d2-4c5b-9880-b7645b59f4b3": {
+"title_tr": "Ekvador'un 300 dolarlık panama şapkasının ardındaki tedarik zinciri macerası",
+"text": "Ekvador'da panama şapkası ihracatı güçlü seyretmesine rağmen çalışanlar düşük ücretler alıyor. Bu durum, ülkenin şapka üretimi endüstrisine yönelik desteği artırması yönünde baskı oluşturuyor.",
+"facts": [
+"Şapka fiyatı: $300"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "The supply-chain odyssey behind Ecuador’s $300 panama hat"
+},
+"https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": {
+"title_tr": "David Miliband 2027 yılının tehlikeli bir yıl olacağını söylüyor",
+"text": "Eski İngiltere Dışişleri Bakanı David Miliband, artan küresel çatışmalar ve kuralsızlık nedeniyle 2027 yılının çok tehlikeli geçeceğini belirtti. Miliband, BM'nin liderlik krizine dikkat çekerek yapay zeka güvenliği konusunda uluslararası anlaşmaların önemine vurgu yaptı.",
+"facts": [
+"Çatışma sayısı: 65",
+"G20 Zirvesi: Aralık 2027, İngiltere ev sahipliğinde"
+],
+"impact": "Küresel siyasi risklerin artması enerji fiyatlarını yukarı yönlü baskılayabilir.",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"AISI"
+],
+"scale": 2,
+"from": "BBC",
+"head": "David Miliband says 2027 'shaping up to be year of living dangerously'"
+},
+"https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cuma-namazi-icin-sahil-camiine-geldi-43434404": {
+"title_tr": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'de Cuma namazını Sahil Camisi'nde kıldı. Namazın ardından İl Koordinasyon Toplantısı'na başkanlık etmek üzere Rize Valiliği'ne geçti.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı"
+},
+"https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Analiz: Trump İran savaşını yeniden başlattı ve Kongre ile mücadeleye hazırlanıyor",
+"text": "ABD Başkanı Donald Trump, İran'a yönelik askeri operasyonları ve füze saldırılarını yeniden başlattı. Bu hamle, Demokratların Kongre'nin kontrolünü ele almasından hemen önce gerçekleşti ve Washington'da yeni bir siyasi çatışmanın fitilini ateşledi.",
+"facts": [],
+"impact": "Artan jeopolitik gerilimler ve enerji arzı endişeleri piyasalarda risk iştahını azaltabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Analysis: Trump reignites Iran war and readies for fight with Congress"
+},
+"https://www.ekonomim.com/dunya/irandan-petrol-tankerlerine-yasak-karari-uymayan-terminaller-hedef-alinacak-haberi-941166": {
+"title_tr": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak",
+"text": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tanker yanaşmasını yasakladı. Karara uymayan terminallerin hedef alınacağı duyuruldu.",
+"facts": [],
+"impact": "Petrol sevkiyatlarına yönelik tehditler enerji fiyatlarında yukarı yönlü hareketliliğe neden olabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak"
+},
+"https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-yilin-son-gununu-karisik-seyirle-kapatti-haberi-941002": {
+"title_tr": "Avrupa borsaları yılın son gününü karışık seyirle kapattı",
+"text": "Avrupa borsaları, yılbaşı arifesinde düşük işlem hacmiyle seansı karışık bir seyirle tamamladı. Yılın son gününde piyasalarda belirgin bir yön izlenmedi.",
+"facts": [],
+"impact": "",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Avrupa borsaları yılın son gününü karışık seyirle kapattı"
+},
+"https://www.dunya.com/ekonomi/turk-tekstil-devi-fabrikasini-kapatiyor-400den-fazla-calisan-issiz-kaldi-haberi-852898": {
+"title_tr": "Türk tekstil devi fabrikasını kapatıyor: 400'den fazla çalışan işsiz kaldı",
+"text": "Türkiye merkezli Tay Group bünyesindeki Eurotay tekstil fabrikası, Sırbistan'daki üretimini sonlandırma kararı aldı. Düşen talep ve artan maliyetler nedeniyle alınan karar sonucunda 400'den fazla kişi işsiz kaldı.",
+"facts": [
+"Etkilenen şirket: Tay Group (Eurotay tekstil fabrikası)",
+"Etkilenen ülke: Sırbistan",
+"İşsiz kalan çalışan sayısı: 400'den fazla",
+"Kapanış gerekçesi: Düşen talep ve artan üretim maliyetleri"
+],
+"impact": "",
+"importance": 3,
+"area": "şirket",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Türk tekstil devi fabrikasını kapatıyor: 400'den fazla çalışan işsiz kaldı"
+},
+"https://www.ekonomim.com/ekonomi/maas-zamlari-icin-geri-sayim-4-ocakta-milyonlarin-gozu-bu-rakamda-haberi-941168": {
+"title_tr": "Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda",
+"text": "Memur, sözleşmeli personel ve emeklilerin 2027 yılının ilk yarısındaki maaş zammını belirleyecek olan aralık ayı enflasyon verileri 4 Ocak Pazartesi günü açıklanacak. TÜİK tarafından saat 10.00'da duyurulacak verilerle memur ve memur emeklilerinin enflasyon farkı dahil zam oranı netleşecek.",
+"facts": [
+"Veri açıklanma tarihi: 4 Ocak Pazartesi",
+"Veri açıklanma saati: 10.00",
+"Açıklayacak kurum: Türkiye İstatistik Kurumu (TÜİK)",
+"Veri: Aralık ayı enflasyon verileri",
+"Etkilenen kesim: Milyonlarca memur, sözleşmeli personel ve emekli"
+],
+"impact": "",
+"importance": 9,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda"
+},
+"https://www.dunya.com/ekonomi/ibana-para-gonderenler-dikkat-atmlerde-2027-eft-fast-ve-havale-ucretleri-degisti-haberi-852897": {
+"title_tr": "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti",
+"text": "ATM üzerinden yapılan para transferlerine yönelik yeni ücret tarifesi 1 Ocak 2027 itibarıyla yürürlüğe girdi. Yapılan düzenlemeyle EFT ve FAST işlemlerinde azami ücret artarken, tutarlara BSMV dahil edilmedi.",
+"facts": [
+"Yürürlük tarihi: 1 Ocak 2027",
+"EFT ve FAST azami ücreti: 482,58 TL",
+"Havale işlemleri azami ücreti: 241,29 TL",
+"Not: Belirlenen ücretlere Banka ve Sigorta Muameleleri Vergisi (BSMV) dahil değil."
+],
+"impact": "",
+"importance": 5,
+"area": "ekonomi",
+"companies": [],
+"codes": [
+"BSMV"
+],
+"scale": 2,
+"from": null,
+"head": "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti"
 }
 }
