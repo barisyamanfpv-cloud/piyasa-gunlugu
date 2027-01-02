@@ -1,77 +1,4 @@
 {
-"https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories": {
-"title_tr": "Yıl sonunda yaşanan sert sell-off sonrasında Wall Street, Micron hisselerinin 2027'de eski gücüne kavuşmasını bekliyor",
-"text": "2026 yılının ikinci yarısındaki sert satışlara rağmen Micron hisseleri yapay zeka kaynaklı bellek talebiyle bu yıl iki katından fazla değer kazandı. Wall Street analistleri şirketin 2027 yılında yeniden toparlanmasını öngörüyor.",
-"facts": [
-"Etkilenen şirket: Micron"
-],
-"impact": "",
-"importance": 3,
-"area": "şirket",
-"companies": [
-[
-"Micron",
-""
-]
-],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027"
-},
-"https://www.bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352": {
-"title_tr": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı",
-"text": "Türkiye İhracatçılar Meclisi (TİM) Başkan Yardımcısı Baran Çelik, Ticaret Bakanlığı'ndaki toplantıda AB'nin Made in EU politikası ve Sanayi Hızlandırma Yasası'nda Türkiye'nin dışarıda bırakılmaması gerektiğini belirtti. Çelik, 30 yıllık Gümrük Birliği sürecindeki üretim ve tedarik zinciri entegrasyonunun korunmasının önemine dikkat çekti. Türkiye'nin Avrupa sanayisinin ayrılmaz bir parçası olduğunu vurgulayan Çelik, ayrıcalık değil ortaklığın gereğinin yerine getirilmesini beklediklerini ifade etti.",
-"facts": [
-"Gümrük Birliği süresi: 30 yıl"
-],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı"
-},
-"https://www.borsagundem.com.tr/yabancilar-gecen-hafta-2468-milyon-dolarlik-hisse-aldi": {
-"title_tr": "Yabancılar geçen hafta 246,8 milyon dolarlık hisse aldı",
-"text": "TCMB verilerine göre yurt dışında yerleşik kişiler geçen hafta 246,8 milyon dolarlık hisse senedi, 45,8 milyon dolarlık DİBS ve 21,6 milyon dolarlık ÖST aldı. Yurt dışı yerleşiklerin hisse senedi stoku 30 milyar 767,9 milyon dolara yükseldi. DİBS stoku 13 milyar 87,6 milyon dolara, ÖST stoku ise 1 milyar 836,6 milyon dolara çıktı.",
-"facts": [
-"Hisse senedi alımı: 246,8 milyon dolar",
-"DİBS alımı: 45,8 milyon dolar",
-"ÖST alımı: 21,6 milyon dolar",
-"Hisse senedi stoku: 30 milyar 767,9 milyon dolar",
-"DİBS stoku: 13 milyar 87,6 milyon dolar",
-"ÖST stoku: 1 milyar 836,6 milyon dolar"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Borsa Gündem",
-"head": "Yabancılar geçen hafta 246,8 milyon dolarlık hisse aldı"
-},
-"https://www.dunya.com/finans/emtia/bakirda-sert-yukselisin-ardindan-ingden-2027-uyarisi-fiyatlar-beklentileri-asabilir-haberi-852762": {
-"title_tr": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir",
-"text": "ABD'nin rafine bakır ithalatına yönelik gümrük vergisi kararı fiyatlarda sert yükselişe yol açtı. ING, vergi oranının kademeli olarak yüzde 30'a çıkarılmasının ABD'de yeniden stoklamayı tetikleyebileceğini belirtti. Banka, küresel arzın daralabileceği ve bakır fiyatlarının tahminleri aşabileceği konusunda uyardı.",
-"facts": [
-"Vergi oranı: Yüzde 30'a çıkarılması planlanıyor",
-"Kurum: ING"
-],
-"impact": "Küresel arzın daralmasıyla bakır fiyatlarının tahminleri aşabileceği öngörülüyor.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir",
-"tries": 3,
-"tried": 1798730614
-},
 "https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761": {
 "title_tr": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
 "text": "2026 yılında TL mevduatın brüt getiri endeksi yüzde 44'ü aşarken, dolar yüzde 20 ve euro yüzde 8'in üzerinde yükseliş kaydetti. Altın, gümüş ve kripto paralarda kayıplar öne çıktı. TÜİK verilerine göre yılın ilk 11 ayında enflasyon yüzde 28,94 olarak gerçekleşti.",
@@ -10444,8 +10371,8 @@
 "scale": 2,
 "from": null,
 "head": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
-"tries": 2,
-"tried": 1798908907
+"tries": 3,
+"tried": 1798912884
 },
 "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories": {
 "title_tr": "Hisseler düşmeden ucuzladı ama henüz çok heyecanlanmayın",
@@ -10590,8 +10517,8 @@
 "scale": 2,
 "from": null,
 "head": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp",
-"tries": 2,
-"tried": 1798908907
+"tries": 3,
+"tried": 1798912884
 },
 "https://www.trthaber.com/haber/gundem/bakan-fidan-irak-disisleri-bakani-huseyin-ile-gorustu-969045.html": {
 "title_tr": "Bakan Fidan Irak Dışişleri Bakanı Hüseyin ile görüştü",
@@ -10827,7 +10754,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Cumhurbaşkanı Erdoğan, Trump'la telefonda görüştü"
+"head": "Cumhurbaşkanı Erdoğan, Trump'la telefonda görüştü",
+"tries": 1,
+"tried": 1798912884
 },
 "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1": {
 "title_tr": "Orta Doğu'da 1000'den fazla uçuş iptal edildi",
@@ -10858,19 +10787,6 @@
 "scale": 2,
 "from": "Hürriyet",
 "head": "Dışişleri Bakanı Hakan Fidan'dan CNN Türk'te açıklamalar"
-},
-"https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56": {
-"title_tr": "Trump, hedeflerine ulaşılana kadar İran'a saldırıların devam edeceğini söyledi",
-"text": "ABD Başkanı Trump, belirlenen hedeflere ulaşılana kadar İran'a yönelik saldırıların süreceğini belirtti. Tahran yönetimi ise liderinin hedef alınmasının ardından İsrail ve Körfez'e yönelik saldırılarla karşılık verdi.",
-"facts": [],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Trump says Iran strikes ‘will continue’ until objectives achieved"
 },
 "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1": {
 "title_tr": "İran'ın bulunması zor dini lideri hedef haline geldi",
@@ -10917,7 +10833,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İran, 6 petrol ve 2 LNG tankerini vurdu, görüntüleri paylaştı"
+"head": "İran, 6 petrol ve 2 LNG tankerini vurdu, görüntüleri paylaştı",
+"tries": 1,
+"tried": 1798912884
 },
 "https://www.ntv.com.tr/turkiye/fidan-cumhurbaskani-erdogan-trumpla-gorustu-1758446": {
 "title_tr": "Fidan: Cumhurbaşkanı Erdoğan, Trump'la görüştü",
@@ -10973,7 +10891,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "ASELSAN'da rekor yılı: Piyasa değeri 35 milyar doları aştı"
+"head": "ASELSAN'da rekor yılı: Piyasa değeri 35 milyar doları aştı",
+"tries": 1,
+"tried": 1798912884
 },
 "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories": {
 "title_tr": "VIX Ekim'den bu yana en düşük seviyesinde ve bu durum yeni yılda hisseler için sorun yaratabilir",
@@ -10989,5 +10909,75 @@
 "scale": 2,
 "from": null,
 "head": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year"
+},
+"https://www.bloomberght.com/iran-dan-petrolun-130-dolara-yukselecegi-aciklamasi-3799454": {
+"title_tr": "İran'dan petrolün 130 dolara yükseleceği açıklaması",
+"text": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD ve İsrail saldırılarının ardından küresel petrol taban fiyatının 130 dolara çıkacağını belirtti. Kalibaf, 160 dolardan fazlasını hedefleyeceklerini savundu. Bu açıklama, bölgedeki jeopolitik gerilimlerin enerji piyasalarına etkisine işaret ediyor.",
+"facts": [
+"Hedef petrol taban fiyatı: 130 dolar",
+"İleri hedef petrol fiyatı: 160 dolar ve üzeri"
+],
+"impact": "Petrol fiyatlarında jeopolitik riskler nedeniyle yükseliş beklentisi yaratıyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "İran'dan petrolün 130 dolara yükseleceği açıklaması"
+},
+"https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1": {
+"title_tr": "Analistlere göre petrol fiyatları varil başına 100 dolara yükselecek",
+"text": "Analistler, ABD-İsrail saldırıları ve İran'ın misillemesinin bölgedeki petrol ve gaz ihracatını kesintiye uğratma tehdidi yarattığını belirtiyor. Bu gelişmeler sonucunda petrol fiyatlarının varil başına 100 dolara yükselmesi bekleniyor.",
+"facts": [
+"Öngörülen petrol fiyatı: 100 dolar"
+],
+"impact": "Arz kesintisi endişeleriyle petrol fiyatlarında yukarı yönlü baskı oluşturuyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil prices poised to rise to $100 a barrel, say analysts"
+},
+"https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html": {
+"title_tr": "Wall Street'in Santa Claus rally'si zayıfladı ancak iki yapay zeka hissesi alınıyor",
+"text": "Yapay zeka endişelerinin artmasıyla Wall Street'teki yıl sonu rallisi zayıfladı ve hisseler düştü. Buna rağmen piyasa katılımcıları uzun vadeli olarak iki endüstri lideri yapay zeka hissesine yatırım yapıyor.",
+"facts": [],
+"impact": "Yapay zeka kaygılarıyla hisse senetlerinde yıl sonunda dalgalanma yaşanıyor.",
+"importance": 4,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul"
+},
+"https://www.bloomberght.com/trump-mucteba-hamaney-oldu-3799453": {
+"title_tr": "Trump: Hamaney generalleriyle birlikte öldü",
+"text": "Donald Trump, sosyal medya hesabından yaptığı paylaşımda Ayetullah Mücteba Hamaney'in beraberindeki çok sayıda üst düzey generaliyle birlikte öldüğünü duyurdu. Bu gelişmeyi büyük bir askeri zafer ve savaşın en önemli anı olarak nitelendirdi.",
+"facts": [],
+"impact": "Jeopolitik riskleri ve bölgedeki çatışma ortamını tırmandırıcı etki yaratıyor.",
+"importance": 8,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Trump: Hamaney generalleriyle birlikte öldü"
+},
+"https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56": {
+"title_tr": "Trump, Mojtaba Khamenei'nin ABD-İsrail saldırılarında öldürüldüğünü söyledi",
+"text": "Trump, Mojtaba Khamenei'nin ABD-İsrail saldırılarında öldürüldüğünü açıkladı. Başkan, askeri hedefler tamamlanana kadar çatışmanın süreceğini belirtti.",
+"facts": [],
+"impact": "",
+"importance": 9,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Iran’s Mojtaba Khamenei killed in US-Israeli strikes, Trump says"
 }
 }
