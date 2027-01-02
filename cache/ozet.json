@@ -1,77 +1,4 @@
 {
-"https://www.ekonomim.com/ekonomi/turkiyenin-ham-celik-uretimi-363-milyon-tona-cikti-haberi-940967": {
-"title_tr": "Türkiye'nin ham çelik üretimi 36,3 milyon tona çıktı",
-"text": "Türkiye'nin kasım ayında ham çelik üretimi azalsa da ocak-kasım döneminde yıllık bazda artış kaydetti. Çelik ürünleri ihracatı değer bazında yükselirken, ithalat geriledi ve ihracatın ithalatı karşılama oranı arttı.",
-"facts": [
-"Kasım ham çelik üretimi: 3,1 milyon ton (yüzde 7,4 azalış)",
-"Ocak-kasım ham çelik üretimi: 36,3 milyon ton (yüzde 4,8 artış)",
-"Kasım nihai mamul tüketimi: 2,8 milyon ton (yüzde 22,8 azalış)",
-"Ocak-kasım nihai mamul tüketimi: 35,4 milyon ton (yüzde 1,1 azalış)",
-"Kasım çelik ihracatı değer: 978,4 milyon dolar (yüzde 26,9 artış)",
-"Ocak-kasım çelik ihracatı değer: 9,7 milyar dolar (yüzde 5 artış)",
-"Kasım çelik ithalatı değer: 1 milyar dolar (yüzde 9,7 azalış)",
-"Ocak-kasım çelik ithalatı değer: 11,3 milyar dolar (yüzde 6,5 azalış)"
-],
-"impact": "Çelik sektöründe dış ticaret dengesindeki iyileşmeye rağmen küresel kapasite fazlalığı ve AB'nin korumacı politikaları risk oluşturmaya devam ediyor.",
-"importance": 5,
-"area": "sektör",
-"companies": [],
-"codes": [
-"SKDM"
-],
-"scale": 2,
-"from": "AA",
-"head": "Türkiye'nin ham çelik üretimi 36,3 milyon tona çıktı"
-},
-"https://www.ekonomim.com/ekonomi/bankacilik-sektorunun-mevduati-artti-haberi-940966": {
-"title_tr": "Bankacılık sektörünün mevduatı arttı",
-"text": "Bankacılık sektörünün toplam mevduatı 25 Aralık ile biten haftada önemli bir artış kaydetti. Toplam mevduat 35 trilyon liranın üzerine çıktı.",
-"facts": [
-"Toplam mevduat artışı: 410 milyar 898 milyon 5 bin lira",
-"Toplam mevduat seviyesi: 35 trilyon 61 milyar 817 milyon 700 bin lira",
-"Dönem: 25 Aralık ile biten hafta"
-],
-"impact": "Mevduatlardaki artış bankacılık sektörünün fonlama yapısını ve likidite görünümünü etkilemektedir.",
-"importance": 5,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bankacılık sektörünün mevduatı arttı",
-"tries": 1,
-"tried": 1798727776
-},
-"https://www.ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572": {
-"title_tr": "Ya söylenenler ezber ya bu veriler boş!",
-"text": "Yazara göre TÜİK tarafından açıklanan 2026 yılı yoksulluk ve yaşam koşulları istatistikleri tartışma yaratıyor. Yazar, açıklanan verilerin sahadaki gerçeklerle ne derece örtüştüğünü sorguluyor. Yazıda resmi verilerin güvenilirliği eleştiriliyor.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Ya söylenenler ezber ya bu veriler boş!",
-"tries": 3,
-"tried": 1798734011
-},
-"https://www.ekonomim.com/ekonomi/bazi-sanayi-urunlerinin-ithalatinda-sifir-gumruk-donemi-yeni-kontenjanlar-belirlendi-haberi-940969": {
-"title_tr": "Bazı sanayi ürünlerinin ithalatında sıfır gümrük dönemi: Yeni kontenjanlar belirlendi",
-"text": "Bazı sanayi ürünlerinin gümrük vergisiz ithalatına yönelik yeni kontenjanlar tespit edildi. Konuya ilişkin Cumhurbaşkanı kararları Resmi Gazete'nin üçüncü mükerrer sayısında yayımlandı. Bu karar ilgili sanayi kolları için dış ticaret maliyetlerini etkileyecek.",
-"facts": [],
-"impact": "",
-"importance": 5,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bazı sanayi ürünlerinin ithalatında sıfır gümrük dönemi: Yeni kontenjanlar belirlendi",
-"tries": 2,
-"tried": 1798730614
-},
 "https://www.foreks.com/haber/detay/6b3657d040c5af52fdc4996b/PICNEWS/tr/avrupa-borsalarinin-2026-karnesi-italya-ve-ispanya-zirvede-fransa-geride-kaldi-31-12-26/": {
 "title_tr": "Avrupa borsalarının 2026 karnesi: İtalya ve İspanya zirvede, Fransa geride kaldı",
 "text": "Avrupa borsaları jeopolitik gerilimler, yükselen faizler ve ekonomik belirsizliklerin gölgesinde 2026 yılını kazançla tamamladı. İtalya ve İspanya borsaları getiri sıralamasında ilk iki sırayı alırken, Fransa siyasi belirsizlikler nedeniyle bölge ortalamasının gerisinde kaldı. Stoxx Europe 600 endeksi yüzde 11,18 yükselerek art arda dördüncü yıllık kazancını kaydetti.",
@@ -10714,8 +10641,8 @@
 "scale": 2,
 "from": null,
 "head": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
-"tries": 1,
-"tried": 1798915174
+"tries": 2,
+"tried": 1798920146
 },
 "https://www.bloomberght.com/trump-mucteba-hamaney-oldu-3799453": {
 "title_tr": "Trump: Hamaney generalleriyle birlikte öldü",
@@ -10862,20 +10789,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "THY ve Pegasus'tan Orta Doğu yolcularına kolaylık: Ücretsiz iade ve değişiklik hakkı"
-},
-"https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html": {
-"title_tr": "2027'ye girerken borsa hakkında neleri yanlış değerlendirdim",
-"text": "Yazara göre, 2027 yılına girerken borsa piyasası hakkında yapılan değerlendirmelerde hatalı kararlar alınmış ve sermaye uygun olmayan bir zamanda piyasaya yönlendirilmiştir. Yazar, bu süreçte yaşanan yanılmalarını ve hatalı zamanlamasını ele almaktadır.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "What I got misjudged about the stock market heading into 2027"
+"head": "THY ve Pegasus'tan Orta Doğu yolcularına kolaylık: Ücretsiz iade ve değişiklik hakkı",
+"tries": 1,
+"tried": 1798920146
 },
 "https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1": {
 "title_tr": "Trump İran konusunda hatalı bir adım atıyor",
@@ -10904,7 +10820,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "İran'dan küresel piyasaları sarsacak tehdit: Petrol fiyatlarını 160 doların üzerine çıkarmayı hedefleyeceğiz"
+"head": "İran'dan küresel piyasaları sarsacak tehdit: Petrol fiyatlarını 160 doların üzerine çıkarmayı hedefleyeceğiz",
+"tries": 1,
+"tried": 1798920146
 },
 "https://www.cumhuriyet.com.tr/siyaset/son-dakika-disisleri-nden-abd-ve-israil-in-iran-saldirilarina-iliskin-ilk-aciklama-trump-yok-derin-endise-var-2570094": {
 "title_tr": "Son dakika... Dışişleri'nden ABD ve İsrail'in İran saldırılarına ilişkin ilk açıklama: 'Trump' yok, 'derin endişe' var!",
@@ -10933,5 +10851,85 @@
 "scale": 2,
 "from": "Bloomberg HT",
 "head": "Cumhurbaşkanı Erdoğan, Trump'la telefonda görüştü"
+},
+"https://www.ntv.com.tr/turkiye/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-tahliye-edildi-1758451": {
+"title_tr": "Yasa dışı bahis operasyonu. TFF yöneticisi Tahir Ediz Kıray tahliye edildi",
+"text": "Yasa dışı bahis soruşturmasında tutuklanan TFF A Milli Takımdan sorumlu eski yöneticisi Tahir Ediz Kıray ev hapsi tedbiriyle tahliye edildi. MASAK raporlarında Kıray'ın bazı para transferlerinin yasa dışı bahis kapsamında olabileceği değerlendirildi. Soruşturma kapsamında yasa dışı bahis sitelerine yazılım desteği sağladığı belirtilen bir diğer yöneticinin ise yaklaşık 700 milyon lira gelir elde ettiği belirlendi.",
+"facts": [
+"MASAK rapor tarihleri: 4 Aralık ve 17 Aralık 2026",
+"Yasa dışı bahis gelir iddiası: Yaklaşık 700 milyon lira",
+"İlgili kanun: 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun"
+],
+"impact": "",
+"importance": 2,
+"area": "yok",
+"companies": [],
+"codes": [
+"KIRAY",
+"MASAK"
+],
+"scale": 2,
+"from": "NTV",
+"head": "Yasa dışı bahis operasyonu. TFF yöneticisi Tahir Ediz Kıray tahliye edildi"
+},
+"https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html": {
+"title_tr": "2027'ye girerken borsa hakkında neyi yanlış değerlendirdim",
+"text": "Yazara göre, 2027 yılına girerken borsa hakkında yanlış zamanda sermaye taahhüt etmesine yol açan hatalı değerlendirmelerde bulunmuştur. Yazar bu süreçteki yanılgılarını ve piyasa hamlelerini eleştirel bir bakış açısıyla değerlendirmektedir.",
+"facts": [],
+"impact": "",
+"importance": 0,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "What I misjudged about the stock market heading into 2027"
+},
+"https://www.ft.com/content/4168d9cf-e757-4660-bce7-4c4181943406?syn-25a6b1a6=1": {
+"title_tr": "İran askeri brifingi: Şimdiye kadar neler hedef alındı?",
+"text": "ABD ve İsrail'in geniş kapsamlı saldırıları, Orta Doğu genelinde yıkıcı bir çatışma dalgasında şiddetli misillemelere yol açtı. Bu saldırılar bölgede yeni bir çatışma döngüsünü tetikledi.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Iran military briefing: what has been targeted so far?"
+},
+"https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-969086.html": {
+"title_tr": "R4 Grubu Dışişleri Bakanları Toplantısı sonrası ortak açıklama",
+"text": "Türkiye, Pakistan, Suudi Arabistan ve Mısır dışişleri bakanları bölgesel gelişmeleri ele almak üzere çevrim içi acil toplantı gerçekleştirdi. Bakanlar askeri çatışmaların yeniden başlamasından duydukları endişeyi dile getirerek, İran'ın Suudi Arabistan ve bölgedeki diğer ülkelere yönelik saldırılarını kınadı ve gerilimin düşürülmesi çağrısında bulundu.",
+"facts": [
+"Katılımcı ülkeler: Türkiye, Pakistan, Suudi Arabistan ve Mısır"
+],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "R4 Grubu Dışişleri Bakanları Toplantısı sonrası ortak açıklama"
+},
+"https://www.ekonomim.com/dunya/irakin-guney-limanlarinda-petrol-yukleme-ve-bosaltma-islemleri-durduruldu-haberi-941287": {
+"title_tr": "Irak’ın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu",
+"text": "Irak Petrol Pazarlama Şirketi (SOMO), ABD ve İsrail'in İran'a yönelik saldırıları ile Tahran yönetiminin misillemeleri sürerken güney limanlarındaki petrol operasyonlarını durdurdu. Bu gelişme, bölgedeki jeopolitik risklerin enerji arz güvenliğine yönelik etkilerini artırdı.",
+"facts": [
+"Bölge: Irak'ın güney limanları",
+"Gelişme: Petrol yükleme ve boşaltma işlemleri durduruldu",
+"Arka plan: ABD ve İsrail'in İran'a saldırıları ve Tahran'ın misillemeleri"
+],
+"impact": "Petrol arzına yönelik endişeler piyasada fiyat hareketliliklerine neden olabilir.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [
+"SOMO"
+],
+"scale": 2,
+"from": null,
+"head": "Irak’ın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu"
 }
 }
