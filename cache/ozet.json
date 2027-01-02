@@ -1,78 +1,4 @@
 {
-"https://www.ekonomim.com/foto-galeri/ekonomi/200-bin-tlnin-32-gunluk-getirisi-ne-kadar-iste-banka-banka-faiz-kazanci-galeri-940817": {
-"title_tr": "200 bin TL'nin 32 günlük getirisi ne kadar? İşte banka banka faiz kazancı",
-"text": "Yıl sonunda bankaların mevduat faiz oranlarındaki rekabet hızlandı. 200 bin TL'sini 32 gün vadeli mevduatta değerlendirmek isteyenler için bankaların sunduğu faiz oranları ve vade sonu kazançları netleşti.",
-"facts": [
-"Anapara: 200 bin TL",
-"Vade: 32 gün",
-"Getiri farkı: En yüksek ve en düşük getiri arasında 1.663 TL fark"
-],
-"impact": "",
-"importance": 3,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "200 bin TL'nin 32 günlük getirisi ne kadar? İşte banka banka faiz kazancı",
-"tries": 3,
-"tried": 1798703770
-},
-"https://www.ekonomim.com/kuresel-ekonomi/trumptan-bakir-ithalatina-yeni-vergi-2027de-yuzde-15-2028de-yuzde-30-haberi-940816": {
-"title_tr": "Trump'tan bakır ithalatına yeni vergi: 2027'de yüzde 15, 2028'de yüzde 30",
-"text": "ABD Başkanı Donald Trump, rafine bakır ithalatına yönelik yeni gümrük vergilerini içeren başkanlık bildirisini imzaladı. Buna göre vergi oranı 2027'de yüzde 15, 2028'de ise yüzde 30 olarak uygulanacak.",
-"facts": [
-"Ürün: Rafine bakır",
-"Tarife 2027: %15",
-"Tarife 2028: %30",
-"Yürürlük tarihi: 1 Ocak 2027"
-],
-"impact": "",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Trump'tan bakır ithalatına yeni vergi: 2027'de yüzde 15, 2028'de yüzde 30",
-"tries": 3,
-"tried": 1798721458
-},
-"https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-31-aralik-2026-dolar-euro-fiyatlari-haberi-940812": {
-"title_tr": "Dolar/TL bugün ne kadar? (31 Aralık 2026 dolar - Euro fiyatları)",
-"text": "Yatırımcılar ve vatandaşlar tarafından iç ve dış piyasalardaki son durum yakından takip ediliyor. 31 Aralık 2026 tarihi itibarıyla güncel döviz kuru fiyatları merakla izleniyor.",
-"facts": [
-"Tarih: 31 Aralık 2026"
-],
-"impact": "",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Dolar/TL bugün ne kadar? (31 Aralık 2026 dolar - Euro fiyatları)",
-"tries": 2,
-"tried": 1798699313
-},
-"https://www.ekonomim.com/finans/kripto-para/bitcoin-yukselise-gecti-50-bin-dolar-baraji-asildi-haberi-940818": {
-"title_tr": "Bitcoin yükselişe geçti: 50 bin dolar barajı aşıldı",
-"text": "Bitcoin, 2026 yılının son işlem gününde 50 bin dolar seviyesinin üzerine çıktı. Kripto para aralık başından beri en yüksek düzeye yaklaşarak yükselişini sürdürdü.",
-"facts": [
-"Bitcoin seviyesi: 50 bin dolar üzeri",
-"Görülen en yüksek düzey: 51 bin dolara yaklaşma"
-],
-"impact": "Kripto para piyasasında Bitcoin yükseliş eğilimi gösterdi.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Bitcoin yükselişe geçti: 50 bin dolar barajı aşıldı",
-"tries": 1,
-"tried": 1798696327
-},
 "https://www.ekonomim.com/finans/haberler/altin-ve-gumuste-13-yilin-en-sert-dususu-2027-icin-uyari-haberi-940814": {
 "title_tr": "Altın ve gümüşte 13 yılın en sert düşüşü: 2027 için uyarı",
 "text": "Altın ve gümüş fiyatları yılın son işlem günündeki toparlanmaya rağmen 2013'ten bu yana en sert yıllık düşüşüne hazırlanıyor. Ocak ayındaki tarihi zirvesinden gerileyen ons altın için analistler 2027'de 3 bin 400 dolar seviyesine dikkat çekiyor.",
@@ -11215,8 +11141,8 @@
 "scale": 2,
 "from": null,
 "head": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
-"tries": 2,
-"tried": 1798852726
+"tries": 3,
+"tried": 1798858778
 },
 "https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329": {
 "title_tr": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
@@ -11286,21 +11212,8 @@
 "scale": 2,
 "from": null,
 "head": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
-"tries": 1,
-"tried": 1798852726
-},
-"https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
-"title_tr": "ABD ve İsrail'in İran'a yönelik yeni saldırılarıyla petrol fiyatları yükseldi, bitcoin düştü",
-"text": "ABD ve İsrail'in İran'a düzenlediği yeni saldırılar piyasalarda hareketliliğe yol açtı. Tatil nedeniyle ABD piyasalarının kapalı olmasına rağmen ham petrol fiyatları Hyperliquid gibi offshore platformlarda sıçrama kaydetti. Gelişme sonrasında bitcoin fiyatlarında ise düşüş görüldü.",
-"facts": [],
-"impact": "Ham petrol fiyatları offshore platformlarda yükselirken bitcoin fiyatları geriledi.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+"tries": 2,
+"tried": 1798858778
 },
 "https://www.cumhuriyet.com.tr/yazarlar/jale-ozgenturk/yoksullugun-ekonomisi-2569945": {
 "title_tr": "Yoksulluğun ekonomisi",
@@ -11353,5 +11266,75 @@
 "scale": 2,
 "from": null,
 "head": "US and Israel launch new strikes on Iran as Middle East war reignites"
+},
+"https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": {
+"title_tr": "ABD ve İsrail'in İran'a yeni saldırılarıyla offshore işlemlerinde oil yükseldi, bitcoin geriledi",
+"text": "ABD ve İsrail'in İran'a yönelik yeni saldırıları sonrasında offshore platformlarında crude fiyatları spiked yaptı. New Year’s Day tatili nedeniyle ABD piyasaları kapalı olmasına rağmen Hyperliquid gibi platformlarda hareketlilik yaşandı.",
+"facts": [
+"Piyasa hareketi: Crude prices spiked, bitcoin slides"
+],
+"impact": "Jeopolitik gerilim nedeniyle offshore piyasalarda oil fiyatları yükselirken kripto paralarda satış görüldü.",
+"importance": 8,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+},
+"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1": {
+"title_tr": "Trump ve Eisenkot, İran misilleme yaparken uzun süreli çatışma sinyali verdi",
+"text": "ABD ve İsrail'in İran'a yönelik saldırıları sonrasında Tahran misillemede bulunurken, Trump ve Eisenkot uzun süreli bir çatışmaya işaret etti. ABD başkanı Tahran'ı üst düzey yetkililere yönelik suikast kampanyası planlamakla suçladı.",
+"facts": [],
+"impact": "Jeopolitik risklerin uzayacağına dair sinyaller piyasalarda belirsizliği artırdı.",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Trump and Eisenkot signal prolonged conflict as Iran retaliates"
+},
+"https://www.aa.com.tr/tr/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi/4178864": {
+"title_tr": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
+"text": "ABD'li senatör Sayed, Trump yönetiminin İran'da yeni bir savaş başlattığını belirterek bu hamleyi yasa dışı ve ahlak dışı olarak nitelendirdi. Amerikalıların bu savaşı istemediğini vurgulayan Sayed, temel ihtiyaçlara odaklanılması gerektiğinin altını çizdi. Öte yandan ABD Başkanı Donald Trump, İran'a karşı füze, hava ve İHA saldırısı düzenlendiğini bildirerek Tahran'ın karşılık vermesi durumunda ekonominin yok edileceği tehdidinde bulundu.",
+"facts": [],
+"impact": "",
+"importance": 7,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için \"yasa dışı ve ahlak dışı\" nitelemesi"
+},
+"https://www.aa.com.tr/tr/dunya/tahranda-abd-ve-israilin-irana-yonelik-saldirilari-protesto-edildi/4178883": {
+"title_tr": "Tahran'da ABD ve İsrail'in İran'a yönelik saldırıları protesto edildi",
+"text": "İran'ın başkenti Tahran'da bir araya gelen kalabalık, ABD ve İsrail'in ülkeye yönelik saldırılarını protesto etti. Göstericiler sloganlar atarak saldırılara karşılık verilmesi çağrısında bulundu.",
+"facts": [],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Tahran'da ABD ve İsrail'in İran'a yönelik saldırıları protesto edildi"
+},
+"https://www.ekonomim.com/foto-galeri/ekonomi/emekli-maas-zamminda-dikkat-ceken-hesaplama-kimi-30-bin-kimi-34-bin-tl-alabilir-galeri-941148": {
+"title_tr": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
+"text": "Sosyal Güvenlik Uzmanı Özgür Erdursun, yaklaşan emekli maaş zamları öncesinde prim gün sayısına göre örnek ödemeler paylaştı. Yapılan hesaplamalara göre bazı emeklilerin aylıklarının 30 bin TL'yi aşarak 33-34 bin TL seviyesine ulaşabileceği belirtildi. Bu durum, emekli maaşlarının prim gününe göre farklılık göstereceğini ortaya koyuyor.",
+"facts": [
+"Örnek emekli maaşı üst sınır tahmini: 33-34 bin TL",
+"Belirli koşullarda aşılacak seviye: 30 bin TL"
+],
+"impact": "",
+"importance": 3,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir"
 }
 }
