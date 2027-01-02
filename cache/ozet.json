@@ -1,247 +1,4 @@
 {
-"https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535": {
-"title_tr": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
-"text": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de yayımlandı ve genel bütçe kapsamındaki idarelere ödenekler tahsis edildi. Buna göre genel bütçe gelirleri öngörülürken, özel bütçeli ve düzenleyici kurumların gelir ve ödenek detayları da netleşti. Ayrıca 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu da mükerrer sayıda yer aldı.",
-"facts": [
-"Genel bütçe ödenek: 27 trilyon 63 milyar 965 milyon 309 bin lira",
-"Özel bütçeli idareler ödenek: 2 trilyon 358 milyar 571 milyon 921 bin lira",
-"Düzenleyici ve denetleyici kurumlar ödenek: 115 milyar 219 milyon 571 bin lira",
-"Genel bütçe gelirleri: 23 trilyon 182 milyar 878 milyon 626 bin lira",
-"Özel bütçeli idareler gelirleri: 2 trilyon 371 milyar 571 milyon 445 bin lira",
-"Düzenleyici ve denetleyici kurum gelirleri: 115 milyar 219 milyon 571 bin lira",
-"Özel bütçeli idareler net finansmanı: 1 milyar 338 milyon 450 bin lira"
-],
-"impact": "Bütçe büyüklükleri ve ödeneklerin Resmi Gazete'de yayımlanması mali disiplin ve kamu harcamaları açısından izleniyor.",
-"importance": 7,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de"
-},
-"https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096": {
-"title_tr": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
-"text": "Erzurum'un Tortum ilçesinde Gürcistan'a giden bir tur otobüsünün şarampole yuvarlanması sonucu 23 kişi yaşamını yitirdi, 26 kişi yaralandı. Cumhurbaşkanı Erdoğan ve bakanlar kazanın tüm yönleriyle aydınlatılacağını vurgulayarak başsağlığı mesajları yayımladı.",
-"facts": [
-"Tarih: 31 Aralık 2026",
-"Konum: Erzurum Tortum",
-"Ölü sayısı: 23",
-"Yaralı sayısı: 26",
-"Ağır yaralı sayısı: 6"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [
-"ALLAH",
-"TBMM"
-],
-"scale": 2,
-"from": "NTV",
-"head": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak"
-},
-"https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main": {
-"title_tr": "Kısaltılmış İşlem Gününde Treasury ve Gilt Yield'leri Yükseldi",
-"text": "Tatil nedeniyle hacmin düşük olduğu işlem gününde, artan petrol fiyatlarının enflasyon baskılarını körüklemesiyle tahvil faizleri keskin bir yükseliş kaydetti. ABD ve İngiltere tahvil faizleri bu gelişmelerle yukarı yönlü hareket etti.",
-"facts": [
-"İşlem ortamı: Holiday-thinned trade",
-"Yön: Treasury ve Gilt yield'leri yükseldi",
-"Neden: Yüksek petrol fiyatları enflasyon baskısı"
-],
-"impact": "Tahvil faizlerindeki artış piyasalarda enflasyon ve maliyet endişelerini artırmaktadır.",
-"importance": 7,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "Treasury, Gilt Yields Jump in Shortened Trading Day"
-},
-"https://www.aa.com.tr/tr/dunya/ukrayna-disisleri-bakani-sybiha-turkiye-baris-cabalarimizda-temel-bir-rol-oynadi-oynuyor-ve-oynamaya-devam-edecek/4176587": {
-"title_tr": "Ukrayna Dışişleri Bakanı Sybiha: Türkiye, barış çabalarımızda temel bir rol oynadı, oynuyor ve oynamaya devam edecek",
-"text": "Ukrayna Dışişleri Bakanı Andrii Sybiha, ülkesinin askeri ve diplomatik durumunu değerlendirerek Türkiye'nin barış sürecindeki kolaylaştırıcı rolünün hayati önem taşıdığını belirtti. Sybiha, Karadeniz'de seyrüsefer özgürlüğünün yeniden tesis edilmesinde Türkiye'nin kilit rol oynayabileceğini ifade etti.",
-"facts": [
-"Ordu ihtiyaçlarının yerli karşılama oranı: %50'den fazla",
-"İnsansız araç üretim kapasitesi artışı: 54 kattan fazla",
-"Geri alınan işgal altındaki toprak oranı: %50"
-],
-"impact": "",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Ukrayna Dışişleri Bakanı Sybiha: Türkiye, barış çabalarımızda temel bir rol oynadı, oynuyor ve oynamaya devam edecek"
-},
-"https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceliden-kazada-hayatini-kaybedenler-icin-taziye-mesaji-43432946": {
-"title_tr": "MHP lideri Bahçeli'den kazada hayatını kaybedenler için taziye mesajı",
-"text": "MHP Genel Başkanı Devlet Bahçeli, Erzurum'da meydana gelen tur otobüsü kazası nedeniyle derin üzüntü duyduğunu belirtti. Kazada hayatını kaybeden vatandaşlar için başsağlığı dileyen Bahçeli, benzer acıların tekrarlanmaması adına gerekli tedbirlerin alınmasını temenni etti.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "MHP lideri Bahçeli'den kazada hayatını kaybedenler için taziye mesajı"
-},
-"https://www.sozcu.com.tr/2027-ye-ozel-en-guzel-yeni-yil-mesajlari-sevgiliye-aileye-ve-arkadasaen-anlamli-yilbasi-sozleri-p395159": {
-"title_tr": "2027'ye özel en güzel yeni yıl mesajları: Sevgiliye, aileye ve arkadaşa en anlamlı yılbaşı sözleri",
-"text": "Yeni yıla girerken sevdiklerine kutlama mesajı göndermek isteyenler için farklı kategorilerde yılbaşı sözleri derlendi. Aile, sevgili, arkadaş ve kurumsal alanlara yönelik kısa ve anlamlı mesaj seçenekleri sunuldu.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Sözcü",
-"head": "2027'ye özel en güzel yeni yıl mesajları: Sevgiliye, aileye ve arkadaşa en anlamlı yılbaşı sözleri"
-},
-"https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-dogrudan-yatirimlar-cercevesinde-2026yi-degerlendirdi/4176596": {
-"title_tr": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, doğrudan yatırımlar çerçevesinde 2026'yı değerlendirdi",
-"text": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, 2026 yılında jeopolitik riskler, artan finansman maliyetleri ve teknolojik dönüşümlerin doğrudan yatırımları etkilediğini belirtti. Türkiye'nin 10 aylık dönemde yaklaşık 9,3 milyar dolar doğrudan yatırım çektiğini aktaran Dağlıoğlu, eylül ve ekim aylarıyla birlikte yatırımlarda yeniden pozitif bir trend görüldüğünü ifade etti. Ayrıca AB ülkelerinin yatırımlardaki payına ve \"Made in EU\" tartışmalarına yönelik Türkiye'nin hazırlıklarına değindi.",
-"facts": [
-"Türkiye'ye gelen 10 aylık doğrudan yatırım: 9,3 milyar dolar civarı",
-"Yıllıklandırılmış yatırım tutarı: 11 milyar doların az üstünde",
-"Geçmiş yıl toplam yatırım tutarı: 13 milyar dolar",
-"Avrupa ülkelerinin 10 aylık yatırımlardaki payı: %66",
-"Avrupa Birliği (AB) ülkelerinin payı: %53",
-"Asya ve Körfez ülkelerinin payı: %20'nin üzerinde",
-"İmalat sanayi sektörel payı: %40'ın üzerinde"
-],
-"impact": "Küresel finansman maliyetleri ve jeopolitik riskler doğrudan yatırımlarda yavaşlamaya yol açsa da Türkiye'de son aylarda yatırımlarda toparlanma eğilimi gözlendi.",
-"importance": 4,
-"area": "ekonomi",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, doğrudan yatırımlar çerçevesinde 2026'yı değerlendirdi"
-},
-"https://www.aa.com.tr/tr/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu/4176589": {
-"title_tr": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu",
-"text": "Emine Erdoğan, 2026 yılında yurt içi ve yurt dışında çok sayıda lider eşi ve uluslararası kuruluş temsilcisiyle bir araya geldi. Ziyaretlerinde ve katıldığı zirvelerde Filistin'deki insanlık dramına, çocukların güvenliğine ve Sıfır Atık projelerine dikkati çekti.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Emine Erdoğan'ın 2026'da gündemi Filistin, çocukların güvenliği ve Sıfır Atık oldu"
-},
-"https://www.aa.com.tr/tr/dunya/dunya-genelinde-siyaset-sanat-ve-bilimin-onemli-isimleri-2026da-hayata-gozlerini-yumdu/4176571": {
-"title_tr": "Dünya genelinde siyaset, sanat ve bilimin önemli isimleri 2026'da hayata gözlerini yumdu",
-"text": "2026 yılında siyaset, sanat, bilim ve iş dünyasından pek çok tanınmış isim yaşamını yitirdi. Hayatını kaybedenler arasında İran lideri Ayetullah Ali Hamaney, tasarımcı Valentino Garavani ve Berkshire Hathaway Onursal Başkanı Warren Buffett da yer aldı.",
-"facts": [],
-"impact": "",
-"importance": 1,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Dünya genelinde siyaset, sanat ve bilimin önemli isimleri 2026'da hayata gözlerini yumdu"
-},
-"https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-duyurdu-narkotik-operasyonlarinda-1-659-supheli-yakalandi-43432877": {
-"title_tr": "İçişleri Bakanlığı duyurdu: Narkotik operasyonlarında 1.659 şüpheli yakalandı",
-"text": "İçişleri Bakanlığı koordinesinde 75 ilde son iki haftada düzenlenen narkotik operasyonlarında büyük miktarda uyuşturucu madde ve hap ele geçirildi. Operasyonlar sonucunda 1.659 şüpheli yakalanırken, bunlardan 906'sı tutuklandı.",
-"facts": [
-"Operasyon yapılan il sayısı: 75",
-"Ele geçirilen uyuşturucu madde: 847 kilo 342 gram",
-"Ele geçirilen uyuşturucu hap: 1 milyon 27 bin 431 adet",
-"Yakalanan şüpheli sayısı: 1.659",
-"Tutuklanan şüpheli sayısı: 906",
-"Adli kontrol uygulanan şüpheli sayısı: 257"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "Hürriyet",
-"head": "İçişleri Bakanlığı duyurdu: Narkotik operasyonlarında 1.659 şüpheli yakalandı"
-},
-"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erzurumdaki-trafik-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4176551": {
-"title_tr": "Cumhurbaşkanı Erdoğan'dan Erzurum'daki trafik kazasında hayatını kaybedenler için taziye mesajı",
-"text": "Erzurum'un Tortum ilçesinde tur otobüsünün şarampole devrilmesi sonucu meydana gelen kazada hayatını kaybeden vatandaşlar için devlet yetkilileri başsağlığı mesajları yayımladı. Sağlık Bakanı Kemal Memişoğlu, kazada 23 vatandaşın hayatını kaybettiğini, 26 kişinin ise tedavi altına alındığını bildirdi.",
-"facts": [
-"Hayatını kaybeden vatandaş sayısı: 23",
-"Yaralı vatandaş sayısı: 26",
-"Ağır yaralı sayısı: 3"
-],
-"impact": "",
-"importance": 2,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "Cumhurbaşkanı Erdoğan'dan Erzurum'daki trafik kazasında hayatını kaybedenler için taziye mesajı"
-},
-"https://www.aa.com.tr/tr/dunya/abdde-eyalet-komisyonu-epsteinin-bir-ciftlikte-isledigi-suclarin-hic-sorusturulmadigini-saptadi/4176539": {
-"title_tr": "ABD'de eyalet komisyonu, Epstein'in bir çiftlikte işlediği suçların hiç soruşturulmadığını saptadı",
-"text": "New Mexico Eyalet Meclisi Hakikat Komisyonu, Jeffrey Epstein'in Zorro Çiftliği'nde işlediği suçların yıllarca soruşturulmadığını belirten 329 sayfalık bir rapor yayımladı. Raporda kolluk kuvvetlerinin ve savcıların ihmallerine dikkat çekildi.",
-"facts": [],
-"impact": "",
-"importance": 0,
-"area": "yok",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": "AA",
-"head": "ABD'de eyalet komisyonu, Epstein'in bir çiftlikte işlediği suçların \"hiç soruşturulmadığını\" saptadı"
-},
-"https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main": {
-"title_tr": "Avrupa Borsa Endeksleri Açılışta Karışık Seyretti",
-"text": "Avrupa stock indexes, yılın son işlem gününe karışık bir başlangıç yaptı. Petrol prices tarafındaki keskin artış enerji yoğun stocks üzerinde baskı yaratırken, çoğu sektör güne negatif başladı.",
-"facts": [
-"Petrol prices: Keskin artış yaşandı"
-],
-"impact": "Petrol fiyatlarındaki keskin artış enerji yoğun hisseler üzerinde baskı yarattı.",
-"importance": 6,
-"area": "piyasa",
-"companies": [],
-"codes": [],
-"scale": 2,
-"from": null,
-"head": "European Stock Indexes Mixed at Open"
-},
-"https://www.bloomberght.com/altin-2013-ten-beri-en-kotu-yilini-geride-birakiyor-3799319": {
-"title_tr": "Altın, 2013'ten beri en kötü yılını geride bırakıyor",
-"text": "Altın prices, ABD'nin rafine bakır import tarifesi açıklamasıyla yüzde 1,5'e kadar yükselirken, yıl genelinde ve gümüşte sert düşüşler görüldü. Fed'in hawkish duruşu ve artan borrowing costs piyasaları şekillendirmeye devam ediyor.",
-"facts": [
-"Altın prices: Yüzde 1,5'e kadar arttı",
-"Gümüş düşüşü: Yıllık yüzde 40'ın üzerinde",
-"Fed faiz artırımları: İki kez artırıldı ve daha fazla artış sinyali verildi",
-"JPMorgan tahminleri: Altın prices 2027 sonuna kadar ons başına 4 bin 500 dolar",
-"Dünya Altın Konseyi alımları: 2026 ilk 9 ayda yüzde 6 artışla 675 ton"
-],
-"impact": "Artan borçlanma maliyetleri ve ABD dolarındaki yükseliş altının cazibesini azaltırken, bazı kurumlar bunu alım fırsatı olarak değerlendiriyor.",
-"importance": 8,
-"area": "piyasa",
-"companies": [
-[
-"JPMorgan",
-"JPM"
-],
-[
-"BlackRock",
-"BLK"
-]
-],
-"codes": [],
-"scale": 2,
-"from": "Bloomberg HT",
-"head": "Altın, 2013'ten beri en kötü yılını geride bırakıyor"
-},
 "https://www.bloomberght.com/dunya-bankasi-2027-de-de-tarim-emtia-piyasasinda-yukselis-bekliyor-3799318": {
 "title_tr": "Dünya Bankası 2027'de tarım emtia piyasasında yükseliş bekliyor",
 "text": "Dünya Bankası, 2026 yılında artan tarımsal emtia fiyatlarının 2027'de de yüzde 7 oranında yükseleceğini öngörüyor. Hava koşulları, jeopolitik gerilimler ve tedarik zinciri kırılmaları bu artışın temel nedenleri arasında gösteriliyor.",
@@ -9707,8 +9464,8 @@
 "scale": 2,
 "from": null,
 "head": "Roman ekonomisi: Okur ne ödüyor, yazar ne kazanıyor?",
-"tries": 2,
-"tried": 1798877070
+"tries": 3,
+"tried": 1798881720
 },
 "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1": {
 "title_tr": "Penguin Random House'un sahibi yapay zeka kazanç artışını hedefliyor",
@@ -9814,8 +9571,8 @@
 "scale": 2,
 "from": null,
 "head": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
-"tries": 2,
-"tried": 1798877070
+"tries": 3,
+"tried": 1798881720
 },
 "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1": {
 "title_tr": "Trump'ın 12 milyar dolarlık kritik mineraller projesi ithalat anlaşmaları yapmakta zorlanıyor",
@@ -9873,8 +9630,8 @@
 "scale": 2,
 "from": null,
 "head": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak",
-"tries": 2,
-"tried": 1798877070
+"tries": 3,
+"tried": 1798881720
 },
 "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892": {
 "title_tr": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
@@ -9891,8 +9648,8 @@
 "scale": 2,
 "from": null,
 "head": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
-"tries": 2,
-"tried": 1798877070
+"tries": 3,
+"tried": 1798881720
 },
 "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": {
 "title_tr": "ABD saldırılarıyla hedef alınan Havana tersanesinin içi",
@@ -9932,8 +9689,8 @@
 "scale": 2,
 "from": null,
 "head": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
-"tries": 1,
-"tried": 1798877070
+"tries": 2,
+"tried": 1798881720
 },
 "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": {
 "title_tr": "İran'ı Vuran Saldırıların Anı: Gökyüzüne Duman Bulutları Yükseldi",
@@ -10033,8 +9790,8 @@
 "scale": 2,
 "from": null,
 "head": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu",
-"tries": 1,
-"tried": 1798877070
+"tries": 2,
+"tried": 1798881720
 },
 "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": {
 "title_tr": "Dirsekler yukarı: Carney'nin Kanada'sı Trump'a nasıl karşı koyuyor",
@@ -10220,8 +9977,8 @@
 "scale": 2,
 "from": null,
 "head": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler",
-"tries": 1,
-"tried": 1798877070
+"tries": 2,
+"tried": 1798881720
 },
 "https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-enflasyon-buyume-ve-kur-icin-2027-tahminlerini-acikladi-haberi-941167": {
 "title_tr": "Prof. Dr. Derya Hekim Enflasyon, Büyüme ve Kur İçin 2027 Tahminlerini Açıkladı",
@@ -10237,8 +9994,8 @@
 "scale": 2,
 "from": null,
 "head": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı",
-"tries": 1,
-"tried": 1798877070
+"tries": 2,
+"tried": 1798881720
 },
 "https://www.cumhuriyet.com.tr/siyaset/akp-ye-gececegi-gundemdeydi-manisa-buyuksehir-belediye-baskani-besim-dutlulu-dan-transfer-iddialarina-yanit-2569990": {
 "title_tr": "AKP'ye geçeceği gündemdeydi: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'dan 'transfer' iddialarına yanıt",
@@ -10281,8 +10038,8 @@
 "scale": 2,
 "from": null,
 "head": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
-"tries": 1,
-"tried": 1798877070
+"tries": 2,
+"tried": 1798881720
 },
 "https://www.ft.com/content/948a23b7-d6d2-4c5b-9880-b7645b59f4b3": {
 "title_tr": "Ekvador'un 300 dolarlık panama şapkasının ardındaki tedarik zinciri macerası",
@@ -10298,24 +10055,6 @@
 "scale": 2,
 "from": null,
 "head": "The supply-chain odyssey behind Ecuador’s $300 panama hat"
-},
-"https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": {
-"title_tr": "David Miliband 2027 yılının tehlikeli bir yıl olacağını söylüyor",
-"text": "Eski İngiltere Dışişleri Bakanı David Miliband, artan küresel çatışmalar ve kuralsızlık nedeniyle 2027 yılının çok tehlikeli geçeceğini belirtti. Miliband, BM'nin liderlik krizine dikkat çekerek yapay zeka güvenliği konusunda uluslararası anlaşmaların önemine vurgu yaptı.",
-"facts": [
-"Çatışma sayısı: 65",
-"G20 Zirvesi: Aralık 2027, İngiltere ev sahipliğinde"
-],
-"impact": "Küresel siyasi risklerin artması enerji fiyatlarını yukarı yönlü baskılayabilir.",
-"importance": 4,
-"area": "siyaset",
-"companies": [],
-"codes": [
-"AISI"
-],
-"scale": 2,
-"from": "BBC",
-"head": "David Miliband says 2027 'shaping up to be year of living dangerously'"
 },
 "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cuma-namazi-icin-sahil-camiine-geldi-43434404": {
 "title_tr": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
@@ -10888,7 +10627,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti"
+"head": "Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti",
+"tries": 1,
+"tried": 1798881720
 },
 "https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438": {
 "title_tr": "ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı",
@@ -11025,7 +10766,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?"
+"head": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?",
+"tries": 1,
+"tried": 1798881720
 },
 "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-otbde-hedef-buyuttu/4179367": {
 "title_tr": "Tarım ve Orman Bakanlığı OTB'de hedef büyüttü",
@@ -11075,7 +10818,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?"
+"head": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?",
+"tries": 1,
+"tried": 1798881720
 },
 "https://www.dunya.com/sektorler/turizm/turizmin-ekonomik-buyuklugu-51-trilyon-tlyi-asti-haberi-852909": {
 "title_tr": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
@@ -11094,7 +10839,9 @@
 "codes": [],
 "scale": 2,
 "from": null,
-"head": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı"
+"head": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
+"tries": 1,
+"tried": 1798881720
 },
 "https://www.foreks.com/haber/detay/6b37459740c5af52fdc49ee7/PICNEWS/tr/spk-2027-gayrimenkul-degerleme-asgari-ucretlerini-belirledi-01-01-27/": {
 "title_tr": "SPK, 2027 gayrimenkul değerleme asgari ücretlerini belirledi",
@@ -11141,5 +10888,301 @@
 "scale": 2,
 "from": "TRT Haber",
 "head": "Altyapısı tamamlanan OTB sayısı 32'ye çıkacak"
+},
+"https://www.bloomberght.com/bloomberg-analizi-savas-tirmanirsa-petrol-130-dolari-gorebilir-3799439": {
+"title_tr": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir",
+"text": "ABD ve İsrail'in İran'a saldırılarının ardından Bloomberg uzmanları küresel ekonomi için yeni senaryolar yayımladı. Baz senaryoda petrol fiyatlarının 85 dolar seviyesinde kalması beklenirken, tırmanma senaryosunda petrolün 130 dolara ulaşabileceği ve enflasyonun artacağı öngörüldü. Bu durum enerji akışlarında aksama riskini artırıyor.",
+"facts": [
+"Baz senaryo petrol fiyatı: 85 dolar",
+"Küresel enflasyon (2027 sonu): %3",
+"Küresel büyüme: %3,1",
+"Tırmanma senaryosu petrol fiyatı: 130 dolar",
+"Tırmanma senaryosu küresel enflasyon: %4,6",
+"Tırmanma senaryosu yıllık büyüme: %2,9"
+],
+"impact": "Çatışmaların tırmanması durumunda petrol fiyatlarının yükselmesi ve küresel enflasyon baskısının artması bekleniyor.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Bloomberg HT",
+"head": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir"
+},
+"https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Smokejumping ve ABD Kongresi'ne giden diğer sıra dışı kariyer yolları",
+"text": "ABD Temsilciler Meclisi'ne 2027 yılındaki oturum için itfaiyeci, müzisyen ve şirket yöneticisi gibi farklı geçmişlere sahip yeni isimler seçildi. Çoğunluğu Demokrat olan bu yeni üyelerin Kongre'ye gerçek dünya tecrübesi ve çeşitlilik getirmesi bekleniyor. Uzmanlar, bu mesleki çeşitliliğin komite çalışmalarında avantaj sağlayacağını belirtiyor.",
+"facts": [
+"Demokrat Parti Temsilciler Meclisi üye sayısı: 260",
+"Senato Demokrat çoğunluk koltuk sayısı: 56",
+"Kongre'ye yeni girenlerin yaklaşık oranı: %20 daha önce seçilmiş görev yapmadı"
+],
+"impact": "",
+"importance": 1,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "Smokejumping and other unusual career paths to new US Congress"
+},
+"https://www.trthaber.com/haber/ekonomi/istanbuldaki-gida-toptancilari-ramazanda-temel-gida-fiyatlarini-sabitledi-968921.html": {
+"title_tr": "İstanbul'daki gıda toptancıları ramazanda temel gıda fiyatlarını sabitledi",
+"text": "İstanbul'daki gıda toptancıları, yaklaşan ramazan ayı dolayısıyla temel gıda maddelerinde fiyatları sabitlediklerini açıkladı. İGTOT ve Mega Center gibi büyük merkezler, düşük kar marjıyla çalışarak vatandaşların uygun fiyatlarla ürüne erişmesini hedefliyor. Ayrıca Türkiye genelinde kuru gıda üretiminde rekor seviyelere ulaşıldığı belirtildi.",
+"facts": [
+"Bulgur fiyatı: 38 lira",
+"Nohut fiyatı: 55 lira",
+"Fasulye fiyatı: 90 lira",
+"Buğday üretimi (2026): 24,5 milyon ton"
+],
+"impact": "Ramazan ayında temel gıda fiyatlarının sabit kalması ve tüketicilerin uygun şartlarda alışveriş yapabilmesi bekleniyor.",
+"importance": 5,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "TRT Haber",
+"head": "İstanbul'daki gıda toptancıları ramazanda temel gıda fiyatlarını sabitledi"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/piyasalarin-yeni-hafta-gundemi-abdde-istihdam-yurt-icinde-enflasyon-haberi-941204": {
+"title_tr": "Piyasaların yeni hafta gündemi: ABD'de istihdam, yurt içinde enflasyon",
+"text": "Küresel piyasalar yılın son haftasını karışık geçerken, yeni yılın ilk haftasında ABD'de tarım dışı istihdam ve Türkiye'de aralık ayı enflasyon verileri odak noktası oldu. Ayrıca ABD ve İsrail'in İran'a yönelik saldırılarının piyasaların yönü üzerinde belirleyici olması bekleniyor.",
+"facts": [],
+"impact": "ABD istihdam verisi, yurt içi enflasyon ve jeopolitik gelişmeler piyasaların yönünü belirleyecek.",
+"importance": 7,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Piyasaların yeni hafta gündemi: ABD'de istihdam, yurt içinde enflasyon"
+},
+"https://www.cumhuriyet.com.tr/siyaset/19-secim-anketinde-dikkat-ceken-tablo-yeni-parti-de-yukselis-akp-ve-butlan-chp-sinde-sert-dusus-2570009": {
+"title_tr": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve CHP'sinde sert düşüş!",
+"text": "BETİMAR Araştırma, Ağustos 2024 ile Kasım 2026 arasındaki 19 seçim anketinin sonuçlarını yayımladı. Açıklanan son ankete göre AKP yüzde 31,2 ile birinci, YENİ Parti ise yüzde 20,4 ile ikinci sırada yer aldı. CHP'nin oy oranı ise yaşanan süreçlerin ardından gerileme gösterdi.",
+"facts": [
+"AKP oy oranı: %31,2",
+"YENİ Parti oy oranı: %20,4",
+"DEM Parti oy oranı: %10,2",
+"MHP oy oranı: %8,7",
+"İYİ Parti oy oranı: %7,6",
+"Anahtar Parti oy oranı: %5,3",
+"CHP oy oranı: %5",
+"Zafer Partisi oy oranı: %3,5"
+],
+"impact": "",
+"importance": 6,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "19 seçim anketinde dikkat çeken tablo: YENİ Parti'de yükseliş, AKP ve butlan CHP'sinde sert düşüş!"
+},
+"https://www.borsagundem.com.tr/borsada-yilin-son-haftasi-kazancli-gecti-gozler-enflasyonda": {
+"title_tr": "Borsada yılın son haftası kazançlı geçti: Gözler enflasyonda",
+"text": "Borsa İstanbul'da BIST 100 endeksi 2026 yılının son haftasını yüzde 6,22 değer kazanarak 11.762,39 puandan tamamladı. Yurt içinde piyasaların odağında aralık ayı enflasyon verileri ve TCMB açıklamaları yer alıyor. Ayrıca Sermaye Piyasası Kurulu kararları doğrultusunda bazı yatırım fonlarının tasfiye süreçleri sürdürülüyor.",
+"facts": [
+"BIST 100 haftalık değişim: %6,22",
+"BIST 100 kapanış: 11.762,39 puan",
+"Dolar/TL haftalık değişim: %0,42",
+"Dolar/TL kapanış: 51,8370",
+"Tasfiye edilen fon sayısı: 131",
+"TÜFE aralık ayı aylık beklenti: %0,75",
+"Yıllık enflasyon kasım: %30,08",
+"Yıllık enflasyon aralık beklenti: %29,89"
+],
+"impact": "Yurt içinde pozitif bir haftalık kapanış görülürken, önümüzdeki hafta açıklanacak enflasyon verileri piyasaların yönü açısından kritik izlenme odağı olacaktır.",
+"importance": 6,
+"area": "piyasa",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Borsa Gündem",
+"head": "Borsada yılın son haftası kazançlı geçti: Gözler enflasyonda"
+},
+"https://www.dunya.com/ekonomi/teknoloji-devlerinin-karnesi-iste-kazandiran-ve-kaybettiren-hisseler-haberi-852911": {
+"title_tr": "Teknoloji devlerinin karnesi: İşte kazandıran ve kaybettiren hisseler",
+"text": "ABD'nin en yüksek piyasa değerine sahip 10 şirketi arasında 2026 yılında büyük ayrışmalar yaşandı. Apple ve Nvidia değer kazanırken, Tesla hisseleri düşüş kaydetti.",
+"facts": [
+"Apple hisse değişimi: %24,1",
+"Nvidia hisse değişimi: %27,7",
+"Tesla hisse değişimi: %-13,3",
+"Anthropic halka arz fiyatına göre değişim: %74,3",
+"SpaceX halka arz fiyatına göre değişim: %12,8"
+],
+"impact": "Teknoloji sektöründeki hisseler arasında görülen bu ayrışma yatırımcıların risk iştahını ve sektörel tercihlerini etkilemektedir.",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"Apple",
+"AAPL"
+],
+[
+"Nvidia",
+"NVDA"
+],
+[
+"Tesla",
+"TSLA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "Teknoloji devlerinin karnesi: İşte kazandıran ve kaybettiren hisseler"
+},
+"https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": {
+"title_tr": "David Miliband, 2027 yılının 'tehlikeli' olacağı konusunda uyardı",
+"text": "Eski dışişleri bakanı David Miliband, küresel siyasette liderlik boşluğu ve teknolojik devrimler nedeniyle 2027 yılının tehlikeli geçeceğini belirtti. Miliband, ABD ve Rusya gibi büyük güçlerin eylemlerine karşı küresel denge unsurlarının ve yapay zekâ düzenlemelerinin önemine dikkat çekti.",
+"facts": [
+"Küresel riskler ve liderlik boşluğu",
+"Yapay zekâ güvenliği için G20 zirvesi ve AISI rolü"
+],
+"impact": "",
+"importance": 4,
+"area": "siyaset",
+"companies": [],
+"codes": [
+"AISI"
+],
+"scale": 2,
+"from": "BBC",
+"head": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+},
+"https://www.ekonomim.com/kuresel-ekonomi/isvicrede-bankacilik-sektorunde-issizlik-rekor-kirdi-binlerce-bankaci-is-ariyor-haberi-941207": {
+"title_tr": "İsviçre'de bankacılık sektöründe işsizlik rekor kırdı: Binlerce bankacı iş arıyor",
+"text": "İsviçre finans sektöründe işsizlik 1993 yılından bu yana en yüksek seviyesine ulaştı. Credit Suisse'in UBS tarafından devralınması ve yapay zekâ kullanımının yaygınlaşması istihdamı olumsuz etkiledi.",
+"facts": [
+"Tarihçe: 1993'ten bu yana en yüksek seviye"
+],
+"impact": "Sektörde istihdam daralması yaşanıyor.",
+"importance": 5,
+"area": "sektör",
+"companies": [
+[
+"UBS Group AG",
+"UBSG"
+]
+],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İsviçre'de bankacılık sektöründe işsizlik rekor kırdı: Binlerce bankacı iş arıyor"
+},
+"https://www.hurriyet.com.tr/gundem/bahceliye-79-gulle-kutlama-43434833": {
+"title_tr": "Bahçeli’ye 79 gülle kutlama",
+"text": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Lideri Devlet Bahçeli'nin doğum gününü kutlamak amacıyla 79 adet kırmızı gül gönderdi. İki lider ayrıca yeni yıl dolayısıyla bir telefon görüşmesi gerçekleştirdi.",
+"facts": [],
+"impact": "",
+"importance": 1,
+"area": "yok",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Hürriyet",
+"head": "Bahçeli’ye 79 gülle kutlama"
+},
+"https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss": {
+"title_tr": "Pepsi, soda savaşlarında nasıl güç kaybetti",
+"text": "Pepsi, Kuzey Amerika pazarında pay kaybederken KFC ve Marriott gibi önemli ticari ortaklıklarını Coca-Cola'ya kaptırdı. Yaşam pahalılığı baskıları, kilo kaybı ilaçlarının yükselişi ve yavaş karar alma süreçleri markanın performansını olumsuz etkiliyor.",
+"facts": [
+"ABD soda pazar payı: %8 (1995'te %15)",
+"KFC US kaybı gelir etkisi: Yıllık 500 milyon dolara kadar",
+"Piyasa değeri: Yaklaşık 189 milyar dolar",
+"Hisse performansı: Yıl boyunca %6'dan fazla düşüş",
+"İşten aramalar: Yaklaşık 1.000 çalışan"
+],
+"impact": "Kuzey Amerika'daki zayıf performans ve ortaklık kayıpları PepsiCo hisseleri üzerinde baskı yaratıyor.",
+"importance": 5,
+"area": "şirket",
+"companies": [
+[
+"PepsiCo, Inc.",
+"PEP"
+],
+[
+"The Coca-Cola Company",
+"KO"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "BBC",
+"head": "How Pepsi lost its fizz in the soda wars"
+},
+"https://www.cumhuriyet.com.tr/siyaset/micotakis-in-konstantinopolis-ifadesine-akp-den-tepki-asla-kabul-edilebilir-degil-2570028": {
+"title_tr": "Miçotakis'in 'Konstantinopolis' ifadesine AKP'den tepki: 'Asla kabul edilebilir değil'",
+"text": "AKP Genel Başkan Yardımcısı Kürşad Zorlu, Yunanistan Başbakanı Miçotakis'in İstanbul için kullandığı 'Konstantinopolis' ifadesine tepki gösterdi. İstanbul'un 574 yıldır Türk şehri olduğunu vurgulayan Zorlu, iyi komşuluğun karşılıklı saygıyla mümkün olduğunu belirtti.",
+"facts": [],
+"impact": "",
+"importance": 3,
+"area": "siyaset",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "Cumhuriyet",
+"head": "Miçotakis'in 'Konstantinopolis' ifadesine AKP'den tepki: 'Asla kabul edilebilir değil'"
+},
+"https://www.aa.com.tr/tr/ekonomi/abdde-gelismis-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-tasari-yasalasti/4179498": {
+"title_tr": "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı",
+"text": "ABD'de gelişmiş yapay zeka çiplerinin Çin ve benzeri ülkelere ihracatını kısıtlayan ve denetimleri sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Yasa paketi başkanın imzası olmadan yasalaştı. Düzenleme, ihracat kontrolü ihlallerine yönelik idari para cezalarını 300 bin dolardan 1,2 milyon dolara veya işlem değerinin dört katına çıkarırken, zamanaşımı süresini 10 yıla uzattı.",
+"facts": [
+"İdari para cezası: 300 bin dolardan 1,2 milyon dolara veya işlem değerinin dört katına çıkarıldı",
+"İdari ve cezai zamanaşımı süresi: 5 yıldan 10 yıla uzatıldı",
+"Hedef ülkeler: Çin, Rusya, İran, Kuzey Kore ve Küba",
+"Etkilenen şirket: Nvidia"
+],
+"impact": "",
+"importance": 7,
+"area": "piyasa",
+"companies": [
+[
+"Nvidia",
+"NVDA"
+]
+],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı"
+},
+"https://www.ekonomim.com/ekonomi/istanbul-gida-toptancilari-mart-sonuna-kadar-zam-kapisini-kapatti-haberi-941198": {
+"title_tr": "İstanbul gıda toptancıları mart sonuna kadar zam kapısını kapattı",
+"text": "İstanbul gıda toptancıları, ramazan ayı sonuna kadar temel gıda ürünlerinde fiyat artışına gitmeme kararı aldı. İGTOT ve Mega Center esnafının yanı sıra Reis Gıda da kasım 2026 etiketlerini mart sonuna kadar koruyacağını duyurdu.",
+"facts": [
+"Geçerlilik süresi: Mart sonu / ramazan ayı sonu",
+"Etkilenen şirketler ve kurumlar: İGTOT, Mega Center, Reis Gıda"
+],
+"impact": "",
+"importance": 3,
+"area": "sektör",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": null,
+"head": "İstanbul gıda toptancıları mart sonuna kadar zam kapısını kapattı"
+},
+"https://www.aa.com.tr/tr/ekonomi/turkiyede-seyahat-acenteleri-ve-rezervasyon-hizmetleri-arzinin-tamami-ic-turizm-tuketimi-kapsaminda-gerceklesti/4179373": {
+"title_tr": "Türkiye'de seyahat acenteleri ve rezervasyon hizmetleri arzının tamamı iç turizm tüketimi kapsamında gerçekleşti",
+"text": "TÜİK verilerine göre, Türkiye'de toplam yurt içi turizm arzı 138 trilyon 115 milyar lira olarak kaydedilirken, iç turizm tüketimi 5 trilyon 165 milyar lira oldu. Seyahat acenteleri ve rezervasyon hizmetlerinin arzının tamamı iç turizm tüketimi kapsamında gerçekleşti.",
+"facts": [
+"Toplam yurt içi arz (turizm): 138 trilyon 115 milyar 161 milyon 694 bin 500 lira",
+"Toplam iç turizm tüketimi: 5 trilyon 165 milyar 545 milyon 796 bin lira",
+"İç turizm tüketiminin toplam yurt içi arz içindeki oranı: %3,7",
+"Turizme konu ürünlerde iç turizm tüketiminin payı: %48,3",
+"Seyahat acenteleri ve rezervasyon hizmetlerinde turizm oranı: %100",
+"Konaklama hizmetlerinde turizm oranı: %98,3",
+"Yolcu taşımacılığı hizmetlerinde turizm oranı: %76,6"
+],
+"impact": "",
+"importance": 4,
+"area": "ekonomi",
+"companies": [],
+"codes": [],
+"scale": 2,
+"from": "AA",
+"head": "Türkiye'de seyahat acenteleri ve rezervasyon hizmetleri arzının tamamı iç turizm tüketimi kapsamında gerçekleşti"
 }
 }

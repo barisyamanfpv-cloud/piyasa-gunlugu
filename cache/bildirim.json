@@ -1,8 +1,15 @@
 {
 "day": "2027-01-02",
 "morning": true,
-"count": 0,
+"count": 1,
 "list": [
+{
+"id": "2027-01-02T09:21:46+00:00",
+"time": "2027-01-02T09:21:46+00:00",
+"title": "Önemli gelişme · 3 kaynakta",
+"body": "İstanbul'daki gıda toptancıları ramazanda temel gıda fiyatlarını sabitledi\nİstanbul'daki gıda toptancıları, yaklaşan ramazan ayı dolayısıyla temel gıda maddelerinde fiyatları sabitlediklerini açıkladı. İGTOT ve Mega Center gibi büyük…",
+"link": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-gida-toptancilari-ramazanda-temel-gida-fiyatlarini-sabitledi-968921.html"
+},
 {
 "id": "2027-01-02T05:27:25+00:00",
 "time": "2027-01-02T05:27:25+00:00",
@@ -12,19 +19,6 @@
 }
 ],
 "sent": [
-{
-"time": "2026-12-31T08:52:38+00:00",
-"link": "https://www.ekonomim.com/ekonomi/dis-ticaret-acigi-kasimda-yuzde-30-artti-haberi-940878",
-"topic": null,
-"words": [
-"arttı",
-"açığı",
-"dış",
-"kasım",
-"ticar",
-"yüzde"
-]
-},
 {
 "time": "2027-01-01T05:55:20+00:00",
 "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -153,6 +147,21 @@
 "taraf",
 "tesis",
 "uğrad"
+]
+},
+{
+"time": "2027-01-02T09:21:46+00:00",
+"link": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-gida-toptancilari-ramazanda-temel-gida-fiyatlarini-sabitledi-968921.html",
+"topic": null,
+"words": [
+"daki",
+"fiyat",
+"gıda",
+"ramaz",
+"sabit",
+"stanb",
+"temel",
+"topta"
 ]
 }
 ],
